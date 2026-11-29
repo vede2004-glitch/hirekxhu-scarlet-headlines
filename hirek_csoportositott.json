@@ -1,21 +1,5 @@
 [
   {
-    "group_id": "group_ed6336f7b5",
-    "category": "Politika",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Vadhajtások",
-        "title": "Ukrajnába küldené a szír és afgán bevándorlókat Herbert Kickl",
-        "link": "https://www.vadhajtasok.hu/2026/11/27/ukrajnaba-kuldene-a-szir-es-afgan-bevandorlokat-herbert-kickl",
-        "image": "",
-        "summary": "Az Osztrák Szabadságpárt (FPÖ) frakcióvezetője szerint a háború lezárulta után Ukrajna befogadhatná azokat a szíreket és afgánokat, akiket Ausztria nem tud visszaküldeni a származási országukba.",
-        "category": "Politika",
-        "published_at": 1795858200
-      }
-    ]
-  },
-  {
     "group_id": "group_03ae05d8a7",
     "category": "Politika",
     "articles_count": 1,
@@ -32,38 +16,6 @@
     ]
   },
   {
-    "group_id": "group_b2cd4b9b55",
-    "category": "Politika",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Telex - Belföld",
-        "title": "Szarvasaganccsal támadtak egy autósra Lábatlanon",
-        "link": "https://telex.hu/belfold/2026/11/28/szarvasaganccsal-tamadtak-egy-autosra-labatlanon",
-        "image": "https://assets.telex.hu/images/20261128/1795857933-temp-s7ifdtbd9didcbofjmo_cimlap-normal.jpg",
-        "summary": "A támadó kábítószer hatása alatt volt, és több parkoló kocsit is megrongált.",
-        "category": "Politika",
-        "published_at": 1795858042
-      }
-    ]
-  },
-  {
-    "group_id": "group_4c5acb3eba",
-    "category": "Gazdaság",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Portfolio - Befektetés",
-        "title": "Dollármilliárdos üzlet a láthatáron: Elon Musk cégétől kér még több segítséget a keresőóriás",
-        "link": "https://www.portfolio.hu/befektetes/20261128/dollarmilliardos-uzlet-a-lathataron-elon-musk-cegetol-ker-meg-tobb-segitseget-a-keresoorias-879842",
-        "image": "https://pcdn.hu/articles/images-xl/s/z/u/szuperszamitogep-elon-musk-tesla-chip-nvidia-698901.jpg",
-        "summary": "A Google további számítási kapacitást bérelne a SpaceX-től – közölte Elon Musk a közösségi médiában. A két vállalat között már most is él egy több évre szóló, dollármilliárdos megállapodás, a mesterséges intelligencia térnyerése miatt azonban a technológiai óriásoknak egyre nagyobb szerverparkokra van szükségük. A megnövekedett igények kielégítése érdekében a SpaceX hatalmas összegeket fektet új szuperszámítógép-központok építésébe.",
-        "category": "Gazdaság",
-        "published_at": 1795858140
-      }
-    ]
-  },
-  {
     "group_id": "group_251e4ade34",
     "category": "Politika",
     "articles_count": 1,
@@ -76,22 +28,6 @@
         "summary": "A sérelemdíj teljes összeget jótékony célra ajánljaná fel.",
         "category": "Politika",
         "published_at": 1795858264
-      }
-    ]
-  },
-  {
-    "group_id": "group_ec8e0aa01f",
-    "category": "Gazdaság",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "HVG - Gazdaság",
-        "title": "Infografikán a magyar fizetések: hol élnek, akiknek egymillió felett van az átlagbére és hol azok, akiké nem éri el a félmilliót sem?",
-        "link": "https://hvg.hu/gazdasag/20261128_atlagfizetes-kereset-statisztika-legmagasabb-es-legalacsonyabb",
-        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/8c649af5-732a-4a00-8225-3bdd1bea5288.jpg",
-        "summary": "Minimálisan csökkentek, de továbbra is hatalmasak a területi bérkülönbségek Magyarországon: tavaly 2,75-szeres, az idén 2,71-szeres volt a legmagasabb és a legalacsonyabb átlagkereset közötti szorzó. Az idei első kilenc hónapban tizenegy járásban, illetve fővárosi kerületben haladta meg a havi bruttó egymillió forintot az átlagbér. Bár a legdinamikusabb béremelkedést az alacsonyabb keresetű járások egy részében mérték, a területi felzárkózás továbbra is lassú.",
-        "category": "Gazdaság",
-        "published_at": 1795858174
       }
     ]
   },
@@ -8187,6 +8123,22 @@
         "summary": "Az Alavés 2-1-re verte a Real Madridot, a portugál szakember vállalta a feleősséget. The post „Ez a bíró szereti fitogtatni a hatalmát” – Mourinho bosszús a hazai vereség után first appeared on 24.hu.",
         "category": "Sport",
         "published_at": 1795943559
+      }
+    ]
+  },
+  {
+    "group_id": "group_a3e0777b9d",
+    "category": "Bulvár",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Femina",
+        "title": "Budapest is felkerült Európa legjobb családi látnivalóinak listájára: íme a 2027-es top 10",
+        "link": "https://femina.hu/utazas/budapest-europa-legjobb-csaladi-latnivaloi-2027-top-10/",
+        "image": "https://femina.hu/neon/media/renditions/439/439471/9b7f402f0d392899.jpg",
+        "summary": "A párizsi Disneyland végzett az első helyen, de Budapest is felkerült Európa legjobb családbarát látnivalóinak friss rangsorára.",
+        "category": "Bulvár",
+        "published_at": 1795944600
       }
     ]
   }
