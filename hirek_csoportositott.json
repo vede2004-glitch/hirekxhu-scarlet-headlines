@@ -41,22 +41,6 @@
     ]
   },
   {
-    "group_id": "group_c4a474e0d2",
-    "category": "Politika",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Index - Címlap",
-        "title": "Csendes Olivér nagyobb szerepet adna a helyieknek a magyar turizmusban",
-        "link": "https://index.hu/gazdasag/2026/11/28/csendes-oliver-turizmus-mtu-visit-hungary-strategia/",
-        "image": "https://kep.index.hu/1/0/6526/65261/652617/65261797_4817235_cfd4bb690fe09ccd09066cd3812cf32e_wm.jpg",
-        "summary": "A 2036-ig szóló stratégia jövőre kerülhet az Országgyűlés elé.",
-        "category": "Politika",
-        "published_at": 1795872720
-      }
-    ]
-  },
-  {
     "group_id": "group_769730a2de",
     "category": "Politika",
     "articles_count": 1,
@@ -1372,7 +1356,7 @@
   {
     "group_id": "group_8c3ea39070",
     "category": "Politika",
-    "articles_count": 1,
+    "articles_count": 2,
     "articles": [
       {
         "source": "Magyar Nemzet",
@@ -1382,6 +1366,15 @@
         "summary": "A televíziós azt is számonkérte, hogy miért nem gondolnak a kisnyugdíjasok valódi szükségleteire.",
         "category": "Politika",
         "published_at": 1795879351
+      },
+      {
+        "source": "Vadhajtások",
+        "title": "Még Havas Henrik is kiakad Magyar Péterre: „Valamit nagyon elb…sztál!”",
+        "link": "https://www.vadhajtasok.hu/2026/11/29/meg-havas-henrik-is-kiakad-magyar-peterre-valamit-nagyon-elbsztal",
+        "image": "",
+        "summary": "Havas szerint felháborító, hogy az idősek Szép-kártya összege étteremre és szállodára elkölthető, élelmiszerre és gyógyszerre viszont nem.",
+        "category": "Politika",
+        "published_at": 1795910400
       }
     ]
   },
@@ -6880,7 +6873,7 @@
         "image": "",
         "summary": "Erről az AfD társelnöke beszélt egy német médiumnak adott interjúban.",
         "category": "Politika",
-        "published_at": 1795910400
+        "published_at": 1795951620
       }
     ]
   },
@@ -7634,7 +7627,7 @@
   {
     "group_id": "group_92a50b1672",
     "category": "Politika",
-    "articles_count": 1,
+    "articles_count": 2,
     "articles": [
       {
         "source": "Telex - Belföld",
@@ -7644,6 +7637,15 @@
         "summary": "Wirtz lekészítette a labdát, a magyar középpályás pedig a tizenhatos vonaláról a kapuba zúdította.",
         "category": "Politika",
         "published_at": 1795954538
+      },
+      {
+        "source": "Vadhajtások",
+        "title": "Szoboszlai már az ötödik percben bevágta a liverpooli rangadón",
+        "link": "https://www.vadhajtasok.hu/2026/11/29/szoboszlai-mar-az-otodik-percben-bevagta-a-liverpooli-rangadon",
+        "image": "",
+        "summary": "Az angol bajnokság vasárnapi, 13 órakor kezdődő nyitómeccsét a két liverpooli csapat, vagyis az Everton és a Liverpool vívta. Nem kellett sokáig várni az első találatra, az ötödik percben ugyanis Szoboszlai Dominik 16 méterről a jobb alsó sa...",
+        "category": "Politika",
+        "published_at": 1795910400
       }
     ]
   },
@@ -8060,6 +8062,40 @@
         "summary": "Sötétedésig kell várni.",
         "category": "Általános",
         "published_at": 1795958820
+      }
+    ]
+  },
+  {
+    "group_id": "group_49b0d4ad8a",
+    "category": "Politika",
+    "articles_count": 3,
+    "articles": [
+      {
+        "source": "Telex - Belföld",
+        "title": "Eredmény nélkül zárult Ejzenkot és Netanjahu koalíciós tárgyalása Izraelben",
+        "link": "https://telex.hu/kulfold/2026/11/29/izrael-kormanyalakitas-koalicio-targyalas-gadi-ejzenkot-benjamin-netanjahu",
+        "image": "https://assets.telex.hu/images/20261129/1795958934-temp-835pjrmnoli52hmkldj_cimlap-normal.jpg",
+        "summary": "Nem sikerült áthidalni a felek közötti szakadékot, újabb találkozóról sem egyeztek meg.",
+        "category": "Politika",
+        "published_at": 1795959204
+      },
+      {
+        "source": "444.hu",
+        "title": "Eredménytelenül zárult a koalíciós tárgyalás Izraelben",
+        "link": "https://444.hu/2026/11/29/eredmenytelenul-zarult-a-koalicios-targyalas-izraelben?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+        "image": "",
+        "summary": "Nem tudott megegyezni Ejzenkot és Netanjahu, folytatódhat tovább a huzavona.",
+        "category": "Politika",
+        "published_at": 1795958872
+      },
+      {
+        "source": "HVG - Világ",
+        "title": "Nem tudott megegyezni Netanjahu és Ejzenkot az izraeli kormányalakításról, és most már nem is fog",
+        "link": "https://hvg.hu/vilag/20261129_netanjahu-ejzenkot-izrael-kormanyalakitas",
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/4d22f634-e0b6-445d-94ac-ab6fa7680dfb.jpg",
+        "summary": "Akkorák voltak a nézetkülönbségek, hogy többször inkább nem tárgyalnak. Ejzenkot azt mondja, megalakítja a kormányt a partnereivel, Netanjahu Likidja pedig azután csatlakozhat a kabinethez.",
+        "category": "Általános",
+        "published_at": 1795959311
       }
     ]
   }
