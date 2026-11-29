@@ -1,21 +1,5 @@
 [
   {
-    "group_id": "group_8ca71cd0d3",
-    "category": "Kultúra",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Rakéta.hu",
-        "title": "Amatőr csillagászok 49 lehetséges új exobolygó jeleit találták meg a NASA adataiban az AI segítségével, de még nem biztos, hogy bármelyik létezik",
-        "link": "https://raketa.hu/49-bolygojelolt-nasa-adatok-ai-amator-csillagaszok/",
-        "image": "https://raketa.hu/uploads/2026/11/exoplanet.jpg",
-        "summary": "A NASA űrtávcsövei rengeteg adatot gyűjtöttek össze, de ezekben még mindig rejtőzhetnek felfedezetlen bolygók. Két amatőr csillagász az OpenAI AI-eszközeivel kezdte átvizsgálni a megfigyeléseket, melynek során több tucat ígéretes jelöltre bukkantak.",
-        "category": "Kultúra",
-        "published_at": 1795838609
-      }
-    ]
-  },
-  {
     "group_id": "group_f17da81321",
     "category": "Kultúra",
     "articles_count": 1,
@@ -28,22 +12,6 @@
         "summary": "A fiatal rádiógalaxis környezete rendkívül összetett és dinamikus képet mutat. Az észlelt gázmozgások arra utalnak, hogy a fekete lyukból kiinduló anyagkilövellések (rádiónyalábok) közvetlen kölcsönhatásban állnak a környező gázfelhőkkel.",
         "category": "Kultúra",
         "published_at": 1795840693
-      }
-    ]
-  },
-  {
-    "group_id": "group_05bb4738d8",
-    "category": "Általános",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "ATV",
-        "title": "A biztonsági kamera előtt egy meztelen férfi tört-zúzott egy raktárépületben – Elképesztő képeket tett közzé a rendőrség",
-        "link": "https://www.atv.hu/belfold/20261128/meztelen-ferfi-tort-zuzott/",
-        "image": "",
-        "summary": "Meztelenül tört be egy mogyoródi telephely raktárépületébe egy férfi, aki több ablakot betört, majd egy irodában is jelentős pusztítást végzett. A rendőröknek később azt mondta, hogy előző nap kristályt fogyasztott. Az esetről a Pest vármegyei rendőrség számolt be a Facebook-oldalán.",
-        "category": "Általános",
-        "published_at": 1795838700
       }
     ]
   },
@@ -7898,7 +7866,7 @@
         "image": "https://raketa.hu/uploads/2022/09/GettyImages-651422979.jpg",
         "summary": "A szakemberek mikro-CT, sorozatmetszéses pásztázó elektronmikroszkópia és transzmissziós elektronmikroszkópos tomográfia segítségével készítenek háromdimenziós felvételeket ugyanazon minták egymásnak térben megfeleltetett régióiról.",
         "category": "Kultúra",
-        "published_at": 1795924992
+        "published_at": 1795925375
       }
     ]
   },
@@ -7915,6 +7883,38 @@
         "summary": "Hogyan lesz egy csendes traumából vérfürdő az iskolákban és az utcákon?",
         "category": "Politika",
         "published_at": 1795924820
+      }
+    ]
+  },
+  {
+    "group_id": "group_514681e669",
+    "category": "Általános",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "ATV",
+        "title": "Végre zöldül Magyarország térképe – sokat javult a helyzet, de még mindig elférne az eső a talajban",
+        "link": "https://www.atv.hu/belfold/20261129/terkep-magyarorszag-eso-talaj/",
+        "image": "",
+        "summary": "Novemberben végre jelentősen töltődött a talaj Magyarországon, ám továbbra is vannak területek, ahol a mélyebb rétegekből még sok víz hiányzik.",
+        "category": "Általános",
+        "published_at": 1795925100
+      }
+    ]
+  },
+  {
+    "group_id": "group_17269ef009",
+    "category": "Kultúra",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Rakéta.hu",
+        "title": "Eddig minden jel arra utal, hogy holnap reggel 6 óra környékén Magyarországon is megcsodálhatjuk a Mars, a Jupiter, a Regulus és a Hold ritka alakzatát",
+        "link": "https://raketa.hu/eddig-minden-jel-arra-utal-hogy-holnap-reggel-6-ora-kornyeken-magyarorszagon-is-megcsodalhatjuk-a-mars-a-jupiter-a-regulus-es-a-hold-ritka-alakzatat/",
+        "image": "https://raketa.hu/uploads/2026/11/egboltejszakaimegfigyeles.jpg",
+        "summary": "Szabad szemmel is látható lesz, ahogy a Mars, a Jupiter, a Regulus és a fogyó Hold különleges, paralelogrammához hasonló alakzatot rajzol ki az égbolton.",
+        "category": "Kultúra",
+        "published_at": 1795925375
       }
     ]
   }
