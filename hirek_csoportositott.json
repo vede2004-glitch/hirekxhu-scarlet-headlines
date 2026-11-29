@@ -66,49 +66,6 @@
     ]
   },
   {
-    "group_id": "group_1bb1da1e79",
-    "category": "Bulvár",
-    "articles_count": 4,
-    "articles": [
-      {
-        "source": "Femina",
-        "title": "Kihúzták az ötöslottó nyerőszámait: 780 millió forintot lehetett nyerni",
-        "link": "https://femina.hu/terasz/otoslotto-nyeroszamok-48-jatekhet/",
-        "image": "https://femina.hu/neon/media/renditions/439/439468/db2a72f57b2b2097.jpg",
-        "summary": "Cikkünkben mutatjuk, melyek voltak az ötöslottó nyerőszámai a 48. játékhéten.",
-        "category": "Bulvár",
-        "published_at": 1795891464
-      },
-      {
-        "source": "Index - Címlap",
-        "title": "Ezek a számok több mint 771 millió forintot értek",
-        "link": "https://index.hu/gazdasag/2026/11/28/lotto-otos-lotto-nyeroszamok/",
-        "image": "https://kep.index.hu/1/0/5491/54912/549121/54912123_4058285_1e8ab22b2643b15fb77963c192600eae_wm.jpg",
-        "summary": "Kihúzták az ötöslottó nyerőszámait.",
-        "category": "Általános",
-        "published_at": 1795894560
-      },
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "Ötös lottó: ezek voltak a nyerőszámok, ennyit értek",
-        "link": "https://24.hu/fn/gazdasag/2026/11/28/otos-lotto-ezek-voltak-a-nyeroszamok-ennyit-ertek/",
-        "image": "https://s.24.hu/app/uploads/2026/11/central-0499907764-e1795894661199-1024x577.jpg",
-        "summary": "Teli találatos szelvény nem volt, de tizenhárman is többmilliós nyereményt vihetnek haza. The post Ötös lottó: ezek voltak a nyerőszámok, ennyit értek first appeared on 24.hu.",
-        "category": "Általános",
-        "published_at": 1795894869
-      },
-      {
-        "source": "Femina",
-        "title": "Ezek voltak a hatoslottó eheti nyerőszámai: 65 millió forint volt a tét",
-        "link": "https://femina.hu/terasz/hatoslotto-nyeroszamok-48-jatekhet/",
-        "image": "https://femina.hu/neon/media/renditions/439/439473/170e100c595fbc72.jpg",
-        "summary": "Neked volt nyerő találatod? Derítsd ki!",
-        "category": "Bulvár",
-        "published_at": 1795965386
-      }
-    ]
-  },
-  {
     "group_id": "group_65b7877dbe",
     "category": "Általános",
     "articles_count": 5,
@@ -479,6 +436,40 @@
         "summary": "A hírek szerint pályáztatás nélkül megítélt támogatások miatt a Fidesz-közeli osztó kopaszként ismertté vált Filep Dávid is a hatóságokhoz fordult, pedig nem volt ok feltételezni, hogy a volt fideszes Tényi István épp ebben az ügyben ne tenne feljelentést.",
         "category": "Politika",
         "published_at": 1795894175
+      }
+    ]
+  },
+  {
+    "group_id": "group_1bb1da1e79",
+    "category": "Általános",
+    "articles_count": 3,
+    "articles": [
+      {
+        "source": "Index - Címlap",
+        "title": "Ezek a számok több mint 771 millió forintot értek",
+        "link": "https://index.hu/gazdasag/2026/11/28/lotto-otos-lotto-nyeroszamok/",
+        "image": "https://kep.index.hu/1/0/5491/54912/549121/54912123_4058285_1e8ab22b2643b15fb77963c192600eae_wm.jpg",
+        "summary": "Kihúzták az ötöslottó nyerőszámait.",
+        "category": "Általános",
+        "published_at": 1795894560
+      },
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Ötös lottó: ezek voltak a nyerőszámok, ennyit értek",
+        "link": "https://24.hu/fn/gazdasag/2026/11/28/otos-lotto-ezek-voltak-a-nyeroszamok-ennyit-ertek/",
+        "image": "https://s.24.hu/app/uploads/2026/11/central-0499907764-e1795894661199-1024x577.jpg",
+        "summary": "Teli találatos szelvény nem volt, de tizenhárman is többmilliós nyereményt vihetnek haza. The post Ötös lottó: ezek voltak a nyerőszámok, ennyit értek first appeared on 24.hu.",
+        "category": "Általános",
+        "published_at": 1795894869
+      },
+      {
+        "source": "Femina",
+        "title": "Ezek voltak a hatoslottó eheti nyerőszámai: 65 millió forint volt a tét",
+        "link": "https://femina.hu/terasz/hatoslotto-nyeroszamok-48-jatekhet/",
+        "image": "https://femina.hu/neon/media/renditions/439/439473/170e100c595fbc72.jpg",
+        "summary": "Neked volt nyerő találatod? Derítsd ki!",
+        "category": "Bulvár",
+        "published_at": 1795965386
       }
     ]
   },
@@ -1389,7 +1380,7 @@
   {
     "group_id": "group_5180695d89",
     "category": "Általános",
-    "articles_count": 9,
+    "articles_count": 10,
     "articles": [
       {
         "source": "Index - Címlap",
@@ -1471,6 +1462,15 @@
         "summary": "Spanyol választások: 15 körzet később zár, Ceuta kilőtt.",
         "category": "Politika",
         "published_at": 1795974435
+      },
+      {
+        "source": "HVG - Világ",
+        "title": "Rekordrészvételt mértek az előrehozott választásokon Spanyolországban",
+        "link": "https://hvg.hu/vilag/20261129_rekordreszvetelt-mertek-az-elorehozott-valasztasokon-spanyolorszagban",
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/9f322c49-93c2-4c9f-8aac-21c40c70388b.jpg",
+        "summary": "Az urnazárás előtt 22,5 millióan voksoltak, 15 százalékkal többen mint a legutóbbi parlamenti választásokon.",
+        "category": "Politika",
+        "published_at": 1795977729
       }
     ]
   },
@@ -5040,7 +5040,7 @@
         "image": "",
         "summary": "A vizes sportokat összefogó világszövetség (World Aquatics) két nemzetközi eseménytől megfosztotta Kanadát az oroszok vízumkérelmének elutasítása miatt - írja a 24.",
         "category": "Politika",
-        "published_at": 1795910400
+        "published_at": 1795968600
       }
     ]
   },
@@ -6307,7 +6307,7 @@
   {
     "group_id": "group_a26cde1896",
     "category": "Politika",
-    "articles_count": 2,
+    "articles_count": 3,
     "articles": [
       {
         "source": "Magyar Nemzet",
@@ -6326,6 +6326,15 @@
         "summary": "1948 óta minden évben felállítják a messze földön ismert látványosságot. The post Európa legnagyobb betleheme megnyitott a Somogy megyei Vörsön first appeared on 24.hu.",
         "category": "Általános",
         "published_at": 1795967461
+      },
+      {
+        "source": "Vadhajtások",
+        "title": "Egy somogyi településen nyílt meg Európa legnagyobb betleheme",
+        "link": "https://www.vadhajtasok.hu/2026/11/29/egy-somogyi-telepulesen-nyilt-meg-europa-legnagyobb-betleheme",
+        "image": "",
+        "summary": "Advent első vasárnapján, november 29-én ismét megnyílt a vörsi betlehem. A somogyi település Szent Márton-templomában másfél hét alatt elkészült alkotás advent első vasárnapjától várja a látogatókat – adta hírül a vörsi betlehem Facebook-oldala és honlapja.",
+        "category": "Politika",
+        "published_at": 1795910400
       }
     ]
   },
@@ -6674,7 +6683,7 @@
   {
     "group_id": "group_3a7423ad58",
     "category": "Gazdaság",
-    "articles_count": 5,
+    "articles_count": 6,
     "articles": [
       {
         "source": "Világgazdaság",
@@ -6720,6 +6729,15 @@
         "summary": "Kármán András pénzügyminiszter ismertette a 2027-től megemelt minimálbér összegét.",
         "category": "Általános",
         "published_at": 1795976340
+      },
+      {
+        "source": "Index - Címlap",
+        "title": "Megállapodtak a jövő évi bérekről, jelentősen emelkedhet a minimálbér",
+        "link": "https://index.hu/gazdasag/2026/11/29/karman-andras-penzugyminiszter-netto-minimalber-emeles/",
+        "image": "https://kep.index.hu/1/0/7249/72496/724967/72496749_5342229_916c267ae601f53e3933618dd29e267f_wm.jpg",
+        "summary": "Kármán András szerint reálértéken számítva még nem volt ilyen emelés az elmúlt évtizedben.",
+        "category": "Általános",
+        "published_at": 1795977660
       }
     ]
   },
@@ -7892,6 +7910,54 @@
         "summary": "Elmaradt tizenegyest reklamáltak.",
         "category": "Általános",
         "published_at": 1795977120
+      }
+    ]
+  },
+  {
+    "group_id": "group_fd94ae1787",
+    "category": "Általános",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Index - Címlap",
+        "title": "A Belváros pezsgő, föld alatti agórájának tervezték, de mára teljesen lezüllött",
+        "link": "https://index.hu/kultur/jardasziget/2026/11/29/budapest-belvaros-ferenciek-tere-aluljaro-metroallomas/",
+        "image": "https://kep.index.hu/1/0/7274/72743/727435/72743555_5359073_f88f520b19ab9dd2bca09acd639476b9_wm.jpg",
+        "summary": "És az elhanyagoltság útjára lépett.",
+        "category": "Általános",
+        "published_at": 1795977540
+      }
+    ]
+  },
+  {
+    "group_id": "group_8f5bd3406e",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Magyar Nemzet",
+        "title": "Hárommilliárdos pénzosztás: a Magyar Teátrumi Társaság sem tudta, hogy az adatgyűjtés alapján döntenek",
+        "link": "https://magyarnemzet.hu/kultura/2026/11/magyar-teatrumi-tarsasag-harommilliardos-tamogatas?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+        "image": "https://cdn.magyarnemzet.hu/2026/11/LvQW5Wx612CYOuK2hUWjHrHAd1CciYM1802TBY1YT3c/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTEvMTQvNTMwMzVhYTQ1MjFlYTlmMWJhODlkZDlhNDI5OGYyNWEwOGU1MDhlNzdiODM1YzIwNDNiODI2YzRiZmI2ODgzMQ.jpg",
+        "summary": "A szervezetet a döntéshozatali folyamatba sem vonták be.",
+        "category": "Politika",
+        "published_at": 1795977760
+      }
+    ]
+  },
+  {
+    "group_id": "group_0aafe57e03",
+    "category": "Bulvár",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Femina",
+        "title": "Szétnyomaszt a valóság? Bújj el előle pár órára egy világba, ahol nyoma sincs a megszokottnak",
+        "link": "https://femina.hu/kapcsolat/fantasy-konyvek-pszichologiai-hatasa-stresszoldas/",
+        "image": "https://femina.hu/neon/media/renditions/438/438988/828f358e9af8bdc4.jpg",
+        "summary": "A fantasy regények nem csupán egy képzeletbeli világba repíthetnek, hanem a mindennapjainkhoz is új nézőpontokat adhatnak.",
+        "category": "Bulvár",
+        "published_at": 1795977900
       }
     ]
   }
