@@ -277,7 +277,7 @@
     "image": "https://assets.telex.hu/images/20261129/1795958934-temp-835pjrmnoli52hmkldj_cimlap-normal.jpg",
     "is_synthesized": true,
     "rejected": false,
-    "sources_count": 5,
+    "sources_count": 6,
     "sources": [
       {
         "source": "Telex - Belföld",
@@ -303,13 +303,18 @@
         "source": "Vadhajtások",
         "title": "Sikertelenül zárult a koalíciós tárgyalás Izraelben",
         "link": "https://www.vadhajtasok.hu/2026/11/29/sikertelenul-zarult-a-koalicios-targyalas-izraelben"
+      },
+      {
+        "source": "Index - Címlap",
+        "title": "Netanjahu új ajánlata sem győzte meg kihívóját, zátonyra futhat a kormányalakítás",
+        "link": "https://index.hu/kulfold/2026/11/29/izrael-koalicios-targyalas-kormanyalakitas-gadi-ejzenkot-benjamin-netanjahu/"
       }
     ],
     "published_at": 1795959726,
     "title_hu": "Nem jutott megállapodásra Netanjahu és Ejzenkot",
     "lead_hu": "Eredmény nélkül ért véget Benjámin Netanjahu és Gadi Ejzenkot kétórás egyeztetése az izraeli egységkormányról. A felek között több fontos kérdésben is fennmaradtak a nézeteltérések.",
     "content_hu": "• **Eredménytelen egyeztetés** Vasárnap Tel-Avivban, a Kirija katonai főhadiszálláson tárgyalt egymással a Likudot vezető Benjámin Netanjahu és Gadi Ejzenkot, a centrista Egyenesen párt elnöke. A kétórás megbeszélés után nem jelentettek be megállapodást.\n\n• **Vita a miniszterelnöki tisztség átadásáról** Netanjahu olyan hatalommegosztást javasolt, amelyben Ejzenkot kerülne először a kormány élére, de a váltás csak egy általa irányított, közelgő biztonsági esemény után történne meg. Ejzenkot ezt a feltételt elutasította.\n\n• **Több ügyben sincs egyetértés** A felek álláspontja eltér a 2023. október 7-i támadást vizsgáló bizottság felállításáról és az igazságszolgáltatást érintő törvényekről is.\n\n• **Ejzenkot a jelenlegi partnereivel folytatná** A találkozón jelezte, hogy elkötelezett a változást támogató politikai tömb mellett. A beszámolók szerint a Likud a kormány megalakulása után, annak alapelvei mentén csatlakozhatna; újabb tárgyalási időpontot nem tűztek ki.",
-    "importance_score": 70.0,
+    "importance_score": 80.0,
     "top_rank": 5,
     "is_top_hero": false,
     "is_top_list": true
@@ -2409,6 +2414,58 @@
     "is_top_list": false
   },
   {
+    "group_id": "group_c7edf39c30",
+    "slug": "szurrealis-igy-meg-sosem-szakadt-felbe-egy-focimeccs-video-c7edf3",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://kep.index.hu/1/0/7275/72756/727560/72756041_5359961_9e56517d5b3a6fc86a82168ea07ea0f0_wm.png",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Index - Címlap",
+        "title": "Szürreális: így még sosem szakadt félbe egy focimeccs – videó!",
+        "link": "https://index.hu/sport/futball/2026/11/29/lengyelorszag-elektromos-roller-felbeszakadt-merkozes/"
+      }
+    ],
+    "published_at": 1795962900,
+    "title_hu": "Szürreális: így még sosem szakadt félbe egy focimeccs – videó!",
+    "lead_hu": "A játékvezető nem tehetett mást....",
+    "content_hu": "A játékvezető nem tehetett mást.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_fc67f82fa0",
+    "slug": "sztarszereplokkel-es-latvanyos-show-val-erkezik-a-wicked-az-erkel-szinhazba-fc67f8",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://kep.index.hu/1/0/7275/72755/727554/72755465_5359921_bbebb0678da950582c7b47318a4cece4_wm.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Index - Címlap",
+        "title": "Sztárszereplőkkel és látványos show-val érkezik a Wicked az Erkel Színházba",
+        "link": "https://index.hu/kultur/2026/11/29/wicked-musical-elphaba-glinda-erkel-szinhaz-bemutato-szente-vajk/"
+      }
+    ],
+    "published_at": 1795962720,
+    "title_hu": "Sztárszereplőkkel és látványos show-val érkezik a Wicked az Erkel Színházba",
+    "lead_hu": "A Broadway egyik legsikeresebb musicaljét december első hétvégéjén mutatják be....",
+    "content_hu": "A Broadway egyik legsikeresebb musicaljét december első hétvégéjén mutatják be.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_e9f37730d0",
     "slug": "teherhajo-utkztt-hidnak-az-eiffel-torony-labanal-e9f377",
     "tags": [
@@ -2533,6 +2590,32 @@
     "title_hu": "„Egyet szeretnék: hogy minél hamarabb véget érjen a háború” – ukrán diákok orosz megszállás alatt",
     "lead_hu": "Ukrán gyerekek százezrei élnek orosz megszállás alatt, de arról nem akarnak letenni, hogy ukránul tanuljanak. A Deutsche Welle riportja. The post „Egyet szeretnék: hogy minél hamarabb véget érjen a há...",
     "content_hu": "Ukrán gyerekek százezrei élnek orosz megszállás alatt, de arról nem akarnak letenni, hogy ukránul tanuljanak. A Deutsche Welle riportja. The post „Egyet szeretnék: hogy minél hamarabb véget érjen a háború” – ukrán diákok orosz megszállás alatt first appeared on 24.hu.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_3100ba7899",
+    "slug": "mesterseges-intelligenciaval-tamasztjak-fel-a-fifa-legendas-kommentatorat-3100ba",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://kep.index.hu/1/0/7273/72738/727385/72738545_bb299a54b43e4d4ee7b931aebd470964_wm.png",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Index - Címlap",
+        "title": "Mesterséges intelligenciával támasztják fel a FIFA legendás kommentátorát",
+        "link": "https://index.hu/mindekozben/poszt/2026/11/29/mesterseges-intelligenciaval-tamasztjak-fel-a-fifa-legendas-kommentatorat/"
+      }
+    ],
+    "published_at": 1795962253,
+    "title_hu": "Mesterséges intelligenciával támasztják fel a FIFA legendás kommentátorát",
+    "lead_hu": "",
+    "content_hu": "",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -11945,58 +12028,6 @@
     "title_hu": "Versekkel kezdődött, fenyegetésig fajult a magyar tévés műsorvezető zaklatása",
     "lead_hu": "Már a nem létező gyermekeiknek is nevet adott a zaklató.",
     "content_hu": "Már a nem létező gyermekeiknek is nevet adott a zaklató.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_7838f61cb5",
-    "slug": "autoja-es-keritese-is-jol-jarhat-ha-vegre-megfejti-7838f6",
-    "tags": [
-      "kultura"
-    ],
-    "category": "Kultúra",
-    "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/da232084-2e80-4025-89b5-f95cc8955497.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "HVG - Tudomány & Tech",
-        "title": "Autója és kerítése is jól járhat, ha végre megfejtik a rozsdásodás titkát",
-        "link": "https://hvg.hu/360/20261128_hvg-rozsda-eso-korrozio"
-      }
-    ],
-    "published_at": 1795877460,
-    "title_hu": "Autója és kerítése is jól járhat, ha végre megfejtik a rozsdásodás titkát",
-    "lead_hu": "Hogy a víz, mondjuk esőként, hosszú távon korróziót okozhat, az jól ismert jelenség. Van azonban egy másféle módja is annak, hogy az eső támadjon.",
-    "content_hu": "Hogy a víz, mondjuk esőként, hosszú távon korróziót okozhat, az jól ismert jelenség. Van azonban egy másféle módja is annak, hogy az eső támadjon.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_2c1f13a269",
-    "slug": "honved-elleni-forditassal-szakadt-meg-a-vasas-hat--2c1f13",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://kep.index.hu/1/0/7274/72745/727451/72745181_5359193_31da354e59621912ae3941b376250fde_wm.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Index - Címlap",
-        "title": "Honvéd elleni fordítással szakadt meg a Vasas hat meccse tartó nyeretlenségi sorozata",
-        "link": "https://index.hu/sport/futball/2026/11/28/labdarugo-nb-i-vasas-kispest-honved/"
-      }
-    ],
-    "published_at": 1795877340,
-    "title_hu": "Honvéd elleni fordítással szakadt meg a Vasas hat meccse tartó nyeretlenségi sorozata",
-    "lead_hu": "Megérdemelt angyalföldi siker született.",
-    "content_hu": "Megérdemelt angyalföldi siker született.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
