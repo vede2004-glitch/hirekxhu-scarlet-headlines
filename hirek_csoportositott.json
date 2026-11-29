@@ -48,31 +48,6 @@
     ]
   },
   {
-    "group_id": "group_f8c293d820",
-    "category": "Politika",
-    "articles_count": 2,
-    "articles": [
-      {
-        "source": "Index - Címlap",
-        "title": "Megszólalt a tiszás képviselő az orosházi botrány után: Nem diktátumot, hanem segítséget próbáltam nyújtani",
-        "link": "https://index.hu/belfold/2026/11/28/gurzo-maria-tisza-oroshaza-gyopar-projekt-tagok-jeloles/",
-        "image": "https://kep.index.hu/1/0/7274/72746/727468/72746873_5359313_c3142ffc3e7d8c127acbf022debc544e_wm.jpg",
-        "summary": "Kiszivárgott levele miatt nyomásgyakorlással vádolták az orosházi projektcég ügyében.",
-        "category": "Politika",
-        "published_at": 1795884060
-      },
-      {
-        "source": "HVG - Itthon",
-        "title": "Tiszás képviselő: Nem diktátumot, hanem segítséget próbáltam nyújtani!",
-        "link": "https://hvg.hu/itthon/20261128_tisza-kepviselo-diktatum-segitseg-oroshaza",
-        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/741c01da-49db-49c4-9782-1ad1fc8a5fbc.jpg",
-        "summary": "Gurzó Mária szerint munkatársa hibázott, amikor egy levélben „határozottan kérte” egy személy cégvezetővé történő kinevezését. Egy helyi fideszes politikus már „diktátumot” emleget, bár végül mást választottak meg.",
-        "category": "Politika",
-        "published_at": 1795890023
-      }
-    ]
-  },
-  {
     "group_id": "group_b32d9e792d",
     "category": "Politika",
     "articles_count": 3,
@@ -1047,6 +1022,22 @@
         "summary": "Szigorú moderálási alapelveket vezetett be a Tisza-kormány a hivatalos közösségi oldalain. A kommentelőknek ezentúl számos előírást kell betartaniuk, a szabályszegés pedig akár kitiltással is járhat.",
         "category": "Politika",
         "published_at": 1795910400
+      }
+    ]
+  },
+  {
+    "group_id": "group_f8c293d820",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "HVG - Itthon",
+        "title": "Tiszás képviselő: Nem diktátumot, hanem segítséget próbáltam nyújtani!",
+        "link": "https://hvg.hu/itthon/20261128_tisza-kepviselo-diktatum-segitseg-oroshaza",
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/741c01da-49db-49c4-9782-1ad1fc8a5fbc.jpg",
+        "summary": "Gurzó Mária szerint munkatársa hibázott, amikor egy levélben „határozottan kérte” egy személy cégvezetővé történő kinevezését. Egy helyi fideszes politikus már „diktátumot” emleget, bár végül mást választottak meg.",
+        "category": "Politika",
+        "published_at": 1795890023
       }
     ]
   },
@@ -3869,7 +3860,7 @@
   {
     "group_id": "group_2968491f0e",
     "category": "Politika",
-    "articles_count": 1,
+    "articles_count": 2,
     "articles": [
       {
         "source": "Világgazdaság",
@@ -3879,6 +3870,15 @@
         "summary": "A svájci kormány által támogatott javaslat lehetővé tenné Bern számára, hogy fegyvereket küldjön 36 nyugati országnak.",
         "category": "Politika",
         "published_at": 1795937136
+      },
+      {
+        "source": "Telex - Belföld",
+        "title": "Megszavazták a svájciak, hogy az ország a jövőben könnyebben exportálhasson fegyvereket",
+        "link": "https://telex.hu/kulfold/2026/11/29/svajc-fegyverexport-szebalyok-enyhitese-nepszavazas",
+        "image": "https://assets.telex.hu/images/20261129/1795970345-temp-fbvqhq6lhmv12mpkofi_cimlap-normal.jpg",
+        "summary": "A szigorú kiviteli szabályokat 36 országgal szemben enyhítették.",
+        "category": "Politika",
+        "published_at": 1795970401
       }
     ]
   },
@@ -4416,7 +4416,7 @@
   {
     "group_id": "group_768577e095",
     "category": "Általános",
-    "articles_count": 2,
+    "articles_count": 3,
     "articles": [
       {
         "source": "Index - Címlap",
@@ -4435,6 +4435,15 @@
         "summary": "Mauro Lustrinelli tavaly svájci bajnokcsapatot vezetett, de a Bundesliga túl nagy ugrás volt számára. The post Eddig tartott a türelem, kirúgták Schäfer Andrásék edzőjét first appeared on 24.hu.",
         "category": "Általános",
         "published_at": 1795945199
+      },
+      {
+        "source": "Magyar Nemzet",
+        "title": "Újra edzőt vált az Union Berlin, Schäfer Andrásnak már elege lehet",
+        "link": "https://magyarnemzet.hu/sport/2026/11/schafer-andras-union-berlin-edzo-valtas-orban-magyar?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+        "image": "https://cdn.magyarnemzet.hu/2026/11/Rn86tzDhc7lLpPMyAHp0hr6YCJjQkoPWDB3MQunko8A/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTEvMjkvNTNhN2Y5NDFlMzI4ZjEyODYyNjJiYWJlNjhkMDE3MDg3YTI3ODBkODNkYjhkOWI0M2YyMjYzMmEwYWQ5YzMzOQ.jpg",
+        "summary": "A magyar középpályás mintha rendre hátrányból indulna, amikor új szakember érkezik.",
+        "category": "Politika",
+        "published_at": 1795970300
       }
     ]
   },
@@ -7979,6 +7988,54 @@
         "summary": "A Meta esetében különösen aggasztó kérdés, hogy a felhasználók a kényelemért cserébe mennyit hajlandók feladni a magánéletükből.",
         "category": "Gazdaság",
         "published_at": 1795969916
+      }
+    ]
+  },
+  {
+    "group_id": "group_9be4db4b0f",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Index - Címlap",
+        "title": "Tényleg új gombot kellett beépíteni a parlamenti ülésterembe az elszabaduló viták miatt?",
+        "link": "https://index.hu/belfold/2026/11/29/orszaggyules-parlament-szemelyes-erintettseg-hazszabaly-felszolalas-kepviselok/",
+        "image": "https://kep.index.hu/1/0/7267/72673/726737/72673759_5354291_8d113c49341d719f475129c141dd4825_wm.jpg",
+        "summary": "Megkérdeztük az Országgyűlés Hivatalát.",
+        "category": "Politika",
+        "published_at": 1795970280
+      }
+    ]
+  },
+  {
+    "group_id": "group_44cf5412f3",
+    "category": "Általános",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Index - Címlap",
+        "title": "Jászberényi Sándor: Izrael a választások után, az üzletmenet változatlan",
+        "link": "https://index.hu/kulfold/2026/11/29/jaszberenyi-sandor-izrael-gaza-benjamin-netanjahu-gadi-eisenkot/",
+        "image": "https://kep.index.hu/1/0/7275/72754/727544/72754471_5359849_a7cd24a690184d86fa3a08e5c9da2dc3_wm.jpg",
+        "summary": "",
+        "category": "Általános",
+        "published_at": 1795970280
+      }
+    ]
+  },
+  {
+    "group_id": "group_d67bef9fc3",
+    "category": "Bulvár",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "NLC (Nők Lapja Café)",
+        "title": "Ez az olcsó tea a vérnyomást és a koleszterinszintet is csökkenti",
+        "link": "https://nlc.hu/eletmod/20261129/hibiszkusztea-hatasa/dqerk9e",
+        "image": "",
+        "summary": "Kutatások szerint egy kellemes, savanykás ízű gyógytea rendszeres fogyasztása kedvező hatással lehet a vérnyomásra és a koleszterinszintre, ezáltal a szív- és érrendszer egészségére is. The post Ez az olcsó tea a vérnyomást és a koleszterinszintet is csökkenti first appeared on nlc.",
+        "category": "Bulvár",
+        "published_at": 1795969980
       }
     ]
   }
