@@ -82,22 +82,6 @@
     ]
   },
   {
-    "group_id": "group_e83ff854e6",
-    "category": "Általános",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Index - Címlap",
-        "title": "Bárcsak ne írta volna meg James Blunt ezt a karácsonyi dalt, vagy írt volna vidámabbat",
-        "link": "https://index.hu/kultur/zene/2026/11/29/james-blunt-another-year-karacsonyi-dal-kritika/",
-        "image": "https://kep.index.hu/1/0/7275/72757/727572/72757255_5360035_191f6895404eda7407429f06df3edea3_wm.jpg",
-        "summary": "Vigyázat, az Another Year nem vidám.",
-        "category": "Általános",
-        "published_at": 1795971000
-      }
-    ]
-  },
-  {
     "group_id": "group_91fc13c21d",
     "category": "Politika",
     "articles_count": 1,
@@ -614,7 +598,7 @@
   {
     "group_id": "group_95a58ddc46",
     "category": "Politika",
-    "articles_count": 15,
+    "articles_count": 16,
     "articles": [
       {
         "source": "24.hu - Legfrissebb",
@@ -750,6 +734,15 @@
         "summary": "Rétvári Bence felrótta, hogy 88 napja nincs kormányinfó: minek fizetik mégis a három kormányszóvivőt, ha senki sem válaszolhat a sajtó kérdéseire, csak a miniszterelnök? The post Magyar Péter: Csengessék vissza a lóvét! first appeared on 24.hu.",
         "category": "Politika",
         "published_at": 1796050076
+      },
+      {
+        "source": "Portfolio - Gazdaság",
+        "title": "Magyar Péter: \"Politikai megrendelésre figyeltek meg újságírókat és ellenzékieket az orbáni titkosszolgálatok\"",
+        "link": "https://www.portfolio.hu/gazdasag/20261130/magyar-peter-politikai-megrendelesre-figyeltek-meg-ujsagirokat-es-ellenzekieket-az-orbani-titkosszolgalatok-880238",
+        "image": "https://pcdn.hu/articles/images-xl/d/s/z/dszzs20261130001-874122.jpg",
+        "summary": "Az előző kormány idején működő titkosszolgálatok átvilágítása Magyar Péter miniszterelnök szerint súlyos aggályokat tárt fel. A kormányfő hétfőn Facebook-bejegyzésben közölte, hogy a vizsgálat politikai megrendelésre végzett megfigyelést talált civilek, újságírók és ellenzéki politikusok ellen. Hozzátette, hogy ő maga is célpont volt.",
+        "category": "Politika",
+        "published_at": 1796056980
       }
     ]
   },
@@ -4535,7 +4528,7 @@
         "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1967690224-orszaghaz-parlament-budapest-magyarorszag-varoskep-epiteszet-epulet-864956.jpg",
         "summary": "Döntött Baka András köztársasági elnök, átengedi a vagyonadót így azt már a 2026-os adóévre is alkalmazni kell, a törvényt az utolsó pillanatban engedte át. A parlament plenáris ülése Magyar Péter miniszterelnök napirend előtti, érzelmes felszólalásával kezdődött.",
         "category": "Politika",
-        "published_at": 1796054220
+        "published_at": 1796056980
       },
       {
         "source": "Magyar Nemzet",
@@ -11669,6 +11662,70 @@
         "summary": "Mustársárga konyhaszekrények, karakteres csempék, meleg barna árnyalatok és látványos üvegburás lámpák: a hetvenes évek lakberendezési világa ismét visszaköszön a modern konyhákban. Persze ezúttal valamivel kifinomultabb formában, a mai kor kényelmi igényeihez igazítva. The post Ezek a 70-es évekből ismert konyhai trendek ma újra hódítanak first appeared on nlc.",
         "category": "Bulvár",
         "published_at": 1796056380
+      }
+    ]
+  },
+  {
+    "group_id": "group_33cd265dbb",
+    "category": "Általános",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Index - Címlap",
+        "title": "Súlyos hiányosságra hívta fel a figyelmet Vitézy Dávid a mezőkövesdi tragédia után",
+        "link": "https://index.hu/belfold/2026/11/30/vitezy-david-vasuti-baleset-mezokovesd-mav-vizsgalat-ajto/",
+        "image": "https://kep.index.hu/1/0/7247/72470/724700/72470021_5340335_c155c6e791ea0ad1be3ae97a64bc766d_wm.jpg",
+        "summary": "A tárcavezető elmondta, miért adott ki előzetes vizsgálati jelentést a MÁV.",
+        "category": "Általános",
+        "published_at": 1796057220
+      }
+    ]
+  },
+  {
+    "group_id": "group_4ebc32878c",
+    "category": "Általános",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "ATV",
+        "title": "Készülhetünk a 67 éves nyugdíjkorhatárra? Nagy átalakulás előtt állhat a magyar nyugdíjrendszer",
+        "link": "https://www.atv.hu/belfold/20261130/nyugdijkorhatar-emeles-oecd-modell/",
+        "image": "",
+        "summary": "Akár 67 évre is felkúszhat a nyugdíjkorhatár 2045-re, 2070-re pedig már a 69 éves határ sem elképzelhetetlen. Az OECD olyan rendszert vizsgált, amely a várható élettartamhoz kötné a visszavonulás idejét. Aki mégis előbb hagyná maga mögött a munkát, számukra is lenne kiskapu, de a havi járandósága bánná a döntést.",
+        "category": "Általános",
+        "published_at": 1796057220
+      }
+    ]
+  },
+  {
+    "group_id": "group_ecb43e6d2b",
+    "category": "Gazdaság",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Ingatlanpiac: ennyit estek a tényleges eladási árak",
+        "link": "https://24.hu/otthon/2026/11/30/alkupoziciok-ingatlanpiac-2026/",
+        "image": "https://s.24.hu/app/uploads/2026/11/d_noe20260730004-e1796057062809-1024x577.jpg",
+        "summary": "Amikor valaki elad, majd vesz ingatlant, akkor nemcsak az eladásnál kénytelen mérsékeltebb árat érvényesíteni, de a vásárlásnál is alacsonyabb árat érhet el. The post Ingatlanpiac: ennyit estek a tényleges eladási árak first appeared on 24.hu.",
+        "category": "Gazdaság",
+        "published_at": 1796057105
+      }
+    ]
+  },
+  {
+    "group_id": "group_a83ab6319d",
+    "category": "Bulvár",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Femina",
+        "title": "Ernyey Béla felesége királynő volt a dögös miniben: összeöltöztek a férjével az egzotikus nyaraláson",
+        "link": "https://femina.hu/szepseg/ernyey-bela-felesege-balaton-dora-mini-ruha-nyaralas-foto/",
+        "image": "https://femina.hu/neon/media/renditions/439/439568/002fc3376bf75784.jpg",
+        "summary": "Ernyey Béla felesége, Dóra szépséges, akár egy hercegné.",
+        "category": "Bulvár",
+        "published_at": 1796057400
       }
     ]
   }
