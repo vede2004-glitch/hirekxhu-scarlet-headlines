@@ -104,70 +104,6 @@
     ]
   },
   {
-    "group_id": "group_3423f04b18",
-    "category": "Általános",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "ATV",
-        "title": "Szűkölködik a magyarok harmada, egyetlen váratlan kiadás is nagy nehézség lehet",
-        "link": "https://www.atv.hu/belfold/20261129/magyarok-varatlan-kiadas-szegenyseg/",
-        "image": "https://www.youtube.com/embed/1iAXmNjsMrQ",
-        "summary": "A magyarok harmada küzd valamilyen megélhetési nehézséggel, és minden ötödik ember még egy 120 ezer forintos váratlan kiadást sem tudna kifizetni.",
-        "category": "Általános",
-        "published_at": 1795936080
-      }
-    ]
-  },
-  {
-    "group_id": "group_1b6c1f9b02",
-    "category": "Általános",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "Teljes a káosz: egyelőre fogalmuk sincs a kerületeknek, hogyan zajlik jövőre a lomtalanítás",
-        "link": "https://24.hu/fn/gazdasag/2026/11/29/lomtalanitas-budapest-keruletek-mohu-lomszallitas-24extra/",
-        "image": "https://s.24.hu/app/uploads/2026/11/central-1041287801-1024x683.jpg",
-        "summary": "Bár Óbuda polgármestere szerint a tervezett változtatást „egyszer már elvetette a fővárosi polgármesterek mindegyike”, mégis vannak, akik emellett teszik le a voksukat. The post Teljes a káosz: egyelőre fogalmuk sincs a kerületeknek, hogyan zajlik jövőre a lomtalanítás first appeared on 24.hu.",
-        "category": "Általános",
-        "published_at": 1795935812
-      }
-    ]
-  },
-  {
-    "group_id": "group_1b1f9fd1e0",
-    "category": "Kultúra",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "HVG - Tudomány & Tech",
-        "title": "Rasszizmus figyelhető meg az adatközpontoknál?",
-        "link": "https://hvg.hu/tudomany/20261129_adatkozpont-helyszinek-meretek-elterese-usa",
-        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/44549ae6-427c-4909-adfb-d81d6cab99cf.png",
-        "summary": "Meglepő diszkriminációra világított rá egy több ezer adatközpontot vizsgáló nagyszabású tanulmány. Úgy tűnik, hogy az adatközpontok mérete és földrajzi elhelyezkedése elmélyíti Amerika jól ismert egyenlőtlenségeit.",
-        "category": "Kultúra",
-        "published_at": 1795935780
-      }
-    ]
-  },
-  {
-    "group_id": "group_2e45fe306f",
-    "category": "Politika",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Femina",
-        "title": "Leopárdmintás tiramisu egyszerűen: ezzel a zseniális trükkel bárkinek sikerül",
-        "link": "https://femina.hu/recept/leopardmintas-tiramisu-recept-egyszeru-trukk/",
-        "image": "https://femina.hu/neon/media/renditions/437/437887/e5f6913e39627229.jpg",
-        "summary": "Az ünnepek közeledtével érdemes elgondolkozni azon, hogy milyen ételek kerüljenek majd az asztalra. A leopárd mintás tiramisu jó választás lehet.",
-        "category": "Politika",
-        "published_at": 1795935900
-      }
-    ]
-  },
-  {
     "group_id": "group_173fa7378b",
     "category": "Általános",
     "articles_count": 1,
@@ -611,7 +547,7 @@
   {
     "group_id": "group_5180695d89",
     "category": "Politika",
-    "articles_count": 21,
+    "articles_count": 22,
     "articles": [
       {
         "source": "Telex - Belföld",
@@ -801,6 +737,15 @@
         "summary": "Spanyolország határozott változást követelt - jelentette ki Alberto Núnez Feijóo, az előre hozott parlamenti választásokon győztes konzervatív Néppárt (PP) elnöke hétfő hajnalban köszönőbeszédében, amelyet a párt madridi székházának balkonjáról mondott el az eredményt ünneplő választók előtt.",
         "category": "Politika",
         "published_at": 1796020620
+      },
+      {
+        "source": "HVG - Világ",
+        "title": "Az európai korszakváltás valószínű nyitányaként értékelik a spanyol választás eredményét a nyugati lapok",
+        "link": "https://hvg.hu/360/20261130_a-gyorskommentarok-az-europai-korszakvaltas-valoszinu-nyitanyakent-ertekelik-a-spanyol-valasztas-eredmenyet",
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/afd2c667-af2b-4cb8-be52-9534a77401e5.jpg",
+        "summary": "A szélsőjobboldal várható kormányzati részvételét különbözőképpen ítélik meg a gyorskommentárok.",
+        "category": "Politika",
+        "published_at": 1796022210
       }
     ]
   },
@@ -6641,7 +6586,7 @@
         "image": "",
         "summary": "A Fidesz elnöke a közösségi oldalán gratulált a jobboldalnak a választási győzelemhez.",
         "category": "Politika",
-        "published_at": 1796022174
+        "published_at": 1796022575
       }
     ]
   },
@@ -8042,7 +7987,7 @@
   {
     "group_id": "group_72908d2774",
     "category": "Politika",
-    "articles_count": 2,
+    "articles_count": 3,
     "articles": [
       {
         "source": "Index - Címlap",
@@ -8061,6 +8006,15 @@
         "summary": "Az amerikai elnök szerint a spanyol miniszterelnök „borzalmas munkát végzett”, üdvözölte a verségét.",
         "category": "Politika",
         "published_at": 1796020325
+      },
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Trump nagyon örül annak, hogy Sánchez elvesztette a választást Spanyolországban",
+        "link": "https://24.hu/kulfold/2026/11/30/spanyolorszag-valasztas-donald-trump-pedro-sanchez/",
+        "image": "https://s.24.hu/app/uploads/2026/11/upscalemedia-transformed-48-e1796022306586-1024x577.jpeg",
+        "summary": "Az amerikai elnök szerint a szocialista spanyol kormányfő borzalmas munkát végzett, megérdemelte, hoy veszítsen. The post Trump nagyon örül annak, hogy Sánchez elvesztette a választást Spanyolországban first appeared on 24.hu.",
+        "category": "Politika",
+        "published_at": 1796022340
       }
     ]
   },
@@ -8291,7 +8245,7 @@
   {
     "group_id": "group_d52be338ca",
     "category": "Politika",
-    "articles_count": 1,
+    "articles_count": 2,
     "articles": [
       {
         "source": "Telex - Belföld",
@@ -8301,6 +8255,15 @@
         "summary": "A bőrgyógyász a támogatáson kívül a jóindulattal megfogalmazott kritikákat is megköszönte, azokat a jövőben igyekszik megfontolni.",
         "category": "Politika",
         "published_at": 1796022166
+      },
+      {
+        "source": "ATV",
+        "title": "„Kőkemény napok állnak mögöttem” – előkerült a főorvos, aki óvszerügyben kérdezte fel Magyar Pétert",
+        "link": "https://www.atv.hu/belfold/20261130/foorvos-ovszer-magyar-peter-vita/",
+        "image": "https://www.youtube.com/embed/2kZwJPMbE74",
+        "summary": "Dr. Kuroli Enikő, a Semmelweis Egyetem klinikai főorvosa advent első vasárnapján visszatért a közösségi oldalára, ahol röviden reagált az őt ért kritikákra, és megköszönte a támogató üzeneteket.",
+        "category": "Általános",
+        "published_at": 1796022480
       }
     ]
   },
@@ -8333,6 +8296,86 @@
         "summary": "Több lakástűzhöz vonulnak ki a tűzoltók az adventi időszakban.",
         "category": "Bulvár",
         "published_at": 1796022093
+      }
+    ]
+  },
+  {
+    "group_id": "group_9a9c0fb394",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "444.hu",
+        "title": "Őszi szezonrekord: Gagybátorban -16,6 fok volt",
+        "link": "https://444.hu/2026/11/30/oszi-szezonrekord-gagybatorban-166-fok-volt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+        "image": "",
+        "summary": "Reggel fél 7-kor.",
+        "category": "Politika",
+        "published_at": 1796022143
+      }
+    ]
+  },
+  {
+    "group_id": "group_1258e5642c",
+    "category": "Sport",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "A Manchester City közleményt adott ki az Arsenal elleni meccs miatt",
+        "link": "https://24.hu/sport/foci/2026/11/30/arsenal-manchester-city-kozlemeny-jatekvezetes/",
+        "image": "https://s.24.hu/app/uploads/2026/11/gyokeres-e1796021490225-1024x575.jpg",
+        "summary": "Fókuszban a Gyökeres kezére pattanó labda. The post A Manchester City közleményt adott ki az Arsenal elleni meccs miatt first appeared on 24.hu.",
+        "category": "Sport",
+        "published_at": 1796022320
+      }
+    ]
+  },
+  {
+    "group_id": "group_0cfcfa16ff",
+    "category": "Kultúra",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "HVG - Tudomány & Tech",
+        "title": "Hogyan (ne) válasszak új mobilt karácsonyra? Megfontolandó szempontok",
+        "link": "https://hvg.hu/tudomany/20261130_telefon-vasarlasa-szempontok-milyen-mobilt-vegyek",
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/83aa5111-fe76-4134-8a6e-da99b7749d88.jpg",
+        "summary": "Amiért könnyű új telefont választani, ugyanamiatt nehéz is: ma már aztán tényleg mindenféle igényt kiszolgálnak a gyártók, a kínálat végtelen. Segítünk eligazodni.",
+        "category": "Kultúra",
+        "published_at": 1796022180
+      }
+    ]
+  },
+  {
+    "group_id": "group_20e2a6f159",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Femina",
+        "title": "A kávézóban sem kapsz ennél jobbat: bevált otthoni trükk a narancsos-csokis kávéhoz",
+        "link": "https://femina.hu/recept/narancsos-csokis-kave-otthon/",
+        "image": "https://femina.hu/neon/media/renditions/439/439187/4302558fb050feb3.jpg",
+        "summary": "A téli napokon, különösen az ünnepek közeledtével egy finom és különleges kávé az egyik a legjobb választás az ital szerelmeseinek.",
+        "category": "Politika",
+        "published_at": 1796022300
+      }
+    ]
+  },
+  {
+    "group_id": "group_00e8dd574b",
+    "category": "Bulvár",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "NLC (Nők Lapja Café)",
+        "title": "Kvíz: Felismered a híres karácsonyi történetet 3 szereplő alapján? 10 klasszikus, amit sokan ismernek",
+        "link": "https://nlc.hu/meghitt-percek/20261130/advent-karacsonyi-tortenet-szereploi-kviz/1cx89xy",
+        "image": "",
+        "summary": "Vannak karácsonyi történetek, amelyek nélkül szinte elképzelhetetlen az ünnep, és amelyeknek a szereplői évtizedek óta velünk élnek. Most azonban nem a cselekmény alapján kell felismerned a klasszikus meséket, könyveket és filmeket. Vajon három szereplő neve is elegendő ahhoz, hogy mind a tíz karácsonyi történetet kitaláld? The post Kvíz: Felismered a híres karácsonyi történetet 3 szereplő alapján? 10 klasszikus, amit sokan ismernek first appeared on nlc.",
+        "category": "Bulvár",
+        "published_at": 1796022180
       }
     ]
   }
