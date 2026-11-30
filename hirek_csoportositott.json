@@ -66,22 +66,6 @@
     ]
   },
   {
-    "group_id": "group_a3e0777b9d",
-    "category": "Bulvár",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Femina",
-        "title": "Budapest is felkerült Európa legjobb családi látnivalóinak listájára: íme a 2027-es top 10",
-        "link": "https://femina.hu/utazas/budapest-europa-legjobb-csaladi-latnivaloi-2027-top-10/",
-        "image": "https://femina.hu/neon/media/renditions/439/439471/9b7f402f0d392899.jpg",
-        "summary": "A párizsi Disneyland végzett az első helyen, de Budapest is felkerült Európa legjobb családbarát látnivalóinak friss rangsorára.",
-        "category": "Bulvár",
-        "published_at": 1795944600
-      }
-    ]
-  },
-  {
     "group_id": "group_c0e4a7f2fd",
     "category": "Politika",
     "articles_count": 1,
@@ -8563,7 +8547,7 @@
   {
     "group_id": "group_02da05bb52",
     "category": "Általános",
-    "articles_count": 3,
+    "articles_count": 4,
     "articles": [
       {
         "source": "24.hu - Legfrissebb",
@@ -8591,6 +8575,15 @@
         "summary": "Molnár Áron nyílt bejegyzésben bírálta Nagy Ervin államtitkárt a kulturális támogatások miatt, és átláthatóságot követelt a tárcától.",
         "category": "Általános",
         "published_at": 1796029800
+      },
+      {
+        "source": "Telex - Belföld",
+        "title": "Magyar Péter Nagy Ervin posztja alatt: Itt, ha valaki hibázik, akkor vállalja a felelősséget",
+        "link": "https://telex.hu/belfold/2026/11/30/nagy-ervin-magyar-peter-radnai-mark-lemondas-felajanlas",
+        "image": "https://assets.telex.hu/images/20261130/1796030790-temp-o44q55b2l6vockjnkjn_cimlap-normal.jpg",
+        "summary": "A miniszterelnök arra reagált így, hogy a kulturális államtitkár a független színházaknak szánt támogatások kiosztásáról szóló videóposztjában felajánlotta a lemondását neki és Tarr Zoltán miniszternek.",
+        "category": "Politika",
+        "published_at": 1796030826
       }
     ]
   },
@@ -8885,7 +8878,7 @@
   {
     "group_id": "group_18136e1580",
     "category": "Politika",
-    "articles_count": 4,
+    "articles_count": 7,
     "articles": [
       {
         "source": "Telex - Belföld",
@@ -8922,6 +8915,33 @@
         "summary": "Felajánlotta lemondását hétfőn Nagy Ervin kultúráért felelős államtitkár egy hárommilliárd forintos támogatási döntés miatt. Elismerte, hogy hibázott az előkészítés során, és bocsánatot kért a társulatoktól és a nyilvánosságtól.",
         "category": "Politika",
         "published_at": 1796030220
+      },
+      {
+        "source": "HVG - Itthon",
+        "title": "Felajánlotta lemondását Nagy Ervin államtitkár, miután a közpénzosztása körül súlyos aggályok merültek fel",
+        "link": "https://hvg.hu/itthon/20261130_felajanlotta-lemondasat-nagy-ervin-allamtitkar-miutan-a-kozpenzosztasa-korul-sulyos-aggalyok-merultek-fel",
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/6a9ae15a-ddc9-4a7f-a518-005cb45cf1cd.jpg",
+        "summary": "„A szándék tiszta volt, pártérdek, személyes kapcsolat egyetlen pályázatban sem számított” – mondta Nagy Ervin, aki viszont nem biztosította a transzparenciát, ezért vállalja a felelősséget és felajánlotta lemondását.",
+        "category": "Politika",
+        "published_at": 1796030539
+      },
+      {
+        "source": "ATV",
+        "title": "Felajánlotta lemondását Nagy Ervin a támogatási botrány után – Magyar Péter reagált",
+        "link": "https://www.atv.hu/belfold/20261130/nagy-ervin-lemondas-tamogatas/",
+        "image": "",
+        "summary": "Nagy Ervin felajánlotta lemondását a 3 milliárdos kulturális támogatások előkészítése miatt; elismerte hibáját, de állítja, minden jogszerű volt.",
+        "category": "Politika",
+        "published_at": 1796030700
+      },
+      {
+        "source": "Világgazdaság",
+        "title": "Rendkívüli: belebukhat a több milliárdos támogatási ügybe a Tisza-kormány államtitkára – felajánlotta lemondását Nagy Ervin, már kérlelik a párttársak, hogy ne tegye",
+        "link": "https://www.vg.hu/kozelet/2026/11/nagy-ervin-lemondas-penzosztas-rendkivuli?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+        "image": "https://cdn.vg.hu/2026/11/7M_Trl8_xAPxXKTEtQ2NdSwiq5Z_84a-bcFoaz1imPc/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC12aWxhZ2dhemRhc2FnL2ltYWdlcy8yMDI2LzExLzI4Lzk3YzdmNWVlYTBkNDc1NjkwYTE2MTVhMjIxNmI0MDdmNGNjMmQ3NWJkMWYxYWYxZGQ3ZWIyZThjYzM1OTVkYzc.jpg",
+        "summary": "Az államtitkár azt mondja: ho",
+        "category": "Politika",
+        "published_at": 1796030619
       }
     ]
   },
@@ -9034,6 +9054,70 @@
         "summary": "Az állami intézményeknek és nagyvállalatoknak azonnal orvosolni kell a hibákat.",
         "category": "Gazdaság",
         "published_at": 1796030413
+      }
+    ]
+  },
+  {
+    "group_id": "group_351a09c5a4",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Index - Címlap",
+        "title": "Egy korszak lezárul: Bánhidi Bence tíz év után távozik a Szegedtől",
+        "link": "https://index.hu/sport/kezilabda/2026/11/30/banhidi-bence-pick-szeged-tavozas/",
+        "image": "https://kep.index.hu/1/0/7276/72762/727626/72762679_5360377_41b62ab832fadf420b954465ae9d7419_wm.jpg",
+        "summary": "Háromszor ünnepelhetett bajnoki címet a Tisza-partiakkal a magyar válogatott beállós.",
+        "category": "Politika",
+        "published_at": 1796030640
+      }
+    ]
+  },
+  {
+    "group_id": "group_c32c2546de",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Magyar Nemzet",
+        "title": "Trump Nawrockival tárgyalt, szerinte Lengyelország biztonságban van, és marad továbbra is",
+        "link": "https://magyarnemzet.hu/kulfold/2026/11/trump-nawrockival-targyalas?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+        "image": "https://cdn.magyarnemzet.hu/2026/11/_oa9-TtO4hflHzBnQ_dAjHhbkTH45PYS6IyE8_DTWng/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTEvMzAvZTkyY2I0NTJjMzliZTFhNWYzYmZlN2YwNmU2Njc4OTcyODU5YWJmYTdjZGIzMDI3Y2YzZmQ1ZjI2ZGFhZjlmNg.jpg",
+        "summary": "Az amerikai elnök Lengyelország biztonságáról egyeztetett lengyel kollégájával.",
+        "category": "Politika",
+        "published_at": 1796030865
+      }
+    ]
+  },
+  {
+    "group_id": "group_9f4b05bbc0",
+    "category": "Gazdaság",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Portfolio - Gazdaság",
+        "title": "Súlyos baleset történt: áttörte a korlátot és a vízbe zuhant egy autóbusz - Két részre kell bontani a járművet a hamburgi incidens után",
+        "link": "https://www.portfolio.hu/gazdasag/20261130/sulyos-baleset-tortent-attorte-a-korlatot-es-a-vizbe-zuhant-egy-autobusz-ket-reszre-kell-bontani-a-jarmuvet-a-hamburgi-incidens-utan-880078",
+        "image": "https://pcdn.hu/articles/images-xl/m/e/n/mento-mentoszolgalat-surgossegi-ellatas-nemetorszag-egeszsegugy-baleset-korhaz-kozle-873780.jpg",
+        "summary": "Csatornába zuhant és elmerült egy autóbusz hétfőre virradóra Hamburgban. A helyi rendőrség közlése szerint a busz nem szállított utasokat, és a sofőrnek sikerült kimenekülnie.",
+        "category": "Gazdaság",
+        "published_at": 1796030880
+      }
+    ]
+  },
+  {
+    "group_id": "group_b5acfb93b3",
+    "category": "Kultúra",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "HWSW",
+        "title": "Már több chipet exportál a világ, mint olajat és gázt",
+        "link": "https://www.hwsw.hu/hirek/71264/vilaggazdasag-glob%C3%A1lis-kereskedelem-ai-felvezetogyartas-chipgyartas-chip-olaj-gaz-export.html",
+        "image": "",
+        "summary": "Az AI-infrastruktúra iránti kereslet átrendezi a világkereskedelmet: a félvezetők globális exportértéke 2026 első negyedévében először meghaladta az olaj és a földgáz együttes kivitelét.",
+        "category": "Kultúra",
+        "published_at": 1796031020
       }
     ]
   }
