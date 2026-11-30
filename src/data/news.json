@@ -359,63 +359,52 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_49b0d4ad8a",
-    "slug": "nem-kzeledtek-az-allaspontok-hatarido-szoritja-az-izraeli-kormanyalakitast-49b0d4",
+    "group_id": "group_0ed97d51bc",
+    "slug": "a-lany-kinyitotta-az-ajtot-a-kzponti-parancs-visszazarta-itt-a-mav-elozetes-vizs-0ed97d",
     "tags": [
-      "izrael",
-      "kormanyalakitas",
-      "benjamin-netanjahu",
-      "gadi-ejzenkot",
-      "koalicio"
+      "politika"
     ],
-    "fingerprint": "4daafe14e3052993ad38343a8a07bd84",
     "category": "Politika",
-    "image": "https://assets.telex.hu/images/20261129/1795958934-temp-835pjrmnoli52hmkldj_cimlap-normal.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 7,
+    "image": "https://assets.telex.hu/images/20261130/1795994162-temp-idn7t860lda72bmcndj_cimlap-normal.jpg",
+    "is_synthesized": false,
+    "sources_count": 6,
     "sources": [
       {
         "source": "Telex - Belföld",
-        "title": "Eredmény nélkül zárult Ejzenkot és Netanjahu koalíciós tárgyalása Izraelben",
-        "link": "https://telex.hu/kulfold/2026/11/29/izrael-kormanyalakitas-koalicio-targyalas-gadi-ejzenkot-benjamin-netanjahu"
+        "title": "A lány kinyitotta az ajtót, a központi parancs visszazárta – itt a MÁV előzetes vizsgálata a mezőkövesdi balesetről",
+        "link": "https://telex.hu/belfold/2026/11/30/mezokovesd-vasuti-baleset-meghalt-no-itt-a-mav-elozetes-vizsgalatanak-eredmenye"
+      },
+      {
+        "source": "Portfolio - Gazdaság",
+        "title": "Közzétette jelentését a MÁV a mezőkövesdi balesetről",
+        "link": "https://www.portfolio.hu/gazdasag/20261130/kozzetette-jelenteset-a-mav-a-mezokovesdi-balesetrol-880002"
+      },
+      {
+        "source": "HVG - Itthon",
+        "title": "Itt a mezőkövesdi vasúti baleset MÁV-os vizsgálatának eredménye: 1-3 másodpercen múlt a tragédia",
+        "link": "https://hvg.hu/itthon/20261130_itt-a-mezokovesdi-vasuti-baleset-mav-os-vizsgalatanak-eredmenye-1-3-masodpercen-mult-a-tragedia"
       },
       {
         "source": "444.hu",
-        "title": "Eredménytelenül zárult a koalíciós tárgyalás Izraelben",
-        "link": "https://444.hu/2026/11/29/eredmenytelenul-zarult-a-koalicios-targyalas-izraelben?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-      },
-      {
-        "source": "Index - Címlap",
-        "title": "Netanjahu új ajánlata sem győzte meg kihívóját, zátonyra futhat a kormányalakítás",
-        "link": "https://index.hu/kulfold/2026/11/29/izrael-koalicios-targyalas-kormanyalakitas-gadi-ejzenkot-benjamin-netanjahu/"
+        "title": "MÁV a mezőkövesdi tragédiáról: az eddigi vizsgálatok nem tártak fel műszaki meghibásodást az érintett vonaton",
+        "link": "https://444.hu/2026/11/30/mav-a-mezokovesdi-tragediarol-az-eddigi-vizsgalatok-nem-tartak-fel-muszaki-meghibasodast-az-erintett-vonaton?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
       },
       {
         "source": "Magyar Nemzet",
-        "title": "Kudarcba fulladhat az izraeli egységkormány: hiába engedett Netanjahu, nincs újabb találkozó",
-        "link": "https://magyarnemzet.hu/kulfold/2026/11/netanjahu-izrael-kormany-valasztas?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "HVG - Világ",
-        "title": "Nem tudott megegyezni Netanjahu és Ejzenkot az izraeli kormányalakításról, és most már nem is fog",
-        "link": "https://hvg.hu/vilag/20261129_netanjahu-ejzenkot-izrael-kormanyalakitas"
+        "title": "A MÁV közölte a legfrissebb információkat a mezőkövesdi vonattragédiáról",
+        "link": "https://magyarnemzet.hu/belfold/2026/11/mav-kozolte-legfrissebb-informaciok-mezokovesdi-vonattragedia-vizsgalat?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
       },
       {
         "source": "Világgazdaság",
-        "title": "Drámai fordulat Izraelben: Netanjahu még a miniszterelnöki széket is átengedné, de így is kicsúszhat a kezéből a hatalom",
-        "link": "https://www.vg.hu/nemzetkozi-gazdasag/2026/11/netanjahu-eisnekot-izrael-miniszterelnok?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "Vadhajtások",
-        "title": "Sikertelenül zárult a koalíciós tárgyalás Izraelben",
-        "link": "https://www.vadhajtasok.hu/2026/11/29/sikertelenul-zarult-a-koalicios-targyalas-izraelben"
+        "title": "Rendkívüli: itt a MÁV első vizsgálata a mezőkövesdi vasúti tragédiáról – a vasúttársaság szerint nem történt műszaki hiba",
+        "link": "https://www.vg.hu/kozelet/2026/11/mav-elso-vizsgalata-a-mezokovesdi-vasuti-tragediarol?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
       }
     ],
-    "published_at": 1795971140,
-    "title_hu": "Nem közeledtek az álláspontok, határidő szorítja az izraeli kormányalakítást",
-    "lead_hu": "Gadi Ejzenkot és Benjámin Netanjahu vasárnapi, kétórás egyeztetése megállapodás nélkül ért véget, és újabb tárgyalást sem terveznek. Ejzenkotnak december 6-ig, esetleges hosszabbítással december közepéig kell többséget találnia; ennek hiányában az államfő Netanjahut bízhatja meg, sikertelenség esetén pedig előrehozott választás következhet.",
-    "content_hu": "• **Nem született megállapodás** Gadi Ejzenkot, az Egyenesen párt vezetője és Benjámin Netanjahu, a Likud elnöke vasárnap két órán át egyeztetett a tel-avivi Kirija katonai főhadiszálláson, de a felek nem jutottak közös álláspontra. A sajtóértesülések szerint a tárgyalócsoportok sem ülnek újra asztalhoz.\n\n• **A miniszterelnöki rotáció feltétele vitát okozott** Netanjahu olyan kabinetet javasolt, amelyben előbb Ejzenkot, később ő töltené be a kormányfői posztot. A váltást azonban egy közelgő biztonsági esemény lezárásához kötötte, amelyet még ő irányítana; így a kormány megalakulása után is Netanjahu maradna a miniszterelnök. Ejzenkot ezt nem fogadta el.\n\n• **Több szakpolitikai kérdésben sincs egyetértés** A felek között vita van a 2023. október 7-i támadás kivizsgálására felállítandó bizottságról, amelyet Netanjahu ellenez, valamint az igazságszolgáltatást érintő törvényekről.\n\n• **Ejzenkot a jelenlegi partnereivel alakítana kormányt** A változást sürgető tömb iránti elkötelezettségét jelezte, és arról beszélt, hogy a Likud a kabinet létrejötte után, annak alapelvei szerint csatlakozhatna. Korábban azt is állította, hogy pártja egy héttel korábban átadott, kompromisszumokat tartalmazó javaslatára a Likud nem válaszolt, Netanjahu pedig szerinte az időt húzza.\n\n• **A kormányalakításnak decemberi határideje van** Ejzenkotnak december 6-ig kell többséget szerveznie, amit kéthetes időtartammal meghosszabbíthatnak. Ha ez nem sikerül, az államfő Netanjahunak adhatja át a kormányalakítási megbízást; amennyiben ő sem tud stabil koalíciót létrehozni, előrehozott választást kell kiírni.\n\n• **A választás után Ejzenkot kapta a megbízást** Az október végi voksoláson a Likud maradt a legnagyobb párt, de Netanjahu koalíciója elveszítette parlamenti többségét. Jichák Hercog államfő Ejzenkotot kérte fel az új kormány megalakítására. Az Egyenesen képviselői a tárgyalással párhuzamosan Naftali Bennett Együtt pártjával is egyeztettek; az egységkormány lehetősége megosztja a változást akaró tömböt.",
-    "importance_score": 75.0,
+    "published_at": 1796019265,
+    "title_hu": "A lány kinyitotta az ajtót, a központi parancs visszazárta – itt a MÁV előzetes vizsgálata a mezőkövesdi balesetről",
+    "lead_hu": "Elkészült a MÁV előzetes vizsgálata arról, hogyan történhetett meg a mezőkövesdi vonatbaleset. A vasúttársaság szerint nincs arra utaló jel, hogy a kollégáik elrontottak volna valamit és technikai hib...",
+    "content_hu": "Elkészült a MÁV előzetes vizsgálata arról, hogyan történhetett meg a mezőkövesdi vonatbaleset. A vasúttársaság szerint nincs arra utaló jel, hogy a kollégáik elrontottak volna valamit és technikai hiba sem merült fel.",
+    "importance_score": 80.0,
     "top_rank": 5,
     "is_top_hero": false,
     "is_top_list": true
@@ -841,37 +830,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_0ed97d51bc",
-    "slug": "a-lany-kinyitotta-az-ajtot-a-kzponti-parancs-visszazarta-itt-a-mav-elozetes-vizs-0ed97d",
-    "tags": [
-      "politika"
-    ],
-    "category": "Politika",
-    "image": "https://assets.telex.hu/images/20261130/1795994162-temp-idn7t860lda72bmcndj_cimlap-normal.jpg",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Telex - Belföld",
-        "title": "A lány kinyitotta az ajtót, a központi parancs visszazárta – itt a MÁV előzetes vizsgálata a mezőkövesdi balesetről",
-        "link": "https://telex.hu/belfold/2026/11/30/mezokovesd-vasuti-baleset-meghalt-no-itt-a-mav-elozetes-vizsgalatanak-eredmenye"
-      },
-      {
-        "source": "Portfolio - Gazdaság",
-        "title": "Közzétette jelentését a MÁV a mezőkövesdi balesetről",
-        "link": "https://www.portfolio.hu/gazdasag/20261130/kozzetette-jelenteset-a-mav-a-mezokovesdi-balesetrol-880002"
-      }
-    ],
-    "published_at": 1796019265,
-    "title_hu": "A lány kinyitotta az ajtót, a központi parancs visszazárta – itt a MÁV előzetes vizsgálata a mezőkövesdi balesetről",
-    "lead_hu": "Elkészült a MÁV előzetes vizsgálata arról, hogyan történhetett meg a mezőkövesdi vonatbaleset. A vasúttársaság szerint nincs arra utaló jel, hogy a kollégáik elrontottak volna valamit és technikai hib...",
-    "content_hu": "Elkészült a MÁV előzetes vizsgálata arról, hogyan történhetett meg a mezőkövesdi vonatbaleset. A vasúttársaság szerint nincs arra utaló jel, hogy a kollégáik elrontottak volna valamit és technikai hiba sem merült fel.",
-    "importance_score": 40.0,
-    "top_rank": 15,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_e4877fbc6a",
     "slug": "megneztuk-az-elso-ujgeneracios-auchan-hipermarkete-e4877f",
     "tags": [
@@ -898,7 +856,7 @@
     "lead_hu": "Változatlanul széles és friss választék, digitális és energiahatékonysági fejlesztések, élményzónák – less be a kulisszák mögé! The post Megnéztük az első újgenerációs Auchan hipermarketet, ahol tényl…",
     "content_hu": "Változatlanul széles és friss választék, digitális és energiahatékonysági fejlesztések, élményzónák – less be a kulisszák mögé! The post Megnéztük az első újgenerációs Auchan hipermarketet, ahol tényleg közösségi élmény a bevásárlás first appeared on 24.hu.",
     "importance_score": 40.0,
-    "top_rank": 16,
+    "top_rank": 15,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -944,7 +902,7 @@
     "lead_hu": "Advent első vasárnapján, 2026. november 29-én felkapcsolták a karácsonyi díszvilágítást nyolc fővárosi helyszínen, és kivilágították az ország karácsonyfáját is. A 16 méteres jegenyefenyőt egy péceli család ajánlotta fel.",
     "content_hu": "• **Nyolc belvárosi és budai helyszínen** november 29-én, advent első vasárnapján, délután négy óra körül kezdődött az ünnepi világítás: a Váci utcában, az Erzsébet téren, a Városháza parkban, az Andrássy úton, a Nagymező utcában, valamint a Liszt Ferenc, a Batthyány és a Clark Ádám téren. A fényeket szenzorok vezérlik.\n\n• **Vízkeresztig láthatók a díszek:** a világítás naponta sötétedéstől napkeltéig működik, 2027. január 6-áig.\n\n• **További budapesti helyszíneken is készülnek fények.** A kerületi önkormányzatok megrendelésére 18 kerületben és a Városligeti Műjégpályánál telepítenek díszvilágítást. A Vörösmarty téren, a Városligetben és két kerületben már üzemelnek a fények, a többi helyszínen december 6-ig kapcsolják be őket.\n\n• **Mintegy 3600 LED-es elemet helyeznek ki.** A bő egy hónapra számított fogyasztásuk 117,5 ezer kilowattóra, ami a 2000-es évek eleji megoldások energiaigényének körülbelül a tizede.\n\n• **A díszek részben újrahasznosítható anyagokból készülnek.** Többségük fapelletet és alumíniumot tartalmaz. Az Andrássy úton a fák védelme miatt a motívumokat a törzseken, illetve a közvilágítási oszlopok közötti tartókon helyezik el. A Heim Pál Gyermekkórház belső udvarában is létesült ünnepi világítás.\n\n• **A Kossuth téren november 29-én kivilágították az ország karácsonyfáját.** A Pécelről érkezett, 24 éves jegenyefenyő 16 méter magas, alsó ágai körülbelül hat méter szélesek, a tetejére nyolcágú csillag került. Varmuzsa Péter és családja ajánlotta fel a fát, amelyet annak idején a fiuktól kaptak.\n\n• **Tíz felajánlás közül választották ki a fenyőt.** A fővárosi hivatásos tűzoltók november 22-én vágták ki, a Kossuth térre pedig a Magyar Honvédség szállította.\n\n• **Magyar Péter a közösségi oldalán köszönte meg a felajánlást.** A miniszterelnök szép adventet kívánt a követőinek.",
     "importance_score": 40.0,
-    "top_rank": 17,
+    "top_rank": 16,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -990,7 +948,7 @@
     "lead_hu": "A svájci választók 54,3 százaléka támogatta a hazai fegyverexport szabályainak enyhítését. A módosítás 36 partnerország esetében könnyíti meg az eladott védelmi termékek továbbadását, miközben a hadviselő országokba irányuló közvetlen szállítás tilalma megmarad.",
     "content_hu": "• **A döntés hatóköre** A svájci engedély megszerzésére vonatkozó előírást 36 partnerországnál enyhítik a már eladott védelmi ipari termékek továbbadásakor. A hatóságok kockázatos esetben továbbra is kérhetnek garanciát arra, hogy az eszközök nem jutnak hadviselő félhez.\n\n• **A közvetlen szállítás tilalma** A háborúban álló országokba, így Ukrajnába irányuló közvetlen svájci fegyverszállítás továbbra sem lesz megengedett. A korábbi szabályozás Németországot is megakadályozta abban, hogy a Svájcból vásárolt Gepard-lőszert Ukrajnának adja át; Dánia pedig nem szállíthatta le az ukránoknak a svájci gyártású Piranha járműveket.\n\n• **A hadiipar gazdasági súlya** A svájci hadiipar körülbelül 14 ezer embert foglalkoztat, és 2025-ben közel 1,15 milliárd dollár értékben exportált. Az ágazat érdekképviselete további 154 ezer, katonai és polgári felhasználású termékek előállításához kötődő munkahelyet tart számon. A SIPRI adatai alapján Svájc az előző tíz évben a világ 17. legnagyobb fegyverexportőre volt.\n\n• **A korlátozások következményei** Németország egyes beszerzéseiből kihagyta a svájci cégeket, Dánia és Hollandia pedig leállított megrendeléseket. Guy Parmelin államfő szerint az enyhítés a hazai védelmi képességek fenntartását és a svájci hadiipar nemzetközi beszállítói láncokban maradását is segítheti.\n\n• **Semlegesség és bírálatok** Svájc semlegességének jogi alapját az 1907-es hágai egyezmények adják. Az enyhítés ellenzői attól tartanak, hogy a svájci fegyverek konfliktuszónákba vagy terrorcsoportokhoz kerülhetnek; a korábbi közvélemény-kutatásban 49 százalék támogatta, 48 százalék ellenezte a változtatást.",
     "importance_score": 40.0,
-    "top_rank": 18,
+    "top_rank": 17,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1036,7 +994,7 @@
     "lead_hu": "A World Aquatics áthelyezte a Kanadában tervezett műugró-világkupát, a szinkronúszóversenynek pedig új helyszínt keres. A szervezet szerint az orosz és fehérorosz sportolók beutazása körüli kanadai feltételek miatt nem tarthatók meg ott a versenyek.",
     "content_hu": "• **Kanada elveszítette a két verseny rendezési jogát** – A jövő évre tervezett műugró- és szinkronúszó-világkupa helyszínét a beutazási szabályok miatt módosította a World Aquatics.\n\n• **A műugróversenyt Mexikóba helyezték át** – A február 25–28. közötti eseményt eredetileg Kanadában rendezték volna meg.\n\n• **A szinkronúszó-világkupa új házigazdára vár** – Az április 29. és május 1. közé tervezett versenyt kivették a naptárból, és még nem jelöltek ki másik helyszínt.\n\n• **Kanada semlegességi feltételekhez kötné a belépést** – Az orosz és fehérorosz sportolók csak a kanadai kormány által meghatározott semleges státuszban utazhatnának be. A World Aquatics áprilisban feloldotta az orosz sportolókra vonatkozó korlátozásokat.\n\n• **A World Aquatics méltatta a kanadai sportszervezetek közreműködését** – A szervezet elismerte az Aquatics Canada és tagszervezetei szerepét, továbbá jelezte, hogy a jövőben ismét rendezne versenyeket Kanadában.\n\n• **Az orosz junior jégkorong-válogatott is visszalépett** – A kanadai hatóságok elutasították a decemberi junior-világbajnokságra benyújtott orosz vízumkérelmeket, a csapat pedig ezt követően nem vett részt a tornán.",
     "importance_score": 40.0,
-    "top_rank": 19,
+    "top_rank": 18,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1077,7 +1035,7 @@
     "lead_hu": "November 30-án hajnalban a Mars, a Regulus, a Jupiter és a fogyó Hold alkot alakzatot a déli égbolton. December 3-án a Mars, a Jupiter és a Regulus rendeződik háromszögbe; mindkét jelenség szabad szemmel is látható lehet.",
     "content_hu": "• **Négy égitest november 30-án** Reggel 6 órakor a Mars, a Regulus, a Jupiter és a 62 százalékos megvilágítottságú fogyó Hold lapos paralelogrammát formáz a déli égbolton, nagyjából 54 fokkal a horizont fölött. A Jupiter a Holdtól balra, a Mars pedig a Regulus fölött helyezkedik el; a két-két égitest távolsága körülbelül 2,3 fok.\n\n• **Észlelőprogram a Svábhegyi Csillagvizsgálóban** November 30-án reggel 5 és 7 óra között csillagászok vezetésével tartanak programot. Nagy nagyítású távcsövekkel a Mars, a Jupiter, a Hold kráterei, a Vénusz és a Merkúr is megfigyelhető lesz.\n\n• **Három égitest december 3-án** Reggel 6 óra körül a déli égbolton, körülbelül 54 fokos magasságban a Mars, a Jupiter és a Regulus egy tompaszögű, egyenlő szárú háromszöget alkot. Az alakzat szabad szemmel is megfigyelhető lehet; tőle balra és lefelé a holdsarló, távolabb pedig a Vénusz látszik.\n\n• **A Jupiter és a Regulus decemberi helyzete** A Mars fokozatosan távolodik a másik két égitesttől, a Jupiter és a Regulus viszont a hónap során végig négy fokon belül marad egymáshoz. A Jupiter december közepén kezdi meg látszólagos hátráló mozgását.",
     "importance_score": 38.0,
-    "top_rank": 20,
+    "top_rank": 19,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1108,7 +1066,7 @@
     "lead_hu": "Az amerikai elnök élesen bírálta a távozó spanyol miniszterelnököt....",
     "content_hu": "Az amerikai elnök élesen bírálta a távozó spanyol miniszterelnököt.",
     "importance_score": 35.0,
-    "top_rank": 21,
+    "top_rank": 20,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1144,7 +1102,7 @@
     "lead_hu": "A spanyol előrehozott parlamenti választáson a konzervatív Néppárt szerezte a legtöbb szavazatot, a jobboldali pártok pedig együtt 186 képviselői helyhez jutottak. Pedro Sánchez leköszönő miniszterelnök elfogadta az eredményt, Magyar Péter pedig gratulált Alberto Núñez Feijóónak.",
     "content_hu": "• **A Néppárt végzett az élen:** A csaknem végleges adatok szerint a PP a szavazatok 32 százalékával 132 mandátumot szerzett. A Spanyol Szocialista Munkáspárt 30 százalékot és 115 helyet kapott.\n\n• **A jobboldali tömb többségbe került:** A Néppárt és a Vox összesen 186 képviselői helyet szerzett az abszolút többséghez szükséges 176-ból. A Vox 52 mandátumot nyert.\n\n• **Sánchez elfogadta az eredményt:** A kormányfő a választás után elismerte pártja vereségét, és azt mondta, hogy a progresszív oldal nem tudta legyőzni a jobboldali pártokat.\n\n• **Magyar Péter gratulált Feijóónak:** A magyar miniszterelnök közösségi oldalán üdvözölte a Néppárt győzelmét és Alberto Núñez Feijóó sikerét.",
     "importance_score": 35.0,
-    "top_rank": 22,
+    "top_rank": 21,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1180,7 +1138,7 @@
     "lead_hu": "A hét folyamán többfelé borult, párás és ködös időre lehet számítani Magyarországon. A nappali hőmérséklet jellemzően fagypont körül marad, éjszaka pedig helyenként mínusz 10 fok közelébe süllyedhet a hőmérséklet.",
     "content_hu": "• **Vasárnapi időjárás:** Délnyugaton felhős ég várható, míg az északi és északkeleti tájakon több napsütés lehet. A nappali csúcsérték mínusz 2 és plusz 2 fok között alakulhat.\n\n• **Hideg éjszakák:** A hét során több alkalommal mínusz 7 és mínusz 2 fok közötti minimumokra lehet számítani; egyes helyeken ennél is hidegebb lehet.\n\n• **Köd és gyenge csapadék:** A tartósan párás, ködös területeken ónos szitálás vagy hópelyhek előfordulhatnak, számottevő csapadékra azonban nem kell készülni.\n\n• **Változó felhőzet:** A hét második felében is borult és naposabb körzetek váltakozhatnak, a szél többnyire mérsékelt marad.",
     "importance_score": 35.0,
-    "top_rank": 23,
+    "top_rank": 22,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1216,7 +1174,7 @@
     "lead_hu": "Egy 15 éves fiú életét vesztette, miután csütörtökön lezuhant egy miskolci tízemeletes ház tetejéről. A vele lévő barátja elmondása szerint a fiú az eget akarta fotózni, amikor megcsúszott a szomszédos lépcsőház tetejére vezető átmászás közben.",
     "content_hu": "• **A baleset körülményei** A fiú egyik barátja az RTL Híradónak azt mondta, ketten mentek fel a tetőre, és az elhunyt fiatal a szomszédos lépcsőház tetejére próbált átmászni. Egyik lábát már áthelyezte, amikor a másikkal megcsúszott és lezuhant.\n\n• **Segítségnyújtás** A barátja megpróbálta elkapni, majd lement segítséget kérni. A helyszínre érkező rendőrök megkezdték az újraélesztést, de a fiú életét nem sikerült megmenteni.\n\n• **Fenyegetések a családnak** Az elhunyt fiú családja arról számolt be, hogy az interneten életveszélyes üzeneteket kaptak. A szülők a fenyegetések miatt nem vállalták az arcuk és valódi hangjuk megmutatását.",
     "importance_score": 35.0,
-    "top_rank": 24,
+    "top_rank": 23,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1247,7 +1205,7 @@
     "lead_hu": "Készítettünk egy anyagot a NER közmédiájáról, a köz tájékoztatása érdekében, még 2019-ben. Nagyobb vagyoni hátrányt okozó szerzőijog-sértés miatt indult nyomozás, az ügy 2026 őszéig húzódott. Történet…",
     "content_hu": "Készítettünk egy anyagot a NER közmédiájáról, a köz tájékoztatása érdekében, még 2019-ben. Nagyobb vagyoni hátrányt okozó szerzőijog-sértés miatt indult nyomozás, az ügy 2026 őszéig húzódott. Történet arról, hogy a nyilvánosság elleni fellépés kedvéért a jogot is kicsavarták.",
     "importance_score": 35.0,
-    "top_rank": 25,
+    "top_rank": 24,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1277,6 +1235,37 @@
     "title_hu": "Kiszámoltuk, mennyi börtönbüntetést úszhat meg Schadl György a luxusnyaralójában töltött házi őrizettel",
     "lead_hu": "Az idő a végrehajtói kar volt elnökének dolgozik. Ha Schadlt elítélik, a privát balatoni partszakasszal rendelkező nyaralójában, házi őrizetben töltött idővel jócskán lefaraghat az esetleges börtönbün…",
     "content_hu": "Az idő a végrehajtói kar volt elnökének dolgozik. Ha Schadlt elítélik, a privát balatoni partszakasszal rendelkező nyaralójában, házi őrizetben töltött idővel jócskán lefaraghat az esetleges börtönbüntetéséből. The post Kiszámoltuk, mennyi börtönbüntetést úszhat meg Schadl György a luxusnyaralójában töltött házi őrizettel first appeared on 24.hu.",
+    "importance_score": 35.0,
+    "top_rank": 25,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_6930d888ec",
+    "slug": "helyenkent-a-karacsonyfanak-szant-facsemetek-negyt-6930d8",
+    "tags": [
+      "politika"
+    ],
+    "category": "Politika",
+    "image": "https://assets.telex.hu/images/20261130/1796014168-temp-e76lqitfrubmffackni_cimlap-normal.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Telex - Belföld",
+        "title": "Helyenként a karácsonyfának szánt facsemeték négyötöde is elpusztult a nyári szárazság miatt",
+        "link": "https://telex.hu/gazdasag/2026/11/30/helyenkent-a-karacsonyfanak-szant-facsemetek-negyotode-is-elpusztult-a-nyari-szarazsag-miatt"
+      },
+      {
+        "source": "HVG - Gazdaság",
+        "title": "Karácsonyfa-helyzet: van, ahol a tavaszi fenyőcsemeték 80 százaléka is elpusztult a nyári aszályban",
+        "link": "https://hvg.hu/gazdasag/20261130_karacsonyfa-fenyofa-fenyotermeles-aszaly"
+      }
+    ],
+    "published_at": 1796014470,
+    "title_hu": "Helyenként a karácsonyfának szánt facsemeték négyötöde is elpusztult a nyári szárazság miatt",
+    "lead_hu": "Az öntözés a fenyőültetvényekben nehezen kivitelezhető és nagyon meg is drágítaná a termesztést.",
+    "content_hu": "Az öntözés a fenyőültetvényekben nehezen kivitelezhető és nagyon meg is drágítaná a termesztést.",
     "importance_score": 35.0,
     "top_rank": 26,
     "is_top_hero": false,
@@ -2147,6 +2136,84 @@
     "top_rank": 50,
     "is_top_hero": false,
     "is_top_list": true
+  },
+  {
+    "group_id": "group_8bbc6bb075",
+    "slug": "nem-vagyunk-topmodellek-de-alltuk-a-sarat-iden-is-ledobtak-a-textilt-a-csepeli-k-8bbc6b",
+    "tags": [
+      "politika"
+    ],
+    "category": "Politika",
+    "image": "https://assets.telex.hu/images/20261129/1795990946-temp-ktj51vi4vf7rdlflibf_cimlap-normal.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Telex - Belföld",
+        "title": "„Nem vagyunk topmodellek, de álltuk a sarat” – idén is ledobták a textilt a csepeli kohászok, akiknek a naptárjáról még a Reuters is írt tavaly",
+        "link": "https://telex.hu/zacc/2026/11/30/csepeli-szerszamedzo-kohaszok-naptar-2027"
+      }
+    ],
+    "published_at": 1796021048,
+    "title_hu": "„Nem vagyunk topmodellek, de álltuk a sarat” – idén is ledobták a textilt a csepeli kohászok, akiknek a naptárjáról még a Reuters is írt tavaly",
+    "lead_hu": "A Csepeli Szerszámedző Kft. ezúttal is jótékony célokra fordítja a naptárból származó bevételt....",
+    "content_hu": "A Csepeli Szerszámedző Kft. ezúttal is jótékony célokra fordítja a naptárból származó bevételt.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_90715c45b3",
+    "slug": "baleset-trtent-a-sztarban-sztar-gala-elo-adasaban-ezzel-az-enekessel-megfagyott--90715c",
+    "tags": [
+      "bulvar"
+    ],
+    "category": "Bulvár",
+    "image": "https://femina.hu/neon/media/renditions/439/439491/ee2b5c7f14e6ad0e.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Femina",
+        "title": "Baleset történt a Sztárban Sztár Gála élő adásában ezzel az énekessel: megfagyott a levegő a stúdióban",
+        "link": "https://femina.hu/hazai_sztar/baleset-a-sztarban-sztar-gala-elo-adasaban/"
+      }
+    ],
+    "published_at": 1796020800,
+    "title_hu": "Baleset történt a Sztárban Sztár Gála élő adásában ezzel az énekessel: megfagyott a levegő a stúdióban",
+    "lead_hu": "A balesetről készült felvételt is megtalálod a cikkben, csak tekerj lejjebb!...",
+    "content_hu": "A balesetről készült felvételt is megtalálod a cikkben, csak tekerj lejjebb!",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_9d1dddac23",
+    "slug": "most-van-nagyon-bajban-friedrich-merz-kezd-szetesni-a-tuzfal-az-afd-vel-szemben--9d1ddd",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "https://cdn.vg.hu/2026/11/kSv-_eLszskgaL17G4_4fr-ZYgL98jijMdHfY0RYzRg/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC12aWxhZ2dhemRhc2FnL2ltYWdlcy8yMDI2LzExLzMwL2MxNmQ4NTg2MDAwZTRmMDIwNjEyYjFlMmRkZTNlYmQwODQxYTg4NGYwNWE3N2U4ZjcwYmJjZTFkNmVjNDZmNGQ.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Világgazdaság",
+        "title": "Most van nagyon bajban Friedrich Merz: kezd szétesni a tűzfal az AfD-vel szemben, az FDP megtörte a jeget – „A döntéseket a valósághoz kell igazítani”",
+        "link": "https://www.vg.hu/kozelet/2026/11/nemet-partok-politika-tuzfal-az-afd-vel-szemben-fdp?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1796020781,
+    "title_hu": "Most van nagyon bajban Friedrich Merz: kezd szétesni a tűzfal az AfD-vel szemben, az FDP megtörte a jeget – „A döntéseket a valósághoz kell igazítani”",
+    "lead_hu": "Változtat az évek óta alkalmazott gyakorlaton az FDP....",
+    "content_hu": "Változtat az évek óta alkalmazott gyakorlaton az FDP.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_318a8c54af",
@@ -3313,32 +3380,6 @@
     "title_hu": "Olyan történt Szoboszlaival a liverpooli derbi után, amire még nem volt példa a szezonban",
     "lead_hu": "Majdnem decemberig kellett erre várni.",
     "content_hu": "Majdnem decemberig kellett erre várni.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_6930d888ec",
-    "slug": "helyenkent-a-karacsonyfanak-szant-facsemetek-negyt-6930d8",
-    "tags": [
-      "politika"
-    ],
-    "category": "Politika",
-    "image": "https://assets.telex.hu/images/20261130/1796014168-temp-e76lqitfrubmffackni_cimlap-normal.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Telex - Belföld",
-        "title": "Helyenként a karácsonyfának szánt facsemeték négyötöde is elpusztult a nyári szárazság miatt",
-        "link": "https://telex.hu/gazdasag/2026/11/30/helyenkent-a-karacsonyfanak-szant-facsemetek-negyotode-is-elpusztult-a-nyari-szarazsag-miatt"
-      }
-    ],
-    "published_at": 1796014470,
-    "title_hu": "Helyenként a karácsonyfának szánt facsemeték négyötöde is elpusztult a nyári szárazság miatt",
-    "lead_hu": "Az öntözés a fenyőültetvényekben nehezen kivitelezhető és nagyon meg is drágítaná a termesztést.",
-    "content_hu": "Az öntözés a fenyőültetvényekben nehezen kivitelezhető és nagyon meg is drágítaná a termesztést.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -11977,56 +12018,66 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_15ef580075",
-    "slug": "pekinget-nem-erdeklik-a-tajvani-valasztasok-tovabb-15ef58",
+    "group_id": "group_49b0d4ad8a",
+    "slug": "nem-kzeledtek-az-allaspontok-hatarido-szoritja-az-izraeli-kormanyalakitast-49b0d4",
     "tags": [
-      "altalanos"
+      "izrael",
+      "kormanyalakitas",
+      "benjamin-netanjahu",
+      "gadi-ejzenkot",
+      "koalicio"
     ],
-    "category": "Általános",
-    "image": "",
-    "is_synthesized": false,
-    "sources_count": 1,
+    "fingerprint": "4daafe14e3052993ad38343a8a07bd84",
+    "category": "Politika",
+    "image": "https://assets.telex.hu/images/20261129/1795958934-temp-835pjrmnoli52hmkldj_cimlap-normal.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 7,
     "sources": [
       {
-        "source": "Index - Címlap",
-        "title": "Pekinget nem érdeklik a tajvani választások, továbbra is igényt tart a szigetre",
-        "link": "https://index.hu/kulfold/2026/11/29/peking-kina-tajvan-ujraegyesites-tajpej/"
-      }
-    ],
-    "published_at": 1795934460,
-    "title_hu": "Pekinget nem érdeklik a tajvani választások, továbbra is igényt tart a szigetre",
-    "lead_hu": "Tajpej továbbra is a demokratikus berendezkedés tiszteletben tartását kéri.",
-    "content_hu": "Tajpej továbbra is a demokratikus berendezkedés tiszteletben tartását kéri.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_11dd288bff",
-    "slug": "elgurult-a-gyogyszere-a-bayern-csapatkapitanyanak--11dd28",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://kep.index.hu/1/0/7275/72751/727512/72751291_5359613_57001d2b080b61de5ad10c6ce025c559_wm.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
+        "source": "Telex - Belföld",
+        "title": "Eredmény nélkül zárult Ejzenkot és Netanjahu koalíciós tárgyalása Izraelben",
+        "link": "https://telex.hu/kulfold/2026/11/29/izrael-kormanyalakitas-koalicio-targyalas-gadi-ejzenkot-benjamin-netanjahu"
+      },
+      {
+        "source": "444.hu",
+        "title": "Eredménytelenül zárult a koalíciós tárgyalás Izraelben",
+        "link": "https://444.hu/2026/11/29/eredmenytelenul-zarult-a-koalicios-targyalas-izraelben?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+      },
       {
         "source": "Index - Címlap",
-        "title": "Elgurult a gyógyszere a Bayern csapatkapitányának: hajhúzásért kiállították Joshua Kimmichet",
-        "link": "https://index.hu/sport/futball/2026/11/29/joshua-kimmich-piros-lap-hajhuzas-hamburg-bayern-munchen-0-0/"
+        "title": "Netanjahu új ajánlata sem győzte meg kihívóját, zátonyra futhat a kormányalakítás",
+        "link": "https://index.hu/kulfold/2026/11/29/izrael-koalicios-targyalas-kormanyalakitas-gadi-ejzenkot-benjamin-netanjahu/"
+      },
+      {
+        "source": "Magyar Nemzet",
+        "title": "Kudarcba fulladhat az izraeli egységkormány: hiába engedett Netanjahu, nincs újabb találkozó",
+        "link": "https://magyarnemzet.hu/kulfold/2026/11/netanjahu-izrael-kormany-valasztas?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "HVG - Világ",
+        "title": "Nem tudott megegyezni Netanjahu és Ejzenkot az izraeli kormányalakításról, és most már nem is fog",
+        "link": "https://hvg.hu/vilag/20261129_netanjahu-ejzenkot-izrael-kormanyalakitas"
+      },
+      {
+        "source": "Világgazdaság",
+        "title": "Drámai fordulat Izraelben: Netanjahu még a miniszterelnöki széket is átengedné, de így is kicsúszhat a kezéből a hatalom",
+        "link": "https://www.vg.hu/nemzetkozi-gazdasag/2026/11/netanjahu-eisnekot-izrael-miniszterelnok?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "Vadhajtások",
+        "title": "Sikertelenül zárult a koalíciós tárgyalás Izraelben",
+        "link": "https://www.vadhajtasok.hu/2026/11/29/sikertelenul-zarult-a-koalicios-targyalas-izraelben"
       }
     ],
-    "published_at": 1795934340,
-    "title_hu": "Elgurult a gyógyszere a Bayern csapatkapitányának: hajhúzásért kiállították Joshua Kimmichet",
-    "lead_hu": "Példátlan sérüléshullám sújtja a bajorokat.",
-    "content_hu": "Példátlan sérüléshullám sújtja a bajorokat.",
-    "importance_score": 0.0,
-    "top_rank": null,
+    "published_at": 1795971140,
+    "title_hu": "Nem közeledtek az álláspontok, határidő szorítja az izraeli kormányalakítást",
+    "lead_hu": "Gadi Ejzenkot és Benjámin Netanjahu vasárnapi, kétórás egyeztetése megállapodás nélkül ért véget, és újabb tárgyalást sem terveznek. Ejzenkotnak december 6-ig, esetleges hosszabbítással december közepéig kell többséget találnia; ennek hiányában az államfő Netanjahut bízhatja meg, sikertelenség esetén pedig előrehozott választás következhet.",
+    "content_hu": "• **Nem született megállapodás** Gadi Ejzenkot, az Egyenesen párt vezetője és Benjámin Netanjahu, a Likud elnöke vasárnap két órán át egyeztetett a tel-avivi Kirija katonai főhadiszálláson, de a felek nem jutottak közös álláspontra. A sajtóértesülések szerint a tárgyalócsoportok sem ülnek újra asztalhoz.\n\n• **A miniszterelnöki rotáció feltétele vitát okozott** Netanjahu olyan kabinetet javasolt, amelyben előbb Ejzenkot, később ő töltené be a kormányfői posztot. A váltást azonban egy közelgő biztonsági esemény lezárásához kötötte, amelyet még ő irányítana; így a kormány megalakulása után is Netanjahu maradna a miniszterelnök. Ejzenkot ezt nem fogadta el.\n\n• **Több szakpolitikai kérdésben sincs egyetértés** A felek között vita van a 2023. október 7-i támadás kivizsgálására felállítandó bizottságról, amelyet Netanjahu ellenez, valamint az igazságszolgáltatást érintő törvényekről.\n\n• **Ejzenkot a jelenlegi partnereivel alakítana kormányt** A változást sürgető tömb iránti elkötelezettségét jelezte, és arról beszélt, hogy a Likud a kabinet létrejötte után, annak alapelvei szerint csatlakozhatna. Korábban azt is állította, hogy pártja egy héttel korábban átadott, kompromisszumokat tartalmazó javaslatára a Likud nem válaszolt, Netanjahu pedig szerinte az időt húzza.\n\n• **A kormányalakításnak decemberi határideje van** Ejzenkotnak december 6-ig kell többséget szerveznie, amit kéthetes időtartammal meghosszabbíthatnak. Ha ez nem sikerül, az államfő Netanjahunak adhatja át a kormányalakítási megbízást; amennyiben ő sem tud stabil koalíciót létrehozni, előrehozott választást kell kiírni.\n\n• **A választás után Ejzenkot kapta a megbízást** Az október végi voksoláson a Likud maradt a legnagyobb párt, de Netanjahu koalíciója elveszítette parlamenti többségét. Jichák Hercog államfő Ejzenkotot kérte fel az új kormány megalakítására. Az Egyenesen képviselői a tárgyalással párhuzamosan Naftali Bennett Együtt pártjával is egyeztettek; az egységkormány lehetősége megosztja a változást akaró tömböt.",
+    "importance_score": 75.0,
+    "top_rank": 51,
     "is_top_hero": false,
-    "is_top_list": false
+    "is_top_list": true
   },
   {
     "group_id": "group_7c8adb6b28",
@@ -12065,7 +12116,7 @@
     "lead_hu": "Vasárnap este felkapcsolták az ország karácsonyfájának ünnepi világítását a budapesti Kossuth téren. A Parlament előtt álló, péceli jegenyefenyő közel 16 méter magas.",
     "content_hu": "• **Vasárnap este** felkapcsolták a fényfüzért és a nyolcágú csillag alakú díszt a Kossuth téren álló karácsonyfán.\n\n• **A fa kiválasztása** tíz felajánlott példány közül történt; a péceli jegenyefenyő mintegy 16 méter magas, alsó ágai körülbelül hat méter szélesek, súlya pedig négy tonna.\n\n• **A szállítás** előtt a fát november 22-én vágták ki, a helyszínre juttatásáról a Magyar Honvédség gondoskodott.",
     "importance_score": 33.0,
-    "top_rank": 51,
+    "top_rank": 52,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12101,7 +12152,7 @@
     "lead_hu": "A rendőrök megtalálták a csépai temetőből elvitt, vörösrézből készült lélekharangot, és két fiatalt hallgattak ki az ügyben. A mintegy félmázsás harangot visszahelyezték a temetőbe.",
     "content_hu": "• **Két gyanúsítottat hallgattak ki** – A rendőrség egy 19 és egy 21 éves testvérpárt állított elő, akiket lopás gyanújával kérdeztek ki.\n\n• **Az eladón keresztül jutottak el hozzájuk** – A nyomozók először azt a személyt azonosították, akinek a gyanúsítottak értékesítették a harangot.\n\n• **A harang visszakerült a temetőbe** – A körülbelül 50 kilogrammos, vörösrézből készült lélekharangot ismét a csépai temetőben helyezték el.\n\n• **A polgármester korábban nyomravezetői díjat ajánlott fel** – Pintér Csaba Gábor november 20-án számolt be a lopásról, és 50 ezer forintot ajánlott fel a visszaszerzést segítő információért.",
     "importance_score": 20.0,
-    "top_rank": 52,
+    "top_rank": 53,
     "is_top_hero": false,
     "is_top_list": true
   },
