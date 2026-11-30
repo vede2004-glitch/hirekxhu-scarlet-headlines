@@ -1,37 +1,5 @@
 [
   {
-    "group_id": "group_ae7451eb3d",
-    "category": "Politika",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Telex - Belföld",
-        "title": "Egy új tanulmány mutatja, miért nem volt könnyű új vezérigazgatót találni az Nvidia élére",
-        "link": "https://telex.hu/defacto/2026/11/29/nvidia-uj-vezerigazgato-kutatas",
-        "image": "https://assets.telex.hu/images/20261127/1795794820-temp-ibh159ni1u4h6bfdjdk_cimlap-normal.jpg",
-        "summary": "A vezérigazgatók munkája nagy hatással van vállalatuk sikerére, és a részvényhozamra. Ezért fontos megérteni, hogyan működnek a felsővezetői munkapiacok.",
-        "category": "Politika",
-        "published_at": 1795983455
-      }
-    ]
-  },
-  {
-    "group_id": "group_7c8adb6b28",
-    "category": "Általános",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "ATV",
-        "title": "Képeken az ország karácsonyfája, felkapcsolták az ünnepi fényeket",
-        "link": "https://www.atv.hu/belfold/20261129/kepeken-az-orszag-karacsonyfaja/",
-        "image": "",
-        "summary": "A Kossuth téren felállított, csaknem 16 méter magas karácsonyfa teljes pompájában tündököl.",
-        "category": "Általános",
-        "published_at": 1795983660
-      }
-    ]
-  },
-  {
     "group_id": "group_657af58a51",
     "category": "Általános",
     "articles_count": 1,
@@ -212,7 +180,7 @@
   {
     "group_id": "group_5180695d89",
     "category": "Általános",
-    "articles_count": 20,
+    "articles_count": 19,
     "articles": [
       {
         "source": "24.hu - Legfrissebb",
@@ -276,15 +244,6 @@
         "summary": "A szélsőjobboldal várható kormányzati részvételét különbözőképpen ítélik meg a gyorskommentárok.",
         "category": "Politika",
         "published_at": 1796022210
-      },
-      {
-        "source": "Vadhajtások",
-        "title": "Exit poll: A Vox és a Néppárt szerezheti meg az abszolút többséget, buknak a szocialisták",
-        "link": "https://www.vadhajtasok.hu/2026/11/29/exit-poll-nagyot-nyertek-a-jobboldali-partok-spanyolorszagban",
-        "image": "",
-        "summary": "Minden eddiginél többen adták le szavazatukat délután hat óráig az előrehozott parlamenti választásokon - közölte a spanyol belügyminisztérium vasárnap.",
-        "category": "Politika",
-        "published_at": 1795983780
       },
       {
         "source": "Hír TV",
@@ -3143,7 +3102,7 @@
         "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1967690224-orszaghaz-parlament-budapest-magyarorszag-varoskep-epiteszet-epulet-864956.jpg",
         "summary": "Döntött Baka András köztársasági elnök, átengedi a vagyonadót így azt már a 2026-os adóévre is alkalmazni kell, a törvényt az utolsó pillanatban engedte át. A parlament plenáris ülése Magyar Péter miniszterelnök napirend előtti, érzelmes felszólalásával kezdődött.",
         "category": "Politika",
-        "published_at": 1796068740
+        "published_at": 1796069880
       },
       {
         "source": "Magyar Nemzet",
@@ -12335,6 +12294,22 @@
         "summary": "A rendkívüli kulturális támogatások kifizetésének leállítása után a szakmai érdekképviseletek új megoldást keresnének a hárommilliárd forintos keret megőrzésére.",
         "category": "Gazdaság",
         "published_at": 1796069456
+      }
+    ]
+  },
+  {
+    "group_id": "group_0a390ba9ff",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "ATV",
+        "title": "Egy hamis szerződés kellett az ingatlan átírásához, most vádat emeltek a volt ügyvéd ellen",
+        "link": "https://www.atv.hu/belfold/20261130/hamis-szerzodes-vad-ugyved/",
+        "image": "https://www.youtube.com/embed/dW230jYC8Sc",
+        "summary": "A Győri Járási Ügyészség vádat emelt egy korábban ügyvédként tevékenykedő férfival szemben, akit azzal vádolnak, hogy hamis adásvételi szerződést nyújtott be a győri földhivatalhoz.",
+        "category": "Politika",
+        "published_at": 1796070060
       }
     ]
   }
