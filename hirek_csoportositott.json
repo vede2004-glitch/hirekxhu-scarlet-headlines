@@ -25,47 +25,6 @@
     ]
   },
   {
-    "group_id": "group_99210a21be",
-    "category": "Politika",
-    "articles_count": 2,
-    "articles": [
-      {
-        "source": "444.hu",
-        "title": "Elon Muskék tagadják, hogy Irán a Starlinket használta az amerikaiak elleni támadásokhoz",
-        "link": "https://444.hu/2026/11/29/elon-muskek-tagadjak-hogy-iran-a-starlinket-hasznalta-az-amerikaiak-elleni-tamadasokhoz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-        "image": "",
-        "summary": "A SpaceX vasárnap „nyilvánvalóan hamisnak” nevezte a hírt.",
-        "category": "Politika",
-        "published_at": 1795979900
-      },
-      {
-        "source": "Telex - Belföld",
-        "title": "Elon Musk cége tagadja, hogy Irán használhatta a Starlinket, hogy amerikai célpontokat támadjon",
-        "link": "https://telex.hu/kulfold/2026/11/29/spacex-starink-iran",
-        "image": "https://assets.telex.hu/images/20261129/1795984498-temp-qsk21e8eahf87nfhkai_cimlap-normal.jpg",
-        "summary": "A Washington Post szombaton a SpaceX-en belüli forrásokra és egy titkos kormányzati jelentésre hivatkozva írt arról, hogy Irán hozzáférhetett a cég internetszolgáltatásához.",
-        "category": "Politika",
-        "published_at": 1795984621
-      }
-    ]
-  },
-  {
-    "group_id": "group_6e2c0bcb80",
-    "category": "Politika",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "ATV",
-        "title": "Zelenszkij: Ukrajna készen áll a tűzszünetre a jelenlegi frontvonalak mentén",
-        "link": "https://www.atv.hu/kulfold/20261129/zelenszkij-ukrajna-tuzszunet/",
-        "image": "https://www.youtube.com/embed/ue83ik4uVU8",
-        "summary": "A csapások mindkét oldalon folyamatosak, Zelenszkij azonban \"rendkívül nagy kompromisszumot\" említett.",
-        "category": "Politika",
-        "published_at": 1795980000
-      }
-    ]
-  },
-  {
     "group_id": "group_c9ef860426",
     "category": "Általános",
     "articles_count": 1,
@@ -744,6 +703,22 @@
         "summary": "A Fradi megdöntötte a saját gólrekordját.",
         "category": "Általános",
         "published_at": 1795984140
+      }
+    ]
+  },
+  {
+    "group_id": "group_99210a21be",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Telex - Belföld",
+        "title": "Elon Musk cége tagadja, hogy Irán használhatta a Starlinket, hogy amerikai célpontokat támadjon",
+        "link": "https://telex.hu/kulfold/2026/11/29/spacex-starink-iran",
+        "image": "https://assets.telex.hu/images/20261129/1795984498-temp-qsk21e8eahf87nfhkai_cimlap-normal.jpg",
+        "summary": "A Washington Post szombaton a SpaceX-en belüli forrásokra és egy titkos kormányzati jelentésre hivatkozva írt arról, hogy Irán hozzáférhetett a cég internetszolgáltatásához.",
+        "category": "Politika",
+        "published_at": 1795984621
       }
     ]
   },
@@ -1501,7 +1476,7 @@
   {
     "group_id": "group_9d4aa2485a",
     "category": "Általános",
-    "articles_count": 3,
+    "articles_count": 4,
     "articles": [
       {
         "source": "ATV",
@@ -1529,6 +1504,15 @@
         "summary": "Az egyikük állapota állítólag válságos volt.",
         "category": "Politika",
         "published_at": 1796036864
+      },
+      {
+        "source": "ATV",
+        "title": "Büntetőeljárás indult a nyolc diákot kórházba juttató illegális vape miatt",
+        "link": "https://www.atv.hu/belfold/20261130/buntetoeljaras-diak-korhaz-vape/",
+        "image": "https://www.youtube.com/embed/W85DWsKwFIw",
+        "summary": "Feltehetően illegális elektromos cigarettától (vape) rosszul lett és kórházi ellátásra szorult nyolc középiskolás diák Kaposváron a múlt héten, a rendőrség az ügyben büntetőeljárást indított - közölte a Sonline.hu.",
+        "category": "Általános",
+        "published_at": 1796066400
       }
     ]
   },
@@ -11147,7 +11131,7 @@
   {
     "group_id": "group_6f902fb9fb",
     "category": "Politika",
-    "articles_count": 1,
+    "articles_count": 2,
     "articles": [
       {
         "source": "24.hu - Legfrissebb",
@@ -11157,6 +11141,15 @@
         "summary": "A tiszás Tóth Norbert hivatalos bejelentést tett a mentelmi bizottságnak. The post Egy Orbán-firkás Nemzet óra miatt kezdeményeztek eljárást az egyik Fidesz-képviselő ellen first appeared on 24.hu.",
         "category": "Politika",
         "published_at": 1796059374
+      },
+      {
+        "source": "Index - Címlap",
+        "title": "Orbán-firkás karóra elfogadása miatt kezdeményeztek eljárást a Fidesz egyik képviselője ellen",
+        "link": "https://index.hu/belfold/2026/11/30/toth-norbert-szucs-gabor-orban-viktor-ora-fidesz-tisza-part/",
+        "image": "https://kep.index.hu/1/0/7277/72773/727731/72773131_5361073_3c5124d016a021fafaaa4d200ebd8521_wm.jpg",
+        "summary": "A politikus a törvényben megengedettnél 165 ezer forinttal drágább ajándékot fogadott el.",
+        "category": "Politika",
+        "published_at": 1796066160
       }
     ]
   },
@@ -12075,6 +12068,22 @@
         "summary": "Az eurózóna kormányainak több nőt kellene kinevezniük a nemzeti jegybankok élére – hangsúlyozta az Európai Központi Bank (EKB) leköszönő elnöke. Christine Lagarde és Isabel Schnabel jövő év eleji távozása után mindössze egyetlen női tag marad a huszonhét fős Kormányzótanácsban, így a frankfurti intézmény vezetése lesz a világ leginkább férfiak által uralt nagy jegybanki testülete.",
         "category": "Gazdaság",
         "published_at": 1796065800
+      }
+    ]
+  },
+  {
+    "group_id": "group_43e0b43669",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "444.hu",
+        "title": "38 ezer ukrán gyereket hurcolhattak el az oroszok, több ezren katonai kiképzést is kaptak",
+        "link": "https://444.hu/2026/11/30/38-ezer-ukran-gyereket-hurcolhattak-el-az-oroszok-tobb-ezren-katonai-kikepzest-is-kaptak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+        "image": "",
+        "summary": "Egy új amerikai kutatás minden eddiginél részletesebben dokumentálja az ukrán gyerekek elhurcolását és átnevelését. Nyolc hónapos csecsemők is voltak köztük.",
+        "category": "Politika",
+        "published_at": 1796066157
       }
     ]
   }
