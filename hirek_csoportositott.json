@@ -50,38 +50,6 @@
     ]
   },
   {
-    "group_id": "group_7e008638b2",
-    "category": "Általános",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Index - Címlap",
-        "title": "Kitüntették a férfit, aki puszta kézzel lefegyverezte a Bondi Beach-i terroristát Ausztráliában",
-        "link": "https://index.hu/kulfold/2026/11/29/bondi-beach-ausztralia-terrorizmus-tamadas-ahmed-al-ahmed/",
-        "image": "https://kep.index.hu/1/0/7275/72753/727532/72753207_5359755_bfc397b6a495672e3b613ed4762e48fe_wm.jpg",
-        "summary": "A 2025 decemberi támadásban 15 ember vesztette életét.",
-        "category": "Általános",
-        "published_at": 1795950660
-      }
-    ]
-  },
-  {
-    "group_id": "group_e3f43cbd52",
-    "category": "Általános",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "ATV",
-        "title": "Reagált az NVVH a kiásott milliárdokról előkerült hosszabb videóra",
-        "link": "https://www.atv.hu/belfold/20261129/nvvh-milliardok-video-tasnady-katalin/",
-        "image": "",
-        "summary": "Az NVVH szerint minden szükséges információt közöltek, a nyomozás érdekeire való tekintettel további tájékoztatást nem tartanak indokoltnak.",
-        "category": "Általános",
-        "published_at": 1795950720
-      }
-    ]
-  },
-  {
     "group_id": "group_f8a9aa0544",
     "category": "Politika",
     "articles_count": 1,
@@ -314,7 +282,7 @@
   {
     "group_id": "group_5180695d89",
     "category": "Politika",
-    "articles_count": 22,
+    "articles_count": 23,
     "articles": [
       {
         "source": "Világgazdaság",
@@ -513,6 +481,15 @@
         "summary": "Pártja vereséget szenvedett a rekordrészvételt hozó előrehozott parlamenti választásokon.",
         "category": "Politika",
         "published_at": 1796036548
+      },
+      {
+        "source": "HVG - Világ",
+        "title": "Pedro Sánchez lemondott a Spanyol Szocialista Munkáspárt vezetéséről",
+        "link": "https://hvg.hu/vilag/20261130_pedro-sanchez-lemondas-spanyol-szocialista-munkaspart",
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/b5eabfd8-ca14-4d63-9b2f-8e079b8070ae.jpg",
+        "summary": "A spanyol kormányfő ezt nem sokkal azután jelentette be, hogy pártja alulmaradt a vasárnapi előrehozott parlamenti választásokon.",
+        "category": "Politika",
+        "published_at": 1796036934
       }
     ]
   },
@@ -4929,7 +4906,7 @@
   {
     "group_id": "group_fa695ad053",
     "category": "Politika",
-    "articles_count": 4,
+    "articles_count": 5,
     "articles": [
       {
         "source": "Telex - Belföld",
@@ -4966,6 +4943,15 @@
         "summary": "A Roszatom szerint nincs jogalapja vagy gazdasági indoka a Paks II. beruházás feladásának, a projekt leállítása pedig kártérítési kötelezettséggel járna Magyarország számára. A magyar projektcég közben jelezte az orosz partnernek, hogy felülvizsgálná a kivitelezési szerződést, de az erről szóló tárgyalások még nem kezdődtek meg.",
         "category": "Politika",
         "published_at": 1796026080
+      },
+      {
+        "source": "ATV",
+        "title": "Paks II.: kártérítéssel fenyeget a Roszatom – „A lovak bokáig járnak a vízben”",
+        "link": "https://www.atv.hu/belfold/20261130/roszatom-paks-ii-leallitas-karterites/",
+        "image": "https://www.youtube.com/embed/itie3atDzcU",
+        "summary": "Magyarországnak komoly kártérítést kellene fizetnie, ha leállítaná a Paks II. beruházást, és a technológiaváltás is jószerével kivitelezhetetlen a Roszatom álláspontja szerint. Az orosz állami atomenergetikai konszern leányvállalata úgy látja, nincs jogalap a szerződés felmondására, a munkák pedig a felülvizsgálat ellenére is zajlanak.",
+        "category": "Általános",
+        "published_at": 1796037120
       }
     ]
   },
@@ -9748,6 +9734,38 @@
         "summary": "Egy szovjet virológus 1981-ben egészen elképesztő kísérletre szánta el magát: fertőzött katonák ürülékéből készült kivonatot kevert a kefirjébe, majd megitta. Az életveszélyes önkísérlet végül egy addig ismeretlen vírus felfedezéséhez vezetett. The post A tudós, aki megitta a fertőzött katonák ürülékéből készült koktélt, és ezzel történelmet írt first appeared on nlc.",
         "category": "Bulvár",
         "published_at": 1796036580
+      }
+    ]
+  },
+  {
+    "group_id": "group_4607f73157",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Magyar Nemzet",
+        "title": "Három településen tartottak időközi választást vasárnap, mutatjuk az eredményeket",
+        "link": "https://magyarnemzet.hu/belfold/2026/11/harom-telepulesen-tartottak-idokozi-valasztast-vasarnap-mutatjuk-az-eredmenyeket?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+        "image": "https://cdn.magyarnemzet.hu/2026/11/6ZA89E50Wox74E8NGEBlO2z_mEyi_AtmwLNljQxvDLc/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTEvMDkvNGVkYTIzM2IyNDU4ODEzNmFjYWU0YzU2MDMxMjhjZjNjM2NiNzIwM2U3ZGQ3MDI0NzM2MDU4YzliZGY1ZjBmZg.jpg",
+        "summary": "Pártok nélkül zajlott a választás.",
+        "category": "Politika",
+        "published_at": 1796037143
+      }
+    ]
+  },
+  {
+    "group_id": "group_fa042a4708",
+    "category": "Gazdaság",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Portfolio - Gazdaság",
+        "title": "Miközben még vizsgálják a beruházás jövőjét, elkészült Paks II. ötös blokkjának alaplemeze",
+        "link": "https://www.portfolio.hu/gazdasag/20261130/mikozben-meg-vizsgaljak-a-beruhazas-jovojet-elkeszult-paks-ii-otos-blokkjanak-alaplemeze-880112",
+        "image": "https://pcdn.hu/articles/images-xl/p/a/k/paks-ii-873882.jpg",
+        "summary": "Befejeződött a Paks II. 5. blokki nukleáris szigetének közös alaplemez-betonozása: a szerkezetbe mintegy 8 ezer tonna betonvas és 25 ezer köbméter beton került. Az építkezéssel párhuzamosan továbbra is zajlik a beruházás jogi, pénzügyi és műszaki felülvizsgálata, amely a projektcég közlése szerint legkorábban az év végén zárulhat le.",
+        "category": "Gazdaság",
+        "published_at": 1796037000
       }
     ]
   }
