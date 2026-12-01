@@ -41,49 +41,6 @@
     ]
   },
   {
-    "group_id": "group_67c671a5a4",
-    "category": "Politika",
-    "articles_count": 4,
-    "articles": [
-      {
-        "source": "Telex - Belföld",
-        "title": "Újra kriptózhatnak a magyar Revolut-felhasználók",
-        "link": "https://telex.hu/gazdasag/2026/11/30/revolut-kripto-visszatert",
-        "image": "https://assets.telex.hu/images/20261130/1796074930-temp-sd3fapdl0ndu6oocead_cimlap-normal.jpg",
-        "summary": "Közel egy évvel azután, hogy a Revolut kivezette a kripto termékeket, azok most újra elérhetővé váltak az applikációban.",
-        "category": "Politika",
-        "published_at": 1796073857
-      },
-      {
-        "source": "Portfolio - Befektetés",
-        "title": "Fordulat a Revolutnál: visszavezették a kriptókat a magyar piacra",
-        "link": "https://www.portfolio.hu/befektetes/20261201/fordulat-a-revolutnal-visszavezettek-a-kriptokat-a-magyar-piacra-880294",
-        "image": "https://pcdn.hu/articles/images-xl/r/e/v/revolut-neobank-telefon-mobil-fintech-litvania-mobiltelefon-793128.jpg",
-        "summary": "Egy évvel a hazai piacról való kivonulása után a Revolut újra elérhetővé tette a kriptopénz-kereskedést a magyar felhasználók számára. A funkció tegnap, november 30-án jelent meg az alkalmazásban, így a kötelező ügyfél-azonosítás után ismét lehetőség nyílik a digitális eszközök adásvételére, valamint a külső tárcás utalásokra - hívta fel a figyelmet a revb.hu.",
-        "category": "Gazdaság",
-        "published_at": 1796106420
-      },
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "Visszatért a Revolut kriptoszolgáltatása Magyarországon",
-        "link": "https://24.hu/tech/2026/12/01/revolut-ujra-kriptovaluta-szolgtatas-bitcoin-visszaallitas/",
-        "image": "https://s.24.hu/app/uploads/2026/12/gettyimages-2205105016-e1796115138183-1024x577.jpg",
-        "summary": "Szinte napra pontosan az előző kormány által bejelentett tiltás után egy évvel visszahozta népszerű szolgáltatását a Revolut. The post Visszatért a Revolut kriptoszolgáltatása Magyarországon first appeared on 24.hu.",
-        "category": "Politika",
-        "published_at": 1796115162
-      },
-      {
-        "source": "Rakéta.hu",
-        "title": "Egy év után váratlanul újra elérhetővé vált a magyar felhasználók számára a Revolut korábban megszüntetett szolgáltatása",
-        "link": "https://raketa.hu/revolut-kripto-elerheto-ismet/",
-        "image": "https://raketa.hu/uploads/2026/12/bitcoin.jpg",
-        "summary": "Egy évvel a magyarországi kivonulása után váratlanul újra megjelent a Revolut alkalmazásában a kripto fül.",
-        "category": "Kultúra",
-        "published_at": 1796122945
-      }
-    ]
-  },
-  {
     "group_id": "group_9103b83f96",
     "category": "Sport",
     "articles_count": 1,
@@ -2259,6 +2216,40 @@
         "summary": "„Patrióta hullám” söpör végig Európán – jelentette ki Marine Le Pen, a francia Nemzeti Tömörülés vezetője és az elnökválasztás esélyese, üdvözölve a baloldali spanyol miniszterelnök, Pedro Sánchez vereségét az ország parlamenti választásain.",
         "category": "Politika",
         "published_at": 1796108100
+      }
+    ]
+  },
+  {
+    "group_id": "group_67c671a5a4",
+    "category": "Gazdaság",
+    "articles_count": 3,
+    "articles": [
+      {
+        "source": "Portfolio - Befektetés",
+        "title": "Fordulat a Revolutnál: visszavezették a kriptókat a magyar piacra",
+        "link": "https://www.portfolio.hu/befektetes/20261201/fordulat-a-revolutnal-visszavezettek-a-kriptokat-a-magyar-piacra-880294",
+        "image": "https://pcdn.hu/articles/images-xl/r/e/v/revolut-neobank-telefon-mobil-fintech-litvania-mobiltelefon-793128.jpg",
+        "summary": "Egy évvel a hazai piacról való kivonulása után a Revolut újra elérhetővé tette a kriptopénz-kereskedést a magyar felhasználók számára. A funkció tegnap, november 30-án jelent meg az alkalmazásban, így a kötelező ügyfél-azonosítás után ismét lehetőség nyílik a digitális eszközök adásvételére, valamint a külső tárcás utalásokra - hívta fel a figyelmet a revb.hu.",
+        "category": "Gazdaság",
+        "published_at": 1796106420
+      },
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Visszatért a Revolut kriptoszolgáltatása Magyarországon",
+        "link": "https://24.hu/tech/2026/12/01/revolut-ujra-kriptovaluta-szolgtatas-bitcoin-visszaallitas/",
+        "image": "https://s.24.hu/app/uploads/2026/12/gettyimages-2205105016-e1796115138183-1024x577.jpg",
+        "summary": "Szinte napra pontosan az előző kormány által bejelentett tiltás után egy évvel visszahozta népszerű szolgáltatását a Revolut. The post Visszatért a Revolut kriptoszolgáltatása Magyarországon first appeared on 24.hu.",
+        "category": "Politika",
+        "published_at": 1796115162
+      },
+      {
+        "source": "Rakéta.hu",
+        "title": "Egy év után váratlanul újra elérhetővé vált a magyar felhasználók számára a Revolut korábban megszüntetett szolgáltatása",
+        "link": "https://raketa.hu/revolut-kripto-elerheto-ismet/",
+        "image": "https://raketa.hu/uploads/2026/12/bitcoin.jpg",
+        "summary": "Egy évvel a magyarországi kivonulása után váratlanul újra megjelent a Revolut alkalmazásában a kripto fül.",
+        "category": "Kultúra",
+        "published_at": 1796122945
       }
     ]
   },
@@ -12399,7 +12390,7 @@
         "image": "https://raketa.hu/uploads/2026/12/vizforralo.jpg",
         "summary": "Mondjuk, hogy miért.",
         "category": "Kultúra",
-        "published_at": 1796159840
+        "published_at": 1796160223
       }
     ]
   },
@@ -12520,7 +12511,7 @@
         "image": "https://raketa.hu/uploads/2025/06/kevin-stadnyk-HsqBGASgXJA-unsplash-1.jpg",
         "summary": "Az ESO európai déli obszervatórium szerint súlyos következményekkel járhat a csillagászat számára, hogy az amerikai Szövetségi Kommunikációs Bizottság (FCC) engedélyezte a SpaceX számára egy egymillió műholdból álló, űrbeli adatközpontokat kiszolgáló rendszer telepítését.",
         "category": "Kultúra",
-        "published_at": 1796159840
+        "published_at": 1796160272
       }
     ]
   },
