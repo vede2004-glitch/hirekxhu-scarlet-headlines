@@ -4655,40 +4655,134 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_7c36fd9405",
-    "slug": "radnai-mark-szerint-nagy-ervin-hibazott-a-tamogatasok-ugyeben-7c36fd",
+    "group_id": "group_de42008b4e",
+    "slug": "kiserletet-inditott-a-nemzetkzi-urallomasra-egy-magyar-vallalat-de4200",
     "tags": [
-      "nagy-ervin",
-      "radnai-mark",
-      "kulturalis-tamogatas",
-      "tisza-part"
+      "kultura"
     ],
-    "fingerprint": "7833f333390198f1646ea906a9b4447e",
-    "category": "Politika",
-    "image": "https://kep.index.hu/1/0/7033/70338/703383/70338367_5189235_40b21f901876db571d8a63f4e57a5239_wm.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
+    "category": "Kultúra",
+    "image": "https://raketa.hu/uploads/2022/01/iss-far-GettyImages.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
     "sources": [
       {
-        "source": "Index - Címlap",
-        "title": "Radnai Márk: Ervin! Hibáztál",
-        "link": "https://index.hu/belfold/2026/11/30/radnai-mark-nagy-ervin-kultura-allamtitkar-lemondas-tisza-part/"
-      },
-      {
-        "source": "Telex - Belföld",
-        "title": "Radnai szerint Nagy Ervin hibázott de „óriási különbség van a korrupció és a tisztességes szándék mellett elkövetett hiba között”",
-        "link": "https://telex.hu/belfold/2026/11/30/radnai-mark-reakcio-nagy-ervin-lemondas-felajanlas"
+        "source": "Rakéta.hu",
+        "title": "Kísérletet indított a Nemzetközi Űrállomásra egy magyar vállalat",
+        "link": "https://raketa.hu/kiserletet-inditott-a-nemzetkozi-urallomasra-egy-magyar-vallalat/"
       }
     ],
-    "published_at": 1796032514,
-    "title_hu": "Radnai Márk szerint Nagy Ervin hibázott a támogatások ügyében",
-    "lead_hu": "Radnai Márk bírálta Nagy Ervin kommunikációját a kulturális szervezeteknek szánt, hárommilliárd forintos támogatási keret ügyében, ugyanakkor kiállt az államtitkár tisztessége mellett. Nagy Ervin korábban felajánlotta a lemondását, miután bírálatok érték a támogatások elosztásának átláthatóságát.",
-    "content_hu": "• **Radnai Márk kritikája** A Tisza Párt alelnöke úgy vélte, Nagy Ervin nem ismertette kellő világossággal a támogatási döntések menetét, ezért érthető az átláthatóság iránti igény.\n\n• **Hiba és korrupció** Radnai szerint a rossz kommunikációt és a tisztességes szándék mellett elkövetett hibát nem szabad összemosni a korrupcióval. A folyamat hiányosságainak kijavítását és a jogos bírálatok meghallgatását sürgette.\n\n• **Nagy Ervin lemondási ajánlata** A kulturális államtitkár felajánlotta lemondását Magyar Péternek és Tarr Zoltánnak, miután viták alakultak ki a független társulatoknak szánt, hárommilliárd forintos támogatás körül.\n\n• **A támogatások kifizetése** Radnai közlése szerint a pénzt még nem utalták ki. A keretet színházi, tánc- és cirkuszművészeti szervezetek támogatására jelentették be november 20-án.",
-    "importance_score": 20.0,
-    "top_rank": 106,
+    "published_at": 1796119112,
+    "title_hu": "Kísérletet indított a Nemzetközi Űrállomásra egy magyar vállalat",
+    "lead_hu": "A mikrogravitációban előállított mintákat földi referencia mintákkal fogják összehasonlítani, és megvizsgáljak azt is, hogy a gravitáció hogyan hathat a porózus anyagok mikroszerkezetére, ezáltal a me...",
+    "content_hu": "A mikrogravitációban előállított mintákat földi referencia mintákkal fogják összehasonlítani, és megvizsgáljak azt is, hogy a gravitáció hogyan hathat a porózus anyagok mikroszerkezetére, ezáltal a mechanikai tulajdonságaikra.",
+    "importance_score": 0.0,
+    "top_rank": null,
     "is_top_hero": false,
-    "is_top_list": true
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_ebe78835a3",
+    "slug": "negy-ev-utan-ismet-budapesten-a-the-cult-ebe788",
+    "tags": [
+      "politika"
+    ],
+    "category": "Politika",
+    "image": "https://cdn.magyarnemzet.hu/2026/12/oL6CwoWidXPJN2ZFjYs-51oraKR_oWOKfD5UcdCHZ2w/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTIvMDEvMzE4YzMzOWE5NThjMjViY2ViNWVjMDRkN2NlZjBjZTkxZWUyNTIzNWY5YzU4ZWMwMDlhZTY2M2VhYjJmMmJiYg.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Magyar Nemzet",
+        "title": "Négy év után ismét Budapesten a The Cult",
+        "link": "https://magyarnemzet.hu/kultura/2026/12/the-cult-budapest-park?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1796118926,
+    "title_hu": "Négy év után ismét Budapesten a The Cult",
+    "lead_hu": "A brit zenekar augusztus 15-én ad koncertet a Budapest Parkban....",
+    "content_hu": "A brit zenekar augusztus 15-én ad koncertet a Budapest Parkban.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_2f220b4ffe",
+    "slug": "a-slopaganda-lett-az-ev-szava-az-oxford-university-press-szerint-2f220b",
+    "tags": [
+      "politika"
+    ],
+    "category": "Politika",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "444.hu",
+        "title": "A „slopaganda” lett az év szava az Oxford University Press szerint",
+        "link": "https://444.hu/2026/12/01/a-slopaganda-lett-az-ev-szava-az-oxford-university-press-szerint?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+      }
+    ],
+    "published_at": 1796118879,
+    "title_hu": "A „slopaganda” lett az év szava az Oxford University Press szerint",
+    "lead_hu": "Olyan szavakat előzött meg, mint például a doomerizmus vagy a mikrodráma....",
+    "content_hu": "Olyan szavakat előzött meg, mint például a doomerizmus vagy a mikrodráma.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_e35a804303",
+    "slug": "t-eve-nem-latott-visszaeses-uttt-be-a-lakaspiacon-e35a80",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://s.24.hu/app/uploads/2026/12/d_vaj20260424019-e1796118672222-1024x577.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Öt éve nem látott visszaesés ütött be a lakáspiacon",
+        "link": "https://24.hu/otthon/2026/12/01/ingatlanpiac-erdeklodes-november/"
+      }
+    ],
+    "published_at": 1796118804,
+    "title_hu": "Öt éve nem látott visszaesés ütött be a lakáspiacon",
+    "lead_hu": "Jelentősen visszaesett a lakáspiaci kereslet novemberben, az új építésű ingatlanok iránt viszont megnőtt az érdeklődés a Wekerle Plusz szabályainak köszönhetően. The post Öt éve nem látott visszaesés ...",
+    "content_hu": "Jelentősen visszaesett a lakáspiaci kereslet novemberben, az új építésű ingatlanok iránt viszont megnőtt az érdeklődés a Wekerle Plusz szabályainak köszönhetően. The post Öt éve nem látott visszaesés ütött be a lakáspiacon first appeared on 24.hu.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_47b346b2a8",
+    "slug": "ujabb-reszleteket-kzlt-lichy-jozsef-a-mezokvesdi-vonatbalesetben-elhunyt-viviana-47b346",
+    "tags": [
+      "politika"
+    ],
+    "category": "Politika",
+    "image": "https://cdn.magyarnemzet.hu/2026/12/H9JUjP2ecbmAyFFzhiAKLsppbnYwJCPliG0Psc6VquQ/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTIvMDEvMmMzNzIxOThkMDRjNmI4NzNjNTAwNTkzZWUxNjM1MGI5NWU3NzYxN2VhOWFlM2U0NDMzZTlkNzFhNmRiMWM2Mg.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Magyar Nemzet",
+        "title": "Újabb részleteket közölt Lichy József a mezőkövesdi vonatbalesetben elhunyt Viviána utolsó perceiről",
+        "link": "https://magyarnemzet.hu/belfold/2026/12/lichy-jozsef-mezokovesdi-vonatbaleset-viviana-utolso-percei?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1796118772,
+    "title_hu": "Újabb részleteket közölt Lichy József a mezőkövesdi vonatbalesetben elhunyt Viviána utolsó perceiről",
+    "lead_hu": "A család ügyvédje a Magyar Nemzetnek elmondta, hogy még milyen kérdéseket kell tisztázni a halálos tragédia kapcsán....",
+    "content_hu": "A család ügyvédje a Magyar Nemzetnek elmondta, hogy még milyen kérdéseket kell tisztázni a halálos tragédia kapcsán.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_ccfbb73d6f",
@@ -18419,240 +18513,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_75395dbf31",
-    "slug": "elgazolt-egy-hatvan-kruli-not-a-villamos-budapeste-75395d",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://s.24.hu/app/uploads/2026/11/central-0972719297-e1796032536975-1024x577.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "Elgázolt egy hatvan körüli nőt a villamos Budapesten",
-        "link": "https://24.hu/belfold/2026/11/30/budapest-villamos-gazolas-mentok/"
-      }
-    ],
-    "published_at": 1796032547,
-    "title_hu": "Elgázolt egy hatvan körüli nőt a villamos Budapesten",
-    "lead_hu": "Súlyos sérülésekkel vitték kórházba a mentők. The post Elgázolt egy hatvan körüli nőt a villamos Budapesten first appeared on 24.hu.",
-    "content_hu": "Súlyos sérülésekkel vitték kórházba a mentők. The post Elgázolt egy hatvan körüli nőt a villamos Budapesten first appeared on 24.hu.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_15b46c08f1",
-    "slug": "megvan-a-sztarban-sztar-gala-ujabb-kiesoje-o-bucsu-15b46c",
-    "tags": [
-      "bulvar"
-    ],
-    "category": "Bulvár",
-    "image": "https://kep.index.hu/1/0/7276/72762/727624/72762459_238d7020dacc94a4e9fdd978fc0f3f88_wm.png",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Index - Címlap",
-        "title": "Megvan a Sztárban Sztár Gála újabb kiesője, ő búcsúzott a harmadik élő adásból",
-        "link": "https://index.hu/mindekozben/poszt/2026/11/30/sztarban-sztar-gala-2026-kieso-harmadik-elo-adas/"
-      }
-    ],
-    "published_at": 1796032539,
-    "title_hu": "Megvan a Sztárban Sztár Gála újabb kiesője, ő búcsúzott a harmadik élő adásból",
-    "lead_hu": "",
-    "content_hu": "",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_3bd688bd1c",
-    "slug": "visszanyert-percek-igy-egyszerusiti-a-simplepay-a--3bd688",
-    "tags": [
-      "politika"
-    ],
-    "category": "Politika",
-    "image": "https://assets.telex.hu/images/20261126/1795696824-temp-tbd3473375mragbionk_cimlap-normal.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Telex - Belföld",
-        "title": "Visszanyert percek: így egyszerűsíti a SimplePay a mindennapokat (x)",
-        "link": "https://telex.hu/pr-cikk/2026/11/30/visszanyert-percek-igy-egyszerusiti-a-simplepay-a-mindennapokat-x"
-      }
-    ],
-    "published_at": 1796032503,
-    "title_hu": "Visszanyert percek: így egyszerűsíti a SimplePay a mindennapokat (x)",
-    "lead_hu": "Csekk, parkolás, webshopos vásárlás vagy borravaló: a SimplePay szolgáltatásai számtalan fizetési helyzetre kínálnak megoldást, magánembereknek és vállalkozóknak egyaránt.",
-    "content_hu": "Csekk, parkolás, webshopos vásárlás vagy borravaló: a SimplePay szolgáltatásai számtalan fizetési helyzetre kínálnak megoldást, magánembereknek és vállalkozóknak egyaránt.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_5131a2bb52",
-    "slug": "ajandek-ami-nem-a-fiokban-vegzi-kave-es-tea-karacs-5131a2",
-    "tags": [
-      "politika"
-    ],
-    "category": "Politika",
-    "image": "https://assets.telex.hu/images/20261127/1795763537-temp-4k5593pn1fjl9jkogob_cimlap-normal.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Telex - Belföld",
-        "title": "Ajándék, ami nem a fiókban végzi: kávé és tea karácsonyra (x)",
-        "link": "https://telex.hu/pr-cikk/2026/11/30/ajandek-ami-nem-a-fiokban-vegzi-kave-es-tea-karacsonyra-x"
-      }
-    ],
-    "published_at": 1796032503,
-    "title_hu": "Ajándék, ami nem a fiókban végzi: kávé és tea karácsonyra (x)",
-    "lead_hu": "Olasz kávécsodák, francia teaköltemények – karácsonyi gasztroajándékok az EspressoShop.hu-tól. Ingyenes kóstoló Óbudán, Black Friday november 30-án éjfélig.",
-    "content_hu": "Olasz kávécsodák, francia teaköltemények – karácsonyi gasztroajándékok az EspressoShop.hu-tól. Ingyenes kóstoló Óbudán, Black Friday november 30-án éjfélig.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_fb3c0c678f",
-    "slug": "durvan-odaszolt-az-allamtitkar-alig-tudta-visszafo-fb3c0c",
-    "tags": [
-      "politika"
-    ],
-    "category": "Politika",
-    "image": "https://cdn.vg.hu/2026/11/i7u_tnd-21-ct-kNly9FmmQO0Y2y2EAO0riE625-lP4/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC12aWxhZ2dhemRhc2FnL2ltYWdlcy8yMDI2LzExLzMwLzY3OTUyNGU1NmNiMjZjYTVlMzEzNDBjYjdhZGYxODE4YzVlZWU2YzBiZWUyODQ1YTFjMjM3ODA3MzkwY2M4NjQ.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Világgazdaság",
-        "title": "Durván odaszólt az államtitkár, alig tudta visszafogni magát: „takarodjanak, akik nem oda valók\" – újabb területet ér el a tisztítótűz",
-        "link": "https://www.vg.hu/agrar/2026/11/kozetkeztetes-reform-menza-helyi-alapanyagok?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1796032494,
-    "title_hu": "Durván odaszólt az államtitkár, alig tudta visszafogni magát: „takarodjanak, akik nem oda valók\" – újabb területet ér el a tisztítótűz",
-    "lead_hu": "Átalakítaná a közétkeztetést az agrártárca. Több helyi alapanyag kerülhet a menzákra, ami Szólláth Tibor szerint a hazai biotermelőknek is piacot adhat.",
-    "content_hu": "Átalakítaná a közétkeztetést az agrártárca. Több helyi alapanyag kerülhet a menzákra, ami Szólláth Tibor szerint a hazai biotermelőknek is piacot adhat.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_740e37d8b4",
-    "slug": "minden-olyan-mint-1941-ben-volt-amikor-nemetorszag-740e37",
-    "tags": [
-      "politika"
-    ],
-    "category": "Politika",
-    "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/4be2ebb0-a51d-4e81-8968-7593f88b5350.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "HVG - Világ",
-        "title": "„Minden olyan, mint 1941-ben volt, amikor Németország megtámadta a Szovjetuniót”",
-        "link": "https://hvg.hu/360/20261130_lapszemle-oroszorszag-nemetorszag-europai-unio-bevandorlas-usa-trump"
-      }
-    ],
-    "published_at": 1796032478,
-    "title_hu": "„Minden olyan, mint 1941-ben volt, amikor Németország megtámadta a Szovjetuniót”",
-    "lead_hu": "A Frankfurter Allgemeine arról ír, hogyan lett Németország újra ellenség Oroszország szemében. Az európai közepet bírálja az 1968-as diákmozgalom vezetője. Nagy kérdés, mi lesz az amerikai külpolitiká…",
-    "content_hu": "A Frankfurter Allgemeine arról ír, hogyan lett Németország újra ellenség Oroszország szemében. Az európai közepet bírálja az 1968-as diákmozgalom vezetője. Nagy kérdés, mi lesz az amerikai külpolitikával Trump után. Témák és vélemények a világsajtóból.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_099c7579fd",
-    "slug": "iden-is-karacsonyi-koncertsorozatra-indul-a-kalaka-099c75",
-    "tags": [
-      "politika"
-    ],
-    "category": "Politika",
-    "image": "https://cdn.hirtv.hu/2026/11/WhmmMgYanmiW7-TzFhaQeApvwW5vkG7MVMc2eyCSQ1Q/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50L2ZhYmFmYjM1NDE4MDQyNjNiYWU0NjYyZDg1OTJlZmE2.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Hír TV",
-        "title": "Idén is karácsonyi koncertsorozatra indul a Kaláka együttes",
-        "link": "https://hirtv.origo.hu/kultura/2026/11/kalaka-egyuttes-karacsony-huzella-peter"
-      }
-    ],
-    "published_at": 1796032421,
-    "title_hu": "Idén is karácsonyi koncertsorozatra indul a Kaláka együttes",
-    "lead_hu": "Ismét felhangzik a legendás kérdés: Szabad-e ide bejönni Betlehemmel?",
-    "content_hu": "Ismét felhangzik a legendás kérdés: Szabad-e ide bejönni Betlehemmel?",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_9b6539c7ed",
-    "slug": "a-gta-vi-zenei-albuma-is-trtenelmet-irt-ilyen-meg--9b6539",
-    "tags": [
-      "politika"
-    ],
-    "category": "Politika",
-    "image": "https://assets.telex.hu/images/20261130/1796032238-temp-4plqkgejuucm7fajokb_cimlap-normal.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Telex - Belföld",
-        "title": "A GTA VI zenei albuma is történelmet írt, ilyen még egyetlen videójátéknak sem sikerült",
-        "link": "https://telex.hu/after/2026/11/30/a-gta-vi-hoz-keszult-lemez"
-      }
-    ],
-    "published_at": 1796032395,
-    "title_hu": "A GTA VI zenei albuma is történelmet írt, ilyen még egyetlen videójátéknak sem sikerült",
-    "lead_hu": "Nemcsak a videójátékok piacát tarolta le a játék, hanem a zeneipart is.",
-    "content_hu": "Nemcsak a videójátékok piacát tarolta le a játék, hanem a zeneipart is.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_1413e646af",
-    "slug": "hamarosan-befejezi-palyafutasat-a-nemetek-vilagbaj-1413e6",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://kep.index.hu/1/0/7276/72763/727630/72763051_5360407_b0456748d045ae6f1812f10768c0ea54_wm.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Index - Címlap",
-        "title": "Hamarosan befejezi pályafutását a németek világbajnok kapusa",
-        "link": "https://index.hu/sport/futball/2026/11/30/manuel-neuer-visszavonulas-bejelentes-bayern-munchen-nemet-valogatott/"
-      }
-    ],
-    "published_at": 1796032380,
-    "title_hu": "Hamarosan befejezi pályafutását a németek világbajnok kapusa",
-    "lead_hu": "A 40 éves hálóőr a napokban válása miatt került a címlapokra.",
-    "content_hu": "A 40 éves hálóőr a napokban válása miatt került a címlapokra.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_3d4779ecd9",
     "slug": "ukran-drontamadasok-es-szankciok-sujtjak-az-orosz-olajipart-3d4779",
     "tags": [
@@ -18689,7 +18549,7 @@
     "lead_hu": "Az ukrán dróntámadások és a nyugati technológiai korlátozások miatt visszaesett az orosz olajfinomítók teljesítménye, és több térségben üzemanyag-ellátási gondok alakultak ki. Egy becslés szerint novemberben a finomítói feldolgozás több mint húszéves mélypontra süllyedt.",
     "content_hu": "• **A finomítói teljesítmény visszaesése** A Rystad Energy becslése alapján novemberben napi 2,6–2,7 millió hordóra csökkent az orosz finomítók feldolgozása, ami több mint húszéves mélypontot jelentett.\n\n• **Támadások és szankciók** Ukrajna 2024-ben kezdte rendszeresen támadni az orosz olajfinomítókat; az idei ősszel legalább 18 létesítményt ért csapás. A nyugati technológiai korlátozások szintén nehezítik az iparág működését.\n\n• **Ellátási nehézségek** A Távol-Keleten, Szibériában és a Krímben is kialakultak üzemanyag-ellátási zavarok. Egyes kutaknál legfeljebb 30 literes vásárlási korlátot vezettek be, miközben az árak emelkedtek.\n\n• **Import és rendkívüli intézkedések** Oroszország üzemanyagimporttal igyekszik kezelni a hiányt, és meghosszabbította a Törökországgal kötött importmegállapodását. A kormány a minőségi és környezetvédelmi előírások enyhítésével is próbálta növelni a hazai kínálatot.",
     "importance_score": 45.0,
-    "top_rank": 107,
+    "top_rank": 106,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -18725,7 +18585,7 @@
     "lead_hu": "Az amerikai haderő november 30-án csapást mért egy feltételezett kábítószercsempész-hajóra a Karib-tengeren. A Southcom december 1-jei közlése szerint hat ember vesztette életét a műveletben.",
     "content_hu": "• **A csapás időpontja és helyszíne** Az amerikai haderő november 30-án, a Karib-tengeren támadott meg egy hajót, amelyről azt állította, hogy kábítószer-kereskedelmi útvonalon haladt.\n\n• **Hat halálos áldozat** A Déli Parancsnokság (Southcom) közlése szerint hat, általa kábítószer-kereskedőként azonosított ember halt meg a műveletben.\n\n• **A hadjárat mérlege** Az Egyesült Államok 2025 szeptembere óta hajt végre hasonló akciókat a Karib-tengeren és a Csendes-óceánon. Az AFP összesítése szerint a támadásokban eddig több mint 200 ember vesztette életét.\n\n• **Kétségek a bizonyítékokkal kapcsolatban** A Trump-kormány nem tett közzé meggyőző bizonyítékokat arról, hogy a célba vett hajók kábítószert csempésztek volna; szakértők és ENSZ-tisztviselők bírósági eljárás nélküli kivégzéseknek nevezték az ilyen eseteket.",
     "importance_score": 35.0,
-    "top_rank": 108,
+    "top_rank": 107,
     "is_top_hero": false,
     "is_top_list": true
   },
