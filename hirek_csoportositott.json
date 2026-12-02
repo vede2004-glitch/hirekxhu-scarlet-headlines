@@ -1,30 +1,5 @@
 [
   {
-    "group_id": "group_f945a27207",
-    "category": "Általános",
-    "articles_count": 2,
-    "articles": [
-      {
-        "source": "HVG - Világ",
-        "title": "Elhalasztották a Fort Hood-i tömeggyilkos kivégzését",
-        "link": "https://hvg.hu/vilag/20261201_nidal-hasan-fort-hood-i-tomeggyilkos-kivegzes-halasztas",
-        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/c2e936f9-8a54-498f-8f6b-c7cb9da6cd9a.jpg",
-        "summary": "Nidal Hasant az eredeti tervek szerint december 3-án állították volna kivégzőosztag elé.",
-        "category": "Általános",
-        "published_at": 1796100840
-      },
-      {
-        "source": "Telex - Belföld",
-        "title": "Elhalasztották a Fort Hood-i gyilkos kivégzését, mert fellebbezést nyújtott be",
-        "link": "https://telex.hu/kulfold/2026/12/01/elhalasztottak-a-fort-hood-i-gyilkos-kivegzeset",
-        "image": "https://assets.telex.hu/images/20261201/1796102548-temp-tfunqsd6t6dc8edepbc_cimlap-normal.jpg",
-        "summary": "A héten kivégzőosztag elé állították volna.",
-        "category": "Politika",
-        "published_at": 1796103767
-      }
-    ]
-  },
-  {
     "group_id": "group_8a4626bb45",
     "category": "Politika",
     "articles_count": 1,
@@ -738,6 +713,22 @@
         "summary": "Erdélyi Mónika sosem látott fotókkal köszöntötte Mollit 19. születésnapján.",
         "category": "Bulvár",
         "published_at": 1796103600
+      }
+    ]
+  },
+  {
+    "group_id": "group_f945a27207",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Telex - Belföld",
+        "title": "Elhalasztották a Fort Hood-i gyilkos kivégzését, mert fellebbezést nyújtott be",
+        "link": "https://telex.hu/kulfold/2026/12/01/elhalasztottak-a-fort-hood-i-gyilkos-kivegzeset",
+        "image": "https://assets.telex.hu/images/20261201/1796102548-temp-tfunqsd6t6dc8edepbc_cimlap-normal.jpg",
+        "summary": "A héten kivégzőosztag elé állították volna.",
+        "category": "Politika",
+        "published_at": 1796103767
       }
     ]
   },
@@ -12369,7 +12360,7 @@
         "image": "https://raketa.hu/uploads/2026/12/gmailboviitmeny.jpg",
         "summary": "Egy hamis Google Sheets-bővítmény miatt a Gmail-leveleink akkor is veszélyben lehetnek, ha megváltoztatjuk a jelszavunkat.",
         "category": "Kultúra",
-        "published_at": 1796187151
+        "published_at": 1796187492
       }
     ]
   },
@@ -12450,6 +12441,22 @@
         "summary": "A művészek tiltakoznak, amiért dalaikat, könyveiket és képeiket felhasználják az MI betanításához.",
         "category": "Politika",
         "published_at": 1796186495
+      }
+    ]
+  },
+  {
+    "group_id": "group_f410ebc022",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "HVG - Itthon",
+        "title": "A Fidesz-kormány sosem akart értelmesen beszélni a rabok jogairól, most az exállamtitkárt is hajnali fél ötkor ébresztik Kiskunhalason",
+        "link": "https://hvg.hu/itthon/20261202_a-kormany-eveken-at-szettrollkodta-az-eliteltek-emberi-jogairol-szolo-parbeszedet-most-az-exallamtitkart-is-hajnali-fel-otkor-ebresztik-kiskunhalason",
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/d9494dee-dcc8-48a2-96bf-8320543ad61b.jpg",
+        "summary": "Törvényes és etikus-e minden nap hajnali 4:30-kor felébreszteni a Kiskunhalason fogvatartottakat? Azt biztos, hogy kirívó gyakorlat, és az is, hogy a Magyar Helsinki Bizottság mindig szólt időben, hogy a börtönökben nincs minden rendben.",
+        "category": "Politika",
+        "published_at": 1796187251
       }
     ]
   }
