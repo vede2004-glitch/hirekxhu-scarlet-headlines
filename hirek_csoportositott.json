@@ -16,22 +16,6 @@
     ]
   },
   {
-    "group_id": "group_565cd327e1",
-    "category": "Kultúra",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Rakéta.hu",
-        "title": "Gondolkodtál már azon, hogy miért kapcsol ki magától egy kattanással a vízforraló?",
-        "link": "https://raketa.hu/gondolkodtal-mar-azon-hogy-miert-kapcsol-ki-magatol-egy-kattanassal-a-vizforralo/",
-        "image": "https://raketa.hu/uploads/2026/12/vizforralo.jpg",
-        "summary": "Mondjuk, hogy miért.",
-        "category": "Kultúra",
-        "published_at": 1796160223
-      }
-    ]
-  },
-  {
     "group_id": "group_b339695ca1",
     "category": "Kultúra",
     "articles_count": 1,
@@ -11142,7 +11126,7 @@
   {
     "group_id": "group_45e22a9a7e",
     "category": "Gazdaság",
-    "articles_count": 2,
+    "articles_count": 3,
     "articles": [
       {
         "source": "Világgazdaság",
@@ -11161,6 +11145,15 @@
         "summary": "Az SK On újabb, több milliárd forint értékű akkumulátorrendelést kaphatott a Volkswagentől.",
         "category": "Gazdaság",
         "published_at": 1796238355
+      },
+      {
+        "source": "Portfolio - Gazdaság",
+        "title": "Nagy megrendelést kaphatott a Volkswagentől az egyik magyar akkumulátorgyár",
+        "link": "https://www.portfolio.hu/gazdasag/20261202/nagy-megrendelest-kaphatott-a-volkswagentol-az-egyik-magyar-akkumulatorgyar-880900",
+        "image": "https://pcdn.hu/articles/images-xl/a/k/k/akkumulatorgyartas-e-auto-gyartas-e-autok-629491.jpg",
+        "summary": "Újabb akkumulátormegbízást kapott a Volkswagentől a dél-koreai SK On – írja iparági forrásokra hivatkozva az Electrive. A megrendelést a vállalat második komáromi gyárában teljesíthetik, ahol a kapacitáskihasználtság az értesülések szerint már a 80 százalékot is meghaladja, ami jóval meghaladja a vállalat globális átlagát.",
+        "category": "Gazdaság",
+        "published_at": 1796246520
       }
     ]
   },
@@ -12546,7 +12539,7 @@
         "image": "https://raketa.hu/uploads/2026/12/SolarSystem_Ep4_Europa_one-of-Jupiters-moons_Lux-Aeterna_BBC.jpg",
         "summary": "Miközben a figyelmünk nagy részét még mindig a Föld eseményei kötik le, az elmúlt években gyakorlatilag új korszak kezdődött a Naprendszer kutatásában.",
         "category": "Kultúra",
-        "published_at": 1796246595
+        "published_at": 1796246626
       }
     ]
   },
@@ -12707,6 +12700,54 @@
         "summary": "Az előző kormány egyedüliként nem szavazta meg a SAFE-et, aztán az egyik legnagyobb szeletet akarta belőle. Az utódja csökkentette az igényt, most kér a maradékból.",
         "category": "Politika",
         "published_at": 1796244803
+      }
+    ]
+  },
+  {
+    "group_id": "group_c7670d5ed0",
+    "category": "Általános",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Index - Címlap",
+        "title": "A jubiláló Szoboszlai mozdulatát percekig nézte a VAR, a 95. percben jött a dráma a Liverpool meccsén",
+        "link": "https://index.hu/sport/futball/2026/12/02/liverpool-sunderland-premier-league-13-fordulo-szoboszlai-dominik-merfoldko-anfiield/",
+        "image": "https://kep.index.hu/1/0/7280/72802/728024/72802451_5363087_36241a15c4480bce7cf5828826010589_wm.jpg",
+        "summary": "A lehető legjobbkor lőtte az első Premier League-gólját.",
+        "category": "Általános",
+        "published_at": 1796246880
+      }
+    ]
+  },
+  {
+    "group_id": "group_07c8bf7024",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Telex - Belföld",
+        "title": "Kínai kémkedés, légyottok, bálterem – 12 órán át izzasztották az Nvidia-vezért, és ez csak a bemelegítés volt",
+        "link": "https://telex.hu/kulfold/2026/12/02/jensen-huang-kongresszus-meghallgatas-kepviselohaz-nvidia-kina-trump",
+        "image": "https://assets.telex.hu/images/20261202/1796219457-temp-lgg3usbk3dp39dadeka_cimlap-normal.jpg",
+        "summary": "Az egy hete Trump közbenjárására a cég élére visszahelyezett Jensen Huang zárt ajtók mögött vett részt az első kongresszusi meghallgatásain a körülötte kialakult, a demokratákat és republikánusokat is feldühítő botrányok óta. Válaszokat alig kaptak, de a törvényhozók szerint a java csak most jön.",
+        "category": "Politika",
+        "published_at": 1796246927
+      }
+    ]
+  },
+  {
+    "group_id": "group_3fbfb81101",
+    "category": "Kultúra",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Rakéta.hu",
+        "title": "Mennyire vagyunk közel a valódi gondolatolvasáshoz? A tudomány már messzebbre jutott, mint hinnénk, de nem eléggé",
+        "link": "https://raketa.hu/gondolatolvasas-valosagga-valhat-vagy-scifi/",
+        "image": "https://raketa.hu/uploads/2026/12/gondolatolvasas.jpg",
+        "summary": "A tudósok már képesek megfejteni, mi jár a fejünkben, de a valódi gondolatolvasás még messze van.",
+        "category": "Kultúra",
+        "published_at": 1796247089
       }
     ]
   }
