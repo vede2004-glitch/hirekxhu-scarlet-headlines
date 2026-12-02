@@ -152,51 +152,58 @@
     ]
   },
   {
-    "group_id": "group_2f7188f5df",
+    "group_id": "group_1c6bb48b6a",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Telex - Belföld",
+        "title": "Az Nvidia-vezér volt szeretőjének korábbi cége 13 milliárd dollár értékben kötött szerződéseket szankcionált csipekre",
+        "link": "https://telex.hu/kulfold/2026/12/01/alice-huang-megaspeed-kina-egyesult-allamok-nvidia",
+        "image": "https://assets.telex.hu/images/20261201/1796120416-temp-9s1p502k4rn45bgihhb_cimlap-normal.jpg",
+        "summary": "",
+        "category": "Politika",
+        "published_at": 1796120785
+      }
+    ]
+  },
+  {
+    "group_id": "group_fcebb45012",
+    "category": "Bulvár",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Femina",
+        "title": "Fokozott ellenőrzés kezdődik az országban: szigorú bírságokat osztanak a hatóságok",
+        "link": "https://femina.hu/karacsony/fokozott-ellenorzes-orszagos-szigoru-birsag-hatosag/",
+        "image": "https://femina.hu/neon/media/renditions/439/439684/00e3718e81a8e576.jpg",
+        "summary": "Tavaly csaknem 150 millió forint bírságot szabtak ki.",
+        "category": "Bulvár",
+        "published_at": 1796121000
+      }
+    ]
+  },
+  {
+    "group_id": "group_f14b2737dd",
     "category": "Általános",
     "articles_count": 1,
     "articles": [
       {
         "source": "Index - Címlap",
-        "title": "Bűnösnek vallotta magát a férfi, aki részegen gázolta halálra a kiváló sportolót és öccsét",
-        "link": "https://index.hu/sport/jegkorong/2026/12/01/johnny-gaudreau-matthew-gaudreau-halalos-gazolas-ittas-vezetes-emberoles-nhl/",
-        "image": "https://kep.index.hu/1/0/7278/72783/727836/72783699_5361817_62ff140a98897f5d2d64cdfacd7068a1_wm.jpg",
-        "summary": "Akár két évtizedre is börtönbe kerülhet.",
+        "title": "Megváltozik a kormányablakok nyitvatartása a két ünnep között",
+        "link": "https://index.hu/belfold/2026/12/01/karacsony-szilveszter-nyitvatartas-kormanyablak-alkotmanybirosag-itelkezes/",
+        "image": "https://kep.index.hu/1/0/7278/72783/727839/72783971_5361837_2d17e0d8a6fd782bd6b2e5ba5b928e8c_wm.jpg",
+        "summary": "A helyszíneken csak néhány meghatározott ügy intézhető el ebben az időszakban.",
         "category": "Általános",
-        "published_at": 1796120400
-      }
-    ]
-  },
-  {
-    "group_id": "group_5ba7cf3f0e",
-    "category": "Politika",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Magyar Nemzet",
-        "title": "A korábban becsültnél is gyengébb mezőgazdaság, visszaeső beruházások: itt vannak a friss adatok a földbe álló gazdaságról",
-        "link": "https://magyarnemzet.hu/gazdasag/2026/12/a-korabban-becsultnel-is-gyengebb-mezogazdasag-visszaeso-beruhazasok-itt-vannak-a-friss-adatok-a-foldbe-allo-gazdasagrol?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-        "image": "https://cdn.magyarnemzet.hu/2026/12/w5sJiZDd5cof_m1T4gtt-qPnksybWSY8YNgO9MqErg0/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTIvMDEvMTZjNzVkMGUwMTZlYzFmNzVmOTI1YTdhYzI2MGE4ZWEwN2YwZjgyMDU1NmIxZTU5NWE4YjM5MGUzODYyYjg1Yw.jpg",
-        "summary": "A mezőgazdaság húzta vissza a GDP-t, a beruházások továbbra is gyengélkednek.",
-        "category": "Politika",
-        "published_at": 1796120357
+        "published_at": 1796121060
       }
     ]
   },
   {
     "group_id": "group_d12076400c",
-    "category": "Általános",
-    "articles_count": 7,
+    "category": "Politika",
+    "articles_count": 6,
     "articles": [
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "Nagy István volt agrárminiszter minisztériumi pénzből fizette saját kampánystábját",
-        "link": "https://24.hu/belfold/2026/12/01/nagy-istvan-agrarminiszter-kampanystab-kozpenz/",
-        "image": "https://s.24.hu/app/uploads/2026/12/central-1026110510-e1796120156263-1024x576.jpg",
-        "summary": "A minisztérium feljelentést tett, ismeretlen tettes ellen, hűtlen kezelés gyanúja miatt. The post Nagy István volt agrárminiszter minisztériumi pénzből fizette saját kampánystábját first appeared on 24.hu.",
-        "category": "Általános",
-        "published_at": 1796120276
-      },
       {
         "source": "Telex - Belföld",
         "title": "Az agrárminisztérium szerint Nagy István minisztériumi pénzből fizette a kampánystábját, feljelentést tettek",
@@ -250,120 +257,6 @@
         "summary": "Feljelentést tett az Agrár- és Élelmiszergazdaságért Felelős Minisztérium hűtlen kezelés gyanúja miatt, miután egy belső vizsgálat szerint közpénzből fizethették Nagy István volt agrárminiszter politikai kampányát. Négy megbízási szerződés átvilágítása után nagyjából negyvenmillió forintos vagyoni hátrányt számoltak ki.",
         "category": "Általános",
         "published_at": 1796127180
-      }
-    ]
-  },
-  {
-    "group_id": "group_383071f344",
-    "category": "Bulvár",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "NLC (Nők Lapja Café)",
-        "title": "Meglepő virággal díszítik idén a karácsonyfákat – gyönyörű az eredmény",
-        "link": "https://nlc.hu/otthon/20261201/karacsonyfa-diszites-hortenzia/rverp5e",
-        "image": "",
-        "summary": "Az idei karácsonyi dekorációs trendek egyik meglepő újdonsága a hortenziával díszített karácsonyfa. A fenyőágak közé különböző méretű és árnyalatú szárított hortenziavirágokat vagy művirágokat helyeznek, amelyek akár teljesen beboríthatják a fát, különleges, természetes és elegáns hatást keltve. The post Meglepő virággal díszítik idén a karácsonyfákat – gyönyörű az eredmény first appeared on nlc.",
-        "category": "Bulvár",
-        "published_at": 1796120400
-      }
-    ]
-  },
-  {
-    "group_id": "group_1c6bb48b6a",
-    "category": "Politika",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Telex - Belföld",
-        "title": "Az Nvidia-vezér volt szeretőjének korábbi cége 13 milliárd dollár értékben kötött szerződéseket szankcionált csipekre",
-        "link": "https://telex.hu/kulfold/2026/12/01/alice-huang-megaspeed-kina-egyesult-allamok-nvidia",
-        "image": "https://assets.telex.hu/images/20261201/1796120416-temp-9s1p502k4rn45bgihhb_cimlap-normal.jpg",
-        "summary": "",
-        "category": "Politika",
-        "published_at": 1796120785
-      }
-    ]
-  },
-  {
-    "group_id": "group_d4a3c08970",
-    "category": "Politika",
-    "articles_count": 2,
-    "articles": [
-      {
-        "source": "444.hu",
-        "title": "A moratórium végeredménye az lett, hogy végül harmadával több, nem pedig kevesebb fát vágnak ki az állami erdőkből",
-        "link": "https://444.hu/2026/12/01/a-moratorium-vegeredmenye-az-lett-hogy-vegul-harmadaval-tobb-nem-pedig-kevesebb-fat-vagnak-ki-az-allami-erdokbol?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-        "image": "",
-        "summary": "A moratórium ideje alatt durván 9 ezer hektárnyi védett állami erdőterületet sikerült felmérni, ebből 1600 hektáron fel is hagytak a favágással. Bevontak viszont 3500 hektárnyi új területet, amiből közel 1200 hektárról már ki is termelték a fákat.",
-        "category": "Politika",
-        "published_at": 1796120355
-      },
-      {
-        "source": "HVG - Itthon",
-        "title": "Hadházy a fakivágási moratóriumról: Sajnos úgy tűnik, nem sikerült túl sok védett állami erdőt megóvni",
-        "link": "https://hvg.hu/itthon/20261201_hadhazy-akos-fakivagasi-moratorium-allami-erdok",
-        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/7c72a87d-8c0b-43c5-9da8-33034de6355b.jpg",
-        "summary": "A volt politikus közérdekű adatigényléssel kért ki számokat az élő környezetért felelős minisztériumtól.",
-        "category": "Politika",
-        "published_at": 1796127300
-      }
-    ]
-  },
-  {
-    "group_id": "group_f965fc53fd",
-    "category": "Gazdaság",
-    "articles_count": 2,
-    "articles": [
-      {
-        "source": "Portfolio - Gazdaság",
-        "title": "Meglepte a befektetőket a friss adat, nagyot lassult az áremelkedés az euróövezetben",
-        "link": "https://www.portfolio.hu/gazdasag/20261201/meglepte-a-befektetoket-a-friss-adat-nagyot-lassult-az-aremelkedes-az-euroovezetben-880408",
-        "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1041174316-halozat-globalis-telekommunikacio-internet-digitalizacio-technologia-870204.jpg",
-        "summary": "A vártnál nagyobb mértékben, 3,7 százalékra mérséklődött az euróövezet éves inflációja novemberben az Eurostat előzetes becslése szerint. Októberben 4 százalék volt a pénzromlás üteme.",
-        "category": "Gazdaság",
-        "published_at": 1796120460
-      },
-      {
-        "source": "HVG - Gazdaság",
-        "title": "Lassult az eurózóna inflációja",
-        "link": "https://hvg.hu/gazdasag/20261201_eurozona-inflacio-energia-elelmiszer",
-        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/bc2815b7-4a7c-450a-98bf-88581818804c.jpg",
-        "summary": "Az energiaárak húzzák az inflációt, de ezeknek a drágulása most egy kicsit lassult.",
-        "category": "Gazdaság",
-        "published_at": 1796134146
-      }
-    ]
-  },
-  {
-    "group_id": "group_fcebb45012",
-    "category": "Bulvár",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Femina",
-        "title": "Fokozott ellenőrzés kezdődik az országban: szigorú bírságokat osztanak a hatóságok",
-        "link": "https://femina.hu/karacsony/fokozott-ellenorzes-orszagos-szigoru-birsag-hatosag/",
-        "image": "https://femina.hu/neon/media/renditions/439/439684/00e3718e81a8e576.jpg",
-        "summary": "Tavaly csaknem 150 millió forint bírságot szabtak ki.",
-        "category": "Bulvár",
-        "published_at": 1796121000
-      }
-    ]
-  },
-  {
-    "group_id": "group_f14b2737dd",
-    "category": "Általános",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Index - Címlap",
-        "title": "Megváltozik a kormányablakok nyitvatartása a két ünnep között",
-        "link": "https://index.hu/belfold/2026/12/01/karacsony-szilveszter-nyitvatartas-kormanyablak-alkotmanybirosag-itelkezes/",
-        "image": "https://kep.index.hu/1/0/7278/72783/727839/72783971_5361837_2d17e0d8a6fd782bd6b2e5ba5b928e8c_wm.jpg",
-        "summary": "A helyszíneken csak néhány meghatározott ügy intézhető el ebben az időszakban.",
-        "category": "Általános",
-        "published_at": 1796121060
       }
     ]
   },
@@ -2166,6 +2059,22 @@
     ]
   },
   {
+    "group_id": "group_d4a3c08970",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "HVG - Itthon",
+        "title": "Hadházy a fakivágási moratóriumról: Sajnos úgy tűnik, nem sikerült túl sok védett állami erdőt megóvni",
+        "link": "https://hvg.hu/itthon/20261201_hadhazy-akos-fakivagasi-moratorium-allami-erdok",
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/7c72a87d-8c0b-43c5-9da8-33034de6355b.jpg",
+        "summary": "A volt politikus közérdekű adatigényléssel kért ki számokat az élő környezetért felelős minisztériumtól.",
+        "category": "Politika",
+        "published_at": 1796127300
+      }
+    ]
+  },
+  {
     "group_id": "group_bc022f2700",
     "category": "Politika",
     "articles_count": 2,
@@ -3922,6 +3831,22 @@
         "summary": "Jensen Huang, az Nvidia vezérigazgatója szerint nem tudott arról, hogy a Megaspeed vezetője, Alice Huang a kínai hírszerzésnek dolgozott volna. A cégvezető kedden zárt ajtók mögött tanúskodik Washingtonban a képviselőház külügyi bizottságának és Kínával foglalkozó különbizottságának vezetői előtt.",
         "category": "Gazdaság",
         "published_at": 1796133960
+      }
+    ]
+  },
+  {
+    "group_id": "group_f965fc53fd",
+    "category": "Gazdaság",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "HVG - Gazdaság",
+        "title": "Lassult az eurózóna inflációja",
+        "link": "https://hvg.hu/gazdasag/20261201_eurozona-inflacio-energia-elelmiszer",
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/bc2815b7-4a7c-450a-98bf-88581818804c.jpg",
+        "summary": "Az energiaárak húzzák az inflációt, de ezeknek a drágulása most egy kicsit lassult.",
+        "category": "Gazdaság",
+        "published_at": 1796134146
       }
     ]
   },
@@ -10660,7 +10585,7 @@
   {
     "group_id": "group_dd33e7cbb6",
     "category": "Gazdaság",
-    "articles_count": 2,
+    "articles_count": 3,
     "articles": [
       {
         "source": "Portfolio - Gazdaság",
@@ -10679,6 +10604,15 @@
         "summary": "40 ezer forinttal és 600 euróval többet számolt el a MÁK, mint az NVVH.",
         "category": "Politika",
         "published_at": 1796205120
+      },
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Egy kicsivel több pénz érkezett az államkincstárba a Seszták-ügyben lefoglalt milliárdokból",
+        "link": "https://24.hu/fn/gazdasag/2026/12/02/sesztak-ugy-magyar-allamkincstar-nvvh/",
+        "image": "https://s.24.hu/app/uploads/2026/12/central-1138901356-e1796206626931-1024x577.jpg",
+        "summary": "Hatszáz euróval több. The post Egy kicsivel több pénz érkezett az államkincstárba a Seszták-ügyben lefoglalt milliárdokból first appeared on 24.hu.",
+        "category": "Gazdaság",
+        "published_at": 1796206861
       }
     ]
   },
@@ -10749,7 +10683,7 @@
   {
     "group_id": "group_eb80624b8d",
     "category": "Politika",
-    "articles_count": 1,
+    "articles_count": 2,
     "articles": [
       {
         "source": "HVG - Itthon",
@@ -10759,6 +10693,15 @@
         "summary": "Demeter állítja, hogy soha nem osztogatott pártpolitikai alapon támogatást.",
         "category": "Politika",
         "published_at": 1796200623
+      },
+      {
+        "source": "Telex - Belföld",
+        "title": "Válasz Online: Demeter Szilárdék is százmilliókkal támogattak NER-es civileket",
+        "link": "https://telex.hu/belfold/2026/12/02/petofi-kulturalis-ugynokseg-varosi-civil-alap-demeter-szilard",
+        "image": "https://assets.telex.hu/images/20261202/1796206545-temp-ogbqghcj7ca16dggann_cimlap-normal.jpg",
+        "summary": "A Petőfi Kulturális Ügynökség volt vezetője szerint soha nem osztogatott pártpolitikai alapon támogatást. Ha a Fidesz van kormányon, akkor a fideszes politikust hívod el a rendezvényeidre (beszélni, az első sorban ülni), ha a Tisza, akkor a tiszást, magyarázta.",
+        "category": "Politika",
+        "published_at": 1796206595
       }
     ]
   },
@@ -11683,7 +11626,7 @@
   {
     "group_id": "group_605b6e4f84",
     "category": "Politika",
-    "articles_count": 1,
+    "articles_count": 2,
     "articles": [
       {
         "source": "Magyar Nemzet",
@@ -11693,6 +11636,15 @@
         "summary": "„Itt már Noárnak kellene bevetnie magát” – fogalmaz bejegyzésében a volt főigazgató.",
         "category": "Politika",
         "published_at": 1796204423
+      },
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Ókovács Szilveszter szerint eltűnt kétmilliárd forintnyi támogatás, amit az Operának ígértek a kormányváltás előtt",
+        "link": "https://24.hu/kultura/2026/12/02/okovacs-szilveszter-operahaz-tamogatas-eltunt/",
+        "image": "https://s.24.hu/app/uploads/2026/12/okovacs-szilveszter-opera-nagy-ervin-tarr-zoltan-tamogatas-central-1140533626-1024x576.jpg",
+        "summary": "Komoly vádakat fogalmazott meg az Operaház volt főigazgatója a közösségi médiában. The post Ókovács Szilveszter szerint eltűnt kétmilliárd forintnyi támogatás, amit az Operának ígértek a kormányváltás előtt first appeared on 24.hu.",
+        "category": "Általános",
+        "published_at": 1796206426
       }
     ]
   },
@@ -11996,7 +11948,7 @@
         "image": "https://raketa.hu/uploads/2026/12/aissloppp.jpg",
         "summary": "A slopagandát választotta az év angol szavának az Oxfordi Egyetem kiadóvállalata.",
         "category": "Kultúra",
-        "published_at": 1796206657
+        "published_at": 1796207032
       }
     ]
   },
@@ -12045,6 +11997,54 @@
         "summary": "Pálinkás Zsolt vezérigazgatót kérdeztük, hogyan látja a cég helyzetét, az elmúlt évek veszteségeit, a korlátozó kormányzati intézkedéseket, és persze arról is érdeklődtünk: marad-e a Tesco Magyarországon? The post Tesco-vezér: Bőven nyereségesek lehettünk volna, ha nincsenek a korlátozó kormányzati intézkedések first appeared on 24.hu.",
         "category": "Általános",
         "published_at": 1796206224
+      }
+    ]
+  },
+  {
+    "group_id": "group_f869fd2880",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "444.hu",
+        "title": "Kommandósok vitték el Orosz Mihály Zoltánt, a volt érpataki polgármestert",
+        "link": "https://444.hu/2026/12/02/kommandosok-vittek-el-orosz-mihaly-zoltant-a-volt-erpataki-polgarmestert?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+        "image": "",
+        "summary": "Tetten érték, miközben készpénzt vett át egy férfitől, akit tavasz óta zsarolt.",
+        "category": "Politika",
+        "published_at": 1796206705
+      }
+    ]
+  },
+  {
+    "group_id": "group_fe13452bf9",
+    "category": "Bulvár",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Bors",
+        "title": "Nagy bejelentést tett a SPAR: az árrésstop után is folytatódik a spórolás",
+        "link": "https://borsonline.origo.hu/kozelet/2026/12/spar-arresstop-sporolas-unnep",
+        "image": "https://cdn.borsonline.hu/2026/12/_AQOvgwbuPMDIWZbRP-KbiATaK3OkP-FAMBSAZxugSU/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1ib3JzL2ltYWdlcy8yMDI2LzEyLzAyL2M0NjhkNzU2YTU0NGFiNDllOGVjZjdlYjFlMGJhMjkzYTRhNDk5NzlkNTYzNTNmY2E0OWU5N2UwOTc1ZTIwNjk.jpg",
+        "summary": "Így könnyítik meg az ünnepi bevásárlást.",
+        "category": "Bulvár",
+        "published_at": 1796207007
+      }
+    ]
+  },
+  {
+    "group_id": "group_5d934e1ebf",
+    "category": "Bulvár",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "NLC (Nők Lapja Café)",
+        "title": "Egy autó vagy kettő: a lakóhely sokat elárul az európai családok közlekedéséről",
+        "link": "https://nlc.hu/otthon/20261202/eu-haztartasok-autok-szama/jrjxnke",
+        "image": "",
+        "summary": "Az Eurostat 2025-ös adatai szerint az uniós lakosság 81,5 százaléka élt olyan háztartásban, amelyben legalább egy autó állt rendelkezésre, 18,5 százalékuk háztartásában azonban nem volt autó. A felmérésből az is kiderült, hogy a vidéken élők körében jóval gyakoribb a több autó fenntartása, mint a nagyvárosokban. The post Egy autó vagy kettő: a lakóhely sokat elárul az európai családok közlekedéséről first appeared on nlc.",
+        "category": "Bulvár",
+        "published_at": 1796206020
       }
     ]
   }
