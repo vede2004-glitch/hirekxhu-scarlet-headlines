@@ -152,38 +152,6 @@
     ]
   },
   {
-    "group_id": "group_1c6bb48b6a",
-    "category": "Politika",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Telex - Belföld",
-        "title": "Az Nvidia-vezér volt szeretőjének korábbi cége 13 milliárd dollár értékben kötött szerződéseket szankcionált csipekre",
-        "link": "https://telex.hu/kulfold/2026/12/01/alice-huang-megaspeed-kina-egyesult-allamok-nvidia",
-        "image": "https://assets.telex.hu/images/20261201/1796120416-temp-9s1p502k4rn45bgihhb_cimlap-normal.jpg",
-        "summary": "",
-        "category": "Politika",
-        "published_at": 1796120785
-      }
-    ]
-  },
-  {
-    "group_id": "group_fcebb45012",
-    "category": "Bulvár",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Femina",
-        "title": "Fokozott ellenőrzés kezdődik az országban: szigorú bírságokat osztanak a hatóságok",
-        "link": "https://femina.hu/karacsony/fokozott-ellenorzes-orszagos-szigoru-birsag-hatosag/",
-        "image": "https://femina.hu/neon/media/renditions/439/439684/00e3718e81a8e576.jpg",
-        "summary": "Tavaly csaknem 150 millió forint bírságot szabtak ki.",
-        "category": "Bulvár",
-        "published_at": 1796121000
-      }
-    ]
-  },
-  {
     "group_id": "group_f14b2737dd",
     "category": "Általános",
     "articles_count": 1,
@@ -473,22 +441,6 @@
         "summary": "A magyar állampapírokban jelentős nemzetközi pozíciók épültek ki idén, az eurósztori és a hitelesség megőrzése továbbra is kulcsfontosságú az Amundi szerint.",
         "category": "Gazdaság",
         "published_at": 1796121210
-      }
-    ]
-  },
-  {
-    "group_id": "group_f3c7911cb0",
-    "category": "Gazdaság",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Világgazdaság",
-        "title": "A NAV szeme mindent lát és most már még többet: a magyarok egyik kedvenc megtakarítása következik: már a vagyonadó miatt?",
-        "link": "https://www.vg.hu/penz-es-tokepiac/2026/12/tbsz-szabalyai-jovore-a-nav-szeme-mindent-lat-vagyonado?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-        "image": "https://cdn.vg.hu/2026/12/dLqbZKdgkneZs7K96-cAu2meSmP66YHceHaKzoELsS4/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC12aWxhZ2dhemRhc2FnL2ltYWdlcy8yMDI2LzEyLzAxLzdkMTJiZGY4ZDVkYmJkYjM5MzMxMDY0ZmMzMGRkMWU2NjcyNWQ5YTJiNWU0YzdjY2ViMDA5OWI3MmQwMGE2NzY.jpg",
-        "summary": "Jövőre a NAV elsőkézből értesül, hogy mekkora összeget tett valaki a tbsz-ére.",
-        "category": "Gazdaság",
-        "published_at": 1796121008
       }
     ]
   },
@@ -1246,7 +1198,7 @@
   {
     "group_id": "group_71811efdc4",
     "category": "Politika",
-    "articles_count": 2,
+    "articles_count": 3,
     "articles": [
       {
         "source": "Magyar Nemzet",
@@ -1265,6 +1217,15 @@
         "summary": "Hetven év után szorult ki a közmédiából Juhász Árpád. A 91 éves geológust mélyen bántja, hogy már elkészült műsorait is törölték, és vendégként sem számítanak rá. The post Hetven év után szorult ki a közmédiából Juhász Árpád: „Rosszulesett, amit velem tettek” first appeared on nlc.",
         "category": "Bulvár",
         "published_at": 1796204957
+      },
+      {
+        "source": "Magyar Nemzet",
+        "title": "Titkolja a közmédia, miért kellett hetven év után elküldeni Juhász Árpádot",
+        "link": "https://magyarnemzet.hu/belfold/2026/12/kozmedia-hallgat-juhasz-arpad-hetven-ev?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+        "image": "https://cdn.magyarnemzet.hu/2026/12/VKvDKqxULh2oGqoRQjrVMXqdXS4Vzl207lj5xOihN6I/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTIvMDIvZDJkY2M5NDAwNWY4ZGUwNDVhYWY5MWRhZmY4OTAwYTg0Mzk2NDA1OWVjMmJjMWY5MTg2N2YxNjhlNGQ5YmMxYg.jpg",
+        "summary": "Még azt sem árulják el, megmarad-e az ismeretterjesztő műsor.",
+        "category": "Politika",
+        "published_at": 1796207012
       }
     ]
   },
@@ -11409,7 +11370,7 @@
   {
     "group_id": "group_d6fc1fe7c6",
     "category": "Általános",
-    "articles_count": 2,
+    "articles_count": 3,
     "articles": [
       {
         "source": "Index - Címlap",
@@ -11428,6 +11389,15 @@
         "summary": "Ha ön is vett ilyen játékot a gyermekének, azonnal vigye vissza a boltba!",
         "category": "Általános",
         "published_at": 1796206260
+      },
+      {
+        "source": "Telex - Belföld",
+        "title": "Fulladásveszély miatt hív vissza mágneses gyerekjátékot a fogyasztóvédelem",
+        "link": "https://telex.hu/belfold/2026/12/02/magneses-gyerekjatekot-hivnak-vissza-fulladasveszely-miatt",
+        "image": "https://assets.telex.hu/images/20261202/1796207019-temp-frm6luoq140o4abjjph_cimlap-normal.jpg",
+        "summary": "Ha egy gyerek egynél több mágnest, vagy a mágnes mellé más fémtárgyat nyel le, azok a bélfalakon keresztül egymáshoz vonzódnak, ami akár végzetes belső sérüléseket is okozhat.",
+        "category": "Politika",
+        "published_at": 1796207091
       }
     ]
   },
@@ -11948,7 +11918,7 @@
         "image": "https://raketa.hu/uploads/2026/12/aissloppp.jpg",
         "summary": "A slopagandát választotta az év angol szavának az Oxfordi Egyetem kiadóvállalata.",
         "category": "Kultúra",
-        "published_at": 1796207032
+        "published_at": 1796207422
       }
     ]
   },
@@ -12045,6 +12015,54 @@
         "summary": "Az Eurostat 2025-ös adatai szerint az uniós lakosság 81,5 százaléka élt olyan háztartásban, amelyben legalább egy autó állt rendelkezésre, 18,5 százalékuk háztartásában azonban nem volt autó. A felmérésből az is kiderült, hogy a vidéken élők körében jóval gyakoribb a több autó fenntartása, mint a nagyvárosokban. The post Egy autó vagy kettő: a lakóhely sokat elárul az európai családok közlekedéséről first appeared on nlc.",
         "category": "Bulvár",
         "published_at": 1796206020
+      }
+    ]
+  },
+  {
+    "group_id": "group_b7f17688ec",
+    "category": "Általános",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Index - Címlap",
+        "title": "Nem egyeznek a számok a Seszták-ügyben lefoglalt pénznél, többet vett át az államkincstár, mint amennyit az NVVH közölt",
+        "link": "https://index.hu/belfold/2026/12/02/nvvh-magyar-allamkincstar-sesztak-miklos-sesztak-ugy-keszpenz-lefoglalas/",
+        "image": "https://kep.index.hu/1/0/7254/72549/725492/72549239_5345783_9742296aae608c126e32ce12a89baa3f_wm.jpg",
+        "summary": "A MÁK nem adott magyarázatot a különbségre.",
+        "category": "Általános",
+        "published_at": 1796206920
+      }
+    ]
+  },
+  {
+    "group_id": "group_75010229c0",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Magyar Nemzet",
+        "title": "Veszélyes anyag miatt lezárták a brit királyi légierő egyik fontos támaszpontját",
+        "link": "https://magyarnemzet.hu/kulfold/2026/12/brit-legiero-riado-veszelyes-anyag?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+        "image": "https://cdn.magyarnemzet.hu/2026/12/mPf0D9yiHb9-NIccvsdQwnWCsMeot4V8d1J_1uHjvZM/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTIvMDIvN2RhNmIxN2RmYmY0NTM0ODQ1ZmI1MWVkYTc4YmZlZmYxZWNiNGM3YTdkYjNjZmVjNzViNzBiYWYwZTA5ODg0ZA.jpg",
+        "summary": "A helyszínre speciális mentő- és vegyvédelmi egységek vonultak ki.",
+        "category": "Politika",
+        "published_at": 1796207050
+      }
+    ]
+  },
+  {
+    "group_id": "group_422141d5fa",
+    "category": "Általános",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "A mississippi-i tinilány, aki meghódította az egész világot – a ma 45 éves Britney Spears karrierje képekben",
+        "link": "https://24.hu/elet-stilus/2026/12/02/britney-spears-szulinap-galeria/",
+        "image": "https://s.24.hu/app/uploads/2026/12/gettyimages-457100765-masolat.jpg",
+        "summary": "Galériában tekintünk vissza minden idők egyik legfényesebb popcsillagának karrierjére. The post A mississippi-i tinilány, aki meghódította az egész világot – a ma 45 éves Britney Spears karrierje képekben first appeared on 24.hu.",
+        "category": "Általános",
+        "published_at": 1796207000
       }
     ]
   }
