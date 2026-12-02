@@ -1,30 +1,5 @@
 [
   {
-    "group_id": "group_3d4779ecd9",
-    "category": "Politika",
-    "articles_count": 2,
-    "articles": [
-      {
-        "source": "Telex - Belföld",
-        "title": "Egyre jobban szenved az orosz olajipar az ukrán támadások és a szankciók miatt",
-        "link": "https://telex.hu/kulfold/2026/12/01/egyre-jobban-szenved-az-orosz-uzemanyag-ellatas-az-ukran-tamadasok-miatt",
-        "image": "https://assets.telex.hu/images/20261201/1796099610-temp-og5q7rpsj8u99lmgjhl_cimlap-normal.jpg",
-        "summary": "A nyugati szankciók is betettek a szektornak.",
-        "category": "Politika",
-        "published_at": 1796100490
-      },
-      {
-        "source": "ATV",
-        "title": "Húszéves mélyponton az orosz olajfinomítás: már külföldről veszik a benzint",
-        "link": "https://www.atv.hu/kulfold/20261201/olaj-oroszorszag-uzemanyag-ellatas/",
-        "image": "https://www.youtube.com/embed/nghyVyuWYtI",
-        "summary": "Fokozatosan csökken Oroszország nyersolaj-kitermelése az ukrajnai háború 2022. évi kitörése óta, miközben a belföldi benzin- és üzemanyag-ellátásban komoly fennakadások vannak a finomítókat érő ukrán dróntámadások és a nyugati technológiai szankciók miatt.",
-        "category": "Politika",
-        "published_at": 1796109120
-      }
-    ]
-  },
-  {
     "group_id": "group_f945a27207",
     "category": "Általános",
     "articles_count": 2,
@@ -2243,6 +2218,22 @@
         "summary": "Fókuszban a szélvédő.",
         "category": "Általános",
         "published_at": 1796109240
+      }
+    ]
+  },
+  {
+    "group_id": "group_3d4779ecd9",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "ATV",
+        "title": "Húszéves mélyponton az orosz olajfinomítás: már külföldről veszik a benzint",
+        "link": "https://www.atv.hu/kulfold/20261201/olaj-oroszorszag-uzemanyag-ellatas/",
+        "image": "https://www.youtube.com/embed/nghyVyuWYtI",
+        "summary": "Fokozatosan csökken Oroszország nyersolaj-kitermelése az ukrajnai háború 2022. évi kitörése óta, miközben a belföldi benzin- és üzemanyag-ellátásban komoly fennakadások vannak a finomítókat érő ukrán dróntámadások és a nyugati technológiai szankciók miatt.",
+        "category": "Politika",
+        "published_at": 1796109120
       }
     ]
   },
@@ -12378,7 +12369,7 @@
         "image": "https://raketa.hu/uploads/2026/12/gmailboviitmeny.jpg",
         "summary": "Egy hamis Google Sheets-bővítmény miatt a Gmail-leveleink akkor is veszélyben lehetnek, ha megváltoztatjuk a jelszavunkat.",
         "category": "Kultúra",
-        "published_at": 1796186689
+        "published_at": 1796187151
       }
     ]
   },
