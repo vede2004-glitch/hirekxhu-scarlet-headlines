@@ -16,22 +16,6 @@
     ]
   },
   {
-    "group_id": "group_b339695ca1",
-    "category": "Kultúra",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Rakéta.hu",
-        "title": "Föld-szerű bolygók, valamint a Földre potenciális veszélyt jelentő kisbolygók megfigyelését is nehezíthetik a nagyméretű műholdrendszerek",
-        "link": "https://raketa.hu/fold-szeru-bolygok-valamint-a-foldre-potencialis-veszelyt-jelento-kisbolygok-megfigyeleset-is-nehezithetik-a-nagymeretu-muholdrendszerek/",
-        "image": "https://raketa.hu/uploads/2025/06/kevin-stadnyk-HsqBGASgXJA-unsplash-1.jpg",
-        "summary": "Az ESO európai déli obszervatórium szerint súlyos következményekkel járhat a csillagászat számára, hogy az amerikai Szövetségi Kommunikációs Bizottság (FCC) engedélyezte a SpaceX számára egy egymillió műholdból álló, űrbeli adatközpontokat kiszolgáló rendszer telepítését.",
-        "category": "Kultúra",
-        "published_at": 1796162217
-      }
-    ]
-  },
-  {
     "group_id": "group_81e458a2f8",
     "category": "Politika",
     "articles_count": 1,
@@ -10962,7 +10946,7 @@
   {
     "group_id": "group_4d3460bc38",
     "category": "Politika",
-    "articles_count": 3,
+    "articles_count": 4,
     "articles": [
       {
         "source": "444.hu",
@@ -10990,6 +10974,15 @@
         "summary": "Felelőtlennek és önkényesnek nevezték az Országos Bírói Tanács tagjainak véleményét.",
         "category": "Politika",
         "published_at": 1796240760
+      },
+      {
+        "source": "Telex - Belföld",
+        "title": "A köztársasági elnökhöz fordultak a bírók, arra kérik, fontolja meg a Kúria elnökének eltávolítását",
+        "link": "https://telex.hu/belfold/2026/12/02/varga-zs-andras-orszagos-biroi-tanacs-ules-baka-andras-kuria-reakcio",
+        "image": "https://assets.telex.hu/images/20261202/1796248311-temp-s88mgvnkulhvekabnph_cimlap-normal.jpg",
+        "summary": "Szerintük Varga Zs. András több okból is méltatlan a tisztségére, ezért szeretnék, ha Baka András megfosztaná attól. Az Országos Bírói Tanács szerdai véleményére a Kúria is reagált.",
+        "category": "Politika",
+        "published_at": 1796248332
       }
     ]
   },
@@ -12731,7 +12724,7 @@
         "image": "https://raketa.hu/uploads/2026/12/gondolatolvasas.jpg",
         "summary": "A tudósok már képesek megfejteni, mi jár a fejünkben, de a valódi gondolatolvasás még messze van.",
         "category": "Kultúra",
-        "published_at": 1796248284
+        "published_at": 1796248748
       }
     ]
   },
@@ -12828,6 +12821,38 @@
         "summary": "A vártnál jóval erősebb bevételről számolt be szerda este a Snowflake, ráadásul az amerikai szoftvercég ismét megemelte az egész éves bevételi előrejelzését, és több milliárd dolláros megállapodást jelentett be a Microsofttal. A befektetők kedvezően fogadták a híreket, a vállalat részvényei 8 százalékot emelkedtek a zárás utáni kereskedésben.",
         "category": "Gazdaság",
         "published_at": 1796247660
+      }
+    ]
+  },
+  {
+    "group_id": "group_bc395e10bb",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Telex - Belföld",
+        "title": "Duda Évának elege lett abból, ami a parlamentben zajlik, ahol „férfiak vitatkoznak arról, hogy melyik nő kihez tartozik”",
+        "link": "https://telex.hu/belfold/2026/12/02/duda-eva-tancmuveszet-nagy-ervin-kulturalis-tamogatasok",
+        "image": "https://assets.telex.hu/images/20261202/1796245721-temp-507fijeguk8qbnhkkfl_cimlap-normal.jpg",
+        "summary": "A táncművész, koreográfus szerint hazugságok is elhangzottak, ő „egy fillért sem ítélt oda” a kulturális célra szánt 3 milliárd forintból.",
+        "category": "Politika",
+        "published_at": 1796248171
+      }
+    ]
+  },
+  {
+    "group_id": "group_12b7ca1e98",
+    "category": "Gazdaság",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Portfolio - Gazdaság",
+        "title": "Az európai lakosság is megfizetheti a mesterségesintelligencia-őrület árát",
+        "link": "https://www.portfolio.hu/gazdasag/20261202/az-europai-lakossag-is-megfizetheti-a-mestersegesintelligencia-orulet-arat-880914",
+        "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2249559336-napelem-adatkozpont-ipari-ingatlan-napenergia-gyar-infrastruktura-megujul-857530.jpg",
+        "summary": "Akár 73 milliárd eurós többletköltséget is okozhat az európai energiaszektorban az adatközpontok tervezett bővítése, ami a lakossági áram- és gázszámlákon is meglátszódhat. Egy friss tanulmány szerint az új adatközpontok éves áramigénye 2032-re meghaladhatja Spanyolország teljes jelenlegi villamosenergia-fogyasztását – írja az Euronews.",
+        "category": "Gazdaság",
+        "published_at": 1796248620
       }
     ]
   }
