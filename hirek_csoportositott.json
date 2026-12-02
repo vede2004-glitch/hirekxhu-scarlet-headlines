@@ -32,19 +32,26 @@
     ]
   },
   {
-    "group_id": "group_4ab68a3fd6",
+    "group_id": "group_7f66699849",
     "category": "Általános",
-    "articles_count": 3,
+    "articles_count": 1,
     "articles": [
       {
-        "source": "Index - Címlap",
-        "title": "A Veszprémi Állatkertben elpusztult Pablo, Európa legidősebb szélesszájú orrszarvúja",
-        "link": "https://index.hu/belfold/2026/12/01/veszpremi-allatkert-pablo-elpusztult-szelesszaju-orrszarvu-legidosebb-europa/",
+        "source": "ATV",
+        "title": "Újabb 16 településen érhető el a Kifli.hu szolgáltatása",
+        "link": "https://www.atv.hu/belfold/20261201/kifli-hu-rendeles-telepules/",
         "image": "",
-        "summary": "49 évet élt.",
+        "summary": "Újabb 16 magyarországi településen vált elérhetővé keddtől a Kifli.hu online szupermarket szolgáltatása. A vállalat ezzel közel 620 településre bővítette a lefedettségét.",
         "category": "Általános",
-        "published_at": 1796157780
-      },
+        "published_at": 1796158260
+      }
+    ]
+  },
+  {
+    "group_id": "group_4ab68a3fd6",
+    "category": "Politika",
+    "articles_count": 2,
+    "articles": [
       {
         "source": "444.hu",
         "title": "Elpusztult veszprémi Pablo, a legidősebb szélesszájú orrszarvú Európában",
@@ -62,22 +69,6 @@
         "summary": "A Veszprémi Állatkert lakója 49 éves volt.",
         "category": "Politika",
         "published_at": 1796196093
-      }
-    ]
-  },
-  {
-    "group_id": "group_7f66699849",
-    "category": "Általános",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "ATV",
-        "title": "Újabb 16 településen érhető el a Kifli.hu szolgáltatása",
-        "link": "https://www.atv.hu/belfold/20261201/kifli-hu-rendeles-telepules/",
-        "image": "",
-        "summary": "Újabb 16 magyarországi településen vált elérhetővé keddtől a Kifli.hu online szupermarket szolgáltatása. A vállalat ezzel közel 620 településre bővítette a lefedettségét.",
-        "category": "Általános",
-        "published_at": 1796158260
       }
     ]
   },
@@ -2756,22 +2747,6 @@
         "summary": "Megtörte a csendet a volt miniszter felesége.",
         "category": "Politika",
         "published_at": 1796219400
-      }
-    ]
-  },
-  {
-    "group_id": "group_7d273e3b2a",
-    "category": "Politika",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Vadhajtások",
-        "title": "A látszatra sem adnak: osztrák bankhoz irányítja a gázszámlák befizetését az MVM",
-        "link": "https://www.vadhajtasok.hu/2026/12/01/a-latszatra-sem-adnak-osztrak-bankhoz-iranyitja-a-gazszamlak-befizeteset-az-mvm",
-        "image": "",
-        "summary": "A szolgáltató levelében nem részletezte, mi indokolta a korábbi MBH-s számlaszám megszüntetését.",
-        "category": "Politika",
-        "published_at": 1796157840
       }
     ]
   },
@@ -12676,7 +12651,7 @@
         "image": "https://raketa.hu/uploads/2026/12/SolarSystem_Ep4_Europa_one-of-Jupiters-moons_Lux-Aeterna_BBC.jpg",
         "summary": "Miközben a figyelmünk nagy részét még mindig a Föld eseményei kötik le, az elmúlt években gyakorlatilag új korszak kezdődött a Naprendszer kutatásában.",
         "category": "Kultúra",
-        "published_at": 1796243852
+        "published_at": 1796244298
       }
     ]
   },
@@ -12693,6 +12668,22 @@
         "summary": "A karácsonyi túlvásárlás visszatérő jelenség: ilyenkor sokan jóval több élelmiszert halmoznak fel, mint amennyire valóban szükség lenne. A hűtő és a kamra dugig megtelik, az ünnepek után pedig napokig azon törjük a fejünket, mi legyen a megmaradt alapanyagokkal, ételekkel. De miért érezzük úgy, hogy karácsonyra mindenből több kell, és hogyan kerülhetjük el a felesleges költekezést?",
         "category": "Általános",
         "published_at": 1796243520
+      }
+    ]
+  },
+  {
+    "group_id": "group_160adc8638",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Portfolio - Gazdaság",
+        "title": "Megszólalt a nemzetközi hitelminősítő: komoly fordulat jöhet a magyar gazdaságban",
+        "link": "https://www.portfolio.hu/gazdasag/20261202/megszolalt-a-nemzetkozi-hitelminosito-komoly-fordulat-johet-a-magyar-gazdasagban-880896",
+        "image": "https://pcdn.hu/articles/images-lg/b/e/r/berobban-magyarorszagra-a-techtitan-lefo-a-bankok-kaveja-299019.jpg",
+        "summary": "A magyar kormány által kezdett intézményi reformok az európai uniós források felszabadítása mellett a magánszektorbeli beruházásokat is élénkíthetik - áll a Fitch Ratings szerdán Londonban bemutatott éves regionális helyzetértékelésében.",
+        "category": "Politika",
+        "published_at": 1796243940
       }
     ]
   }
