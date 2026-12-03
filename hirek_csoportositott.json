@@ -16,38 +16,6 @@
     ]
   },
   {
-    "group_id": "group_0ad09dda9b",
-    "category": "Politika",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Telex - Belföld",
-        "title": "Evakuálni kell egy szlovákiai romatelep lakóit, mert félő, hogy rájuk omlik a melletük lévő domb",
-        "link": "https://telex.hu/kulfold/2026/12/02/szlovakia-kalacs-romatelep-valsag-evakualas",
-        "image": "",
-        "summary": "A Kalácsban kialakult helyzet miatt válságstábot hívtak össze Pozsonyban, ott született meg a döntés.",
-        "category": "Politika",
-        "published_at": 1796239751
-      }
-    ]
-  },
-  {
-    "group_id": "group_ac89205398",
-    "category": "Politika",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "HVG - Itthon",
-        "title": "Lesz elég magyar hal karácsonyra, a tavalyihoz közeli áron",
-        "link": "https://hvg.hu/itthon/20261202_magyar-hal-karacsony-allamtitkar",
-        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/6655e5c7-39da-4433-b19d-179de2b00c91.jpg",
-        "summary": "Molnár János agrárgazdaságért felelős államtitkár fontos célnak nevezte rávezetni az embereket arra, hogy Magyarországon termelt, egészséges halat fogyasszanak, és ne csak ünnep idején.",
-        "category": "Politika",
-        "published_at": 1796239418
-      }
-    ]
-  },
-  {
     "group_id": "group_3735ccb729",
     "category": "Politika",
     "articles_count": 1,
@@ -3294,22 +3262,6 @@
         "summary": "A KDNP elnöke kijelentette, magyar miniszterelnöktől még nem látott ilyen durva, személyeskedő és egyházellenes kirohanást.",
         "category": "Politika",
         "published_at": 1796283540
-      }
-    ]
-  },
-  {
-    "group_id": "group_81d14b6274",
-    "category": "Politika",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Vadhajtások",
-        "title": "Forgács István a Mauglizó tiszás képviselőről: \"Ilyen szépen még soha senki nem cigányozott a Parlamentben\"",
-        "link": "https://www.vadhajtasok.hu/2026/12/02/forgacs-istvan-ilyen-szepen-meg-soha-senki-nem-ciganyozott-a-parlamentben",
-        "image": "",
-        "summary": "A romaügyi szakértő lemondásra szólította fel Göröghné Bocskai Éva tiszás képviselőt.",
-        "category": "Politika",
-        "published_at": 1796239740
       }
     ]
   },
@@ -13013,7 +12965,7 @@
         "image": "https://raketa.hu/uploads/2026/12/denmark.jpg",
         "summary": "A dán társadalombiztonsági hatóság új vészhelyzeti útmutatója – amelyre a koppenhágai magyar nagykövetség is felhívta a figyelmet – arra készíti fel a lakosságot és az országba utazókat, hogy egy váratlan krízishelyzet első három napját önállóan is átvészeljék.",
         "category": "Kultúra",
-        "published_at": 1796325806
+        "published_at": 1796326218
       }
     ]
   },
@@ -13078,6 +13030,54 @@
         "summary": "Az államfő tárgyalásokat is folytat a hivatalos látogatása során.",
         "category": "Általános",
         "published_at": 1796325600
+      }
+    ]
+  },
+  {
+    "group_id": "group_ce5567db6e",
+    "category": "Általános",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Index - Címlap",
+        "title": "Mintha egy másik bolygóról érkezett volna Anya Taylor-Joy az új Dűne világpremierjére",
+        "link": "https://index.hu/mindekozben/poszt/2026/12/03/anya-taylor-joy-aranyba-oltozve-ragyogott/",
+        "image": "https://kep.index.hu/1/0/7281/72813/728138/72813801_8f4b8528680d013f9e12060de70a17c0_wm.jpg",
+        "summary": "",
+        "category": "Általános",
+        "published_at": 1796325970
+      }
+    ]
+  },
+  {
+    "group_id": "group_f7d90ba6e8",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Index - Címlap",
+        "title": "Orbán Balázs szerint a „brüsszeli kegyenc magyar kormány” engedne a jelenlegi szigorú határvédelemből",
+        "link": "https://index.hu/belfold/2026/12/03/orban-balazs-remigracio-fidesz-nyugat-europa-kovetkezmeny/",
+        "image": "https://kep.index.hu/1/0/6996/69963/699631/69963161_5161973_2ef941c17afd751473a64a548deea84c_wm.jpg",
+        "summary": "A Fidesz politikusa figyelmeztetett.",
+        "category": "Politika",
+        "published_at": 1796325720
+      }
+    ]
+  },
+  {
+    "group_id": "group_b9fd382db3",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Telex - Belföld",
+        "title": "Először lehet látni, hogy fog kinézni az EA Vasemberről szóló videójátéka",
+        "link": "https://telex.hu/after/2026/12/03/marvel-iron-man-videojatek-vasember-trailer-electronic-arts",
+        "image": "https://assets.telex.hu/images/20261203/1796323995-temp-745pjccf69eeegemknk_cimlap-normal.jpg",
+        "summary": "A játékmenetből is láthatók részletek a Marvel's Iron Man első előzetesében. A főhős viszont egyáltalán nem hasonlít Robert Downey Jr.-ra.",
+        "category": "Politika",
+        "published_at": 1796326169
       }
     ]
   }
