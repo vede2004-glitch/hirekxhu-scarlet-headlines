@@ -1,46 +1,5 @@
 [
   {
-    "group_id": "group_3fbfb81101",
-    "category": "Kultúra",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Rakéta.hu",
-        "title": "Mennyire vagyunk közel a valódi gondolatolvasáshoz? A tudomány már messzebbre jutott, mint hinnénk, de nem eléggé",
-        "link": "https://raketa.hu/gondolatolvasas-valosagga-valhat-vagy-scifi/",
-        "image": "https://raketa.hu/uploads/2026/12/gondolatolvasas.jpg",
-        "summary": "A tudósok már képesek megfejteni, mi jár a fejünkben, de a valódi gondolatolvasás még messze van.",
-        "category": "Kultúra",
-        "published_at": 1796250204
-      }
-    ]
-  },
-  {
-    "group_id": "group_1d3582cbfa",
-    "category": "Gazdaság",
-    "articles_count": 2,
-    "articles": [
-      {
-        "source": "Portfolio - Gazdaság",
-        "title": "Elszállt a magyar áramár, két nap alatt több mint duplájára drágult",
-        "link": "https://www.portfolio.hu/gazdasag/20261202/elszallt-a-magyar-aramar-ket-nap-alatt-tobb-mint-duplajara-dragult-880920",
-        "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2213152331-aramfogyasztas-legkondicionalo-klima-aramar-aram-energiaar-hoseg-847102.jpg",
-        "summary": "A 2022-es energiaválság idején látott szintekre emelkedtek a nagykereskedelmi áramárak Európa több országában, a drágulás pedig Magyarországon is rendkívüli mértékű. A szerdai tőzsdei aukción a csütörtöki szállításra vonatkozó magyar átlagár 75,5 százalékkal, megawattóránként 559,8 euróra ugrott. A drágulás hátterében elsősorban a hideg időjárás és a szélerőművek alacsony termelése áll – írja a Balkan Green Energy News.",
-        "category": "Gazdaság",
-        "published_at": 1796250060
-      },
-      {
-        "source": "Vadhajtások",
-        "title": "Elszállt a magyar áramár, két nap alatt több mint duplájára drágult",
-        "link": "https://www.vadhajtasok.hu/2026/12/03/elszallt-a-magyar-aramar-ket-nap-alatt-tobb-mint-duplajara-dragult",
-        "image": "",
-        "summary": "A nagykereskedelmi áramárak napi ingadozása nem jelenik meg közvetlenül a magyar háztartások szabályozott villamosenergia-tarifáiban.",
-        "category": "Politika",
-        "published_at": 1796303220
-      }
-    ]
-  },
-  {
     "group_id": "group_e6330ee11e",
     "category": "Politika",
     "articles_count": 2,
@@ -8802,6 +8761,22 @@
         "summary": "Ha jól értjük. Eddig kólásdobozok voltak, mostantól Mauglik.",
         "category": "Politika",
         "published_at": 1796309940
+      }
+    ]
+  },
+  {
+    "group_id": "group_1d3582cbfa",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Vadhajtások",
+        "title": "Elszállt a magyar áramár, két nap alatt több mint duplájára drágult",
+        "link": "https://www.vadhajtasok.hu/2026/12/03/elszallt-a-magyar-aramar-ket-nap-alatt-tobb-mint-duplajara-dragult",
+        "image": "",
+        "summary": "A nagykereskedelmi áramárak napi ingadozása nem jelenik meg közvetlenül a magyar háztartások szabályozott villamosenergia-tarifáiban.",
+        "category": "Politika",
+        "published_at": 1796303220
       }
     ]
   },
