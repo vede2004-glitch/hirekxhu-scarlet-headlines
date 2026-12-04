@@ -1,21 +1,5 @@
 [
   {
-    "group_id": "group_506407dcf2",
-    "category": "Kultúra",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Rakéta.hu",
-        "title": "Hivatalosan is bejelentették, hogy Magyarországon két napon át biológiai veszélyek kutatói tanácskoznak egymással",
-        "link": "https://raketa.hu/hivatalosan-is-bejelentettek-hogy-magyarorszagon-ket-napon-at-biologiai-veszelyek-kutatoi-tanacskoznak-egymassal/",
-        "image": "https://raketa.hu/uploads/2026/12/bakterium2.jpg",
-        "summary": "A konferencia középpontjában a magas biobiztonsági szintű laboratóriumok biztonságos működtetése, a biológiai kockázatok kezelése és a nemzetközi szakmai együttműködés lehetőségei áll.",
-        "category": "Kultúra",
-        "published_at": 1796272438
-      }
-    ]
-  },
-  {
     "group_id": "group_652f2d387a",
     "category": "Kultúra",
     "articles_count": 1,
@@ -28,47 +12,6 @@
         "summary": "A Gaia űrtávcső mérései alapján most közzétett, mintegy 2 milliárd csillagot felölelő adatcsomag nemcsak a Tejútrendszer eddigi egyik legrészletesebb térképét adja a csillagászok kezébe, hanem 26 szunnyadó fekete lyuk vizsgálatához is új lehetőséget kínál.",
         "category": "Kultúra",
         "published_at": 1796274222
-      }
-    ]
-  },
-  {
-    "group_id": "group_36b8491ddf",
-    "category": "Általános",
-    "articles_count": 2,
-    "articles": [
-      {
-        "source": "ATV",
-        "title": "Bekeményít a tél, mínusz 5 fok is lehet, estére pedig újabb csapadék érkezhet",
-        "link": "https://www.atv.hu/belfold/20261203/tel-minusz-5-fok-este-csapadek/",
-        "image": "https://www.youtube.com/embed/GyS7uYPCiiE",
-        "summary": "Továbbra is a ködös, párás, borult időjárás határozza meg a napot, bár a Dunántúlon és néhol északkeleten előbújhat a nap. A hőmérséklet többnyire mínusz 5 és 0 fok között alakul, estére pedig keleten gyenge vegyes csapadék, akár ónos eső is előfordulhat.",
-        "category": "Általános",
-        "published_at": 1796272500
-      },
-      {
-        "source": "Bors",
-        "title": "Ismét fagyos reggelre ébredünk: akár eddig is csökkenhet a hőmérséklet",
-        "link": "https://borsonline.origo.hu/kozelet/2026/12/idojaras-fagyos-reggel-de-sok-napsutes-varhato",
-        "image": "https://cdn.borsonline.hu/2026/12/xNqiJ7Xg4CGqXbB8zXNrlLH-DBWjir8mRGyEBNn7ZvY/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1ib3JzL2ltYWdlcy8yMDI2LzEyLzAyLzkzMmNkZTljYTQyN2U4NzBlNjAyZjc0YzVkMTQwZTE1ZTMxYzQzZGZjYzA0YjYyMjY4ZDQ2MWNlMjIwMmQwNzE.jpg",
-        "summary": "Csapadékra a jelek egyelőre nem kell készülni.",
-        "category": "Bulvár",
-        "published_at": 1796277600
-      }
-    ]
-  },
-  {
-    "group_id": "group_510c93b0bd",
-    "category": "Bulvár",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Femina",
-        "title": "A Grincs cuki kislánya ma szőke bombázó: 33 évesen rocker énekesnő lett Taylor Momsen",
-        "link": "https://femina.hu/karacsony/taylor-momsen-grincs-kislany-rocker-enekesno/",
-        "image": "https://femina.hu/neon/media/renditions/439/439722/c76826c32af24085.jpg",
-        "summary": "A Grincs cuki kislánya rég maga mögött hagyta a bájosságot.",
-        "category": "Bulvár",
-        "published_at": 1796272500
       }
     ]
   },
@@ -1008,6 +951,22 @@
     ]
   },
   {
+    "group_id": "group_36b8491ddf",
+    "category": "Bulvár",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Bors",
+        "title": "Ismét fagyos reggelre ébredünk: akár eddig is csökkenhet a hőmérséklet",
+        "link": "https://borsonline.origo.hu/kozelet/2026/12/idojaras-fagyos-reggel-de-sok-napsutes-varhato",
+        "image": "https://cdn.borsonline.hu/2026/12/xNqiJ7Xg4CGqXbB8zXNrlLH-DBWjir8mRGyEBNn7ZvY/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1ib3JzL2ltYWdlcy8yMDI2LzEyLzAyLzkzMmNkZTljYTQyN2U4NzBlNjAyZjc0YzVkMTQwZTE1ZTMxYzQzZGZjYzA0YjYyMjY4ZDQ2MWNlMjIwMmQwNzE.jpg",
+        "summary": "Csapadékra a jelek egyelőre nem kell készülni.",
+        "category": "Bulvár",
+        "published_at": 1796277600
+      }
+    ]
+  },
+  {
     "group_id": "group_dee66eaea1",
     "category": "Bulvár",
     "articles_count": 1,
@@ -1305,22 +1264,6 @@
         "summary": "Indiában az orvosok egy háromórás műtét során 272 vesekövet távolítottak el egy 32 éves férfiból, megmentve ezzel az egyetlen működő veséjét. A sikeres beavatkozás után a páciens veseműködése stabilizálódott. The post 272 vesekövet távolítottak el egy 32 éves férfiból, megmentve az egyetlen működő veséjét first appeared on nlc.",
         "category": "Bulvár",
         "published_at": 1796278200
-      }
-    ]
-  },
-  {
-    "group_id": "group_99cc10ba32",
-    "category": "Bulvár",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "NLC (Nők Lapja Café)",
-        "title": "Ez a 3 csillagjegy érzelmileg teljesen kimerült",
-        "link": "https://nlc.hu/horoszkop/20261203/csillagjegy-erzelem-kimerultseg-december/jn7s470",
-        "image": "",
-        "summary": "Túl sokáig próbáltak erősek maradni, miközben saját szükségleteiket háttérbe szorították. Három csillagjegy életében most elérkezhet az a pillanat, amikor önmagukra kell koncentrálniuk. The post Ez a 3 csillagjegy érzelmileg teljesen kimerült first appeared on nlc.",
-        "category": "Bulvár",
-        "published_at": 1796272380
       }
     ]
   },
@@ -11954,7 +11897,7 @@
         "image": "https://raketa.hu/uploads/2026/12/sealions.jpg",
         "summary": "Rákok ezrei sodródnak partra, a tengeri madarak éheznek, Peruban pedig több ezer oroszlánfóka pusztult el. A háttérben az idei rendkívül erős El Niño állhat, amely a Csendes-óceán felmelegítésével az egész tengeri táplálékláncot felborítja.",
         "category": "Kultúra",
-        "published_at": 1796358659
+        "published_at": 1796359094
       }
     ]
   },
@@ -12051,6 +11994,54 @@
         "summary": "Megszólalt a Vajda-Papír vezetője, elmondta azt is, mikortól vezetik be a drágítást.",
         "category": "Gazdaság",
         "published_at": 1796358194
+      }
+    ]
+  },
+  {
+    "group_id": "group_24da6dbb8b",
+    "category": "Általános",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "ATV",
+        "title": "Nagyon fontos bejelentést tett az Audi, Magyarország gazdaságának jövőjét is befolyásolja",
+        "link": "https://www.atv.hu/belfold/20261204/audi-bejelentes-magyar-gazdasag/",
+        "image": "",
+        "summary": "Újabb nagy teljesítményű benzinmotor sorozatgyártását kezdte meg az Audi Hungaria győri üzemében. A német autóipari konszern döntése azért is jelentős, mert az elektromos átállás mellett továbbra is fontos szerepet szán a magyarországi belső égésű motorok gyártásának.",
+        "category": "Általános",
+        "published_at": 1796358900
+      }
+    ]
+  },
+  {
+    "group_id": "group_ef0718d6c8",
+    "category": "Kultúra",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Rakéta.hu",
+        "title": "Győrben elindult a 333 lóerős, lágyhibrid rendszerrel is kombinálható motorblokk-változat sorozatgyártása",
+        "link": "https://raketa.hu/gyor-audi-motorblokk-sorozatgyartas/",
+        "image": "https://raketa.hu/uploads/2026/12/audi1.jpg",
+        "summary": "A győri Audi-gyárban már idén márciusban elkészült a tízmilliomodik EA888 motor, most pedig elindult a nagy teljesítményű LK3 változat sorozatgyártása. Az új motorblokk Audi, Volkswagen és Cupra modellekbe kerül majd.",
+        "category": "Kultúra",
+        "published_at": 1796359094
+      }
+    ]
+  },
+  {
+    "group_id": "group_0cd819979b",
+    "category": "Bulvár",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Femina",
+        "title": "Karácsonyi képeslapra illik Arnold Schwarzenegger 27 évvel fiatalabb párjának fotója: Heather gyönyörű, szőke nő",
+        "link": "https://femina.hu/karacsony/arnold-schwarzenegger-27-evvel-fiatalabb-parja-heather-karacsonyi-kepeslap-foto/",
+        "image": "https://femina.hu/neon/media/renditions/440/440015/c583078b10c95cf4.jpg",
+        "summary": "Arnold Schwarzenegger és fiatalabb párja csodásan festettek együtt a karácsonyi premieren.",
+        "category": "Bulvár",
+        "published_at": 1796358900
       }
     ]
   }
