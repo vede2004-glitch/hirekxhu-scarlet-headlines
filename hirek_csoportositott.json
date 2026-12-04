@@ -1,48 +1,5 @@
 [
   {
-    "group_id": "group_16fd8bcf5c",
-    "category": "Politika",
-    "articles_count": 4,
-    "articles": [
-      {
-        "source": "Telex - Belföld",
-        "title": "Korrupcióellenes konferenciát rendezne Magyarország 2028-ban",
-        "link": "https://telex.hu/belfold/2026/12/03/international-anti-corruption-conference-2028-korrupcioellenes-konferencia",
-        "image": "https://assets.telex.hu/images/20261203/1796334042-temp-7586909lh6g2edelkma_cimlap-normal.jpg",
-        "summary": "A Magyar Közlönyben megjelent határozat szerint az ügyben Orbán Anitának kell benyújtania a szervezethez a szándéknyilatkozatot, méghozzá azonnal.",
-        "category": "Politika",
-        "published_at": 1796334123
-      },
-      {
-        "source": "HVG - Itthon",
-        "title": "Korrupcióellenes világkonferenciát rendezne a kormány",
-        "link": "https://hvg.hu/itthon/20261204_korrupcioellenes-vilagkonferenciat-rendezne-a-kormany",
-        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/bdb09744-ca0c-42e0-9ebc-86e3a99d111b.jpg",
-        "summary": "Benyújtották a szándéknyilatkozatot, hogy Budapesten tartsák a 2028-as Nemzetközi Korrupcióellenes Konferenciát",
-        "category": "Politika",
-        "published_at": 1796368298
-      },
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "A kormány megrendezné a Nemzetközi Korrupcióellenes Konferenciát",
-        "link": "https://24.hu/kozelet/2026/12/04/nemzetkozi-korrupcioellenes-konferencia-2028-palyazat/",
-        "image": "https://s.24.hu/app/uploads/2026/12/dkrcs20261123012-e1796369299480-1024x577.jpg",
-        "summary": "Amennyiben Budapest elnyeri a rendezési jogot, 2001 óta először adhat otthont a visegrádi országok egyik városa az IACC konferenciának. The post A kormány megrendezné a Nemzetközi Korrupcióellenes Konferenciát first appeared on 24.hu.",
-        "category": "Politika",
-        "published_at": 1796369521
-      },
-      {
-        "source": "Index - Címlap",
-        "title": "Nemzetközi korrupcióellenes konferenciát rendezhetnek Magyarországon",
-        "link": "https://index.hu/belfold/2026/12/04/korrupcioellenes-vilagkonferencia-szandeknyilatkozat-kormany-esemeny/",
-        "image": "https://kep.index.hu/1/0/7144/71443/714434/71443453_5267919_7bbac22d8861da123ad42c87b639719d_wm.jpg",
-        "summary": "Benyújtották a szándéknyilatkozatot.",
-        "category": "Általános",
-        "published_at": 1796374380
-      }
-    ]
-  },
-  {
     "group_id": "group_23274a5eb6",
     "category": "Politika",
     "articles_count": 1,
@@ -2485,6 +2442,40 @@
     ]
   },
   {
+    "group_id": "group_16fd8bcf5c",
+    "category": "Politika",
+    "articles_count": 3,
+    "articles": [
+      {
+        "source": "HVG - Itthon",
+        "title": "Korrupcióellenes világkonferenciát rendezne a kormány",
+        "link": "https://hvg.hu/itthon/20261204_korrupcioellenes-vilagkonferenciat-rendezne-a-kormany",
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/bdb09744-ca0c-42e0-9ebc-86e3a99d111b.jpg",
+        "summary": "Benyújtották a szándéknyilatkozatot, hogy Budapesten tartsák a 2028-as Nemzetközi Korrupcióellenes Konferenciát",
+        "category": "Politika",
+        "published_at": 1796368298
+      },
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "A kormány megrendezné a Nemzetközi Korrupcióellenes Konferenciát",
+        "link": "https://24.hu/kozelet/2026/12/04/nemzetkozi-korrupcioellenes-konferencia-2028-palyazat/",
+        "image": "https://s.24.hu/app/uploads/2026/12/dkrcs20261123012-e1796369299480-1024x577.jpg",
+        "summary": "Amennyiben Budapest elnyeri a rendezési jogot, 2001 óta először adhat otthont a visegrádi országok egyik városa az IACC konferenciának. The post A kormány megrendezné a Nemzetközi Korrupcióellenes Konferenciát first appeared on 24.hu.",
+        "category": "Politika",
+        "published_at": 1796369521
+      },
+      {
+        "source": "Index - Címlap",
+        "title": "Nemzetközi korrupcióellenes konferenciát rendezhetnek Magyarországon",
+        "link": "https://index.hu/belfold/2026/12/04/korrupcioellenes-vilagkonferencia-szandeknyilatkozat-kormany-esemeny/",
+        "image": "https://kep.index.hu/1/0/7144/71443/714434/71443453_5267919_7bbac22d8861da123ad42c87b639719d_wm.jpg",
+        "summary": "Benyújtották a szándéknyilatkozatot.",
+        "category": "Általános",
+        "published_at": 1796374380
+      }
+    ]
+  },
+  {
     "group_id": "group_ae2c2fd44d",
     "category": "Politika",
     "articles_count": 1,
@@ -3555,7 +3546,7 @@
         "image": "https://raketa.hu/uploads/2026/10/threat.jpg",
         "summary": "A hatóságok korábban azt írták, hogy komoly következményekkel járó, súlyos incidens történt csütörtök este az atomfizikai kutatóközpontban, de a lakosság és a környezet nincs veszélyben.",
         "category": "Kultúra",
-        "published_at": 1796420326
+        "published_at": 1796420664
       }
     ]
   },
@@ -13273,7 +13264,7 @@
         "image": "https://raketa.hu/uploads/2026/12/windows11.jpg",
         "summary": "A Microsoft már a Windows következő nagy frissítésén dolgozik, amely a tervek szerint 2027 második felében érkezhet meg.",
         "category": "Kultúra",
-        "published_at": 1796420326
+        "published_at": 1796420664
       }
     ]
   }
