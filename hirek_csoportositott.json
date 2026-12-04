@@ -59,22 +59,6 @@
     ]
   },
   {
-    "group_id": "group_21c6ae9b88",
-    "category": "Kultúra",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Index - Címlap",
-        "title": "Sürgős figyelmeztetést adtak ki a techóriások, rejtélyes problémára bukkanhattak",
-        "link": "https://index.hu/techtud/2026/12/03/techoriasok-figyelmeztetes-serulekenyseg-ai-titkositas/",
-        "image": "https://kep.index.hu/1/0/7280/72808/728087/72808775_5363521_06e3ca107a5407ee6ed6d73d04bf85fe_wm.jpg",
-        "summary": "Nyolc vezető vállalat – így az OpenAI, a Microsoft, a Google és az Apple – azonnali fellépést sürget.",
-        "category": "Kultúra",
-        "published_at": 1796298480
-      }
-    ]
-  },
-  {
     "group_id": "group_cc1a2332fa",
     "category": "Politika",
     "articles_count": 1,
@@ -87,47 +71,6 @@
         "summary": "\"Pár napon belül pontot teszünk erre az ügyre is” - üzente meg.",
         "category": "Politika",
         "published_at": 1796299440
-      }
-    ]
-  },
-  {
-    "group_id": "group_f3768dedb0",
-    "category": "Általános",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "Négy nap alatt 26-szor sértett törvényt hírek kommentálásával a régi M1 Híradó",
-        "link": "https://24.hu/belfold/2026/12/03/m1-hirado-kozmedia-torvenysertes/",
-        "image": "https://s.24.hu/app/uploads/2026/12/magyarp-e1776233976613-1140x641-1-1024x576.png",
-        "summary": "Az egyik adásban például politikai hír részeként Magyar Péterre utalva elhangzott az „elhallgatta” és a „kínos” kifejezés. The post Négy nap alatt 26-szor sértett törvényt hírek kommentálásával a régi M1 Híradó first appeared on 24.hu.",
-        "category": "Általános",
-        "published_at": 1796298600
-      }
-    ]
-  },
-  {
-    "group_id": "group_d5422e1cd1",
-    "category": "Kultúra",
-    "articles_count": 2,
-    "articles": [
-      {
-        "source": "HWSW",
-        "title": "Most a titkosítási eljárások miatt kongatják a vészharangot a techcégek",
-        "link": "https://www.hwsw.hu/hirek/71283/kiberbiztonsag-titkositas-kozos-nyilatkozat-hatosag-nsa-amazon-anthropic-apple-cloudflare-microsoft-google-openai-oracle.html",
-        "image": "",
-        "summary": "Az amerikai iparági szereplők a fejlettebb titkosítási eljárásokra történő azonnali átállást sürgetik.",
-        "category": "Kultúra",
-        "published_at": 1796298376
-      },
-      {
-        "source": "Telex - Belföld",
-        "title": "Titkosítási fejlesztéseket sürgetnek a legnagyobb techcégek a mesterséges intelligencia fejlődése miatt",
-        "link": "https://telex.hu/techtud/2026/12/03/mesterseges-intelligencia-biztonsagi-rendszerek-azonnali-javitas-techcegek-microsoft-google-anthropic-openai",
-        "image": "https://assets.telex.hu/images/20261203/1796299987-temp-bbpnucknko60egdjeom_cimlap-normal.jpg",
-        "summary": "A többek között a banki átutalásoknál is használt titkosítási szabványok szigorítását sürgeti például a Microsoft, a Google, az OpenAI és az Anthropic is.",
-        "category": "Politika",
-        "published_at": 1796303095
       }
     ]
   },
@@ -217,22 +160,6 @@
         "summary": "Az intézkedés a szentendrei, a ráckevei és a csepeli HÉV-et, valamint több kelet-magyarországi és dunántúli InterCity-járatot is érinthet.",
         "category": "Politika",
         "published_at": 1796298810
-      }
-    ]
-  },
-  {
-    "group_id": "group_f099294073",
-    "category": "Általános",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "Közös vészjelzést tettek közzé a világ vezető techcégei",
-        "link": "https://24.hu/tech/2026/12/03/kozos-figyelmeztetes-anthropic-google-microsoft-openai/",
-        "image": "https://s.24.hu/app/uploads/2026/12/gettyimages-2248391216-e1796298450603-1024x577.jpg",
-        "summary": "Mindez pár nappal azután történik, hogy az Anthropic bejelentette: a modellje hibákat talált a világ legkifinomultabb titkosítási technológiáiban. The post Közös vészjelzést tettek közzé a világ vezető techcégei first appeared on 24.hu.",
-        "category": "Általános",
-        "published_at": 1796298632
       }
     ]
   },
@@ -1096,7 +1023,7 @@
   {
     "group_id": "group_e8caf8ea0e",
     "category": "Bulvár",
-    "articles_count": 25,
+    "articles_count": 26,
     "articles": [
       {
         "source": "Femina",
@@ -1322,6 +1249,15 @@
         "summary": "Magyar Péter saját bevallása szerint gyenge a szerencsejátékban, ezért nem tippelgetne, hogy lesz-e előrehozott választás, de szerinte igény lenne rá olyan településeken, ahol fideszesen janicsárok a polgármesterek. The post Magyar Péter: Nem biztos, hogy újra kampányra van szükség first appeared on 24.hu.",
         "category": "Politika",
         "published_at": 1796383632
+      },
+      {
+        "source": "Index - Címlap",
+        "title": "Magyar Péter: A Tavaszi szélhez semmi köze nincs a Tiszának",
+        "link": "https://index.hu/belfold/2026/12/04/kormanyzati-sajtotajekoztato-magyar-peter-kormany-bejelentes/magyar-peter-a-tavaszi-szelhez-semmi-koze-nincs-a-tiszanak/",
+        "image": "https://kep.index.hu/1/0/7282/72823/728235/72823573_15d601b23f32684dfcae4cae90db06ab_wm.jpg",
+        "summary": "",
+        "category": "Politika",
+        "published_at": 1796384643
       }
     ]
   },
@@ -1570,6 +1506,22 @@
     ]
   },
   {
+    "group_id": "group_d5422e1cd1",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Telex - Belföld",
+        "title": "Titkosítási fejlesztéseket sürgetnek a legnagyobb techcégek a mesterséges intelligencia fejlődése miatt",
+        "link": "https://telex.hu/techtud/2026/12/03/mesterseges-intelligencia-biztonsagi-rendszerek-azonnali-javitas-techcegek-microsoft-google-anthropic-openai",
+        "image": "https://assets.telex.hu/images/20261203/1796299987-temp-bbpnucknko60egdjeom_cimlap-normal.jpg",
+        "summary": "A többek között a banki átutalásoknál is használt titkosítási szabványok szigorítását sürgeti például a Microsoft, a Google, az OpenAI és az Anthropic is.",
+        "category": "Politika",
+        "published_at": 1796303095
+      }
+    ]
+  },
+  {
     "group_id": "group_b963fe1023",
     "category": "Gazdaság",
     "articles_count": 1,
@@ -1716,7 +1668,7 @@
   {
     "group_id": "group_d7eeb73c86",
     "category": "Politika",
-    "articles_count": 5,
+    "articles_count": 6,
     "articles": [
       {
         "source": "Telex - Belföld",
@@ -1762,6 +1714,15 @@
         "summary": "Az Állami Számvevőszék elnöke egy ősi bölcsességgel reagált a miniszterelnök személyeskedő bejegyzésére.",
         "category": "Politika",
         "published_at": 1796328398
+      },
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Magyar: Ne csináljunk Krisztusból bohócot, a Tavaszi szélhez semmi köze a Tiszának",
+        "link": "https://24.hu/belfold/2026/12/04/magyar-ne-csinaljunk-krisztusbol-bohocot-a-tavaszi-szelhez-semmi-koze-a-tiszanak/",
+        "image": "https://s.24.hu/app/uploads/2026/12/d__hr20261104007-e1796378215617-1024x575.jpg",
+        "summary": "A 24.hu arról kérdezte Magyart, a miniszterelnöknek van-e konkrét információja arra, hogy oligarchák lobbiztak az alkotmánybíróságnál, mielőtt alkotmányellenesnek nyilvánították a Tisza vagyonvédelmi törvényjavaslatát. The post Magyar: Ne csináljunk Krisztusból bohócot, a Tavaszi szélhez semmi köze a Tiszának first appeared on 24.hu.",
+        "category": "Politika",
+        "published_at": 1796384581
       }
     ]
   },
@@ -8318,7 +8279,7 @@
   {
     "group_id": "group_e6a0efd02e",
     "category": "Politika",
-    "articles_count": 3,
+    "articles_count": 4,
     "articles": [
       {
         "source": "Magyar Nemzet",
@@ -8346,6 +8307,15 @@
         "summary": "Molnár Zoltán szeretné tudni, kik lettek kihúzva az ügy aktáiból.",
         "category": "Politika",
         "published_at": 1796378189
+      },
+      {
+        "source": "ATV",
+        "title": "„Jogunk van tudni, mi történt” – feljelentést tesz a Tisza frakcióvezető-helyettese a Völner–Schadl-ügyben",
+        "link": "https://www.atv.hu/belfold/20261204/feljelent-tisza-volner-schadl-ugy/",
+        "image": "https://www.youtube.com/embed/vDRxHe2kMSE",
+        "summary": "Hivatali visszaélés és bűnpártolás gyanúja miatt ismeretlen tettes ellen a végrehajtási visszaélések kapcsán tesz feljelentést Molnár Zoltán, a Tisza frakcióvezető-helyettese.",
+        "category": "Politika",
+        "published_at": 1796384820
       }
     ]
   },
@@ -10612,7 +10582,7 @@
   {
     "group_id": "group_5ef10a1a69",
     "category": "Általános",
-    "articles_count": 1,
+    "articles_count": 2,
     "articles": [
       {
         "source": "24.hu - Legfrissebb",
@@ -10622,6 +10592,15 @@
         "summary": "Erről érdemes mindenkinek tudnia, aki az elkövetkező időszakban a ferihegyi reptérről repül. The post Mostanában repül? Ezt javasolja a kézipoggyásszal utazóknak a Budapest Airport first appeared on 24.hu.",
         "category": "Általános",
         "published_at": 1796376742
+      },
+      {
+        "source": "Femina",
+        "title": "Csak kézipoggyásszal repülsz mostanában? Fontos dologra figyelmeztet a Budapest Airport",
+        "link": "https://femina.hu/karacsony/kezipoggyasz-repules-budapest-airport-figyelmeztetes/",
+        "image": "https://femina.hu/neon/media/renditions/440/440275/7b71c5cd26597085.jpg",
+        "summary": "Fontos dolgot javasol a Budapest Liszt Ferenc Nemzetközi Repülőtér a csak kézipoggyásszal utazóknak.",
+        "category": "Bulvár",
+        "published_at": 1796385000
       }
     ]
   },
@@ -10680,7 +10659,7 @@
         "image": "https://pcdn.hu/articles/images-xl/d/_/p/d-prg20261204001-875354.jpg",
         "summary": "Az Alkotmányvédelmi Hivatal belső vizsgálata során negyven ügyben találtak bűncselekményre utaló információkat – közölte pénteki sajtótájékoztatóján Magyar Péter. A miniszterelnök szerint az előző kormány idején politikai utasításra figyeltek meg kormánykritikus közéleti szereplőket, köztük a Tisza politikusait is. A párt kezdeményezi a parlament nemzetbiztonsági bizottságának összehívását, miután a védelmi kabinet két titkos jelentést tárgyalt meg a csádi misszióról és a hivatal politikai célú felhasználásáról. Magyar Péter azt is bejelentette, hogy január 15-ig lehet véleményezni az új alkotmány előkészítésének szabályairól szóló törvénytervezetet, maga az alkotmányozás pedig várhatóan legalább egy évig tart. A miniszterelnök bejelentéseit élőben közvetítjük a Portfolio-n.",
         "category": "Politika",
-        "published_at": 1796384520
+        "published_at": 1796384820
       }
     ]
   },
@@ -12940,6 +12919,118 @@
         "summary": "Melania Trump olyan stílusos és gyönyörű volt, amikor fogadta a Fehér Ház hatalmas karácsonyfáját, hogy a szavunk is elállt tőle.",
         "category": "Politika",
         "published_at": 1796384400
+      }
+    ]
+  },
+  {
+    "group_id": "group_90fa93c5f8",
+    "category": "Általános",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Index - Címlap",
+        "title": "A lakhatásban, az energetikában és a közlekedésben is érezhető lehet az infrastrukturális alap hatása",
+        "link": "https://index.hu/belfold/2026/12/04/kormanyzati-sajtotajekoztato-magyar-peter-kormany-bejelentes/a-lakhatasban-az-energetikaban-es-a-kozlekedesben-is-erezheto-lehet-az-infrastrukturalis-alap-hatasa/",
+        "image": "",
+        "summary": "",
+        "category": "Általános",
+        "published_at": 1796384857
+      }
+    ]
+  },
+  {
+    "group_id": "group_a6e87a31e7",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Index - Címlap",
+        "title": "Újabb részletek derülhetnek ki a Gundalf-ügyről",
+        "link": "https://index.hu/belfold/2026/12/04/gundalf-henry-alkotmanyvedelmi-hivatal-vizsgalat-bejelentes/",
+        "image": "https://kep.index.hu/1/0/7282/72823/728232/72823235_5364475_4a832cc1b1f6bae0b4984286fbfa2163_wm.jpg",
+        "summary": "Lefolytatták a vizsgálatot az AH-nál, mely Magyar Péter szerint súlyos szakmai hibákat vétett.",
+        "category": "Politika",
+        "published_at": 1796384760
+      }
+    ]
+  },
+  {
+    "group_id": "group_6ab288aabc",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Telex - Belföld",
+        "title": "Orbán Viktor titkársága a csádi misszióról: Orbán Gáspár parancsot teljesített, a hazáját szolgálta",
+        "link": "https://telex.hu/belfold/2026/12/04/orban-vitkor-titkarsaga-a-csadi-missziorol-orban-gaspar-parancsot-teljesitett-a-hazajat-szolgalta",
+        "image": "https://assets.telex.hu/images/20260404/1775309284-temp-lpbvk40iucoieggafdh_cimlap-normal.jpg",
+        "summary": "Azt írták, annak idején Ruszin-Szendi Romulusz indította el a folyamatot.",
+        "category": "Politika",
+        "published_at": 1796384849
+      }
+    ]
+  },
+  {
+    "group_id": "group_357e70ce4d",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "444.hu",
+        "title": "Elégedetlenek a kórházvezetők a NER sok száz milliárdos közbeszerzéseket szerző takarítócégével, átalakítja a rendszert a kormány",
+        "link": "https://444.hu/2026/12/04/elegedetlenek-a-korhazvezetok-a-ner-sok-szaz-milliardos-kozbeszerzeseket-szerzo-takaritocegevel-atalakitja-a-rendszert-a-kormany?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+        "image": "",
+        "summary": "A kormány átalakítja az egészségügyi intézmények takarítási, karbantartási és üzemeltetési rendszerét, jelent meg a héten a Magyar Közlönyben. Hegedűs Zsolt egészségügyi miniszter szerint minderre azé...",
+        "category": "Politika",
+        "published_at": 1796384682
+      }
+    ]
+  },
+  {
+    "group_id": "group_0622862ab4",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Hír TV",
+        "title": "Mikulások és krampuszok készülnek az ünnepekre",
+        "link": "https://hirtv.origo.hu/hirtvszines/2026/12/mikulas-krampusz-unnep-karacsony-advent",
+        "image": "https://cdn.hirtv.hu/2026/12/FmurSGkRzmVdFDAQEQQ7uT9y1cZc_FDga3fQRmfSk2Y/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1oaXJ0di9pbWFnZXMvMjAyNi8xMi8wNC8zYjljNTgzYmFjMGYyODQ1YWM2MDU2YmVlNmRkNzNiZTVlZGJlMzdlNWEzMmVjNjAwNjlhZWFkOWMyMTUzNTk5.jpg",
+        "summary": "Azt is gyakorolják, hogyan köszöntsék jelnyelven a gyerekeket.",
+        "category": "Politika",
+        "published_at": 1796384940
+      }
+    ]
+  },
+  {
+    "group_id": "group_efcd88b0de",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Portfolio - Gazdaság",
+        "title": "Megszólalt Török Gábor a kormány terveiről: a ciklus legnagyobb eredménye lehet",
+        "link": "https://www.portfolio.hu/gazdasag/20261204/megszolalt-torok-gabor-a-kormany-terveirol-a-ciklus-legnagyobb-eredmenye-lehet-881384",
+        "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2266363227-875418.jpg",
+        "summary": "Társadalmi egyeztetésre bocsátotta a kormány Magyarország új alkotmányának előkészítéséről szóló törvénytervezetet. Török Gábor politikai elemző szerint ha sikerülne a kormánypárti többségen túlmutató, széles konszenzust elérni, az lenne a ciklus legnagyobb eredménye.",
+        "category": "Politika",
+        "published_at": 1796384880
+      }
+    ]
+  },
+  {
+    "group_id": "group_605d215c07",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "HVG - Tudomány & Tech",
+        "title": "Gigabüntetést kaphat a Meta az EU-tól, mert nem tesz eleget a csaló hirdetések visszaszorításáért",
+        "link": "https://hvg.hu/tudomany/20261204_europai-bizottsag-elozetes-vizsgalat-meta-facebook-instagram-csalo-hirdetesek",
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/1edc8af7-7f76-4b66-8066-95e76ce07dcc.jpg",
+        "summary": "A felhasználóknak anélkül kell tudniuk használni a Facebookot és az Instagramot, hogy tartaniuk kellene a csalásoktól – hangsúlyozza az Európai Bizottság, amely most közzétette az előzetes vizsgálati eredményeit.",
+        "category": "Politika",
+        "published_at": 1796384644
       }
     ]
   }
