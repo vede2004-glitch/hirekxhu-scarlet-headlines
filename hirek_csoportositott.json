@@ -1,30 +1,5 @@
 [
   {
-    "group_id": "group_b58756d44c",
-    "category": "Politika",
-    "articles_count": 2,
-    "articles": [
-      {
-        "source": "Vadhajtások",
-        "title": "Őrizetbe vették az orosz köztévé egyik tudósítóját Washingtonban",
-        "link": "https://www.vadhajtasok.hu/2026/12/03/orizetbe-vettek-az-orosz-kozteve-egyik-tudositojat-washingtonban",
-        "image": "",
-        "summary": "Oroszország amerikai képviselete vizsgálja az eset körülményeit, és kapcsolatban áll Mihail Akincsenko hozzátartozóival.",
-        "category": "Politika",
-        "published_at": 1796322780
-      },
-      {
-        "source": "Index - Címlap",
-        "title": "Őrizetbe vett az ICE egy orosz újságírót, Moszkva válaszlépéseket helyezett kilátásba",
-        "link": "https://index.hu/kulfold/2026/12/04/washington-orosz-ujsagiro-orizetbe-vetel-ice-moszkva-reakcio/",
-        "image": "https://kep.index.hu/1/0/6739/67393/673930/67393053_4975819_32aa39d13b9e539e60e8bf78872f6df7_wm.jpg",
-        "summary": "Washington szerint szankcionált csatornának dolgozott a tudósító.",
-        "category": "Általános",
-        "published_at": 1796385660
-      }
-    ]
-  },
-  {
     "group_id": "group_4275490c47",
     "category": "Kultúra",
     "articles_count": 1,
@@ -73,19 +48,51 @@
     ]
   },
   {
-    "group_id": "group_18518c8f2c",
+    "group_id": "group_89a4c0af6e",
     "category": "Általános",
-    "articles_count": 14,
+    "articles_count": 2,
     "articles": [
       {
         "source": "Index - Címlap",
-        "title": "Négy magyar állampolgár halt meg Olaszországban egy közlekedési balesetben",
-        "link": "https://index.hu/kulfold/2026/12/03/olaszorszag-autopalya-halalos-baleset-magyarok-auto-kamion/",
-        "image": "https://kep.index.hu/1/0/6926/69263/692637/69263793_5111641_cb0079e84ae384a5ccf1c0b3a1ce99c0_wm.jpg",
-        "summary": "Az autópálya-rendőrség vizsgálja a pontos körülményeket.",
+        "title": "Káosz Kijevben, orosz drón csapódott egy civilekkel teli bevásárlóközpontba",
+        "link": "https://index.hu/kulfold/2026/12/03/orosz-ukran-haboru-ukrajna-kijev-kaosz-tamadasok-civilek-halalos-aldozatok/",
+        "image": "https://kep.index.hu/1/0/7281/72815/728150/72815035_5363907_13193e74ec03901d300a03fda39e77a8_wm.jpg",
+        "summary": "Országszerte egy nap alatt 24 ember halt meg és mintegy 100 megsebesült.",
         "category": "Általános",
-        "published_at": 1796322840
+        "published_at": 1796323260
       },
+      {
+        "source": "Vadhajtások",
+        "title": "Káosz Kijevben, orosz drón csapódott egy civilekkel teli bevásárlóközpontba",
+        "link": "https://www.vadhajtasok.hu/2026/12/03/kaosz-kijevben-orosz-dron-csapodott-egy-civilekkel-teli-bevasarlokozpontba",
+        "image": "",
+        "summary": "Csütörtökön ismét orosz légitámadások értek több ukrán várost: Kijevben civil áldozatokat követelt egy csapás, miközben Harkivban és Zaporizzsjában is halálos támadásokról érkeztek jelentések. A harctéri események mellett Brüsszelben a NATO...",
+        "category": "Politika",
+        "published_at": 1796328480
+      }
+    ]
+  },
+  {
+    "group_id": "group_b13024d448",
+    "category": "Általános",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Index - Címlap",
+        "title": "Éveket kell várni a diagnózisra, de a magyar egyetemista találmánya áttörést hozhat",
+        "link": "https://index.hu/belfold/2026/12/03/adhd-figyelemzavar-egyetemista-tanulmany-dij-diagnozis/",
+        "image": "https://kep.index.hu/1/0/7279/72790/727902/72790215_5362253_3b7c0a07141d499ed1c4ecf3ffb35a7f_wm.jpg",
+        "summary": "A díjnyertes projektet a gyermekpszichiáterek is nagy érdeklődéssel figyelik.",
+        "category": "Általános",
+        "published_at": 1796323140
+      }
+    ]
+  },
+  {
+    "group_id": "group_18518c8f2c",
+    "category": "Általános",
+    "articles_count": 13,
+    "articles": [
       {
         "source": "24.hu - Legfrissebb",
         "title": "Négy magyar férfi halt meg egy balesetben Trieszt környékén",
@@ -202,79 +209,6 @@
         "summary": "A Külügyminisztérium minden hozzátartozóval felvette a kapcsolatot, és segítséget nyújt az elhunyt magyar állampolgárok hazaszállításában.",
         "category": "Politika",
         "published_at": 1796398560
-      }
-    ]
-  },
-  {
-    "group_id": "group_45bda4bfe3",
-    "category": "Politika",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Magyar Nemzet",
-        "title": "Teljes átalakítás jön az egyik legfontosabb hatóság vezetőségében, már meg is jelent a törvényjavaslat",
-        "link": "https://magyarnemzet.hu/gazdasag/2026/12/teljes-atalakitas-jon-az-egyik-legfontosabb-hatosag-vezetosegeben-mar-meg-is-jelent-a-torvenyjavaslat?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-        "image": "https://cdn.magyarnemzet.hu/2026/12/glhdI9JM_3s8u1CJMLcgGvSqH6TL7mnCdsnqyctSIJc/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTIvMDMvMzE0YjFkZWQ5ZDZlMWQ3NWE3MmZiNWRjNjJiYjU1ZDZjYmZjMjljNDMwZjE5ZTVhM2RmY2M1NzNmYTNmYmQzZg.jpg",
-        "summary": "Törvénnyel rövidítené le egy független hatóság vezetőinek mandátumát a Tisza.",
-        "category": "Politika",
-        "published_at": 1796323004
-      }
-    ]
-  },
-  {
-    "group_id": "group_2cc5f81a89",
-    "category": "Politika",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Magyar Nemzet",
-        "title": "Árulkodó üzenet a Fradi mezén, nem záporoztak a helyzetek a fővárosi rangadón",
-        "link": "https://magyarnemzet.hu/sport/2026/12/ftc-kispest-honved-fradi-corbu-mvm-letakart-szponzor?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-        "image": "https://cdn.magyarnemzet.hu/2026/12/nQsXXT2uQmCSu7ww_tMQahlnB_wqA62M1mlOO0iRWAE/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTIvMDMvYjIyNTQzNGYxNWQ3MDJiYTUwOWEyNjRhNGQ2M2M1OTI1MWY5YzRmN2Y4ZmMwYWMzNjAxNGEyMzA0MmZkMDQ2ZA.jpg",
-        "summary": "Vasárnap újra összecsap a Ferencváros és a Kispest.",
-        "category": "Politika",
-        "published_at": 1796322940
-      }
-    ]
-  },
-  {
-    "group_id": "group_89a4c0af6e",
-    "category": "Általános",
-    "articles_count": 2,
-    "articles": [
-      {
-        "source": "Index - Címlap",
-        "title": "Káosz Kijevben, orosz drón csapódott egy civilekkel teli bevásárlóközpontba",
-        "link": "https://index.hu/kulfold/2026/12/03/orosz-ukran-haboru-ukrajna-kijev-kaosz-tamadasok-civilek-halalos-aldozatok/",
-        "image": "https://kep.index.hu/1/0/7281/72815/728150/72815035_5363907_13193e74ec03901d300a03fda39e77a8_wm.jpg",
-        "summary": "Országszerte egy nap alatt 24 ember halt meg és mintegy 100 megsebesült.",
-        "category": "Általános",
-        "published_at": 1796323260
-      },
-      {
-        "source": "Vadhajtások",
-        "title": "Káosz Kijevben, orosz drón csapódott egy civilekkel teli bevásárlóközpontba",
-        "link": "https://www.vadhajtasok.hu/2026/12/03/kaosz-kijevben-orosz-dron-csapodott-egy-civilekkel-teli-bevasarlokozpontba",
-        "image": "",
-        "summary": "Csütörtökön ismét orosz légitámadások értek több ukrán várost: Kijevben civil áldozatokat követelt egy csapás, miközben Harkivban és Zaporizzsjában is halálos támadásokról érkeztek jelentések. A harctéri események mellett Brüsszelben a NATO...",
-        "category": "Politika",
-        "published_at": 1796328480
-      }
-    ]
-  },
-  {
-    "group_id": "group_b13024d448",
-    "category": "Általános",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Index - Címlap",
-        "title": "Éveket kell várni a diagnózisra, de a magyar egyetemista találmánya áttörést hozhat",
-        "link": "https://index.hu/belfold/2026/12/03/adhd-figyelemzavar-egyetemista-tanulmany-dij-diagnozis/",
-        "image": "https://kep.index.hu/1/0/7279/72790/727902/72790215_5362253_3b7c0a07141d499ed1c4ecf3ffb35a7f_wm.jpg",
-        "summary": "A díjnyertes projektet a gyermekpszichiáterek is nagy érdeklődéssel figyelik.",
-        "category": "Általános",
-        "published_at": 1796323140
       }
     ]
   },
@@ -597,22 +531,6 @@
         "summary": "Külföldi tőke, magyar gazdaság: kié a döntés és a haszon végül?",
         "category": "Politika",
         "published_at": 1796407200
-      }
-    ]
-  },
-  {
-    "group_id": "group_66b5ebfe38",
-    "category": "Gazdaság",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Világgazdaság",
-        "title": "Összeomlott a kakaó felvásárlási ára, a Magyarországon is jelen lévő kiskerlánc lépett közbe – kiderült, mit éreznek meg ebből a vásárlók",
-        "link": "https://www.vg.hu/nemzetkozi-gazdasag/2026/12/lidl-kakao-felvasarlasi-ar-elefantcsontpart?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-        "image": "https://cdn.vg.hu/2026/12/fZfzGtlv76qPnUcQ3C7FAthGL-6GoCK3jVjzmESwgJg/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC12aWxhZ2dhemRhc2FnL2ltYWdlcy8yMDI2LzEyLzAzLzQxMzdmZTZkZTNmNWI5ZjI4ZmQ2ZTZhZjQxMjJlOTIwZGI5NTMwZjVkOTBmN2M5NzkzZmVkYTk4ZDU3NTI2MmM.jpg",
-        "summary": "A csokoládégyártók fellélegezhetnek, a kakaótermelők viszont bajban vannak",
-        "category": "Gazdaság",
-        "published_at": 1796322906
       }
     ]
   },
@@ -1080,7 +998,7 @@
   {
     "group_id": "group_864afd7ca8",
     "category": "Gazdaság",
-    "articles_count": 4,
+    "articles_count": 5,
     "articles": [
       {
         "source": "Portfolio - Befektetés",
@@ -1117,6 +1035,15 @@
         "summary": "A mesterséges intelligencia matematikai felfedezései veszélyeztethetik a titkosítási rendszereket. Szabó Dávid alapkezelő szerint legrosszabb esetben például a kártyás fizetés is lehetetlenné válna.",
         "category": "Politika",
         "published_at": 1796396365
+      },
+      {
+        "source": "Portfolio - Befektetés",
+        "title": "Olyan történt a bitcoinnal, amire már két éve nem volt példa",
+        "link": "https://www.portfolio.hu/befektetes/20261204/olyan-tortent-a-bitcoinnal-amire-mar-ket-eve-nem-volt-pelda-881528",
+        "image": "https://cdn.portfolio.hu/articles/images-xl/c/r/y/crypto-494400.jpg",
+        "summary": "Két év után először csúszott 50 ezer dollár alá a bitcoin árfolyama, miután a befektetőket megrémisztette a hírszerző ügynökségek és a technológiai óriásvállalatok figyelmeztetése. A pánikot az a félelem váltotta ki, hogy a mesterséges intelligencia a jövőben képes lehet feltörni a kriptovaluták alapját jelentő titkosítást - tudósított a CNBC.",
+        "category": "Gazdaság",
+        "published_at": 1796409000
       }
     ]
   },
@@ -8190,7 +8117,7 @@
   {
     "group_id": "group_53fa9c3936",
     "category": "Általános",
-    "articles_count": 2,
+    "articles_count": 3,
     "articles": [
       {
         "source": "24.hu - Legfrissebb",
@@ -8209,6 +8136,15 @@
         "summary": "Jelentős szigorításra készülhetnek az elektromos rollerek használói Magyarországon. A kormány két kategóriába sorolná a járműveket, és a sebességüktől függően különböző korhatárokat, sisakviselési és jogosítvány-követelményeket vezetne be. A tervek szerint a 14 év alattiak egyáltalán nem használhatnának elektromos rollert, a gyorsabb típusok vezetéséhez pedig legalább AM kategóriás jogosítványra lenne szükség. Mutatjuk, milyen szabályokra kell felkészülni 2027-től. The post 14 év alatt tilos, a gyorsabb rollerekhez jogosítvány kell: így változnának a szabályok first appeared on nlc.",
         "category": "Politika",
         "published_at": 1796396580
+      },
+      {
+        "source": "Telex - Belföld",
+        "title": "Megjelent a motoros rollerek régen várt szabályozása, így lehet vezethetni őket ezentúl",
+        "link": "https://telex.hu/belfold/2026/12/04/motoros-roller-szabalyozas-magyar-kozlony",
+        "image": "https://assets.telex.hu/images/20261204/1796408630-temp-bgc2scj7vo13ajkoklf_cimlap-normal.jpg",
+        "summary": "Megkülönböztetik a kis és nagy teljesítményű rollereket, a rendelet január elsején lép hatályba.",
+        "category": "Politika",
+        "published_at": 1796408777
       }
     ]
   },
@@ -8959,6 +8895,22 @@
         "summary": "Terven felüli karbantartást végeznek szombattól. Ezzel együtt már másfél blokk esik ki a termelésből.",
         "category": "Gazdaság",
         "published_at": 1796385381
+      }
+    ]
+  },
+  {
+    "group_id": "group_b58756d44c",
+    "category": "Általános",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Index - Címlap",
+        "title": "Őrizetbe vett az ICE egy orosz újságírót, Moszkva válaszlépéseket helyezett kilátásba",
+        "link": "https://index.hu/kulfold/2026/12/04/washington-orosz-ujsagiro-orizetbe-vetel-ice-moszkva-reakcio/",
+        "image": "https://kep.index.hu/1/0/6739/67393/673930/67393053_4975819_32aa39d13b9e539e60e8bf78872f6df7_wm.jpg",
+        "summary": "Washington szerint szankcionált csatornának dolgozott a tudósító.",
+        "category": "Általános",
+        "published_at": 1796385660
       }
     ]
   },
@@ -13332,7 +13284,7 @@
   {
     "group_id": "group_2a225189b5",
     "category": "Politika",
-    "articles_count": 1,
+    "articles_count": 2,
     "articles": [
       {
         "source": "Portfolio - Gazdaság",
@@ -13340,6 +13292,15 @@
         "link": "https://www.portfolio.hu/gazdasag/20261204/megjott-a-dontes-teljesen-uj-kresz-tablat-vezetnek-be-magyarorszagon-ujfajta-jogositvany-is-jon-881524",
         "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2161888315-elektromos-roller-e-roller-roller-mikromobilitas-e-mobilitas-varosi-kozle-843086.jpg",
         "summary": "A pénteki Magyar Közlönyben megjelent rendeletmódosítás tartalmazza az elektromos rollerekre vonatkozó közlekedési szabályokat januártól. A változtatás keretében új közlekedési tábla is megjelenhet a hazai utakon, illetve jön az M kategóriás jogosítvány.",
+        "category": "Politika",
+        "published_at": 1796408040
+      },
+      {
+        "source": "Portfolio - Gazdaság",
+        "title": "Megjött a döntés: teljesen új KRESZ-táblát vezetnek be Magyarországon",
+        "link": "https://www.portfolio.hu/gazdasag/20261204/megjott-a-dontes-teljesen-uj-kresz-tablat-vezetnek-be-magyarorszagon-881524",
+        "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2161888315-elektromos-roller-e-roller-roller-mikromobilitas-e-mobilitas-varosi-kozle-843086.jpg",
+        "summary": "A pénteki Magyar Közlönyben megjelent rendeletmódosítás tartalmazza az elektromos rollerekre vonatkozó közlekedési szabályokat januártól. A változtatás keretében új közlekedési tábla is megjelenhet a hazai utakon.",
         "category": "Politika",
         "published_at": 1796408040
       }
@@ -13486,6 +13447,54 @@
         "summary": "A két ügyvezető pedig lemond a nehéz helyzetben.",
         "category": "Általános",
         "published_at": 1796408940
+      }
+    ]
+  },
+  {
+    "group_id": "group_68030785b2",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Magyar Nemzet",
+        "title": "Azonnali hatállyal távozik a válságban lévő győri kézilabdaklub két vezetője, Görbicz Anita és Fata Edina",
+        "link": "https://magyarnemzet.hu/sport/2026/12/gyori-audi-eto-kc-fata-edina-gorbicz-anita-lemondas?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+        "image": "https://cdn.magyarnemzet.hu/2026/12/2bLO3fqmrR4TWz0Zwyo1_608l_2npk_rH2cQK5tUIi8/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTIvMDQvOTVkNWYwMjI2MWZkNjJiYmUwMjRhNDhmM2Y2MWNlYTQxYTRjMzc2N2QzNmJlNWYxNGIwMzI5YjM4NzBiMDcwZg.jpg",
+        "summary": "A két sportvezető lemondását pénteken este jelentette be a klub.",
+        "category": "Politika",
+        "published_at": 1796409191
+      }
+    ]
+  },
+  {
+    "group_id": "group_29e71f4d34",
+    "category": "Gazdaság",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Világgazdaság",
+        "title": "Vitézy Dávid pontosan megnevezte, milyen buszjáratokon drágul az utazás 2027-től – itt a teljes lista a kötelező helyjegyes vonalakról",
+        "link": "https://www.vg.hu/kozelet/2026/12/vitezy-david-volanbusz-helyjegy-autopalya-menetrend?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+        "image": "https://cdn.vg.hu/2026/12/T4IPbtn-_hJcWZQGRIfZvunhrut35reLXsBBqLMZZOw/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC12aWxhZ2dhemRhc2FnL2ltYWdlcy8yMDI2LzEyLzA0L2U1MTQ3ZmM0NDE4ODliNDk4MjJhZGUxZGMwOTYxZmZiODQ5NWU0MjI1ODhkNjU2YjRmMTFhN2JkMDg3ZTY0ZWI.jpg",
+        "summary": "Nem minden távolsági buszon kell majd helyjegyet váltani, de több fontos Budapest-vidék útvonalon új szabály lép életbe januártól.",
+        "category": "Gazdaság",
+        "published_at": 1796409300
+      }
+    ]
+  },
+  {
+    "group_id": "group_8dc6c33dea",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Világgazdaság",
+        "title": "Ez a nap is eljön: december 31-én végleg bezárja a magyarországi gyárát a külföldi multi, törölte az országot a stratégiájából – nincs két éve, hogy Szijjártó Péter átadta",
+        "link": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/nippon-paper-magyarorszag-leallas-strategia-akkumulator?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+        "image": "https://cdn.vg.hu/2026/12/eyBKBietWCrV9WKKh3EqDJKLgv4XA3_3F9SPXYE1DXE/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC12aWxhZ2dhemRhc2FnL2ltYWdlcy8yMDI2LzEyLzA0LzcwNjU2NWQyZDIyNjZiM2ZmZTc5OGQ4MzY1NzY4Y2E4MmI5ZDM3NDg5MWRjODk2ZTY3YTViYzgwNDVjYTc3ZjU.jpg",
+        "summary": "A döntés oka részben az autóipar gyenge teljesítménye.",
+        "category": "Politika",
+        "published_at": 1796409060
       }
     ]
   }
