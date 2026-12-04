@@ -32,63 +32,6 @@
     ]
   },
   {
-    "group_id": "group_b7e6c4b284",
-    "category": "Általános",
-    "articles_count": 2,
-    "articles": [
-      {
-        "source": "Index - Címlap",
-        "title": "Több mint százmillió forintot kaszált egy szerencsés nyertes a hatos lottón",
-        "link": "https://index.hu/gazdasag/2026/12/03/hatos-lotto-nyeremeny-telitalalat-szerencsejatek-sorsolas-nyeroszamok/",
-        "image": "https://kep.index.hu/1/0/7281/72816/728164/72816491_5363991_4ad1489c599e03f38ed7f9b059fa95d0_wm.jpg",
-        "summary": "Telitalálat született a csütörtöki sorsoláson.",
-        "category": "Általános",
-        "published_at": 1796330820
-      },
-      {
-        "source": "Vadhajtások",
-        "title": "Valaki 110 milliót nyert a hatos lottón",
-        "link": "https://www.vadhajtasok.hu/2026/12/03/valaki-110-milliot-nyert-a-hatos-lotton",
-        "image": "",
-        "summary": "A Szerencsejáték Zrt. tájékoztatása szerint a 49. héten megtartott hatos lottószámsorsoláson a következő számokat húzták ki:Nyerőszámok21921...",
-        "category": "Politika",
-        "published_at": 1796335800
-      }
-    ]
-  },
-  {
-    "group_id": "group_b9b1f5bdaf",
-    "category": "Általános",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "ATV",
-        "title": "Két leállás is jön az OTP-nél, az egyik napokig eltart",
-        "link": "https://www.atv.hu/egyeb/20261203/otp-leallas-ugyfelek/",
-        "image": "",
-        "summary": "Az OTP a Digitális fejlesztésekkel kapcsolatos oldalán jelentette be a tervezett leállásokat.",
-        "category": "Általános",
-        "published_at": 1796331060
-      }
-    ]
-  },
-  {
-    "group_id": "group_7dd69dc538",
-    "category": "Politika",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "444.hu",
-        "title": "Ötgólos vereséggel kezdte a kézi Eb-t a női válogatott",
-        "link": "https://444.hu/2026/12/03/otgolos-vereseggel-kezdte-a-kezi-eb-t-a-noi-valogatott?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-        "image": "",
-        "summary": "A legnehezebb csoportellenféltől, Montenegrótól kaptunk ki 33-28-ra.",
-        "category": "Politika",
-        "published_at": 1796331152
-      }
-    ]
-  },
-  {
     "group_id": "group_1b686aa9fd",
     "category": "Politika",
     "articles_count": 1,
@@ -180,22 +123,6 @@
         "summary": "A Külügyminisztérium minden hozzátartozóval felvette a kapcsolatot, és segítséget nyújt az elhunyt magyar állampolgárok hazaszállításában.",
         "category": "Politika",
         "published_at": 1796398560
-      }
-    ]
-  },
-  {
-    "group_id": "group_dbb77cc2c5",
-    "category": "Gazdaság",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Portfolio - Befektetés",
-        "title": "Csökkent az olaj ára, sorra dőlnek az amerikai kitermelési rekordok",
-        "link": "https://www.portfolio.hu/befektetes/20261203/csokkent-az-olaj-ara-sorra-dolnek-az-amerikai-kitermelesi-rekordok-881206",
-        "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2258257743-libia-koolaj-olaj-olajipar-olajtermeles-nyersolaj-energiaszektor-nyersanya-857870.jpg",
-        "summary": "Hordónként nagyjából két dollárral estek csütörtökön a nyersolaj határidős jegyzései, miután a növekvő amerikai készletek és az Egyesült Államok rekordot döntő hazai kitermelése háttérbe szorították a Perzsa-öbölben zajló hajótámadások miatti piaci aggodalmakat. A nemzetközi irányadó Brent típusú kőolaj ára 2,5 százalékkal, 92,94 dollárra csökkent, míg az amerikai West Texas Intermediate (WTI) 3 százalékos mínuszban, 84,36 dolláron zárt.",
-        "category": "Gazdaság",
-        "published_at": 1796331000
       }
     ]
   },
@@ -3477,6 +3404,22 @@
     ]
   },
   {
+    "group_id": "group_b7e6c4b284",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Vadhajtások",
+        "title": "Valaki 110 milliót nyert a hatos lottón",
+        "link": "https://www.vadhajtasok.hu/2026/12/03/valaki-110-milliot-nyert-a-hatos-lotton",
+        "image": "",
+        "summary": "A Szerencsejáték Zrt. tájékoztatása szerint a 49. héten megtartott hatos lottószámsorsoláson a következő számokat húzták ki:Nyerőszámok21921...",
+        "category": "Politika",
+        "published_at": 1796335800
+      }
+    ]
+  },
+  {
     "group_id": "group_cf4dd805ec",
     "category": "Politika",
     "articles_count": 1,
@@ -3650,7 +3593,7 @@
   {
     "group_id": "group_2fb95548d6",
     "category": "Politika",
-    "articles_count": 11,
+    "articles_count": 12,
     "articles": [
       {
         "source": "Telex - Belföld",
@@ -3750,6 +3693,15 @@
         "summary": "Oroszország egyik legzártabb városában működik az a nukleáris kutatóközpont, ahol csütörtökön súlyos incidens történt. Öten meghaltak, az intézmény szerint sem a lakosság, sem a környezet nincs veszélyben. Már a sztálini vezetés itt jelölte ki a szovjet atomfegyver kifejlesztésének központját, és Szarovban született meg a Cár-bomba is.",
         "category": "Politika",
         "published_at": 1796412767
+      },
+      {
+        "source": "Rakéta.hu",
+        "title": "Egy súlyos nukleáris üzemi baleset következtében többen is életüket vesztették Szarovban",
+        "link": "https://raketa.hu/egy-sulyos-nuklearis-uzemi-baleset-kovetkezteben-tobben-is-eletuket-vesztettek-szarovban/",
+        "image": "https://raketa.hu/uploads/2026/10/threat.jpg",
+        "summary": "A hatóságok korábban azt írták, hogy komoly következményekkel járó, súlyos incidens történt csütörtök este az atomfizikai kutatóközpontban, de a lakosság és a környezet nincs veszélyben.",
+        "category": "Kultúra",
+        "published_at": 1796417565
       }
     ]
   },
@@ -5198,7 +5150,7 @@
         "image": "https://raketa.hu/uploads/2026/12/Neuron-dendrites-1.jpg",
         "summary": "A felfedezés bizonyítja, hogy a hippokampusz hatalmas tartalékot halmoz fel ezekből a szunnyadó kapcsolatokból, ami segít megérteni, hogyan képesek a memóriahálózatok rugalmasan áthuzalozni önmagukat és felerősíteni az információkat.",
         "category": "Kultúra",
-        "published_at": 1796417150
+        "published_at": 1796417565
       }
     ]
   },
@@ -9952,7 +9904,7 @@
   {
     "group_id": "group_acc9340db9",
     "category": "Politika",
-    "articles_count": 3,
+    "articles_count": 4,
     "articles": [
       {
         "source": "444.hu",
@@ -9980,6 +9932,15 @@
         "summary": "Feljelentést tesz hűtlen kezelés gyanújával ismeretlen tettes ellen a Külügyminisztérium, miután kiderült, hogy a korábbi, Szijjártó Péter vezette tárca több mint 53 millió forint közpénzt fizetett ki egy amerikai ügyvédi irodának Rogán Antal érdekében. A volt minisztert 2025 januárjában tette szankciós listára az Egyesült Államok, ahonnan néhány hónappal később, áprilisban törölték. A minisztérium átvilágítása során előkerült dokumentumok szerint a jogi képviseletről szóló szerződést 2025 februárjában kötötték, a tárca megbízásából pedig az akkori washingtoni nagykövet járt el. Velkey György külügyi államtitkár szerint Rogán magánszemélyként került a listára, ezért saját pénzből is fizethetett volna ügyvédet, így egyáltalán nem volt szüksége a magyar állam forrásaira.",
         "category": "Politika",
         "published_at": 1796396760
+      },
+      {
+        "source": "ATV",
+        "title": "Milliókat fizetett a Szijjártó-féle külügy Rogán Antal ügyvédjére, feljelentést tesz a minisztérium",
+        "link": "https://www.atv.hu/belfold/20261204/rogan-antal-ugyved-velkey-feljelentes/",
+        "image": "",
+        "summary": "Több tízmillió forintot költhetett a korábbi, Szijjártó Péter vezette Külügyminisztérium Rogán Antal amerikai ügyvédi képviseletére. Velkey György László államtitkár hűtlen kezelés gyanújával tesz feljelentést ismeretlen tettes ellen.",
+        "category": "Politika",
+        "published_at": 1796417460
       }
     ]
   },
@@ -13043,7 +13004,7 @@
   {
     "group_id": "group_f440b96c5a",
     "category": "Politika",
-    "articles_count": 1,
+    "articles_count": 3,
     "articles": [
       {
         "source": "444.hu",
@@ -13053,6 +13014,24 @@
         "summary": "Törvénytelenül kezelt titkosított dokumentumokat. Hiába volt hajlandó kifizetni 2,2 millió dollárt, ülnie kell.",
         "category": "Politika",
         "published_at": 1796413891
+      },
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Börtönre ítélték Trump nemzetbiztonsági tanácsadóját",
+        "link": "https://24.hu/kulfold/2026/12/04/trump-nemzetbiztonsagi-tanacsado-john-bolton/",
+        "image": "https://s.24.hu/app/uploads/2026/12/afp__20261204__2308295004__v1__highres__formernationalsecurityadvisorjohnboltonsente-e1796417117550-1024x577.jpg",
+        "summary": "Az USA nemzetbiztonságának megsértése miatt. The post Börtönre ítélték Trump nemzetbiztonsági tanácsadóját first appeared on 24.hu.",
+        "category": "Politika",
+        "published_at": 1796417183
+      },
+      {
+        "source": "HVG - Világ",
+        "title": "Börtönre ítélték Donald Trump volt nemzetbiztonsági tanácsadóját",
+        "link": "https://hvg.hu/vilag/20261204_donald-trump-volt-nemzetbiztonsagi-tanacsado-john-bolton-birosagi-itelet-bortonbuntetes",
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/2c2dd6ef-18a9-4e2b-b0bb-8a587dbab23d.jpg",
+        "summary": "Az amerikai elnökkel korábban szembeforduló John Boltont azzal vádolták, hogy saját munkájáról jegyzeteket készített, majd a titkosított információkat is tartalmazó feljegyzéseket a családtagjaival is megosztotta. Fél év letöltendő börtönre ítélték.",
+        "category": "Politika",
+        "published_at": 1796417424
       }
     ]
   },
@@ -13173,7 +13152,7 @@
         "image": "https://raketa.hu/uploads/2026/10/black-hole.jpg",
         "summary": "A NASA Chandra röntgentávcsövének megfigyelései arra utalnak, hogy az NGC 4559 spirálgalaxisban található, szupernóvát utánzó AT 2016blu mögött egy rejtett, nagy gravitációjú égitest áll, amely rendszeresen anyagot szippant el egy instabil csillagtól.",
         "category": "Kultúra",
-        "published_at": 1796417150
+        "published_at": 1796417565
       }
     ]
   },
@@ -13334,6 +13313,22 @@
         "summary": "Szemléletváltásra és kamatcsökkentésre szólította fel az amerikai jegybank szerepét betöltő Federal Reserve-t (Fed) Donald Trump amerikai elnök.",
         "category": "Politika",
         "published_at": 1796416620
+      }
+    ]
+  },
+  {
+    "group_id": "group_5f3d45bae1",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "HVG - Itthon",
+        "title": "A Parlamentet őrző rendőrök fogtak el egy férfit, aki kitépte egy amerikai nő kezéből a mobilját",
+        "link": "https://hvg.hu/itthon/20261204_rendorseg-parlament-rablas-elfogas",
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/a56304c9-c82c-4953-9d4c-55692e54dc90.jpg",
+        "summary": "A rabló az Országház déli oldalának lezárt területére futott be a zsákmánnyal, ott kapták el.",
+        "category": "Politika",
+        "published_at": 1796417233
       }
     ]
   }
