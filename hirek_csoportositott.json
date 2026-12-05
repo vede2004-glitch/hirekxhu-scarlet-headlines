@@ -16,72 +16,6 @@
     ]
   },
   {
-    "group_id": "group_5a8690fae1",
-    "category": "Politika",
-    "articles_count": 2,
-    "articles": [
-      {
-        "source": "Vadhajtások",
-        "title": "Még nem lefutott verseny: itt vannak a friss fejlemények Orbán Viktor esetleges ENSZ-főtitkárságáról",
-        "link": "https://www.vadhajtasok.hu/2026/12/04/meg-nem-lefutott-verseny-itt-vannak-a-friss-fejlemenyek-orban-viktor-esetleges-ensz-fotitkarsagarol",
-        "image": "",
-        "summary": "A három nagyhatalom, USA, Kína és Oroszország akár a tavaszi francia elnökválasztásig is kivárna.",
-        "category": "Politika",
-        "published_at": 1796370120
-      },
-      {
-        "source": "Index - Címlap",
-        "title": "Újabb elmélet jelent meg Orbán Viktor ENSZ-főtitkári pozíciójáról",
-        "link": "https://index.hu/belfold/2026/12/04/orban-viktor-ensz-fotitkar-tamogatas-egyesult-allamok-kina-oroszorszag-fidesz-magyar-peter/",
-        "image": "https://kep.index.hu/1/0/6100/61005/610057/61005701_4512355_ad871dffaec5950ed334806d60300352_wm.jpg",
-        "summary": "A három támogató nagyhatalom akár a francia elnökválasztásig is kivárna a jelöléssel.",
-        "category": "Politika",
-        "published_at": 1796369940
-      }
-    ]
-  },
-  {
-    "group_id": "group_5b32a913e3",
-    "category": "Politika",
-    "articles_count": 2,
-    "articles": [
-      {
-        "source": "HVG - Itthon",
-        "title": "Kilenc fekvőbetegosztály ápolói kérnek béremelést az Országos Baleseti Intézetben",
-        "link": "https://hvg.hu/itthon/20261204_fekvobetegosztaly-apolok-beremeles-orszagos-baleseti-intezet",
-        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/01ea6813-26f8-4aa4-a17f-619dc95be4e9.jpg",
-        "summary": "Korábban az intenzív osztály ápolói adták be felmondásukat a bérfeszültségek miatt. Velük sikerült megállapodni, de kiváltó okok maradtak.",
-        "category": "Politika",
-        "published_at": 1796369966
-      },
-      {
-        "source": "Index - Címlap",
-        "title": "Kilenc osztály dolgozói kérnek 20 százalékos béremelést az OBSI-ban, különben leállhat egy osztály",
-        "link": "https://index.hu/belfold/2026/12/04/orszagos-baleseti-intezet-beremeles-apolok-szubintenziv-leallas-egeszsegugy-fizetes/",
-        "image": "",
-        "summary": "Egyre nő a bérfeszültség.",
-        "category": "Általános",
-        "published_at": 1796372220
-      }
-    ]
-  },
-  {
-    "group_id": "group_67e3e96f13",
-    "category": "Politika",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "ATV",
-        "title": "Kemény szembesítés a Völner-ügyben: megszólalt az NVSZ volt vezetője a „fentről jövő utasításról”",
-        "link": "https://www.atv.hu/belfold/20261204/tomin-szilvia-nvsz-feljelent-volner/",
-        "image": "https://www.youtube.com/embed/VrhKw8Z8iDo",
-        "summary": "Tomin Szilvia, a Nemzeti Védelmi Szolgálat (NVSZ) volt főigazgató-helyettese csütörtökön, a végrehajtási visszaéléseket feltáró parlamenti vizsgálóbizottság előtt elmondta: az NVSZ indíthatott volna nyomozást Völner Pál volt államtitkárral szemben. Tomin közlése szerint azonban a korábbi főigazgató, Bolcsik Zoltán úgy döntött, hogy a szolgálat nem tesz feljelentést, hanem az ügyészségre bízza a nyomozás elrendelését.",
-        "category": "Politika",
-        "published_at": 1796369880
-      }
-    ]
-  },
-  {
     "group_id": "group_0bb5b4f737",
     "category": "Általános",
     "articles_count": 1,
@@ -802,6 +736,22 @@
         "summary": "Az énekesnő tavaly is járt már nálunk, akkor az MVM Dome-ban lépett fel és különös igényei is voltak a szervezők felé. The post Jövőre ismét Budapesten koncertezik Jennifer Lopez first appeared on 24.hu.",
         "category": "Általános",
         "published_at": 1796375511
+      }
+    ]
+  },
+  {
+    "group_id": "group_5b32a913e3",
+    "category": "Általános",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Index - Címlap",
+        "title": "Kilenc osztály dolgozói kérnek 20 százalékos béremelést az OBSI-ban, különben leállhat egy osztály",
+        "link": "https://index.hu/belfold/2026/12/04/orszagos-baleseti-intezet-beremeles-apolok-szubintenziv-leallas-egeszsegugy-fizetes/",
+        "image": "",
+        "summary": "Egyre nő a bérfeszültség.",
+        "category": "Általános",
+        "published_at": 1796372220
       }
     ]
   },
@@ -5106,7 +5056,7 @@
   {
     "group_id": "group_6ab288aabc",
     "category": "Politika",
-    "articles_count": 11,
+    "articles_count": 12,
     "articles": [
       {
         "source": "Telex - Belföld",
@@ -5206,6 +5156,15 @@
         "summary": "Azon pedig nem lepődik meg, hogy Szalay-Bobrovniczky Kristóf fél attól hogy az igazság fényre derüljön a csádi misszióról.",
         "category": "Politika",
         "published_at": 1796455725
+      },
+      {
+        "source": "HVG - Itthon",
+        "title": "Ruszin-Szendi Orbán Gáspárról: Hogy lehet, hogy egy százados utasításokat osztogat tábornokoknak?",
+        "link": "https://hvg.hu/itthon/20261205_ruszin-szendi-csadi-misszio-reagalas-havasi-es-szalay-bobrovniczky",
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/bd7e95ca-645c-44f4-bc86-f7e14cbdee2a.jpg",
+        "summary": "A honvédelmi miniszter reagált Havasai Bertalan Orbán-szóvivő és Szalay-Bobrovniczky Kristóf volt honvédelmi miniszter állításaira az úgynevezett csádi misszó ügyében.",
+        "category": "Politika",
+        "published_at": 1796456621
       }
     ]
   },
@@ -11772,12 +11731,21 @@
   {
     "group_id": "group_76622fa54a",
     "category": "Bulvár",
-    "articles_count": 1,
+    "articles_count": 2,
     "articles": [
       {
         "source": "NLC (Nők Lapja Café)",
         "title": "Létezik a Mikulás? 3 ok, amiért nem kell sietni az igazsággal",
         "link": "https://nlc.hu/csalad-kedvencei/20261205/mikulas-letezese-gyerekek-hit/s8nhp0h",
+        "image": "",
+        "summary": "Létezik a Mikulás? Előbb-utóbb szinte minden szülő megkapja ezt a kérdést, és ilyenkor könnyű zavarba jönni: hazudjunk tovább, tereljünk, vagy mondjuk el az igazságot? The post Létezik a Mikulás? 3 ok, amiért nem kell sietni az igazsággal first appeared on nlc.",
+        "category": "Bulvár",
+        "published_at": 1796448780
+      },
+      {
+        "source": "NLC (Nők Lapja Café)",
+        "title": "Létezik a Mikulás? 3 ok, amiért nem kell sietni az igazsággal",
+        "link": "https://nlc.hu/csalad-kedvencei/20261205/mikulas-letezese-gyerekek-hit-advent/s8nhp0h",
         "image": "",
         "summary": "Létezik a Mikulás? Előbb-utóbb szinte minden szülő megkapja ezt a kérdést, és ilyenkor könnyű zavarba jönni: hazudjunk tovább, tereljünk, vagy mondjuk el az igazságot? The post Létezik a Mikulás? 3 ok, amiért nem kell sietni az igazsággal first appeared on nlc.",
         "category": "Bulvár",
@@ -12570,6 +12538,86 @@
         "summary": "Hányat ismersz fel magyar költők téli verseiből?",
         "category": "Bulvár",
         "published_at": 1796456100
+      }
+    ]
+  },
+  {
+    "group_id": "group_f66e19e5da",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "444.hu",
+        "title": "Megállt az idő: kisrepülőgépről szórták meg Havanát röplapokkal, amelyek a kubai nép szabadságát követelik",
+        "link": "https://444.hu/2026/12/05/megallt-az-ido-kisrepulogeprol-szortak-meg-havanat-roplapokkal-amelyek-a-kubai-nep-szabadsagat-kovetelik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+        "image": "",
+        "summary": "Miguel Diaz Canel elnök „egyértelmű ellenforradalmi provokációnak” nevezte a kanadai pilóta akcióját, aki a kutyájával együtt vett részt az akcióban.",
+        "category": "Politika",
+        "published_at": 1796456301
+      }
+    ]
+  },
+  {
+    "group_id": "group_c5e251b64c",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Magyar Nemzet",
+        "title": "Révész Máriusz visszatért a minisztériumba, jó hírekről számolt be",
+        "link": "https://magyarnemzet.hu/belfold/2026/12/revesz-mariusz-visszatert-a-miniszteriumba-jo-hirekrol-szamolt-be?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+        "image": "https://cdn.magyarnemzet.hu/2026/12/h7IL6TTPPbTOZrepDrvZYXdY7EWoAPZd7nf-tfQqBfo/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTIvMDUvOGJjODYzODlmNDY1NDZmZThjNjlhNTNkM2ZiNWRlNjdhZTM1ZTIwOTNkMTAxYzVjNTVmMTlmZTJlNzI4ZjExMQ.jpg",
+        "summary": "A kormányváltást is túlélte, sőt megerősödött az előző kabinet alatt elindított Aktív Magyarország program.",
+        "category": "Politika",
+        "published_at": 1796456471
+      }
+    ]
+  },
+  {
+    "group_id": "group_b03602d550",
+    "category": "Általános",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Vitézy Dávid: Az állam bevásárolta magát a BKK-ba",
+        "link": "https://24.hu/kozelet/2026/12/05/bkk-allam-bevasarolta-magat-vitezy-david/",
+        "image": "https://s.24.hu/app/uploads/2026/12/central-1056455353-e1796456352274-1024x577.jpg",
+        "summary": "Közel kétmilliárd forintos tőkeemeléssel szerzett ötven százalékos tulajdonrészt az állam a Budapesti Közlekedési Központban. The post Vitézy Dávid: Az állam bevásárolta magát a BKK-ba first appeared on 24.hu.",
+        "category": "Általános",
+        "published_at": 1796456399
+      }
+    ]
+  },
+  {
+    "group_id": "group_244d041db7",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Portfolio - Gazdaság",
+        "title": "Tisza-kormány: beszállt az állam a BKK-ba, átalakítják a közétkeztetést",
+        "link": "https://www.portfolio.hu/gazdasag/20261205/tisza-kormany-beszallt-az-allam-a-bkk-ba-atalakitjak-a-kozetkeztetest-881576",
+        "image": "https://pcdn.hu/articles/images-xl/b/u/d/budapest-magyarorsza-eu-magyar-magyar-gazdasag-parlament-epiteszet-epulet-kormany-kossuth-789526.jpg",
+        "summary": "Az állam 1,98 milliárd forintos tőkeemeléssel 50 százalékos tulajdonrészt szerzett a Budapesti Közlekedési Központban. Eközben átfogó országos programmal alakítja át a közétkeztetési rendszert a kabinet az ellátás minőségének javítása, a szerződések átláthatósága és a korrupció visszaszorítása érdekében. Szombati kormányzati híreink percről percre.",
+        "category": "Politika",
+        "published_at": 1796456400
+      }
+    ]
+  },
+  {
+    "group_id": "group_d45e4ff5f7",
+    "category": "Bulvár",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "NLC (Nők Lapja Café)",
+        "title": "7 karácsonyi dekorációs ötlet, amelytől ünnepi lesz a lakás, de nem hat túlzsúfoltnak",
+        "link": "https://nlc.hu/advent_tuti_tippek/20261205/7-karacsonyi-dekoracios-otlet/zgv32qj",
+        "image": "",
+        "summary": "A karácsonyi dekoráció terén könnyen túlzásba eshetünk, pedig néhány jól megválasztott dísz is elég ahhoz, hogy ünnepi hangulat költözzön a lakásba. A titok nem a rengeteg fényfüzérben és csillogó kiegészítőben rejlik, hanem a színek, a természetes anyagok és az apró részletek összhangjában. Mutatunk 7 ötletet, amellyel elkerülheted a túlzsúfolt hatást. The post 7 karácsonyi dekorációs ötlet, amelytől ünnepi lesz a lakás, de nem hat túlzsúfoltnak first appeared on nlc.",
+        "category": "Bulvár",
+        "published_at": 1796455980
       }
     ]
   }
