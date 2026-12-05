@@ -16,31 +16,6 @@
     ]
   },
   {
-    "group_id": "group_f440b96c5a",
-    "category": "Politika",
-    "articles_count": 2,
-    "articles": [
-      {
-        "source": "Telex - Belföld",
-        "title": "Hathónapi börtönre ítélték Trump volt tanácsadóját, későbbi bírálóját",
-        "link": "https://telex.hu/kulfold/2026/12/04/hathonapi-bortonre-iteltek-boltont-trump-volt-tanacsadojat",
-        "image": "https://assets.telex.hu/images/20261204/1796421336-temp-ibk22paoeo489hcpkhe_cimlap-normal.jpg",
-        "summary": "John Bolton egyike Trump azon ismert bírálóinak, akik ellen vizsgálat és bűnvádi eljárás indult, és ő az első közülük, akit letöltendő börtönbüntetésre ítéltek.",
-        "category": "Politika",
-        "published_at": 1796421542
-      },
-      {
-        "source": "Index - Címlap",
-        "title": "Egy könyv miatt kerül börtönbe Donald Trump volt nemzetbiztonsági tanácsadója",
-        "link": "https://index.hu/kulfold/2026/12/05/john-bolton-donald-trump-bortonbuntetes-tanacsado-usa/",
-        "image": "https://kep.index.hu/1/0/7283/72831/728315/72831593_5365035_99f526251d4bb7927b7f20bb299b9583_wm.jpg",
-        "summary": "Titkos amerikai információkat kezelt szabálytalanul John Bolton.",
-        "category": "Politika",
-        "published_at": 1796453760
-      }
-    ]
-  },
-  {
     "group_id": "group_eb0f4039c6",
     "category": "Politika",
     "articles_count": 1,
@@ -1562,6 +1537,22 @@
     ]
   },
   {
+    "group_id": "group_f440b96c5a",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Index - Címlap",
+        "title": "Egy könyv miatt kerül börtönbe Donald Trump volt nemzetbiztonsági tanácsadója",
+        "link": "https://index.hu/kulfold/2026/12/05/john-bolton-donald-trump-bortonbuntetes-tanacsado-usa/",
+        "image": "https://kep.index.hu/1/0/7283/72831/728315/72831593_5365035_99f526251d4bb7927b7f20bb299b9583_wm.jpg",
+        "summary": "Titkos amerikai információkat kezelt szabálytalanul John Bolton.",
+        "category": "Politika",
+        "published_at": 1796453760
+      }
+    ]
+  },
+  {
     "group_id": "group_a23fa92bd7",
     "category": "Politika",
     "articles_count": 7,
@@ -2571,22 +2562,6 @@
         "summary": "Hajnali ébresztő a börtönben. El a kezekkel Kubatovtól! Bűnözők európai klubok élén. A katolikus püspöki kar tökönszúrja magát. Lázár János nem hülye, nem kretén, hanem. Kispolgári macskanemezelés. Szanházi közvetítés, bizonytalan hangminőséggel.",
         "category": "Politika",
         "published_at": 1796471002
-      }
-    ]
-  },
-  {
-    "group_id": "group_4b216df385",
-    "category": "Politika",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Vadhajtások",
-        "title": "Vizsgálat indult, miután öt napig egy kórteremben műtöttek a szegedi női klinikán",
-        "link": "https://www.vadhajtasok.hu/2026/12/03/vizsgalat-indult-miutan-ot-napig-egy-korteremben-mutottek-a-szegedi-noi-klinikan",
-        "image": "",
-        "summary": "A szegedi női klinika egyik műtőegységének felújítására december 31-ig szabott határidőt a kormányhivatal, miután infrastrukturális és higiénés hiányosságokat tárt fel. A klinikai központ belső vizsgálatot rendelt el, a tervezett műtéteket p...",
-        "category": "Politika",
-        "published_at": 1796421240
       }
     ]
   },
@@ -8428,12 +8403,21 @@
   {
     "group_id": "group_b78cbda97c",
     "category": "Gazdaság",
-    "articles_count": 1,
+    "articles_count": 2,
     "articles": [
       {
         "source": "Portfolio - Gazdaság",
         "title": "Nagy fordulat jöhet Európbáan: mégis megmenekülhetnek a benzines és dízelautók?",
         "link": "https://www.portfolio.hu/gazdasag/20261205/nagy-fordulat-johet-europbaan-megis-megmenekulhetnek-a-benzines-es-dizelautok-881670",
+        "image": "https://pcdn.hu/articles/images-xl/b/e/n/benzines-dizel-auto-tiltas-nemetorszag-autoipar-540183.jpg",
+        "summary": "Tovább enyhítené az autógyártókra vonatkozó kibocsátáscsökkentési követelményeket az Európai Unió soros elnökségét betöltő Írország. A tagállamoknak szombaton megküldött javaslat értelmében a jelenleginél nagyobb mozgásteret kaphatnának az autógyártók a 2035-ös kibocsátási célok teljesítésében – írja a Reuters.",
+        "category": "Gazdaság",
+        "published_at": 1796507040
+      },
+      {
+        "source": "Portfolio - Gazdaság",
+        "title": "Nagy fordulat jöhet Európában: mégis megmenekülhetnek a benzines és dízelautók?",
+        "link": "https://www.portfolio.hu/gazdasag/20261205/nagy-fordulat-johet-europaban-megis-megmenekulhetnek-a-benzines-es-dizelautok-881670",
         "image": "https://pcdn.hu/articles/images-xl/b/e/n/benzines-dizel-auto-tiltas-nemetorszag-autoipar-540183.jpg",
         "summary": "Tovább enyhítené az autógyártókra vonatkozó kibocsátáscsökkentési követelményeket az Európai Unió soros elnökségét betöltő Írország. A tagállamoknak szombaton megküldött javaslat értelmében a jelenleginél nagyobb mozgásteret kaphatnának az autógyártók a 2035-ös kibocsátási célok teljesítésében – írja a Reuters.",
         "category": "Gazdaság",
