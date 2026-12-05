@@ -2041,36 +2041,41 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_e35fcb7b38",
-    "slug": "telefonrablas-utan-a-parlamentnel-fogtak-el-egy-ferfit-e35fcb",
+    "group_id": "group_eb0f4039c6",
+    "slug": "hat-honapra-megtiltjak-a-kreon-es-a-pangrol-kivitelet-eb0f40",
     "tags": [
-      "rlas",
-      "kossuth-ter",
-      "parlament",
-      "rendorseg"
+      "kreon",
+      "pangrol",
+      "gyogyszerhiany",
+      "gyogyszerellatas"
     ],
-    "fingerprint": "9d144dbde29deb85877e674be0cf3439",
-    "category": "Politika",
-    "image": "https://assets.telex.hu/images/20261205/1796460204-temp-ae1v0s447r5ebakfadb_cimlap-normal.jpg",
+    "fingerprint": "f6391703ea47cdee697232c2ee0a94a2",
+    "category": "Általános",
+    "image": "https://assets.telex.hu/images/20261204/1796415867-temp-5a2utr2s80tf3ppkheg_cimlap-normal.jpg",
     "is_synthesized": true,
     "rejected": false,
-    "sources_count": 2,
+    "sources_count": 3,
     "sources": [
       {
         "source": "Telex - Belföld",
-        "title": "Kiraboltak egy nőt a Kossuth téri metrónál, a zavart elkövetőt az országházi őrök fogták el a Parlamentnél",
-        "link": "https://telex.hu/belfold/2026/12/05/kiraboltak-amerikai-not-kossuth-teri-metronal-orszaghazi-orok-fogtak-el-parlamentnel"
+        "title": "Szombattól tilos kivinni az országból két hasnyálmirigy-gyógyszert",
+        "link": "https://telex.hu/belfold/2026/12/04/szombattol-tilos-kivinni-az-orszagbol-ezt-a-ket-hasnyalmirigy-gyogyszert"
       },
       {
-        "source": "Vadhajtások",
-        "title": "Megtámadtak egy nőt a Kossuth téri metrónál, a telefonrablót az országházi őrök fogták el a Parlamentnél",
-        "link": "https://www.vadhajtasok.hu/2026/12/05/megtamadtak-egy-not-a-kossuth-teri-metronal-a-telefonrablot-az-orszaghazi-orok-fogtak-el-a-parlamentnel"
+        "source": "Portfolio - Gazdaság",
+        "title": "Rendkívüli döntést hoztak: két gyógyszert tilos kivinni Magyarországról szombattól",
+        "link": "https://www.portfolio.hu/gazdasag/20261204/rendkivuli-dontest-hoztak-ket-gyogyszert-tilos-kivinni-magyarorszagrol-szombattol-881554"
+      },
+      {
+        "source": "HVG - Itthon",
+        "title": "Megtiltották két hiánycikknek számító gyógyszer kivitelét",
+        "link": "https://hvg.hu/itthon/20261204_megtiltottak-ket-hianycikknek-szamito-gyogyszer-kivitelet"
       }
     ],
-    "published_at": 1796460518,
-    "title_hu": "Telefonrablás után a Parlamentnél fogtak el egy férfit",
-    "lead_hu": "November 29-én kora reggel egy amerikai állampolgárságú nő telefonját elvették a Kossuth téri metróbejáratnál. A gyanúsítottat a Parlament lezárt területén tartóztatták fel, a készüléket pedig visszaadták a tulajdonosának.",
-    "content_hu": "• **A támadás helyszíne és ideje** A nő a Kossuth téri metrómegállónál dulakodott egy ismeretlen férfival, aki elvette a telefonját, majd elmenekült.\n\n• **Elfogás a Parlamentnél** A Készenléti Rendőrség munkatársai az Országház déli oldalának lezárt területén találták meg a férfit; a kamerafelvételek alapján kötötték össze a metróbejáratnál történt esettel.\n\n• **Rendőrségi eljárás** A 33 éves férfit az erzsébetvárosi rendőrök előállították, a nála talált telefont visszaadták a nőnek. Rablás gyanúja miatt indult eljárás.",
+    "published_at": 1796421567,
+    "title_hu": "Hat hónapra megtiltják a Kreon és a Pangrol kivitelét",
+    "lead_hu": "December 5-től fél évig nem lehet külföldre vinni a Kreon és a Pangrol készítményeket. A hatóságok a magyarországi gyógyszerellátás védelmével indokolták a döntést, miután mindkét szerből hiány alakult ki.",
+    "content_hu": "• **December 5-től érvényes a korlátozás** A Kreon és a Pangrol kivitelét hat hónapra tiltják meg, hogy a Magyarországon elérhető készletek itthon maradjanak.\n\n• **Mindkét gyógyszerből hiány van** A Pangrol esetében a hatóanyag beszerzésével, a Kreonnál pedig a gyártási kapacitással és a megnövekedett kereslettel kapcsolatos nehézségek okozzák az ellátási problémát.\n\n• **Kijelölt patikákban is elérhetők** November végén átmeneti szabályozást vezettek be, amely szerint a készítményeket csak kijelölt gyógyszertárakban lehet beszerezni.\n\n• **Súlyos betegek kezeléséhez szükségesek** A gyógyszerek az emésztőenzimek pótlására szolgálnak, és többek között cisztás fibrózisban, illetve krónikus hasnyálmirigy-betegségben szenvedőknek lehetnek fontosak.\n\n• **A Kreonnál további hiányok várhatók** Az Európai Gyógyszerügynökség tájékoztatása szerint 2027 első felében is előfordulhatnak időszakos ellátási zavarok.",
     "importance_score": 35.0,
     "top_rank": 43,
     "is_top_hero": false,
@@ -2646,6 +2651,42 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_e35fcb7b38",
+    "slug": "telefonrablas-utan-a-parlamentnel-fogtak-el-egy-ferfit-e35fcb",
+    "tags": [
+      "rlas",
+      "kossuth-ter",
+      "parlament",
+      "rendorseg"
+    ],
+    "fingerprint": "9d144dbde29deb85877e674be0cf3439",
+    "category": "Politika",
+    "image": "https://assets.telex.hu/images/20261205/1796460204-temp-ae1v0s447r5ebakfadb_cimlap-normal.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Telex - Belföld",
+        "title": "Kiraboltak egy nőt a Kossuth téri metrónál, a zavart elkövetőt az országházi őrök fogták el a Parlamentnél",
+        "link": "https://telex.hu/belfold/2026/12/05/kiraboltak-amerikai-not-kossuth-teri-metronal-orszaghazi-orok-fogtak-el-parlamentnel"
+      },
+      {
+        "source": "Vadhajtások",
+        "title": "Megtámadtak egy nőt a Kossuth téri metrónál, a telefonrablót az országházi őrök fogták el a Parlamentnél",
+        "link": "https://www.vadhajtasok.hu/2026/12/05/megtamadtak-egy-not-a-kossuth-teri-metronal-a-telefonrablot-az-orszaghazi-orok-fogtak-el-a-parlamentnel"
+      }
+    ],
+    "published_at": 1796460518,
+    "title_hu": "Telefonrablás után a Parlamentnél fogtak el egy férfit",
+    "lead_hu": "November 29-én kora reggel egy amerikai állampolgárságú nő telefonját elvették a Kossuth téri metróbejáratnál. A gyanúsítottat a Parlament lezárt területén tartóztatták fel, a készüléket pedig visszaadták a tulajdonosának.",
+    "content_hu": "• **A támadás helyszíne és ideje** A nő a Kossuth téri metrómegállónál dulakodott egy ismeretlen férfival, aki elvette a telefonját, majd elmenekült.\n\n• **Elfogás a Parlamentnél** A Készenléti Rendőrség munkatársai az Országház déli oldalának lezárt területén találták meg a férfit; a kamerafelvételek alapján kötötték össze a metróbejáratnál történt esettel.\n\n• **Rendőrségi eljárás** A 33 éves férfit az erzsébetvárosi rendőrök előállították, a nála talált telefont visszaadták a nőnek. Rablás gyanúja miatt indult eljárás.",
+    "importance_score": 28.0,
+    "top_rank": 58,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_5b3b42342d",
     "slug": "vadat-emeltek-a-vonaton-jegyellenort-bantalmazo-no-ellen-5b3b42",
     "tags": [
@@ -2677,7 +2718,7 @@
     "lead_hu": "A Monori Járási Ügyészség vádat indított egy ukrán állampolgárságú nő ellen, aki 2025 augusztusában ittasan rátámadt egy jegyellenőrre a Budapest és Szolnok között közlekedő vonaton. Az ügyészség felfüggesztett szabadságvesztés kiszabását indítványozta.",
     "content_hu": "• **A támadás a vonaton történt**: a vádirat szerint a nő 2025 augusztusában, ittasan utazott a Budapest–Szolnok járaton, és nem tudott menetjegyet felmutatni.\n\n• **Sülysáp előtt bántalmazta az ellenőrt**: miután a jegyvizsgáló felszólította, hogy fejezze be a hangoskodást, a nő hátulról megütötte a karját, majd meglökte a férfit.\n\n• **A sértett nem sérült meg**: a rendőrség Sülysápon elfogta a vádlottat; az ügyészség közfeladatot ellátó személy elleni erőszak miatt indítványozott felfüggesztett börtönbüntetést. A bűnösség kérdésében a Monori Járásbíróság dönt.",
     "importance_score": 28.0,
-    "top_rank": 58,
+    "top_rank": 59,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2708,7 +2749,7 @@
     "lead_hu": "A világ nagyvárosai már ünnepi díszbe öltöztek: a párizsi áruházak mesés kirakataitól a prágai adventi vásárig, mindenütt a karácsonyi fényeké a főszerep. The post Felragyogtak a karácsonyi fények New…",
     "content_hu": "A világ nagyvárosai már ünnepi díszbe öltöztek: a párizsi áruházak mesés kirakataitól a prágai adventi vásárig, mindenütt a karácsonyi fényeké a főszerep. The post Felragyogtak a karácsonyi fények New Yorktól Párizsig: a Fehér Házban egy holografikus karácsonyfa is helyet kapott first appeared on nlc.",
     "importance_score": 28.0,
-    "top_rank": 59,
+    "top_rank": 60,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2744,7 +2785,7 @@
     "lead_hu": "A kormány kétféle elektromosroller-kategória bevezetését tervezi, és több használati korlátozást is előkészített. A javaslat társadalmi egyeztetésre kerül; az Insura adatai szerint 2025-ben 635, sérüléssel járó rollerbaleset történt.",
     "content_hu": "• **Két járműkategória** A kormány elképzelése alapján a KRESZ külön besorolást adna a motoros rollereknek, és két kategóriát alakítana ki.\n\n• **Tervezett korlátozások** A rollerrel tilos lenne alkohol fogyasztása után közlekedni, illetve másik embert szállítani. A nagy teljesítményű járműveket nem lehetne járdán használni; a kisebb teljesítményűek csak akkor kerülhetnének oda, ha nincs más útvonal.\n\n• **Bérelt rollerek** A tervek szerint a bérelhető járművek legfeljebb 20 kilométer/órás sebességgel haladhatnának, és használatukhoz nem írnának elő fejvédőt.\n\n• **Egyeztetés és baleseti adatok** A szabályozási javaslatot kihirdetése előtt társadalmi egyeztetésre bocsátják. Az Insura összesítése 2025-re 635, személyi sérüléssel járó e-rolleres balesetet rögzített, ami 73 százalékos emelkedés az előző évhez képest.",
     "importance_score": 25.0,
-    "top_rank": 60,
+    "top_rank": 61,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2780,7 +2821,7 @@
     "lead_hu": "Egy magyar pályázó jelentkezett a Fehérvár FC értékesítésére kiírt harmadik pályázaton. Székesfehérvár önkormányzata megkezdte az ajánlat vizsgálatát; a közgyűlés decemberben dönthet, a szerződés aláírására pedig januárban kerülhet sor.",
     "content_hu": "• **Egy magyar ajánlattevő jelentkezett** a Fehérvár FC megvásárlására kiírt harmadik pályázatra – közölte Cser-Palkovics András polgármester.\n\n• **Az önkormányzat értékeli a pályázatot**, és ha megfelelőnek találja, a közgyűlés decemberben hozhat döntést az eredményről.\n\n• **Az üzletrész átruházásáról szóló szerződés januárban jöhet létre.** A városvezető tájékoztatása szerint a pályázó vállalná a külső szakértő által megállapított cégérték megfizetését.\n\n• **A korábbi vevőjelöltekkel nem sikerült megállapodni:** az elsőként kiválasztott érdeklődővel elakadtak a tárgyalások, a következő jelentkező pedig nem tudta bemutatni a szükséges bankgaranciát.",
     "importance_score": 25.0,
-    "top_rank": 61,
+    "top_rank": 62,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2811,7 +2852,7 @@
     "lead_hu": "A kormányfő reményét fejezte ki, hogy a csádi misszió ügyében a parlament meghallgathatja majd a volt honvédelmi minisztert és Orbán Gáspárt is. Szalay-Bobrovniczky jelezte: bármikor áll bármelyik par…",
     "content_hu": "A kormányfő reményét fejezte ki, hogy a csádi misszió ügyében a parlament meghallgathatja majd a volt honvédelmi minisztert és Orbán Gáspárt is. Szalay-Bobrovniczky jelezte: bármikor áll bármelyik parlamenti bizottság rendelkezésére.",
     "importance_score": 25.0,
-    "top_rank": 62,
+    "top_rank": 63,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2842,7 +2883,7 @@
     "lead_hu": "\"Nem a magyar kutatóknak volt problémája a nemzetközi piacon, hanem a rendszernek\" – állítja Barabási Albert-László, aki szerint a kormányváltás egy lehetőséget jelent a hazai tudományos szférának, de…",
     "content_hu": "\"Nem a magyar kutatóknak volt problémája a nemzetközi piacon, hanem a rendszernek\" – állítja Barabási Albert-László, aki szerint a kormányváltás egy lehetőséget jelent a hazai tudományos szférának, de az már tőlünk függ, hogy ezzel mennyire tudunk élni. Európa eközben olyan kutatásfinanszírozási rendszert épített, amelyben a kutatók több pénzt költenek a pályázásra, mint amennyit végül támogatásként megkapnak. Az amerikai és az európai tudomány közötti szakadékot sem a kutatók képességei, hanem a bürokrácia, a bizalmatlanság és a magánfinanszírozás hiánya magyarázza. Magyarországon a legnagyobb probléma az alulfinanszírozottság: Barabási is azért ment el külföldre, mert doktoranduszként nem tudott volna itt megélni. Interjúnkban szóba került a politikai befolyás, az AI miatt átalakuló tudomány és az alapkutatások szerepe is.",
     "importance_score": 25.0,
-    "top_rank": 63,
+    "top_rank": 64,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2878,7 +2919,7 @@
     "lead_hu": "A kormány nyilvánosságra hozta az új alkotmány elkészítésének menetét szabályozó törvényjavaslatot. Az állampolgárok január 15-ig küldhetik el észrevételeiket, a folyamat pedig várhatóan egy évig tart.",
     "content_hu": "• **Január 15. a véleményezés határideje:** A kormány online felületen várja a javaslatokat az alkotmányozás kereteiről.\n\n• **Negyvenfős testület segítené az előkészítést:** A tervek szerint politikai, jogi, tudományos és civil szereplők delegálnának tagokat az Alkotmányozási Testületbe.\n\n• **A parlament döntene az alkotmányról:** A kormány emellett megteremtené annak lehetőségét, hogy a választók népszavazáson erősítsék meg az elfogadott szöveget.\n\n• **A jogszabály elfogadása februárban várható:** Az észrevételeket az igazságügyi tárca január 30-ig összesítené; Magyar Péter szerint a következő választást már módosított választási és pártfinanszírozási szabályok alapján tarthatják meg.",
     "importance_score": 25.0,
-    "top_rank": 64,
+    "top_rank": 65,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2909,7 +2950,7 @@
     "lead_hu": "Létezik a Mikulás? Előbb-utóbb szinte minden szülő megkapja ezt a kérdést, és ilyenkor könnyű zavarba jönni: hazudjunk tovább, tereljünk, vagy mondjuk el az igazságot? The post Létezik a Mikulás? 3 ok…",
     "content_hu": "Létezik a Mikulás? Előbb-utóbb szinte minden szülő megkapja ezt a kérdést, és ilyenkor könnyű zavarba jönni: hazudjunk tovább, tereljünk, vagy mondjuk el az igazságot? The post Létezik a Mikulás? 3 ok, amiért nem kell sietni az igazsággal first appeared on nlc.",
     "importance_score": 23.0,
-    "top_rank": 65,
+    "top_rank": 66,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2945,7 +2986,7 @@
     "lead_hu": "Magyar Péter támogatja, hogy az új alaptörvény korlátokat szabjon az Országgyűlés alkotmánymódosítási jogának. Korábbi nyilatkozata szerint a népszavazási szabályokról sem döntene előre, és arra biztatta az embereket, hogy vegyenek részt az alkotmányozásban.",
     "content_hu": "• **A parlament jogköre** Magyar Péter egyetért azzal, hogy az új alkotmány korlátozza az Országgyűlés alaptörvény-módosítási lehetőségét.\n\n• **Stabil alaptörvény** A miniszterelnök olyan alkotmányt tart kívánatosnak, amely ritkán változik, és tartós kereteket biztosít.\n\n• **Társadalmi részvétel** Egy korábbi, júniusi nyilatkozatában Magyar Péter azt mondta, hogy a népszavazási szabályokról nem kívánnak előzetesen dönteni, és az alkotmányozási folyamathoz mindenkitől várnak javaslatokat.\n\n• **Közös cél** A kormányfő szerint olyan alaptörvény elfogadása a cél, amelyet az emberek a sajátjuknak érezhetnek.",
     "importance_score": 23.0,
-    "top_rank": 66,
+    "top_rank": 67,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2981,7 +3022,7 @@
     "lead_hu": "Baka András köztársasági elnök pénteken az osztrák ORF műsorában a magyar jogállamiság helyreállításáról és az intézményrendszer átalakításáról beszélt. Úgy látja, az ország új korszak felé tart, és ismét közelebb kerülhet az európai keretekhez.",
     "content_hu": "• **A jogállamiság helyreállítása** Baka András szerint Magyarország olyan állammá válhat, amely követi a szabályokat és tiszteletben tartja az alkotmányt.\n\n• **Az intézmények átalakítása** Az államfő úgy értékelte, hogy az intézményépítés és a jogállamiság megerősítése terén az ország megfelelő irányba halad.\n\n• **Európai kapcsolódás** Baka fontosnak nevezte, hogy Magyarország ismét az Európai Unió hagyományaihoz és kereteihez igazodjon, belföldön és nemzetközi szinten egyaránt.\n\n• **Ausztriai látogatás** Az elnök pénteken Bécsben találkozott Alexander Van der Bellennel; a két államfő a magyar–osztrák együttműködés további erősítéséről is beszélt.",
     "importance_score": 20.0,
-    "top_rank": 67,
+    "top_rank": 68,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3017,7 +3058,7 @@
     "lead_hu": "Szalay-Bobrovniczky Kristóf volt honvédelmi miniszter arra figyelmeztette Magyar Pétert, hogy szerinte egy afrikai magyar biztonsági szerepvállalás titkos adatainak nyilvánosságra hozatala veszélyeztetheti a katonák biztonságát. Magyar Péter arról számolt be, hogy a védelmi kabinet megismerte az Alkotmányvédelmi Hivatal belső vizsgálatának előzetes eredményeit összegző, minősített dokumentumokat.",
     "content_hu": "• **Szalay-Bobrovniczky figyelmeztetése** A volt honvédelmi miniszter szerint az afrikai magyar biztonsági szerepvállalás titkos információinak nyilvánosságra hozatala magyar és szövetséges katonák életét veszélyeztetheti.\n\n• **A dokumentumok státusza** Magyar Péter pénteken közölte, hogy a védelmi kabinet megtárgyalta az Alkotmányvédelmi Hivatal belső vizsgálatának előzetes megállapításait összefoglaló két jelentést; ezek minősítettek, ezért részleteket nem ismertetett.\n\n• **Bizottsági kezdeményezés** A Tisza Párt képviselői a parlament nemzetbiztonsági bizottságának jövő heti összehívását kezdeményezik. Szalay-Bobrovniczky jelezte, hogy a testület rendelkezésére áll a korábbi műveletekről szóló tájékoztatásban.",
     "importance_score": 20.0,
-    "top_rank": 68,
+    "top_rank": 69,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3048,7 +3089,7 @@
     "lead_hu": "A két sportvezető lemondását pénteken este jelentette be a klub.",
     "content_hu": "A két sportvezető lemondását pénteken este jelentette be a klub.",
     "importance_score": 20.0,
-    "top_rank": 69,
+    "top_rank": 70,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3084,7 +3125,7 @@
     "lead_hu": "Az orosz külügyminisztérium bekérette a brit és a francia nagykövetet egy Emmanuel Macronnak és Andy Burnhamnek tulajdonított, nyilvánosságra került telefonbeszélgetés miatt. London és Párizs közös közleményben tagadta, hogy a hívás megtörtént volna, és elutasította az ahhoz kapcsolódó állításokat.",
     "content_hu": "• **Orosz diplomáciai lépés** A külügyminisztérium arra kérte a brit és a francia nagykövetet, hogy tisztázzák az állítólagos beszélgetés hitelességét; a diplomaták csütörtökön jártak a tárcánál.\n\n• **A terjedő állítások** A közösségi médiában megjelent, nem hitelesített leirat szerint Macron és Burnham Oroszország területi elszigeteléséről, valamint az ukrajnai háború 2029-ig történő elhúzásáról beszélhetett. A híresztelés Kalinyingrádot és a Krímet is említette.\n\n• **London és Párizs cáfolata** A két kormány pénteken közölte, hogy az októberre datált telefonbeszélgetés nem történt meg, és a hozzá kapcsolt vádakat is visszautasította.",
     "importance_score": 20.0,
-    "top_rank": 70,
+    "top_rank": 71,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3120,7 +3161,7 @@
     "lead_hu": "Az Országgyűlés elé kerül a Pócs János kitiltásáról szóló határozati javaslat. Elfogadása esetén a fideszes képviselő három ülésnapon át nem vehetne részt a parlamenti munkában, és az épületbe sem léphetne be.",
     "content_hu": "• **A képviselők döntenek a szankcióról:** A javaslat elfogadásával életbe lépne a házelnöki döntés, amely három ülésnapra szóló kitiltást jelentene.\n\n• **A szavazási ügy miatt kezdeményezték az intézkedést:** Pócs János november elején a szavazásra rendelkezésre álló idő lejárta után érkezett az ülésterembe, majd azt jelezte, hogy a szavazógépe nem működött.\n\n• **A házelnöki indoklás szerint sérült az ülés rendje:** Forsthoffer Ágnes úgy ítélte meg, hogy Pócs valótlan nyilatkozattal próbálta elérni, hogy egy le nem adott szavazatát is vegyék figyelembe. A képviselő korábban azt közölte a mentelmi bizottsággal, hogy nem akarta megtéveszteni az ülésvezetést.",
     "importance_score": 20.0,
-    "top_rank": 71,
+    "top_rank": 72,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3156,7 +3197,7 @@
     "lead_hu": "A pénteki gyenge hidegfront hatására több helyen felszakadozhat a köd és a rétegfelhőzet, vasárnap pedig nagyobb területen is kisüthet a nap. A hétvégén -10 és -1 fok közötti minimumokra, valamint -2 és +3 fok közötti maximumokra számítanak; a jövő hétre jelentősebb időjárási fordulatot és havazás lehetőségét jelezték előre.",
     "content_hu": "• **Pénteki hidegfront** Észak felől érkező hidegebb levegő és élénkülő északias szél gyengítheti a ködöt, illetve a tartós rétegfelhőzetet. Péntek délben az ország több pontján 2–5 fokot mértek, miközben sok helyen fagypont alatt maradt a hőmérséklet.\n\n• **Hétvégi kilátások** Szombaton több térségben erősödhet meg az északias szél, vasárnap pedig nagyobb területen szakadozhat fel a köd és a felhőzet. Borongós idő főként a Dunántúlon maradhat, jelentős csapadékot egyelőre nem várnak.\n\n• **Hőmérséklet** A hétvégi minimumok -10 és -1, a nappali csúcsértékek -2 és +3 fok között alakulhatnak.\n\n• **Jövő heti fordulat** Az ATV előrejelzése szerint a következő héten jelentősebb változás körvonalazódik, és ismét kifehéredhet az ország.",
     "importance_score": 20.0,
-    "top_rank": 72,
+    "top_rank": 73,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3192,7 +3233,7 @@
     "lead_hu": "Az MVM tájékoztatása szerint 2026. november 30-án lejárt a Ferencvárossal kötött szponzorációs szerződése. A klub korábban azt közölte, hogy a megállapodás egyes részei kifutottak, és bízik a támogatás folytatásában.",
     "content_hu": "• **Lejárt a szerződés:** Az MVM közlése szerint a vállalat és a Ferencváros közötti szponzorációs megállapodás 2026. november 30-án ért véget.\n\n• **A klub a hosszabbításban reménykedett:** Az FTC azt jelezte, hogy együttműködésük több szerződésből állt, amelyek közül néhány lejárt. A Ferencváros ideiglenesen fekete ragasztóval takarta le az MVM logóját a Honvéd elleni mérkőzésen.\n\n• **Nyolc évig tartott a támogatás:** Az MVM 2018 óta szponzorálta a klubot. A 2024 és 2026 közötti hosszú távú szerződés értéke a beszámolók szerint évente mintegy 12 millió euró, azaz hozzávetőleg 4,5 milliárd forint volt.",
     "importance_score": 20.0,
-    "top_rank": 73,
+    "top_rank": 74,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3223,7 +3264,7 @@
     "lead_hu": "Az elmúlt hetek tőzsdei korrekciója számos izgalmas beszállási lehetőséget teremthetett a piacokon, különösen most, amikor a befektetők az év végéhez közeledve már a következő esztendő nagy nyerteseit…",
     "content_hu": "Az elmúlt hetek tőzsdei korrekciója számos izgalmas beszállási lehetőséget teremthetett a piacokon, különösen most, amikor a befektetők az év végéhez közeledve már a következő esztendő nagy nyerteseit keresik. A Wall Street egyik legbefolyásosabb befektetési bankja pedig már meg is találta az egyik favoritját.",
     "importance_score": 20.0,
-    "top_rank": 74,
+    "top_rank": 75,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3259,7 +3300,7 @@
     "lead_hu": "Az Országos Kereskedelmi Szövetség üdvözli az árrésstop december 8-i megszűnését. A szervezet szerint az ellátás zavartalan marad, a piaci verseny pedig új lehetőséget adhat az üzleteknek az árak és akciók alakítására.",
     "content_hu": "• **December 8-án megszűnik az árrésstop** az érintett termékkörökben, az OKSZ pedig támogatja a korlátozás kivezetését.\n\n• **A szövetség szerint nincs szükség felhalmozásra**, mert az áruellátás továbbra is biztosított és zavartalan.\n\n• **A kereskedők nagyobb mozgásteret kaphatnak az árképzésben és az akciókban**, így a beszerzési költségek változásaira is rugalmasabban reagálhatnak.\n\n• **A bolti árakat számos tényező befolyásolja**: többek között az alapanyagok és a beszállítás költsége, az energia, a bérek, a logisztika, az adók és a világpiaci folyamatok.\n\n• **A korlátozás a kisebb üzleteket is megterhelte**; az OKSZ szerint egyes boltok kínálatot szűkítettek, dolgozókat bocsátottak el vagy bezártak. A kivezetés a beszállítókkal való együttműködés kiszámíthatóságát is javíthatja.",
     "importance_score": 20.0,
-    "top_rank": 75,
+    "top_rank": 76,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3290,7 +3331,7 @@
     "lead_hu": "A mezőgazdaság egyik legfontosabb kérdése a földhasználat stabilizálása, mert minden érintett félnek érdeke, hogy kiszámíthatóan és hosszú távra tudjon tervezni - hangzott el a Portfolio Agrárszektor ...",
     "content_hu": "A mezőgazdaság egyik legfontosabb kérdése a földhasználat stabilizálása, mert minden érintett félnek érdeke, hogy kiszámíthatóan és hosszú távra tudjon tervezni - hangzott el a Portfolio Agrárszektor 2026 konferencián, Siófokon. A szakértők azt is megvitatták, milyen pro és kontra érvek hozhatók fel a gazdasági társaságok földtulajdonszerzése mellett, hol tartanak a termőföldárak és a bérleti díjak, illetve az is kiderült, hogyan fognak átalakulni a földbizottságok a jövőben. A földszabályozással foglalkozó szekcióból emellett azt is megtudhattuk, miért fontos az ágazat számára, hogy a pályázati rendszer átlátható és igazságos, a jogorvoslati rendszer pedig valóban független legyen.",
     "importance_score": 20.0,
-    "top_rank": 76,
+    "top_rank": 77,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3326,7 +3367,7 @@
     "lead_hu": "Az Állami Számvevőszék közölte, hogy a kampányfinanszírozás ellenőrzésekor a Tisza Párt sem jelent kivételt, és az érintettektől dokumentumokat kért be. Magyar Péter tagadta, hogy a párt megrendelte volna a Tavaszi szél című filmet, és bírálta az ÁSZ-t a Fidesz kampányfinanszírozásának vizsgálata miatt.",
     "content_hu": "• **Az ÁSZ iratokat kért a filmről és a Tisza esetleges szerepéről** Magyar Péter szerint a számvevőszék a Tavaszi szél költségeiről, elkészítéséről, valamint a film alkotói és a párt közötti esetleges együttműködésről kért dokumentumokat. Az adatbekérés más szervezeteket is érintett, köztük a Digitális Demokráciafejlesztési Alapítványt és Ügynökséget, a Megafont, valamint a CÖF-COKA-t.\n\n• **Az ÁSZ minden párt kampányát ellenőrzi** A szervezet szerint pártatlanul vizsgálja a kampányfinanszírozás szempontjából fontos körülményeket, és az érintettektől adatokat kért. Windisch László novemberi parlamenti beszédében arról is szólt, hogy ellenőrzik, elszámoltak-e a pártok a kampányfilmek teljes költségével, illetve milyen esetekben számítható egy állami esemény vagy program pártkampányhoz tartozó tevékenységnek.\n\n• **Magyar Péter szerint a Tisza nem rendelte meg a dokumentumfilmet** A miniszterelnök azt állította, hogy a film magánforrásból, állami támogatás nélkül készült, és a párt nem adott megbízást az alkotóknak. Úgy vélte, megrendelés esetén kedvezőbb színben tüntette volna fel a Tiszát. A vitában részt vevőket arra kérte, hogy ne tegyék nevetségessé Krisztus alakját.\n\n• **Magyar az ÁSZ feladatát és a Fidesz-frakció ellenőrzését is bírálta** Szerinte a számvevőszéknek a közpénzek védelme és a választások tisztaságának őrzése a feladata, ám az elmúlt években nem felelt meg ennek. Azt kifogásolta, hogy hét hónap alatt nem született megállapítás arról, hány, a Fidesz-frakcióhoz tartozó képviselő kampányát finanszírozták. Egy meg nem nevezett, letartóztatásban lévő volt miniszterre is utalt, továbbá Hankó Balázs korábbi miniszter ügyét és 17 milliárd forint általa szabálytalannak nevezett kampányfinanszírozását említette.\n\n• **Magyar nagyvállalatok lobbitevékenységéről beszélt, de nem állított konkrét bírósági befolyásolást** A Tisza vagyonvédelmi javaslatának alkotmánybírósági elutasítása kapcsán azt mondta, nem egy konkrét, az Alkotmánybíróságot érintő esetre utalt. Állítása szerint nagyvállalati szereplők lobbizásáról vannak információik, különösen az ezermilliárdos nagyságrendű összegek visszaszerzésének ügyében; neveket nem közölt.\n\n• **Windisch László a változó szerencséről szóló példát osztott meg** Az ÁSZ elnöke egy keleti uralkodóról szóló történettel érzékeltette, hogy a kedvező és a nehéz időszakok is elmúlnak. Bejegyzése Magyar Péter korábbi, Windisch későbbi távozására utaló megjegyzésére reagált.\n\n• **A Tavaszi szél Magyar Péter felemelkedését és a Tisza erősödését mutatja be** A Topolánszky Tamás Yvan rendezésében, Sümeghy Claudia produceri közreműködésével készült dokumentumfilm 2026. március 12-én került mozikba, majd a választás előtti húsvéti hétvégén ingyenesen felkerült a YouTube-ra. A produkció több mint hárommillió megtekintést ért el; Sümeghy később Magyar Péter kabinetjében kapott munkát.",
     "importance_score": 20.0,
-    "top_rank": 77,
+    "top_rank": 78,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3362,7 +3403,7 @@
     "lead_hu": "A malajziai hátterű MR. D.I.Y. megkezdte magyarországi működését, és további üzletek nyitását tervezi. A több mint 6300 egységet működtető nemzetközi lánc termékei között háztartási, barkács- és lakberendezési áruk is szerepelnek.",
     "content_hu": "• **Magyarországi indulás** Az MR. D.I.Y. első hazai boltja a KÖKI bevásárlóközpontban nyílt meg.\n\n• **Tervezett bővülés** A vállalat a fővárosi Camponában és a Pólus Centerben, valamint a Győr Plazában és a Szeged Plazában is üzletet kíván nyitni.\n\n• **Beruházás és munkahelyek** A Portfolio szerint egy-egy magyarországi egység kialakítására hozzávetőleg 500 ezer eurót fordítanak; a cég helyi munkavállalókat is alkalmazna.\n\n• **Nemzetközi hálózat** A 2005-ben Kuala Lumpurban alapított lánc 17 országban több mint 6300 üzletet működtet.\n\n• **Árukínálat** A magyar boltban többek között háztartási és konyhai kellékek, lakberendezési termékek, szerszámok, játékok, írószerek és autós kiegészítők kaphatók.",
     "importance_score": 20.0,
-    "top_rank": 78,
+    "top_rank": 79,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3398,7 +3439,7 @@
     "lead_hu": "Magyar Péter szerint a tervezett reklámadó nem jár majd elbocsátásokkal vagy elmaradó beruházásokkal. A korábbi reklámadótól eltérően az új közteher árbevétel-arányos lenne, így a legnagyobb digitális platformok fizetnék a legtöbbet.",
     "content_hu": "• **Nem számítanak leépítésekre:** Magyar Péter úgy fogalmazott, hogy a reklámadó bevezetése miatt nem várható elbocsátás vagy beruházások elmaradása a médiaszektorban.\n\n• **Árbevétel-arányos közteher készül:** A kormányfő szerint a tervezett adó nem egyes piaci szereplők büntetését célozza, hanem a vállalatok méretéhez igazodna.\n\n• **A nagy platformok fizethetnék a legtöbbet:** A Meta és a TikTok a legnagyobb befizetők közé tartozhat, míg a kisebb médiacégek alacsonyabb terhet viselnének.\n\n• **Hatástanulmányok is készülnek:** Magyar Péter közlése szerint a döntések előkészítéséhez hatástanulmányokat végeznek.",
     "importance_score": 20.0,
-    "top_rank": 79,
+    "top_rank": 80,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3434,45 +3475,139 @@
     "lead_hu": "Magyar Péter miniszterelnök pénteken bejelentette, hogy Tarjányi Krisztina lesz a Gazdasági és Energetikai Minisztérium energiáért felelős államtitkára. Az eddigi helyettes államtitkár Tótth András októberi távozása után kapja meg a tisztséget.",
     "content_hu": "• **A kinevezés bejelentése** Magyar Péter pénteken közölte, hogy Tarjányi Krisztina tölti be az energetikáért felelős államtitkári posztot.\n\n• **Előzmények** Tarjányi korábban a minisztérium helyettes államtitkáraként dolgozott; elődje, Tótth András október 13-án mondott le.\n\n• **Szakmai tapasztalat** Kapitány István miniszter szerint Tarjányi közel húszéves tapasztalattal rendelkezik, és többek között a Molnál, az MVM-nél, valamint az EY-nál is dolgozott.",
     "importance_score": 20.0,
-    "top_rank": 80,
+    "top_rank": 81,
     "is_top_hero": false,
     "is_top_list": true
   },
   {
-    "group_id": "group_622fdbdcbc",
-    "slug": "magyar-peter-szerint-2030-ban-mar-uj-valasztasi-szabalyok-lesznek-622fdb",
+    "group_id": "group_3df99f952e",
+    "slug": "ket-uj-gumikeverek-erkezik-2027-ben-a-forma-1-be-3df99f",
     "tags": [
-      "magyar-peter",
-      "valasztasi-torveny",
-      "alkotmanyozas",
-      "2030-valasztas"
+      "altalanos"
     ],
-    "fingerprint": "0e0f072742762bd4d8a8b9c1b6294e5e",
+    "category": "Általános",
+    "image": "https://s.24.hu/app/uploads/2026/12/afp__20261114__cros-notitle261108_npfx0__v1__highres__zurichmotorshow-e1796471310794-1024x575.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Két új gumikeverék érkezik 2027-ben a Forma-1-be",
+        "link": "https://24.hu/sport/forma-1/2026/12/05/ket-uj-keverek-2027-tol/"
+      }
+    ],
+    "published_at": 1796471475,
+    "title_hu": "Két új gumikeverék érkezik 2027-ben a Forma-1-be",
+    "lead_hu": "Bővül a repertoár. The post Két új gumikeverék érkezik 2027-ben a Forma-1-be first appeared on 24.hu....",
+    "content_hu": "Bővül a repertoár. The post Két új gumikeverék érkezik 2027-ben a Forma-1-be first appeared on 24.hu.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_28633e14a7",
+    "slug": "a-vilag-ketharmada-hordozza-ezt-a-virust-megis-kevesen-tudnak-rola-44-szazalekka-28633e",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.youtube.com/embed/A4tlXEHICPw",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "ATV",
+        "title": "A világ kétharmada hordozza ezt a vírust, mégis kevesen tudnak róla: 44 százalékkal növelheti az Alzheimer-kór kockázatát",
+        "link": "https://www.atv.hu/belfold/20261205/herpesz-alzheimer-kutatas-virus/"
+      }
+    ],
+    "published_at": 1796471400,
+    "title_hu": "A világ kétharmada hordozza ezt a vírust, mégis kevesen tudnak róla: 44 százalékkal növelheti az Alzheimer-kór kockázatát",
+    "lead_hu": "Egy több mint 56 ezer fő adatait vizsgáló elemzés szerint az HSV-1 herpeszvírus-fertőzés 44 százalékkal magasabb Alzheimer-kockázattal jár együtt....",
+    "content_hu": "Egy több mint 56 ezer fő adatait vizsgáló elemzés szerint az HSV-1 herpeszvírus-fertőzés 44 százalékkal magasabb Alzheimer-kockázattal jár együtt.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_796688c3ac",
+    "slug": "ujabb-vezetovaltas-a-kzmediaban-nyilvanos-a-lehetseges-utodok-listaja-796688",
+    "tags": [
+      "politika"
+    ],
     "category": "Politika",
-    "image": "",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
+    "image": "https://cdn.magyarnemzet.hu/2026/12/Zu8lAn0v_eWNbzxJX-IyMZ3ltoX9IVAr9sqCzZwcf0w/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTIvMDUvZjNiZGQ1NDNiYzE0MDQ1ZWFiY2Y0ZjllN2IyNjM5NGYzZGUyZjNkYjc2YTE2ZjgxMzhhZjEyMjljOTQyOTc4Nw.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Magyar Nemzet",
+        "title": "Újabb vezetőváltás a közmédiában, nyilvános a lehetséges utódok listája",
+        "link": "https://magyarnemzet.hu/belfold/2026/12/ujabb-vezetovaltas-a-kozmediaban-nyilvanos-a-lehetseges-utodok-listaja?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1796471246,
+    "title_hu": "Újabb vezetőváltás a közmédiában, nyilvános a lehetséges utódok listája",
+    "lead_hu": "A \"független\" testület Kert Attila után most újabb csúcsvezető kiválasztásába kezdett....",
+    "content_hu": "A \"független\" testület Kert Attila után most újabb csúcsvezető kiválasztásába kezdett.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_bf1f98615f",
+    "slug": "trump-posztumusz-kegyelmet-adott-billie-holidaynek-drogugye-miatt-bf1f98",
+    "tags": [
+      "politika"
+    ],
+    "category": "Politika",
+    "image": "https://s.24.hu/app/uploads/2026/12/afp__20241124__1052378558__v3__highres__thefamousrubyslippersfromthewizardofozgoondi-e1796471101190-1024x576.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Trump posztumusz kegyelmet adott Billie Holidaynek drogügye miatt",
+        "link": "https://24.hu/kultura/2026/12/05/billie-holiday-kegyelem-donald-trump-drog-ugy/"
+      }
+    ],
+    "published_at": 1796471187,
+    "title_hu": "Trump posztumusz kegyelmet adott Billie Holidaynek drogügye miatt",
+    "lead_hu": "Hetven évvel a halála után kapott elnöki kegyelmet Billie Holiday. Annak idején úgy érezte, egész Amerika összeesküdött ellene. The post Trump posztumusz kegyelmet adott Billie Holidaynek drogügye mia...",
+    "content_hu": "Hetven évvel a halála után kapott elnöki kegyelmet Billie Holiday. Annak idején úgy érezte, egész Amerika összeesküdött ellene. The post Trump posztumusz kegyelmet adott Billie Holidaynek drogügye miatt first appeared on 24.hu.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_d166e449c5",
+    "slug": "hosszu-katinkaek-azt-allitjak-fogalmuk-sem-volt-az-uszoakademiajukra-szant-milli-d166e4",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://kep.index.hu/1/0/7283/72834/728348/72834811_5365279_5dec8c0c4e62495b519a51854d20d5fe_wm.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
     "sources": [
       {
         "source": "Index - Címlap",
-        "title": "Magyar Péter szerint a 2030-as választáson már egy teljesen más választási törvény lesz",
-        "link": "https://index.hu/belfold/2026/12/04/kormanyzati-sajtotajekoztato-magyar-peter-kormany-bejelentes/magyar-peter-szerint-a-2030-as-valasztason-mar-egy-teljesen-mas-valasztasi-torveny-lesz/"
-      },
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "2030-ban új választójogi rendszer szerint fogják megrendezni a választásokat",
-        "link": "https://24.hu/belfold/2026/12/04/2030-ban-uj-valasztojogi-rendszer-szerint-fogjak-megrendezni-a-valasztasokat/"
+        "title": "Hosszú Katinkáék azt állítják, fogalmuk sem volt az úszóakadémiájukra szánt milliárdokról",
+        "link": "https://index.hu/sport/uszas/2026/12/05/hosszu-katinka-iron-swim-orban-kormany-uszoakademia-csilleberc-szentendre/"
       }
     ],
-    "published_at": 1796384887,
-    "title_hu": "Magyar Péter szerint 2030-ban már új választási szabályok lesznek",
-    "lead_hu": "Magyar Péter arra számít, hogy a 2030-as választást már módosított választójogi szabályok alapján tartják meg. A választási törvény és a pártfinanszírozás átalakítását az alkotmányozási folyamat fontos kérdései közé sorolta.",
-    "content_hu": "• **Új szabályok 2030-ra** Magyar Péter szerint a következő, 2030-as választást már a jelenlegitől eltérő választójogi rendszerben rendezik meg.\n\n• **Az alkotmányozás része** A választási törvény módosítása és a pártfinanszírozás átalakítása is napirendre kerülhet az alkotmányozási folyamatban.",
-    "importance_score": 20.0,
-    "top_rank": 81,
+    "published_at": 1796471040,
+    "title_hu": "Hosszú Katinkáék azt állítják, fogalmuk sem volt az úszóakadémiájukra szánt milliárdokról",
+    "lead_hu": "Közérdekű adatigényléssel derült ki a titkos határozat tartalma....",
+    "content_hu": "Közérdekű adatigényléssel derült ki a titkos határozat tartalma.",
+    "importance_score": 0.0,
+    "top_rank": null,
     "is_top_hero": false,
-    "is_top_list": true
+    "is_top_list": false
   },
   {
     "group_id": "group_f627c193f0",
@@ -15045,177 +15180,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_94a8ac4310",
-    "slug": "ovoda-es-altalanos-iskola-mellett-arultak-a-drogot-94a8ac",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://s.24.hu/app/uploads/2026/12/gettyimages-1337955445-e1796385014305-1024x577.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "Óvoda és általános iskola mellett árulták a drogot a salgótarjáni ikrek",
-        "link": "https://24.hu/belfold/2026/12/04/salgotarjan-ovoda-altalanos-iskola-drog-ikrek/"
-      }
-    ],
-    "published_at": 1796385038,
-    "title_hu": "Óvoda és általános iskola mellett árulták a drogot a salgótarjáni ikrek",
-    "lead_hu": "Letartóztatták őket. The post Óvoda és általános iskola mellett árulták a drogot a salgótarjáni ikrek first appeared on 24.hu.",
-    "content_hu": "Letartóztatták őket. The post Óvoda és általános iskola mellett árulták a drogot a salgótarjáni ikrek first appeared on 24.hu.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_5ef10a1a69",
-    "slug": "csak-kezipoggyasszal-repulsz-mostanaban-fontos-dol-5ef10a",
-    "tags": [
-      "bulvar"
-    ],
-    "category": "Bulvár",
-    "image": "https://femina.hu/neon/media/renditions/440/440275/7b71c5cd26597085.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Femina",
-        "title": "Csak kézipoggyásszal repülsz mostanában? Fontos dologra figyelmeztet a Budapest Airport",
-        "link": "https://femina.hu/karacsony/kezipoggyasz-repules-budapest-airport-figyelmeztetes/"
-      }
-    ],
-    "published_at": 1796385000,
-    "title_hu": "A 2A ellenőrzőpontot ajánlja a Budapest Airport a kézipoggyásszal utazóknak",
-    "lead_hu": "A kizárólag kézipoggyásszal utazó, online becsekkolt utasoknak a 2A oldali biztonsági ellenőrzőpont használatát javasolja a Budapest Airport. Az ajánlás célja a forgalom kiegyensúlyozása és a gyorsabb áthaladás elősegítése az ünnepek előtti időszakban.",
-    "content_hu": "• **A 2A oldali ellenőrzőpont használata** azoknak ajánlott, akik feladott poggyász nélkül, online becsekkolás után indulnak útnak.\n\n• **A javaslat a B terminálról utazókra is érvényes**, mert a biztonsági ellenőrzés után minden utas a SkyCourt területére jut, ahonnan mindkét terminál beszállókapui elérhetők.\n\n• **A napi utasforgalom megközelíti a 60–65 ezret**, ami a nyári csúcsidőszakéhoz hasonló terhelést jelent. A repülőtér az ünnepek előtti forgalom hatékonyabb kezelésével és az utasok egyenletesebb elosztásával indokolta az ajánlást.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_0622862ab4",
-    "slug": "mikulasok-es-krampuszok-keszulnek-az-unnepekre-062286",
-    "tags": [
-      "politika"
-    ],
-    "category": "Politika",
-    "image": "https://cdn.hirtv.hu/2026/12/FmurSGkRzmVdFDAQEQQ7uT9y1cZc_FDga3fQRmfSk2Y/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1oaXJ0di9pbWFnZXMvMjAyNi8xMi8wNC8zYjljNTgzYmFjMGYyODQ1YWM2MDU2YmVlNmRkNzNiZTVlZGJlMzdlNWEzMmVjNjAwNjlhZWFkOWMyMTUzNTk5.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Hír TV",
-        "title": "Mikulások és krampuszok készülnek az ünnepekre",
-        "link": "https://hirtv.origo.hu/hirtvszines/2026/12/mikulas-krampusz-unnep-karacsony-advent"
-      }
-    ],
-    "published_at": 1796384940,
-    "title_hu": "Mikulások és krampuszok készülnek az ünnepekre",
-    "lead_hu": "Azt is gyakorolják, hogyan köszöntsék jelnyelven a gyerekeket.",
-    "content_hu": "Azt is gyakorolják, hogyan köszöntsék jelnyelven a gyerekeket.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_90fa93c5f8",
-    "slug": "a-lakhatasban-az-energetikaban-es-a-kzlekedesben-i-90fa93",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Index - Címlap",
-        "title": "A lakhatásban, az energetikában és a közlekedésben is érezhető lehet az infrastrukturális alap hatása",
-        "link": "https://index.hu/belfold/2026/12/04/kormanyzati-sajtotajekoztato-magyar-peter-kormany-bejelentes/a-lakhatasban-az-energetikaban-es-a-kozlekedesben-is-erezheto-lehet-az-infrastrukturalis-alap-hatasa/"
-      }
-    ],
-    "published_at": 1796384857,
-    "title_hu": "A lakhatásban, az energetikában és a közlekedésben is érezhető lehet az infrastrukturális alap hatása",
-    "lead_hu": "",
-    "content_hu": "",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_e6a0efd02e",
-    "slug": "jogunk-van-tudni-mi-trtent-feljelentest-tesz-a-tis-e6a0ef",
-    "tags": [
-      "politika"
-    ],
-    "category": "Politika",
-    "image": "https://www.youtube.com/embed/vDRxHe2kMSE",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "ATV",
-        "title": "„Jogunk van tudni, mi történt” – feljelentést tesz a Tisza frakcióvezető-helyettese a Völner–Schadl-ügyben",
-        "link": "https://www.atv.hu/belfold/20261204/feljelent-tisza-volner-schadl-ugy/"
-      }
-    ],
-    "published_at": 1796384820,
-    "title_hu": "„Jogunk van tudni, mi történt” – feljelentést tesz a Tisza frakcióvezető-helyettese a Völner–Schadl-ügyben",
-    "lead_hu": "Hivatali visszaélés és bűnpártolás gyanúja miatt ismeretlen tettes ellen a végrehajtási visszaélések kapcsán tesz feljelentést Molnár Zoltán, a Tisza frakcióvezető-helyettese.",
-    "content_hu": "Hivatali visszaélés és bűnpártolás gyanúja miatt ismeretlen tettes ellen a végrehajtási visszaélések kapcsán tesz feljelentést Molnár Zoltán, a Tisza frakcióvezető-helyettese.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_eb0f4039c6",
-    "slug": "hat-honapra-megtiltjak-a-kreon-es-a-pangrol-kivitelet-eb0f40",
-    "tags": [
-      "kreon",
-      "pangrol",
-      "gyogyszerhiany",
-      "gyogyszerellatas"
-    ],
-    "fingerprint": "f6391703ea47cdee697232c2ee0a94a2",
-    "category": "Általános",
-    "image": "https://assets.telex.hu/images/20261204/1796415867-temp-5a2utr2s80tf3ppkheg_cimlap-normal.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 3,
-    "sources": [
-      {
-        "source": "Telex - Belföld",
-        "title": "Szombattól tilos kivinni az országból két hasnyálmirigy-gyógyszert",
-        "link": "https://telex.hu/belfold/2026/12/04/szombattol-tilos-kivinni-az-orszagbol-ezt-a-ket-hasnyalmirigy-gyogyszert"
-      },
-      {
-        "source": "Portfolio - Gazdaság",
-        "title": "Rendkívüli döntést hoztak: két gyógyszert tilos kivinni Magyarországról szombattól",
-        "link": "https://www.portfolio.hu/gazdasag/20261204/rendkivuli-dontest-hoztak-ket-gyogyszert-tilos-kivinni-magyarorszagrol-szombattol-881554"
-      },
-      {
-        "source": "HVG - Itthon",
-        "title": "Megtiltották két hiánycikknek számító gyógyszer kivitelét",
-        "link": "https://hvg.hu/itthon/20261204_megtiltottak-ket-hianycikknek-szamito-gyogyszer-kivitelet"
-      }
-    ],
-    "published_at": 1796421567,
-    "title_hu": "Hat hónapra megtiltják a Kreon és a Pangrol kivitelét",
-    "lead_hu": "December 5-től fél évig nem lehet külföldre vinni a Kreon és a Pangrol készítményeket. A hatóságok a magyarországi gyógyszerellátás védelmével indokolták a döntést, miután mindkét szerből hiány alakult ki.",
-    "content_hu": "• **December 5-től érvényes a korlátozás** A Kreon és a Pangrol kivitelét hat hónapra tiltják meg, hogy a Magyarországon elérhető készletek itthon maradjanak.\n\n• **Mindkét gyógyszerből hiány van** A Pangrol esetében a hatóanyag beszerzésével, a Kreonnál pedig a gyártási kapacitással és a megnövekedett kereslettel kapcsolatos nehézségek okozzák az ellátási problémát.\n\n• **Kijelölt patikákban is elérhetők** November végén átmeneti szabályozást vezettek be, amely szerint a készítményeket csak kijelölt gyógyszertárakban lehet beszerezni.\n\n• **Súlyos betegek kezeléséhez szükségesek** A gyógyszerek az emésztőenzimek pótlására szolgálnak, és többek között cisztás fibrózisban, illetve krónikus hasnyálmirigy-betegségben szenvedőknek lehetnek fontosak.\n\n• **A Kreonnál további hiányok várhatók** Az Európai Gyógyszerügynökség tájékoztatása szerint 2027 első felében is előfordulhatnak időszakos ellátási zavarok.",
-    "importance_score": 35.0,
-    "top_rank": 82,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_d477c54c7c",
     "slug": "rendorket-hallgatott-meg-a-kegyelmi-ugyet-vizsgalo-bizottsag-d477c5",
     "tags": [
@@ -15252,7 +15216,7 @@
     "lead_hu": "A parlamenti vizsgálóbizottság pénteken a bicskei gyermekotthon volt igazgatója, Vásárhelyi János elleni korábbi nyomozás körülményeiről kérdezett rendőröket és egy volt gyermekvédelmi vezetőt. A meghallgatáson szóba került az eljárás lezárása és későbbi újraindítása is.",
     "content_hu": "• **A meghallgatás témája** A bizottság a Vásárhelyi János ellen indult nyomozás körülményeit vizsgálta; két, az ügyben dolgozó rendőrt zárt ülésen hallgatott meg.\n\n• **Simon László beszámolója** A Fejér megyei rendőrség egykori vezetője szerint széles körű vizsgálat zajlott, de akkor nem találtak elegendő bizonyítékot a felmerült bűncselekmény igazolására. Elmondása szerint az eljárás ügyészi felügyelet mellett folyt.\n\n• **A nyomozás alakulása** Az ügyben 2011-ben indult eljárás, amelyet egy évvel később megszüntettek; később újraindult. Vásárhelyi végül nyolc év fegyházbüntetést kapott, mert éveken át kiskorú fiúkat zaklatott az intézményben.\n\n• **Volt gyermekvédelmi vezető** A bizottság meghallgatta Mátrahalmi Tibort is, aki korábban a Szociális és Gyermekvédelmi Főigazgatóság Fejér megyei kirendeltségét vezette.",
     "importance_score": 30.0,
-    "top_rank": 83,
+    "top_rank": 82,
     "is_top_hero": false,
     "is_top_list": true
   },
