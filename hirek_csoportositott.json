@@ -1,21 +1,5 @@
 [
   {
-    "group_id": "group_634f05acb6",
-    "category": "Politika",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Portfolio - Gazdaság",
-        "title": "Magyar Péter bejelentette: változik a választási rendszer, durva ügyek derültek ki a titkosszolgálatról",
-        "link": "https://www.portfolio.hu/gazdasag/20261204/magyar-peter-bejelentette-valtozik-a-valasztasi-rendszer-durva-ugyek-derultek-ki-a-titkosszolgalatrol-881314",
-        "image": "https://pcdn.hu/articles/images-xl/d/_/p/d-prg20261204001-875354.jpg",
-        "summary": "Új választási rendszerben rendezik meg a 2030-as országgyűlési választást, és az alkotmányozási folyamat kereteiről szóló törvényjavaslatot január 15-ig lehet véleményezni – derült ki Magyar Péter pénteki sajtótájékoztatóján. A miniszterelnök közölte, hogy az Alkotmányvédelmi Hivatal átvilágítása során negyven ügyben találtak bűncselekményre utaló információkat. Emellett a kormány több ezer milliárd forintnyi beruházási támogatást is felülvizsgál, miközben készül az új hároméves bérmegállapodás. Dolgoznak a hároméves bérmegállapodás új formátumán, teljes átvilágítás jön a közétkeztetési szerződéseknél.",
-        "category": "Politika",
-        "published_at": 1796389320
-      }
-    ]
-  },
-  {
     "group_id": "group_6ab288aabc",
     "category": "Politika",
     "articles_count": 11,
@@ -154,22 +138,6 @@
     ]
   },
   {
-    "group_id": "group_0bd8b2fafd",
-    "category": "Általános",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Index - Címlap",
-        "title": "Véget ért a kormányzati sajtótájékoztató",
-        "link": "https://index.hu/belfold/2026/12/04/kormanyzati-sajtotajekoztato-magyar-peter-kormany-bejelentes/veget-ert-a-kormanyzati-sajtotajekoztato/",
-        "image": "",
-        "summary": "",
-        "category": "Általános",
-        "published_at": 1796389251
-      }
-    ]
-  },
-  {
     "group_id": "group_aeb0b645fe",
     "category": "Politika",
     "articles_count": 1,
@@ -186,19 +154,74 @@
     ]
   },
   {
-    "group_id": "group_e8caf8ea0e",
-    "category": "Politika",
-    "articles_count": 7,
+    "group_id": "group_2afe06e482",
+    "category": "Kultúra",
+    "articles_count": 1,
     "articles": [
       {
-        "source": "Magyar Nemzet",
-        "title": "Magyar Péter elszólása: így bánnának el Varga-Bajusz Veronikával",
-        "link": "https://magyarnemzet.hu/belfold/2026/12/magyar-peter-miniszterelnok-varga-bajusz-veronika?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-        "image": "https://cdn.magyarnemzet.hu/2026/12/66BaHJ-b3sjKGgxOpSI_OhpWhVuRCBcc4eEBo9VGBHw/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTIvMDQvNzIyZDM0ZTFhOWEwOWRlNmZhMTI1OTBlMDk3MTAwM2IxYTkyMGJjMDMwYWE4YmIyZjRlNGJhMzZjMGQ1NjQ5Zg.jpg",
-        "summary": "A miniszterelnök árulkodó megjegyzést tett a pénteki sajtótájékoztatóján.",
+        "source": "Rakéta.hu",
+        "title": "Magyarország szomszédságában már felbukkant a kártevő, mely észrevétlenül kukkolhatja az androidos telefonok tulajdonosait",
+        "link": "https://raketa.hu/tzrat-kartevo-kemprogram-romania/",
+        "image": "https://raketa.hu/uploads/2026/12/kukkola.jpg",
+        "summary": "Egyetlen érintéssel akár az egész telefon felett átveheti az irányítást egy új androidos kémprogram, amelynek különösen alattomos képessége, hogy láthatatlanul közvetíti a készülék képernyőjét a támadóknak.",
+        "category": "Kultúra",
+        "published_at": 1796392956
+      }
+    ]
+  },
+  {
+    "group_id": "group_9dffdca085",
+    "category": "Általános",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Index - Címlap",
+        "title": "Megyét váltana egy magyar település, nyomós oka van rá",
+        "link": "https://index.hu/belfold/2026/12/04/attala-tolna-megye-csatlakozas-somogy-megye-kezdemenyezes-tamogatas-megyevaltas/",
+        "image": "https://kep.index.hu/1/0/7282/72824/728245/72824555_5364571_516872b146b1dd0ae913e4ac8eb94ccf_wm.jpg",
+        "summary": "Nem költöznek, csak megyét cserélnek.",
+        "category": "Általános",
+        "published_at": 1796389740
+      }
+    ]
+  },
+  {
+    "group_id": "group_f589ca2b8c",
+    "category": "Általános",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Index - Címlap",
+        "title": "Méregdrága ajándékot veszünk másoknak, magunkról mégis megfeledkezünk karácsonykor",
+        "link": "https://index.hu/gazdasag/2026/12/04/media-markt-karacsony-ajandek-unnep-keszulodes-kutatas/",
+        "image": "",
+        "summary": "Saját kívánságainkra céloz a MediaMarkt kampányában.",
+        "category": "Általános",
+        "published_at": 1796389680
+      }
+    ]
+  },
+  {
+    "group_id": "group_0dfb89c205",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Telex - Belföld",
+        "title": "A magyar gazdaság most szembemegy a forgalommal, de nem érdemes tövig nyomni a gázt",
+        "link": "https://telex.hu/gazdasag/2026/12/04/inflacio-kamat-monetaris-ecb-fed-mnb",
+        "image": "https://assets.telex.hu/images/20261202/1796217811-temp-n8066lipedsr9ehbccj_cimlap-normal.jpg",
+        "summary": "Miközben az Egyesült Államokban és az euróövezetben a magas infláció miatt újabb kamatemelésekre készülnek, Magyarországon az újabb kamatcsökkentést várjuk. De meddig szűkíthetjük a kamatelőnyünket anélkül, hogy elveszítenénk a külföldi befektetők bizalmát?",
         "category": "Politika",
-        "published_at": 1796389271
-      },
+        "published_at": 1796389575
+      }
+    ]
+  },
+  {
+    "group_id": "group_e8caf8ea0e",
+    "category": "Politika",
+    "articles_count": 6,
+    "articles": [
       {
         "source": "444.hu",
         "title": "Magyar Péter: Ne legyünk naivak, a maffiát a maffiafőnök vezeti",
@@ -256,211 +279,6 @@
     ]
   },
   {
-    "group_id": "group_670f31f3f8",
-    "category": "Általános",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "Trieszti tragédia: halálos közúti baleset okozásának gyanújával indult nyomozás",
-        "link": "https://24.hu/kulfold/2026/12/04/trieszt-tragedia-nyomozas/",
-        "image": "https://s.24.hu/app/uploads/2026/12/6b118f65ca37e-r_d-1905-756-2675-e1796362141406-1024x576.jpeg",
-        "summary": "A nyomozás kiterjed a közúti infrastruktúra és a biztonsági, illetve forgalomirányítási rendszerek vizsgálatára is. The post Trieszti tragédia: halálos közúti baleset okozásának gyanújával indult nyomozás first appeared on 24.hu.",
-        "category": "Általános",
-        "published_at": 1796389217
-      }
-    ]
-  },
-  {
-    "group_id": "group_5a39e78d6a",
-    "category": "Politika",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "HVG - Világ",
-        "title": "A Trump-korszak legrosszabb része még csak most jön – figyelmeztet Bill és Hillary Clinton volt tanácsadója",
-        "link": "https://hvg.hu/360/20261204_lapszemle-guardian-sidney-blumenthal-donald-trump",
-        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/12734526-370d-4628-924a-a30fc7b8bd01.jpg",
-        "summary": "Sidney Blumenthal szerint lehet, hogy a Trump-éra már csupán önmaga árnyéka, ám ez nem akadályozza meg a megvadult dinoszauruszként viselkedő elnököt abban, hogy elszántan folytassa programját.",
-        "category": "Politika",
-        "published_at": 1796389187
-      }
-    ]
-  },
-  {
-    "group_id": "group_4a0bcdd772",
-    "category": "Politika",
-    "articles_count": 5,
-    "articles": [
-      {
-        "source": "Portfolio - Gazdaság",
-        "title": "Újabb fordulat a kegyelmi ügyben: a botrány valamennyi kulcsfiguráját berendeli a bizottság",
-        "link": "https://www.portfolio.hu/gazdasag/20261204/ujabb-fordulat-a-kegyelmi-ugyben-a-botrany-valamennyi-kulcsfigurajat-berendeli-a-bizottsag-881410",
-        "image": "https://pcdn.hu/articles/images-xl/d/_/m/d-mtz20261111001-875474.jpg",
-        "summary": "Egyhangúlag megszavazta a kegyelmi botrány felelőseit feltáró parlamenti vizsgálóbizottság, hogy meghallgatja Novák Katalin volt köztársasági elnököt, Varga Judit korábbi igazságügyi minisztert, Balog Zoltán korábbi emberierőforrás-minisztert és Répássy Róbert egykori igazságügyi államtitkárt. A testület Kónya Endrét is meghallgatja, aki a bicskei gyermekotthon jogerősen elítélt volt igazgatóhelyetteseként 2023-ban elnöki kegyelmet kapott.",
-        "category": "Politika",
-        "published_at": 1796389320
-      },
-      {
-        "source": "HVG - Itthon",
-        "title": "Novák Katalint, Balog Zoltánt, Varga Juditot és Kónya Endrét is behívta meghallgatásra a kegyelmi ügyet vizsgáló bizottság",
-        "link": "https://hvg.hu/itthon/20261204_kegyelmi-ugy-parlamenti-vizsgalobizottsag-meghallgatas-novak-katalin-balog-zoltan-varga-judit-konya-endre",
-        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/9a4584ab-53c2-4c78-9b75-59233e0f6481.jpg",
-        "summary": "Balog Zoltán már a jövő héten a bizottság elé áll.",
-        "category": "Politika",
-        "published_at": 1796390705
-      },
-      {
-        "source": "Index - Címlap",
-        "title": "Novák Katalint és Varga Juditot is meghallgatják a kegyelmi ügyben",
-        "link": "https://index.hu/belfold/2026/12/04/kegyelmi-ugy-vizsgalobizottsag-novak-katalin-varga-judit-balog-zoltan-konya-endre/",
-        "image": "",
-        "summary": "Döntött a vizsgálóbizottság.",
-        "category": "Általános",
-        "published_at": 1796391060
-      },
-      {
-        "source": "Magyar Nemzet",
-        "title": "Varga Juditot is meghallgatja a kegyelmi ügyet vizsgáló bizottság",
-        "link": "https://magyarnemzet.hu/belfold/2026/12/varga-juditot-is-meghallgatja-a-kegyelmi-ugyet-vizsgalo-bizottsag?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-        "image": "https://cdn.magyarnemzet.hu/2026/12/V5g0oMgYpwJ8NpOeV7MzHgUG3wGzr4c-3f3yZosC5R0/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTIvMDQvZjAwMDhhNGY1YmIyYmQ5NjgzMDk1YjFlMzE4MWU1Njk5MzlmNzhkYmFjODhlZDAzYjU1NjMxOWIwNDA0ZGQ1ZQ.jpg",
-        "summary": "A volt igazságügyi miniszter korábban maga kérte, hogy a parlamenti vizsgálóbizottság előtt is elmondhassa, amit tud az ügyről.",
-        "category": "Politika",
-        "published_at": 1796391443
-      },
-      {
-        "source": "Vadhajtások",
-        "title": "Megszavazta a vizsgálóbizottság, hogy meghallgassák Novák Katalint, Varga Juditot, Balog Zoltánt és Kónya Endrét is a kegyelmi botrány ügyében",
-        "link": "https://www.vadhajtasok.hu/2026/12/04/megszavazta-a-vizsgalobizottsag-hogy-meghallgassak-novak-katalint-varga-juditot-balog-zoltant-es-konya-endret-is-a-kegyelmi-botrany-ugyeben",
-        "image": "",
-        "summary": "A kegyelmi botrány felelőseit feltáró vizsgálóbizottság pénteki ülésén megszavazták Kónya Endre, a bicskei gyermekotthon jogerősen elítélt korábbi igazgatóhelyettese, a neki kegyelmet adó Novák Katalin egykori köztársasági elnök, Varga Judit korábbi...",
-        "category": "Politika",
-        "published_at": 1796395080
-      }
-    ]
-  },
-  {
-    "group_id": "group_30dffa5078",
-    "category": "Gazdaság",
-    "articles_count": 2,
-    "articles": [
-      {
-        "source": "Portfolio - Gazdaság",
-        "title": "OKSZ: nem kell semmit felhalmozni, nem lesz áruhiány",
-        "link": "https://www.portfolio.hu/gazdasag/20261204/oksz-nem-kell-semmit-felhalmozni-nem-lesz-aruhiany-881408",
-        "image": "https://pcdn.hu/articles/images-xl/m/a/r/market-718066.jpg",
-        "summary": "Üdvözölte az árrésstop december 8-án hatályba lépő kivezetését az Országos Kereskedelmi Szövetség (OKSZ). A szervezet közleménye szerint a döntéssel ismét nagyobb teret kap a piaci verseny, és bővülhetnek a vásárlóknak szóló akciók.",
-        "category": "Gazdaság",
-        "published_at": 1796389260
-      },
-      {
-        "source": "HVG - Gazdaság",
-        "title": "OKSZ: Az árrésstop kivezetése nem ad okot a vásárlóknak a felhalmozásra",
-        "link": "https://hvg.hu/gazdasag/20261204_arresstop-kivezetese-orszagos-kereskedelmi-szovetseg",
-        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/452861f3-7b22-4b89-ae09-ef184d7c846a.jpg",
-        "summary": "Az Országos Kereskedelmi Szövetség üdvözli az árrésstop december 8-án hatályba lépő kivezetését.",
-        "category": "Gazdaság",
-        "published_at": 1796396129
-      }
-    ]
-  },
-  {
-    "group_id": "group_2afe06e482",
-    "category": "Kultúra",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Rakéta.hu",
-        "title": "Magyarország szomszédságában már felbukkant a kártevő, mely észrevétlenül kukkolhatja az androidos telefonok tulajdonosait",
-        "link": "https://raketa.hu/tzrat-kartevo-kemprogram-romania/",
-        "image": "https://raketa.hu/uploads/2026/12/kukkola.jpg",
-        "summary": "Egyetlen érintéssel akár az egész telefon felett átveheti az irányítást egy új androidos kémprogram, amelynek különösen alattomos képessége, hogy láthatatlanul közvetíti a készülék képernyőjét a támadóknak.",
-        "category": "Kultúra",
-        "published_at": 1796392956
-      }
-    ]
-  },
-  {
-    "group_id": "group_57a32a52b1",
-    "category": "Bulvár",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Bors",
-        "title": "Így kerülhetjük el a komoly kiadásokat: rendeljünk Mikulást olcsón!",
-        "link": "https://borsonline.origo.hu/toptipp/2026/12/mikulas-olcson-meglepetes",
-        "image": "https://cdn.borsonline.hu/2026/12/h5Q2c3d8uQbbsAcw3QvOrlR6QuwqBXm4hLY6jksKf24/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1ib3JzL2ltYWdlcy8yMDI2LzEyLzAzL2E5ZDViNWY4ZWQ0MjBlM2M5NTIxNzVhZjE3NTg4NjczYjU2Yjg1MmZiNWFlYzQ1Yjk3YTYwNTI1NzNhMDU0NzM.jpg",
-        "summary": "Sok család szeretné meglepni a gyerekeket egy igazi, házhoz érkező Télapóval.",
-        "category": "Bulvár",
-        "published_at": 1796389200
-      }
-    ]
-  },
-  {
-    "group_id": "group_72ac1ef9ba",
-    "category": "Politika",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Femina",
-        "title": "Téged is simán megbüntethet a NAV, ha nem figyelsz: új szabályok jönnek",
-        "link": "https://femina.hu/terasz/nav-adoellenorzes-uj-szabalyok-buntetes/",
-        "image": "https://femina.hu/neon/media/renditions/440/440276/cf956f38ffbbb65e.jpg",
-        "summary": "Egy ártatlannak tűnő üzleti döntés is bajt okozhat. Az új NAV-szabályok sok vállalkozást érinthetnek.",
-        "category": "Politika",
-        "published_at": 1796389200
-      }
-    ]
-  },
-  {
-    "group_id": "group_9dffdca085",
-    "category": "Általános",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Index - Címlap",
-        "title": "Megyét váltana egy magyar település, nyomós oka van rá",
-        "link": "https://index.hu/belfold/2026/12/04/attala-tolna-megye-csatlakozas-somogy-megye-kezdemenyezes-tamogatas-megyevaltas/",
-        "image": "https://kep.index.hu/1/0/7282/72824/728245/72824555_5364571_516872b146b1dd0ae913e4ac8eb94ccf_wm.jpg",
-        "summary": "Nem költöznek, csak megyét cserélnek.",
-        "category": "Általános",
-        "published_at": 1796389740
-      }
-    ]
-  },
-  {
-    "group_id": "group_f589ca2b8c",
-    "category": "Általános",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Index - Címlap",
-        "title": "Méregdrága ajándékot veszünk másoknak, magunkról mégis megfeledkezünk karácsonykor",
-        "link": "https://index.hu/gazdasag/2026/12/04/media-markt-karacsony-ajandek-unnep-keszulodes-kutatas/",
-        "image": "",
-        "summary": "Saját kívánságainkra céloz a MediaMarkt kampányában.",
-        "category": "Általános",
-        "published_at": 1796389680
-      }
-    ]
-  },
-  {
-    "group_id": "group_0dfb89c205",
-    "category": "Politika",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Telex - Belföld",
-        "title": "A magyar gazdaság most szembemegy a forgalommal, de nem érdemes tövig nyomni a gázt",
-        "link": "https://telex.hu/gazdasag/2026/12/04/inflacio-kamat-monetaris-ecb-fed-mnb",
-        "image": "https://assets.telex.hu/images/20261202/1796217811-temp-n8066lipedsr9ehbccj_cimlap-normal.jpg",
-        "summary": "Miközben az Egyesült Államokban és az euróövezetben a magas infláció miatt újabb kamatemelésekre készülnek, Magyarországon az újabb kamatcsökkentést várjuk. De meddig szűkíthetjük a kamatelőnyünket anélkül, hogy elveszítenénk a külföldi befektetők bizalmát?",
-        "category": "Politika",
-        "published_at": 1796389575
-      }
-    ]
-  },
-  {
     "group_id": "group_e2927719ac",
     "category": "Politika",
     "articles_count": 1,
@@ -489,22 +307,6 @@
         "summary": "Pedig a nyáron még úgy volt, hogy lesz elegendő készlet az év végén.",
         "category": "Kultúra",
         "published_at": 1796389773
-      }
-    ]
-  },
-  {
-    "group_id": "group_6420cda8af",
-    "category": "Kultúra",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "HVG - Tudomány & Tech",
-        "title": "Megépült a világ legnagyobb állati felüljárója, Leonardo DiCaprio is beállt a projekt mögé – videó",
-        "link": "https://hvg.hu/tudomany/20261204_vadallatok-feluljaro-egyesult-allamok",
-        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/ad118161-379a-4aff-9848-4b44b305c59f.jpg",
-        "summary": "Mintegy 114 millió dollárból épült meg az amerikai Annenberg nevű felüljáró, ami megmentheti a vadonélő pumákat.",
-        "category": "Kultúra",
-        "published_at": 1796389380
       }
     ]
   },
@@ -697,6 +499,49 @@
         "summary": "Több mint 37 évig volt katonatiszt, a világon első nem amerikai aktív katonaként tanított West Point akadémián. Miután leszerelték, szinte rögtön csatlakozott a Tiszához. Nulla politikai tapasztalattal is úgy véli, hosszú pályafutása után a saját területén tudja, mi működik és mi nem. HVG-portré.",
         "category": "Politika",
         "published_at": 1796391000
+      }
+    ]
+  },
+  {
+    "group_id": "group_4a0bcdd772",
+    "category": "Politika",
+    "articles_count": 4,
+    "articles": [
+      {
+        "source": "HVG - Itthon",
+        "title": "Novák Katalint, Balog Zoltánt, Varga Juditot és Kónya Endrét is behívta meghallgatásra a kegyelmi ügyet vizsgáló bizottság",
+        "link": "https://hvg.hu/itthon/20261204_kegyelmi-ugy-parlamenti-vizsgalobizottsag-meghallgatas-novak-katalin-balog-zoltan-varga-judit-konya-endre",
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/9a4584ab-53c2-4c78-9b75-59233e0f6481.jpg",
+        "summary": "Balog Zoltán már a jövő héten a bizottság elé áll.",
+        "category": "Politika",
+        "published_at": 1796390705
+      },
+      {
+        "source": "Index - Címlap",
+        "title": "Novák Katalint és Varga Juditot is meghallgatják a kegyelmi ügyben",
+        "link": "https://index.hu/belfold/2026/12/04/kegyelmi-ugy-vizsgalobizottsag-novak-katalin-varga-judit-balog-zoltan-konya-endre/",
+        "image": "",
+        "summary": "Döntött a vizsgálóbizottság.",
+        "category": "Általános",
+        "published_at": 1796391060
+      },
+      {
+        "source": "Magyar Nemzet",
+        "title": "Varga Juditot is meghallgatja a kegyelmi ügyet vizsgáló bizottság",
+        "link": "https://magyarnemzet.hu/belfold/2026/12/varga-juditot-is-meghallgatja-a-kegyelmi-ugyet-vizsgalo-bizottsag?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+        "image": "https://cdn.magyarnemzet.hu/2026/12/V5g0oMgYpwJ8NpOeV7MzHgUG3wGzr4c-3f3yZosC5R0/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTIvMDQvZjAwMDhhNGY1YmIyYmQ5NjgzMDk1YjFlMzE4MWU1Njk5MzlmNzhkYmFjODhlZDAzYjU1NjMxOWIwNDA0ZGQ1ZQ.jpg",
+        "summary": "A volt igazságügyi miniszter korábban maga kérte, hogy a parlamenti vizsgálóbizottság előtt is elmondhassa, amit tud az ügyről.",
+        "category": "Politika",
+        "published_at": 1796391443
+      },
+      {
+        "source": "Vadhajtások",
+        "title": "Megszavazta a vizsgálóbizottság, hogy meghallgassák Novák Katalint, Varga Juditot, Balog Zoltánt és Kónya Endrét is a kegyelmi botrány ügyében",
+        "link": "https://www.vadhajtasok.hu/2026/12/04/megszavazta-a-vizsgalobizottsag-hogy-meghallgassak-novak-katalint-varga-juditot-balog-zoltant-es-konya-endret-is-a-kegyelmi-botrany-ugyeben",
+        "image": "",
+        "summary": "A kegyelmi botrány felelőseit feltáró vizsgálóbizottság pénteki ülésén megszavazták Kónya Endre, a bicskei gyermekotthon jogerősen elítélt korábbi igazgatóhelyettese, a neki kegyelmet adó Novák Katalin egykori köztársasági elnök, Varga Judit korábbi...",
+        "category": "Politika",
+        "published_at": 1796395080
       }
     ]
   },
@@ -2055,6 +1900,22 @@
         "summary": "„Feljelentést teszek hűtlen kezelés gyanújával ismeretlen tettes ellen” – jelentette be a Külügyminisztérium államtitkára. The post Velkey György: Rogán saját forrásból is fizethetett volna ügyvédet first appeared on 24.hu.",
         "category": "Általános",
         "published_at": 1796395769
+      }
+    ]
+  },
+  {
+    "group_id": "group_30dffa5078",
+    "category": "Gazdaság",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "HVG - Gazdaság",
+        "title": "OKSZ: Az árrésstop kivezetése nem ad okot a vásárlóknak a felhalmozásra",
+        "link": "https://hvg.hu/gazdasag/20261204_arresstop-kivezetese-orszagos-kereskedelmi-szovetseg",
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/452861f3-7b22-4b89-ae09-ef184d7c846a.jpg",
+        "summary": "Az Országos Kereskedelmi Szövetség üdvözli az árrésstop december 8-án hatályba lépő kivezetését.",
+        "category": "Gazdaság",
+        "published_at": 1796396129
       }
     ]
   },
@@ -5514,7 +5375,7 @@
         "image": "",
         "summary": "Deák Dániel bejegyzése a Facebookon.Kármán András rendkívül optimista: a pénzügyminiszter szerint már a gazdasági növekedéshez kell hozzászoknunk, és megkezdődött a pozitív fordulat Magyarországon!Egymást követik Kármá...",
         "category": "Politika",
-        "published_at": 1796428800
+        "published_at": 1796467980
       }
     ]
   },
@@ -7209,7 +7070,7 @@
         "image": "https://pcdn.hu/articles/images-xl/b/u/d/budapest-magyarorsza-eu-magyar-magyar-gazdasag-parlament-epiteszet-epulet-kormany-kossuth-789526.jpg",
         "summary": "Az állam 1,98 milliárd forintos tőkeemeléssel 50 százalékos tulajdonrészt szerzett a Budapesti Közlekedési Központban. Eközben átfogó országos programmal alakítja át a közétkeztetési rendszert a kabinet az ellátás minőségének javítása, a szerződések átláthatósága és a korrupció visszaszorítása érdekében, az MVM pedig kikapcsolási moratóriumot hirdetett a december 14. és január 4. közötti ünnepi időszakra. Magyar Péter miniszterelnök felhívta a figyelmet: január 15-éig várják az észrevételeket az alkotmányozás kereteit meghatározó törvényhez. Szombati kormányzati híreink percről percre.",
         "category": "Politika",
-        "published_at": 1796472540
+        "published_at": 1796475660
       }
     ]
   },
@@ -7323,7 +7184,7 @@
         "image": "",
         "summary": "Idén is tíz kategóriában adták át a Prima és Prima Primissima díjakat a magyar szellemi élet, a művészet, a tudomány és a sport “kiemelkedő képviselőinek” - számolt be a szivárványos Telex.A Művészetek Palotájában megtartott pénteki díjátadón...",
         "category": "Politika",
-        "published_at": 1796428800
+        "published_at": 1796469660
       }
     ]
   },
@@ -8551,7 +8412,7 @@
   {
     "group_id": "group_9f46d534a2",
     "category": "Politika",
-    "articles_count": 2,
+    "articles_count": 3,
     "articles": [
       {
         "source": "Telex - Belföld",
@@ -8570,6 +8431,15 @@
         "summary": "Két orosz drón repült be a térségbe, mindkettőt hatástalanították. The post Dróntámadás érte Kárpátalját first appeared on 24.hu.",
         "category": "Általános",
         "published_at": 1796468849
+      },
+      {
+        "source": "444.hu",
+        "title": "Drónokat indítottak az oroszok Kárpátalja ellen, de az ukrán légvédelem hatástalanította ezeket",
+        "link": "https://444.hu/2026/12/05/drontamadast-inditottak-az-oroszok-karpatalja-ellen-de-az-ukran-legvedelem-hatastalanitotta-ezeket?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+        "image": "",
+        "summary": "Összesen 123 drónt, 25 cirkálórakétát és ballisztikus rakétát indítottak Ukrajna ellen az éjjel, Zelenszkij továbbra is a nemzetközi partnerek segítségét kéri.",
+        "category": "Politika",
+        "published_at": 1796475460
       }
     ]
   },
@@ -8843,7 +8713,7 @@
   {
     "group_id": "group_95678b15b0",
     "category": "Általános",
-    "articles_count": 2,
+    "articles_count": 3,
     "articles": [
       {
         "source": "Index - Címlap",
@@ -8862,6 +8732,15 @@
         "summary": "Az olimpiai bajnok úszó országos csúccsal lett második Pekingben.",
         "category": "Politika",
         "published_at": 1796469887
+      },
+      {
+        "source": "Vadhajtások",
+        "title": "Kós Hubert ezüstérmet szerzett 100 méter pillangón a rövidpályás úszó-vb-n",
+        "link": "https://www.vadhajtasok.hu/2026/12/05/kos-hubert-ezustermet-szerzett-100-meter-pillangon-a-rovidpalyas-uszo-vb-n",
+        "image": "",
+        "summary": "Országos csúccsal újabb ezüstérmet nyert Kós Hubert 100 méteres pillangóúszásban a pekingi rövidpályás világbajnokság szombati versenynapján. A 23 éves olimpiai bajnok 47.83 másodperces idővel csapott célba – írja az MTI.",
+        "category": "Politika",
+        "published_at": 1796428800
       }
     ]
   },
@@ -8884,7 +8763,7 @@
   {
     "group_id": "group_fcb0ec4e2b",
     "category": "Politika",
-    "articles_count": 2,
+    "articles_count": 3,
     "articles": [
       {
         "source": "Telex - Belföld",
@@ -8903,6 +8782,15 @@
         "summary": "Tizennégy éve döntött az Orbán-kormány a rezsicsökkentésről.",
         "category": "Politika",
         "published_at": 1796474520
+      },
+      {
+        "source": "Portfolio - Gazdaság",
+        "title": "Kiderült, mikről tárgyalt a kormány 2012-ben",
+        "link": "https://www.portfolio.hu/gazdasag/20261205/kiderult-mikrol-targyalt-a-kormany-2012-ben-881618",
+        "image": "https://pcdn.hu/articles/images-xl/o/r/s/orszaghaz-parlament-budapest-duna-magyarorszag-epiteszet-turizmus-fovaros-kormany-politika-856854.jpg",
+        "summary": "Megjelentek a 2012-es kormányülések feljegyzései szombaton a kormány oldalán, így kiderült, mi mindenről tárgyalt az Orbán-kormány 14 éve. Szóba került többek között a forint árfolyama, és a rezsicsökkentés előkészítése is az üléseken.",
+        "category": "Politika",
+        "published_at": 1796475660
       }
     ]
   },
@@ -9490,6 +9378,70 @@
         "summary": "Közlekedőket veszélyeztetett a járművezető.",
         "category": "Politika",
         "published_at": 1796475359
+      }
+    ]
+  },
+  {
+    "group_id": "group_52190d0c88",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Vadhajtások",
+        "title": "Spanyolországban fogtak el egy budapesti rablás miatt körözött bolgárt",
+        "link": "https://www.vadhajtasok.hu/2026/12/05/spanyolorszagban-fogtak-el-egy-budapesti-rablas-miatt-korozott-bolgart",
+        "image": "",
+        "summary": "Elfogtak Spanyolországban egy budapesti rablás miatt körözött bolgár férfit és átadták a magyar hatóságoknak - közölte a Budapesti Rendőr-főkapitányság (BRFK) szombaton a police.hu oldalon.A közlemény szerint négy évvel ezelő...",
+        "category": "Politika",
+        "published_at": 1796428800
+      }
+    ]
+  },
+  {
+    "group_id": "group_1469dd2408",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Vadhajtások",
+        "title": "Rákosi után szabadon: 577 millió forintért lesznek újra megyék a vármegyék",
+        "link": "https://www.vadhajtasok.hu/2026/12/05/rakosi-utan-szabadon-577-millio-forintert-lesznek-ujra-megyek-a-varmegyek",
+        "image": "",
+        "summary": "A pusztán névváltoztatásnak szánt döntés érdemi közigazgatási változást nem hoz, mégis rendeletek sorát kellett átírni miatta.",
+        "category": "Politika",
+        "published_at": 1796428800
+      }
+    ]
+  },
+  {
+    "group_id": "group_73716559d7",
+    "category": "Gazdaság",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Portfolio - Gazdaság",
+        "title": "A klímaválságot tényleg kezelheti a technológiai innováció? Mi a baj Bjorn Lomborg érvelésével?",
+        "link": "https://www.portfolio.hu/gazdasag/20261205/a-klimavalsagot-tenyleg-kezelheti-a-technologiai-innovacio-mi-a-baj-bjorn-lomborg-ervelesevel-880540",
+        "image": "https://pcdn.hu/articles/images-xl/f/o/l/fold-katasztrofa-vilagvege-valsag-klimavaltozas-klimavalsag-klimakatasztrofa-klimaapokalipszis-581152.jpg",
+        "summary": "Bjorn Lomborg kudarcos ENSZ-klímacsúcsról (COP31) szóló, nemrégiben a Portfolio-n megjelent írása néhány energetikai és pénzügyi adat ismertetése után arra a következtetésre jut, hogy inkább az olyan valóban működő megoldások segítenének a klímaválság kezelésében, mint a technológiai innováció, a reziliencia vagy a gazdasági növekedés. Kérdés, hogy a technológiai innováció vagy a reziliencia valóban működnek-e?",
+        "category": "Gazdaság",
+        "published_at": 1796475600
+      }
+    ]
+  },
+  {
+    "group_id": "group_e505c19075",
+    "category": "Bulvár",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Bors",
+        "title": "Ciánmérgezést kapott egy fiatal férfi - elképesztő, hogy milyen étel állt halála mögött",
+        "link": "https://borsonline.origo.hu/igaz-tortenetek/2026/12/cianmergezest-kapott-egy-fiatal-ferfi",
+        "image": "https://cdn.borsonline.hu/2026/12/pnHB-GacBXi643wRZKP8HSsS_tPUbrq7AMwiIuF6QLw/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1ib3JzL2ltYWdlcy8yMDI2LzEyLzAxL2E4NThmY2I5MTlmOWE4MjJkNzcxMTg1NmRjMWY1OTdhNzY2YzVhM2ZkYWM0MmJkZGNhZjNmNzZjYTA5ZWY4ZTU.jpg",
+        "summary": "Egy 26 éves férfit még januárban találtak meg a hálószobájában, később pedig kiderült, hogy ciánmérgezést kapott. Bár az orvosok megpróbálták megmenteni az életét, már nem tudtak rajta segíteni - a tragédiát egy étrend-kiegészítő okozta.",
+        "category": "Bulvár",
+        "published_at": 1796475600
       }
     ]
   }
