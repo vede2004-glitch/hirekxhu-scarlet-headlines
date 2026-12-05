@@ -95,7 +95,7 @@
     "image": "https://www.youtube.com/embed/7rWU5wPzimk",
     "is_synthesized": true,
     "rejected": false,
-    "sources_count": 8,
+    "sources_count": 9,
     "sources": [
       {
         "source": "24.hu - Legfrissebb",
@@ -136,13 +136,18 @@
         "source": "ATV",
         "title": "Ruszin-Szendi Orbán Gáspárról: Hogy lehet, hogy egy százados tábornokoknak osztogat utasításokat a Karmelitából?",
         "link": "https://www.atv.hu/belfold/20261205/ruszin-szendi-orban-gaspar/"
+      },
+      {
+        "source": "HVG - Itthon",
+        "title": "„Orbán kaszinóminisztere” – Magyar Péter is beszállt a Csád-vitába",
+        "link": "https://hvg.hu/itthon/20261205_orban-kaszinominisztere-magyar-peter-is-beszallt-a-csad-vitaba"
       }
     ],
     "published_at": 1796471742,
     "title_hu": "Újabb állítások hangzottak el a csádi misszió előkészítéséről",
     "lead_hu": "Ruszin-Szendi Romulusz ismét tagadta, hogy vezérkari főnökként részt vett volna a csádi misszió előkészítésében, és Orbán Gáspár katonai szerepét kérdőjelezte meg. Szalay-Bobrovniczky Kristóf ezzel szemben azt állítja, hogy Ruszin-Szendi és munkatársai kezdeményezték az afrikai missziót.",
     "content_hu": "• **Ruszin-Szendi cáfolata** A honvédelmi miniszter közösségi bejegyzésében azt írta, hogy vezérkari főnökként nem készítette elő a csádi missziót. Szerinte 2023-ban jogellenesen mentették fel a tisztségéből; a csádi elnök felkérő levele 2023. szeptember 19-én kelt.\n\n• **Orbán Gáspár szerepe** Ruszin-Szendi azt kérdezte, miként kaphatott a százados irodát a Karmelitában, és hogyan adhatott utasításokat főtiszteknek, illetve tábornokoknak. Álláspontja szerint ez nem egyeztethető össze azzal, hogy Orbán Gáspár csupán parancsot hajtott végre.\n\n• **Szalay-Bobrovniczky állítása** A volt honvédelmi miniszter szerint Ruszin-Szendi és munkatársai kezdeményezték az afrikai missziót, és a katonai vezetés dokumentumokkal alátámasztott javaslatokat terjesztett elé. Azt is közölte, hogy Ruszin-Szendi részt vett a misszió első állomásán, és kész bizottság előtt ismertetni az ügyet.\n\n• **A szövetségesi megítélés kérdése** Ruszin-Szendi szerint a misszió előkészítése rontotta Magyarország és a titkosszolgálatok megítélését a szövetségesek körében, a kudarc pedig a magyar katonáknak is ártott. Azt közölte, hogy a misszió részleteiről már tájékoztatták a Honvédelmi és Rendészeti Bizottságot, és további információk nyilvánosságra hozatalát helyezte kilátásba. Hozzátette: a Honvédségen belüli és a szövetségi bizalom helyreállításán dolgoznak.",
-    "importance_score": 88.0,
+    "importance_score": 98.0,
     "top_rank": 2,
     "is_top_hero": false,
     "is_top_list": true
@@ -2686,6 +2691,84 @@
     "top_rank": 64,
     "is_top_hero": false,
     "is_top_list": true
+  },
+  {
+    "group_id": "group_770535835b",
+    "slug": "a-botrany-utan-angliaban-kiprobaljak-az-uj-rendszert-ami-veget-vethet-a-var-kors-770535",
+    "tags": [
+      "bulvar"
+    ],
+    "category": "Bulvár",
+    "image": "https://kep.index.hu/1/0/7280/72801/728014/72801493_5363019_9cc1fdf7dbd9b4c70494f2e8cd35bfea_wm.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Index - Címlap",
+        "title": "A botrány után Angliában kipróbálják az új rendszert, ami véget vethet a VAR-korszaknak",
+        "link": "https://index.hu/sport/futball/2026/12/05/videobiro-eltorles-anglia-challenge-rendszer-bevezetes-premier-league/"
+      }
+    ],
+    "published_at": 1796486220,
+    "title_hu": "A botrány után Angliában kipróbálják az új rendszert, ami véget vethet a VAR-korszaknak",
+    "lead_hu": "A játékvezetők helyett az edzők játszanák a főszerepet....",
+    "content_hu": "A játékvezetők helyett az edzők játszanák a főszerepet.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_72bbb907d5",
+    "slug": "a-tovarisi-konyec-utan-cumis-poszterrel-jelentkezik-orosz-istvan-plakatparade-a--72bbb9",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://kep.index.hu/1/0/7282/72824/728246/72824675_5364577_ece33493fc372d68b3294fd2b23f4b4d_wm.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Index - Címlap",
+        "title": "A Tovarisi, konyec! után cumis poszterrel jelentkezik Orosz István – plakátparádé a Képíró utcában",
+        "link": "https://index.hu/kultur/2026/12/05/orosz-istvan-bukta-imre-yes-gallery-posters-market-kiallitas/"
+      }
+    ],
+    "published_at": 1796486220,
+    "title_hu": "A Tovarisi, konyec! után cumis poszterrel jelentkezik Orosz István – plakátparádé a Képíró utcában",
+    "lead_hu": "Remek karácsonyi ajándék, beköltözhet a képzőművészet a lakásokba....",
+    "content_hu": "Remek karácsonyi ajándék, beköltözhet a képzőművészet a lakásokba.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_72ecc65f68",
+    "slug": "magyar-peter-orban-viktort-tamadta-de-ruszin-szendi-romuluszt-talalta-el-72ecc6",
+    "tags": [
+      "politika"
+    ],
+    "category": "Politika",
+    "image": "https://cdn.magyarnemzet.hu/2026/10/PPXofhryEob9c4bvfAnQKcWOQ-g4Ai4HzB1zAVXH558/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTAvMTIvNzUyMTNmN2U2ODVlY2RlMjU3ZTMyOTY2YTUyOTgzMDgxMDkwNTg5MjcxMGI5MTg4NmYzYzQ0NzkzYTM5N2M5ZA.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Magyar Nemzet",
+        "title": "Magyar Péter Orbán Viktort támadta, de Ruszin-Szendi Romuluszt találta el",
+        "link": "https://magyarnemzet.hu/belfold/2026/12/magyar-peter-orban-viktort-tamadta-de-ruszin-szendi-romuluszt-talalta-el?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1796486036,
+    "title_hu": "Magyar Péter Orbán Viktort támadta, de Ruszin-Szendi Romuluszt találta el",
+    "lead_hu": "Saját miniszterének korábbi nyilatkozatai cáfolják Magyar Péter állításait....",
+    "content_hu": "Saját miniszterének korábbi nyilatkozatai cáfolják Magyar Péter állításait.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_0474ef38ef",
@@ -12802,130 +12885,26 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_489a7f6fb4",
-    "slug": "varolista-cskkentes-tbb-ezer-beteget-kerestek-meg--489a7f",
+    "group_id": "group_9d336d1d4e",
+    "slug": "hatalmas-baj-van-a-vizzel-az-eso-nmagaban-mar-nem-menti-meg-magyarorszagot-9d336d",
     "tags": [
-      "politika"
+      "altalanos"
     ],
-    "category": "Politika",
-    "image": "https://cdn.vg.hu/2026/10/32G5q4Id_wTY_f8UtPM2dhzsL41KpOtRV6g7YAato2U/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC12aWxhZ2dhemRhc2FnL2ltYWdlcy8yMDI2LzEwLzI1L2EyMDU2NWRkOWU5M2EzYzQwNDc4YzFhMmNlMzYwM2I0MmU5YjY1YjNlZDFmZWVhYzBmMDRkNzRjZmYxNDE3ZWE.jpg",
+    "category": "Általános",
+    "image": "https://kep.index.hu/1/0/7282/72825/728256/72825675_5364639_a9193c8ccf05ff917a925022cc228222_wm.jpg",
     "is_synthesized": false,
     "sources_count": 1,
     "sources": [
       {
-        "source": "Világgazdaság",
-        "title": "Várólista-csökkentés: több ezer beteget kerestek meg – a lista rövidült, a várakozás nem",
-        "link": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/varolista-csokkento-program-mutetek-egeszsegugy-korhaz?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+        "source": "Index - Címlap",
+        "title": "Hatalmas baj van a vízzel, az eső önmagában már nem menti meg Magyarországot",
+        "link": "https://index.hu/gazdasag/2026/12/05/vizhiany-valsag-vizgazdalkodas-vizmegtartas-fenntarthatosag-balaton-velencei-to-koltsegvetes/"
       }
     ],
-    "published_at": 1796399774,
-    "title_hu": "Várólista-csökkentés: több ezer beteget kerestek meg – a lista rövidült, a várakozás nem",
-    "lead_hu": "A kormány szerint az érdemi áttörés 2027-ben várható.",
-    "content_hu": "A kormány szerint az érdemi áttörés 2027-ben várható.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_76cbdce905",
-    "slug": "varatlan-fordulat-megis-eladhatjak-magyarorszag-eg-76cbdc",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "image": "https://cdn.vg.hu/2026/12/u035SYByMUwTeRq9Qia9v3BhOxli5B2Jo93rv3vkZVo/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC12aWxhZ2dhemRhc2FnL2ltYWdlcy8yMDI2LzEyLzA0LzM3NDcwNDE0MDZiYzlkNGU3Mjk1MmI3ODc1MzliYjZiNzk1Y2YyMDMxMzUxNzM4YTI3MTUwMTZjMWJlNjAxMmM.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Világgazdaság",
-        "title": "Váratlan fordulat: mégis eladhatják Magyarország egyik legnagyobb futballklubját, ezt tudjuk a lehetséges új tulajdonosról – már januárban aláírhatják a szerződést",
-        "link": "https://www.vg.hu/cegvilag/2026/12/fehervar-fc-videoton-futball-klub-tulajdonos-palyazat?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1796399770,
-    "title_hu": "Váratlan fordulat: mégis eladhatják Magyarország egyik legnagyobb futballklubját, ezt tudjuk a lehetséges új tulajdonosról – már januárban aláírhatják a szerződést",
-    "lead_hu": "Egyetlen pályázó jelentkezett a Fehérvár FC megvásárlására, miután péntek délután lejárt az önkormányzat által kiírt értékesítési eljárás határideje.",
-    "content_hu": "Egyetlen pályázó jelentkezett a Fehérvár FC megvásárlására, miután péntek délután lejárt az önkormányzat által kiírt értékesítési eljárás határideje.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_3827c9fcc4",
-    "slug": "golovin-meg-az-50-percben-is-hitt-a-gyozelemben-de-3827c9",
-    "tags": [
-      "sport"
-    ],
-    "category": "Sport",
-    "image": "https://s.24.hu/app/uploads/2026/12/golovin-1024x576.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "Golovin még az 50. percben is hitt a győzelemben, de játékosai belealudtak ellenfelük tempójába",
-        "link": "https://24.hu/sport/2026/12/04/kezilabda-noi-europa-bajnoksag-golovin-vlagyimir/"
-      }
-    ],
-    "published_at": 1796399722,
-    "title_hu": "Golovin még az 50. percben is hitt a győzelemben, de játékosai belealudtak ellenfelük tempójába",
-    "lead_hu": "A női válogatott szövetségi kapitánya szerint mindenkit megfogott a vereség, Szlovánia ellen javítani kell szombaton. The post Golovin még az 50. percben is hitt a győzelemben, de játékosai belealudta…",
-    "content_hu": "A női válogatott szövetségi kapitánya szerint mindenkit megfogott a vereség, Szlovánia ellen javítani kell szombaton. The post Golovin még az 50. percben is hitt a győzelemben, de játékosai belealudtak ellenfelük tempójába first appeared on 24.hu.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_09ced845c8",
-    "slug": "keszul-budapest-a-kemeny-hidegre-olyan-intezkedest-09ced8",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "image": "https://pcdn.hu/articles/images-xl/b/u/d/budapest-krizisterv-tel-hideg-raszorulok-875584.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Portfolio - Gazdaság",
-        "title": "Készül Budapest a kemény hidegre: olyan intézkedést vezettek be, amire még nem volt példa",
-        "link": "https://www.portfolio.hu/gazdasag/20261204/keszul-budapest-a-kemeny-hidegre-olyan-intezkedest-vezettek-be-amire-meg-nem-volt-pelda-881482"
-      }
-    ],
-    "published_at": 1796399580,
-    "title_hu": "Készül Budapest a kemény hidegre: olyan intézkedést vezettek be, amire még nem volt példa",
-    "lead_hu": "A Fővárosi Önkormányzat átfogó kríziskezelési és támogatási tervvel, a fedél nélküliek számára bővülő férőhelyekkel és rezsitámogatással készül a hideg hónapokra - tájékoztatta a helyhatóság pénteken …",
-    "content_hu": "A Fővárosi Önkormányzat átfogó kríziskezelési és támogatási tervvel, a fedél nélküliek számára bővülő férőhelyekkel és rezsitámogatással készül a hideg hónapokra - tájékoztatta a helyhatóság pénteken az MTI-t.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_ecd2becc2e",
-    "slug": "a-fidesz-szerint-sok-a-rizsa-magyar-peter-egyetlen-ecd2be",
-    "tags": [
-      "politika"
-    ],
-    "category": "Politika",
-    "image": "https://cdn.magyarnemzet.hu/2026/11/EC5wxjuZQNaaTKooyfXtQm2r7BPBZcYQDX12loWFJOQ/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTEvMzAvNjA5Y2JjZjdmNzRmMTE1MmQ3ZDJkYzI2MjJmNmE3MDdjN2ZhMzMyZTI0NTQ2NDE4MGU3YjhmMTdkMGFhZWNkOA.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Magyar Nemzet",
-        "title": "A Fidesz szerint sok a rizsa, Magyar Péter egyetlen kérdésre sem válaszolt Nagy Ervin hárommilliárdos ügyében",
-        "link": "https://magyarnemzet.hu/belfold/2026/12/fidesz-boka-janos-magyar-peter-nagy-ervin-tisza-kormany?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1796399547,
-    "title_hu": "A Fidesz szerint sok a rizsa, Magyar Péter egyetlen kérdésre sem válaszolt Nagy Ervin hárommilliárdos ügyében",
-    "lead_hu": "Bóka János azt mondta, a kulturális államtitkár továbbra sem tisztázta, kik, milyen célra és mekkora összegű támogatást kaphattak volna.",
-    "content_hu": "Bóka János azt mondta, a kulturális államtitkár továbbra sem tisztázta, kik, milyen célra és mekkora összegű támogatást kaphattak volna.",
+    "published_at": 1796486160,
+    "title_hu": "Hatalmas baj van a vízzel, az eső önmagában már nem menti meg Magyarországot",
+    "lead_hu": "Sokkal többre lesz szükség....",
+    "content_hu": "Sokkal többre lesz szükség.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
