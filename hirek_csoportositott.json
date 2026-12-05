@@ -1,21 +1,5 @@
 [
   {
-    "group_id": "group_0aaa9d477e",
-    "category": "Általános",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "ATV",
-        "title": "Azonnali termékvisszahívás: ha érzékeny erre az összetevőre, ne fogyassza el",
-        "link": "https://www.atv.hu/belfold/20261204/gluten-koles-termekvisszahivas-hivatal/",
-        "image": "",
-        "summary": "Visszahívják a \"SPAR Natur Pur Bio kölesgolyó, gluténmentes\" terméket a forgalomból - közölte a Nemzeti Élelmiszerlánc-biztonsági Hivatal (Nébih) csütörtökön.",
-        "category": "Általános",
-        "published_at": 1796355240
-      }
-    ]
-  },
-  {
     "group_id": "group_b5be1a3887",
     "category": "Politika",
     "articles_count": 1,
@@ -28,22 +12,6 @@
         "summary": "A magyar női kézilabda-válogatott a Montenegró elleni ötgólos vereséggel nagyon nehéz helyzetbe kormányozta magát.",
         "category": "Politika",
         "published_at": 1796355600
-      }
-    ]
-  },
-  {
-    "group_id": "group_c520773ff5",
-    "category": "Bulvár",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "NLC (Nők Lapja Café)",
-        "title": "Ezek a világ legbiztonságosabb országai, ha egyedül sétálunk éjszaka – mindössze két európai ország került a top 10-be",
-        "link": "https://nlc.hu/szabadido/20261204/legbiztonsagosabbnak-erzett-orszagok/99kgzy4",
-        "image": "",
-        "summary": "Meglepő eredményeket hozott a Gallup legfrissebb felmérése, amelyben arra keresték a választ, hogy a világ mely országaiban érzik magukat a legnagyobb biztonságban az emberek sötétedés után. The post Ezek a világ legbiztonságosabb országai, ha egyedül sétálunk éjszaka – mindössze két európai ország került a top 10-be first appeared on nlc.",
-        "category": "Bulvár",
-        "published_at": 1796355180
       }
     ]
   },
@@ -9151,7 +9119,7 @@
   {
     "group_id": "group_a0c520b1a0",
     "category": "Politika",
-    "articles_count": 3,
+    "articles_count": 4,
     "articles": [
       {
         "source": "Magyar Nemzet",
@@ -9179,6 +9147,15 @@
         "summary": "Csütörtökön nyújtották be tiszás képviselők a javaslatot, amit ha elfogad a parlament, akkor január 1-én távoznia kell a GVH elnökének.",
         "category": "Politika",
         "published_at": 1796397970
+      },
+      {
+        "source": "ATV",
+        "title": "Megkérdeztük a GVH-t, mit szólnak Magyar Péter bejelentéséhez: ezt közölték a hivatal jövőjéről",
+        "link": "https://www.atv.hu/belfold/20261205/gvh-magyar-peter-hirado/",
+        "image": "",
+        "summary": "A Gazdasági Versenyhivatal elnökének és a Versenytanács elnökének megbízatása is megszűnhet január 1-jén, ha az Országgyűlés elfogadja a Tisza képviselőinek törvénymódosító javaslatát. A GVH híradónk megkeresésére közölte: elnöke esküjéhez hűen vezeti a hivatalt, ugyanakkor folyamatban lévő törvényjavaslatokat pártpolitikai szereplők előterjesztése alapján nem kommentál.",
+        "category": "Politika",
+        "published_at": 1796441640
       }
     ]
   },
@@ -13225,7 +13202,23 @@
         "image": "https://raketa.hu/uploads/2026/12/darkmatter.jpg",
         "summary": "Egy új elméleti modell szerint elképzelhető, hogy egy teljesen különálló, úgynevezett sötét periódusos rendszer, amelyben a hidrogénnek, a héliumnak és még a szénnek is megvan a maga ikerváltozata.",
         "category": "Kultúra",
-        "published_at": 1796441507
+        "published_at": 1796441891
+      }
+    ]
+  },
+  {
+    "group_id": "group_2b30f34ec0",
+    "category": "Gazdaság",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "HVG - Gazdaság",
+        "title": "Már itthon is a kínai kocsik nyomják a gázt, a Suzuki elvesztette az elsőségét",
+        "link": "https://hvg.hu/cegauto/20261205_uj-auto-piac-eladasok-markak-modellek-toplistak-tobbeves-csucs",
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/fce4df54-5256-4e3f-8079-8bf19f5be2c9.jpg",
+        "summary": "A magyar újautó-eladások darabszáma már nem sokkal marad el a járvány előtti szinttől, és a piacon már szemmel jól látható a kínai modellek súlya. Szétszedtük az újautó-értékesítési statisztikákat.",
+        "category": "Gazdaság",
+        "published_at": 1796441700
       }
     ]
   }
