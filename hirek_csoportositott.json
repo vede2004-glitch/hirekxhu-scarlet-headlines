@@ -1,21 +1,5 @@
 [
   {
-    "group_id": "group_809b4d3bb9",
-    "category": "Kultúra",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Rakéta.hu",
-        "title": "Több évtizedes rejtélyt oldott meg egy magyar kutatócsapat: kimutatták, hogyan kommunikálnak egymással az agy elsődleges memóriaközpontjának idegsejtjei",
-        "link": "https://raketa.hu/tobb-evtizedes-rejtelyt-oldott-meg-egy-magyar-kutatocsapat-kimutattak-hogyan-kommunikalnak-egymassal-az-agy-elsodleges-memoriakozpontjanak-idegsejtjei/",
-        "image": "https://raketa.hu/uploads/2026/12/Neuron-dendrites-1.jpg",
-        "summary": "A felfedezés bizonyítja, hogy a hippokampusz hatalmas tartalékot halmoz fel ezekből a szunnyadó kapcsolatokból, ami segít megérteni, hogyan képesek a memóriahálózatok rugalmasan áthuzalozni önmagukat és felerősíteni az információkat.",
-        "category": "Kultúra",
-        "published_at": 1796419385
-      }
-    ]
-  },
-  {
     "group_id": "group_bf44cc3c12",
     "category": "Politika",
     "articles_count": 1,
@@ -64,31 +48,6 @@
     ]
   },
   {
-    "group_id": "group_eb0f4039c6",
-    "category": "Gazdaság",
-    "articles_count": 2,
-    "articles": [
-      {
-        "source": "Portfolio - Gazdaság",
-        "title": "Rendkívüli döntést hoztak: két gyógyszert tilos kivinni Magyarországról szombattól",
-        "link": "https://www.portfolio.hu/gazdasag/20261204/rendkivuli-dontest-hoztak-ket-gyogyszert-tilos-kivinni-magyarorszagrol-szombattol-881554",
-        "image": "https://pcdn.hu/articles/images-xl/p/_/0/p-039491-00-52-01-original-158186-828328.jpg",
-        "summary": "Szombattól tilos a Kreon és a Pangrol gyógyszerek kivitele kereskedelmi forgalmazás keretében az országból, mert az gyógyszerellátási zavart idézhet elő - közölte az Országos Gyógyszerészeti Intézet (OGYI) a honlapján pénteken.",
-        "category": "Gazdaság",
-        "published_at": 1796419080
-      },
-      {
-        "source": "HVG - Itthon",
-        "title": "Megtiltották két hiánycikknek számító gyógyszer kivitelét",
-        "link": "https://hvg.hu/itthon/20261204_megtiltottak-ket-hianycikknek-szamito-gyogyszer-kivitelet",
-        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/4b861ec2-73d0-4ae9-bd73-bee7ba0e6fc9.jpg",
-        "summary": "A Kreon és a Pangrol esetében ellátási zavar miatt hozta meg a rendkívüli intézkedést az Országos Gyógyszerészeti Intézet.",
-        "category": "Politika",
-        "published_at": 1796421567
-      }
-    ]
-  },
-  {
     "group_id": "group_9ec80004d4",
     "category": "Politika",
     "articles_count": 1,
@@ -126,6 +85,22 @@
         "summary": "Titkos amerikai információkat kezelt szabálytalanul John Bolton.",
         "category": "Politika",
         "published_at": 1796453760
+      }
+    ]
+  },
+  {
+    "group_id": "group_eb0f4039c6",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "HVG - Itthon",
+        "title": "Megtiltották két hiánycikknek számító gyógyszer kivitelét",
+        "link": "https://hvg.hu/itthon/20261204_megtiltottak-ket-hianycikknek-szamito-gyogyszer-kivitelet",
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/4b861ec2-73d0-4ae9-bd73-bee7ba0e6fc9.jpg",
+        "summary": "A Kreon és a Pangrol esetében ellátási zavar miatt hozta meg a rendkívüli intézkedést az Országos Gyógyszerészeti Intézet.",
+        "category": "Politika",
+        "published_at": 1796421567
       }
     ]
   },
@@ -8175,7 +8150,7 @@
         "image": "https://raketa.hu/uploads/2026/12/android.jpg",
         "summary": "Ha úgy érzed, hogy az androidos mobilod az utóbbi időben egyre lassabban reagál, nem feltétlenül kell új készüléket vásárolnod, vagy különféle gyorsítóalkalmazásokkal kísérletezned. Létezik egy egyszerű trükk, amelyhez még extra alkalmazást sem kell telepíteni.",
         "category": "Kultúra",
-        "published_at": 1796505395
+        "published_at": 1796505803
       }
     ]
   },
@@ -8305,7 +8280,7 @@
         "image": "https://raketa.hu/uploads/2024/07/GettyImages-2160779737.jpg",
         "summary": "A digitális szolgáltatásokról szóló uniós rendelet (DSA) világosan előírja, hogy a közösségi platformokon nem jelenhetnek meg pénzügyi csalásokhoz kapcsolódó reklámok.",
         "category": "Kultúra",
-        "published_at": 1796505395
+        "published_at": 1796505884
       }
     ]
   },
@@ -8338,6 +8313,22 @@
         "summary": "Az Újpest és a Debrecen is otthon tartotta a három pontot.",
         "category": "Általános",
         "published_at": 1796505000
+      }
+    ]
+  },
+  {
+    "group_id": "group_a01ab80dd4",
+    "category": "Általános",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Index - Címlap",
+        "title": "Az Internazionale megint lehozott egy nyolcgólos őrületet",
+        "link": "https://index.hu/sport/futball/2026/12/05/internazionale-frosinone-como-monza-olaszorszag/",
+        "image": "https://kep.index.hu/1/0/7283/72839/728399/72839965_5365651_ec9b56095ce8b82879bf272f2df9c4c2_wm.jpg",
+        "summary": "Pio Esposito ismét betalált.",
+        "category": "Általános",
+        "published_at": 1796505720
       }
     ]
   }
