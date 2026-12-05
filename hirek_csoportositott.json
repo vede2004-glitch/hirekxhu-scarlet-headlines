@@ -1,21 +1,5 @@
 [
   {
-    "group_id": "group_1b0cb01338",
-    "category": "Politika",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "444.hu",
-        "title": "Ősi történetek és nem elévülő bűnügyek",
-        "link": "https://444.hu/2026/12/04/osi-tortenetek-es-nem-elevulo-bunugyek?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-        "image": "",
-        "summary": "Azaz itt a 444 napindító hírlevele.",
-        "category": "Politika",
-        "published_at": 1796363796
-      }
-    ]
-  },
-  {
     "group_id": "group_13714fd4c3",
     "category": "Politika",
     "articles_count": 2,
@@ -53,22 +37,6 @@
         "summary": "",
         "category": "Általános",
         "published_at": 1796364019
-      }
-    ]
-  },
-  {
-    "group_id": "group_b40ab9a76c",
-    "category": "Általános",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "Pénteki friss hírek, forgalom, időjárás – Reggeli pakk",
-        "link": "https://24.hu/belfold/2026/12/04/penteki-friss-hirek-forgalom-idojaras-reggeli-pakk-451/",
-        "image": "https://s.24.hu/app/uploads/2026/12/gettyimages-2161135193-4-1024x576.jpg",
-        "summary": "Fudan Alapítvány költései, reagált Magyar kritikájára az ÁSZ, Elios-ügy. The post Pénteki friss hírek, forgalom, időjárás – Reggeli pakk first appeared on 24.hu.",
-        "category": "Általános",
-        "published_at": 1796363898
       }
     ]
   },
@@ -6252,7 +6220,7 @@
   {
     "group_id": "group_6ab288aabc",
     "category": "Politika",
-    "articles_count": 8,
+    "articles_count": 9,
     "articles": [
       {
         "source": "Telex - Belföld",
@@ -6325,6 +6293,15 @@
         "summary": "Újabb fordulatot vett a vita, amelynek középpontjában Orbán Gáspár csádi missziója áll. Havasi Bertalan szerint a volt kormányfő fia katonaként csak parancsot teljesített, Magyar Péternek pedig azt ajánlotta, forduljon Ruszin-Szendi Romuluszhoz.",
         "category": "Politika",
         "published_at": 1796404680
+      },
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Ruszin-Szendi a csádi misszióról: Orbán Gáspár tábornokoknak parancsolt",
+        "link": "https://24.hu/kozelet/2026/12/05/ruszin-szendi-romulusz-csadi-misszio-reakcio-orban-gaspar/",
+        "image": "https://s.24.hu/app/uploads/2026/12/central-1098847181-e1796449920190-1024x577.jpg",
+        "summary": "Szakmaiatlan volt a csádi misszió előkészítése a volt vezérkari főnök szerint. Ruszin-Szendi szerint egy százados parancsolt tábornokoknak a Karmelitából. The post Ruszin-Szendi a csádi misszióról: Orbán Gáspár tábornokoknak parancsolt first appeared on 24.hu.",
+        "category": "Politika",
+        "published_at": 1796449944
       }
     ]
   },
@@ -12756,6 +12733,38 @@
         "summary": "Létezik a Mikulás? Előbb-utóbb szinte minden szülő megkapja ezt a kérdést, és ilyenkor könnyű zavarba jönni: hazudjunk tovább, tereljünk, vagy mondjuk el az igazságot? The post Létezik a Mikulás? 3 ok, amiért nem kell sietni az igazsággal first appeared on nlc.",
         "category": "Bulvár",
         "published_at": 1796448780
+      }
+    ]
+  },
+  {
+    "group_id": "group_9a67c66dc5",
+    "category": "Általános",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Egyes helyeken napsütéssel, máshol hóval érkezik a Mikulás",
+        "link": "https://24.hu/belfold/2026/12/05/napsutessel-hoval-erkezik-mikulas-idojaras/",
+        "image": "https://s.24.hu/app/uploads/2026/12/havazas-e1796450113771-1024x577.jpg",
+        "summary": "Havas eső, hószállingózás, havazás: erre számíthat ma az ország egyik fele. The post Egyes helyeken napsütéssel, máshol hóval érkezik a Mikulás first appeared on 24.hu.",
+        "category": "Általános",
+        "published_at": 1796450158
+      }
+    ]
+  },
+  {
+    "group_id": "group_edcf0434ad",
+    "category": "Bulvár",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Femina",
+        "title": "Az eredeti Charlie angyalai barna bombázója volt: a 81 éves Jaclyn Smith ragyogó szőke szépség",
+        "link": "https://femina.hu/vilagsztar/charlie-angyalai-jaclyn-smith-81-evesen/",
+        "image": "https://femina.hu/neon/media/renditions/439/439748/11c51fb99863e6fa.jpg",
+        "summary": "Jaclyn Smith igazi szexszimbólummá vált annak idején, bár ő sosem érezte magát annak.",
+        "category": "Bulvár",
+        "published_at": 1796450100
       }
     ]
   }
