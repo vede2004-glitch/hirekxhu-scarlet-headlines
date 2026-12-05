@@ -1,21 +1,5 @@
 [
   {
-    "group_id": "group_2fb95548d6",
-    "category": "Kultúra",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Rakéta.hu",
-        "title": "Egy súlyos nukleáris üzemi baleset következtében többen is életüket vesztették Szarovban",
-        "link": "https://raketa.hu/egy-sulyos-nuklearis-uzemi-baleset-kovetkezteben-tobben-is-eletuket-vesztettek-szarovban/",
-        "image": "https://raketa.hu/uploads/2026/10/threat.jpg",
-        "summary": "A hatóságok korábban azt írták, hogy komoly következményekkel járó, súlyos incidens történt csütörtök este az atomfizikai kutatóközpontban, de a lakosság és a környezet nincs veszélyben.",
-        "category": "Kultúra",
-        "published_at": 1796420732
-      }
-    ]
-  },
-  {
     "group_id": "group_2a42066164",
     "category": "Kultúra",
     "articles_count": 1,
@@ -923,7 +907,7 @@
   {
     "group_id": "group_6ab288aabc",
     "category": "Politika",
-    "articles_count": 14,
+    "articles_count": 15,
     "articles": [
       {
         "source": "24.hu - Legfrissebb",
@@ -1050,6 +1034,15 @@
         "summary": "Lemondásra szólította fel Ruszin-Szendi Romuluszt a Fidesz, miután előkerült a honvédelmi miniszter 2024-es nyilatkozata, amelyben még hosszasan érvelt a csádi misszió mellett. A párt szerint a tárcavezető megpróbálta félrevezetni az embereket, amikor a korábbi kormányt és annak honvédelmi miniszterét vádolta visszaélésekkel és szabálytalanságokkal.",
         "category": "Politika",
         "published_at": 1796428800
+      },
+      {
+        "source": "HVG - Itthon",
+        "title": "Ruszin-Szendi Romulusz: Kikerült a vezérkar kezéből a csádi misszió tervezése, és átkerült a Karmelitába",
+        "link": "https://hvg.hu/itthon/20261205_ruszin-szendi-romulusz-csadi-misszio-karmelita-szalay-bobrovniczky",
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/59d8f76f-5585-4efa-8106-9b48505c6d69.jpg",
+        "summary": "„Ez van, amikor a szakma nem számít, aki pedig nemet (nemeket) mondott, az repült” – írta a honvédelmi miniszter elődjének, Szalay-Bobrovniczky Kristófnak, aki az ő felelősségét vetette föl a csádi misszióban.",
+        "category": "Politika",
+        "published_at": 1796507042
       }
     ]
   },
@@ -8300,7 +8293,7 @@
         "image": "https://raketa.hu/uploads/2024/07/GettyImages-2160779737.jpg",
         "summary": "A digitális szolgáltatásokról szóló uniós rendelet (DSA) világosan előírja, hogy a közösségi platformokon nem jelenhetnek meg pénzügyi csalásokhoz kapcsolódó reklámok.",
         "category": "Kultúra",
-        "published_at": 1796506707
+        "published_at": 1796507149
       }
     ]
   },
@@ -8413,6 +8406,38 @@
         "summary": "Könnyen lehet, hogy Jensen Huang csütörtöki szenátusi meghallgatása még tovább rontotta az Nvidia helyzetét. A vállalat ellen pereket indító ügyvédek szerint ugyanis a vezérigazgató vallomása rendkívül értékes információkkal szolgált a befektetői perekhez – írja a Bloomberg.",
         "category": "Gazdaság",
         "published_at": 1796506440
+      }
+    ]
+  },
+  {
+    "group_id": "group_998f15299c",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Portfolio - Befektetés",
+        "title": "Kínos fordulat: cáfolta Trump állítását a világ legfontosabb chipgyártója",
+        "link": "https://www.portfolio.hu/befektetes/20261205/kinos-fordulat-cafolta-trump-allitasat-a-vilag-legfontosabb-chipgyartoja-881668",
+        "image": "https://pcdn.hu/articles/images-xl/t/a/j/tajvan-tsmc-549703.jpg",
+        "summary": "Alig néhány órával Donald Trump pénteki bejelentése után pontosítást adott ki a világ legnagyobb szerződéses chipgyártója, a TSMC. A tajvani vállalat közölte, hogy az amerikai elnök állításával ellentétben nem növelte az arizonai beruházásaira szánt összeget – írja a Reuters.",
+        "category": "Politika",
+        "published_at": 1796506860
+      }
+    ]
+  },
+  {
+    "group_id": "group_aaf7301bff",
+    "category": "Gazdaság",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Portfolio - Befektetés",
+        "title": "Rendkívüli lépésre szánta el magát a világ legnagyobb kriptotőzsdéje",
+        "link": "https://www.portfolio.hu/befektetes/20261205/rendkivuli-lepesre-szanta-el-magat-a-vilag-legnagyobb-kriptotozsdeje-881666",
+        "image": "https://pcdn.hu/articles/images-xl/b/i/n/binance-coinbase-kriptotozsde-kriptovaluta-kripto-befektetes-kereskedes-tozsde-alkalmazas-okost-865832.jpg",
+        "summary": "A kriptopiacon látott brutális összeomlást követően szombaton fontos bejelentést tett a Binance. A világ legnagyobb kriptotőzsdéje elővigyázatosságból új blokklánccímekre helyezi át az offline kriptotárcáiban tárolt eszközeit, emellett legalább 10 millió dollárt fordít a jelenlegi titkosítási rendszereket fenyegető veszélyek kezelésére.",
+        "category": "Gazdaság",
+        "published_at": 1796506620
       }
     ]
   }
