@@ -16,38 +16,6 @@
     ]
   },
   {
-    "group_id": "group_a31b9dfa3c",
-    "category": "Általános",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Index - Címlap",
-        "title": "Keresztes Ildikó felidézte, már kisiskolásként eldöntötte: „Én nem akarok gyereket”",
-        "link": "https://index.hu/mindekozben/poszt/2026/12/04/keresztes-ildiko-felidezte-mar-gyerekkent-elhatarozta-nem-szeretne-majd-anya-lenni/",
-        "image": "https://kep.index.hu/1/0/7283/72830/728307/72830745_634d5422974bf95bdb610d45f5e3572c_wm.jpg",
-        "summary": "",
-        "category": "Általános",
-        "published_at": 1796416118
-      }
-    ]
-  },
-  {
-    "group_id": "group_537173fa47",
-    "category": "Politika",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Magyar Nemzet",
-        "title": "Világtenger: soha annyi szén-dioxidot nem nyelt el az óceán, mint az utolsó nagy eljegesedés idején",
-        "link": "https://magyarnemzet.hu/tudomany/2026/12/vilagtenger-ezert-lehet-fontos-szerepe-a-szentarolasban?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-        "image": "https://cdn.magyarnemzet.hu/2026/12/gOKyXZ8WcIynPEg1eXgbDjJ8n9gZTbYcn5wGTFq8QSI/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTIvMDQvMTlhMzRiZjg2MGM1NjRjYmEwOGQ1MGQ5ZDQ3ODY1MGExZjhhYjliODEwMGZkNWZhNzNkMTJhN2I5MjFiMGJlOA.jpg",
-        "summary": "Sokáig nem értették meg ennek a látszólagos anomáliának az okát.",
-        "category": "Politika",
-        "published_at": 1796416077
-      }
-    ]
-  },
-  {
     "group_id": "group_809b4d3bb9",
     "category": "Kultúra",
     "articles_count": 1,
@@ -60,40 +28,6 @@
         "summary": "A felfedezés bizonyítja, hogy a hippokampusz hatalmas tartalékot halmoz fel ezekből a szunnyadó kapcsolatokból, ami segít megérteni, hogyan képesek a memóriahálózatok rugalmasan áthuzalozni önmagukat és felerősíteni az információkat.",
         "category": "Kultúra",
         "published_at": 1796419385
-      }
-    ]
-  },
-  {
-    "group_id": "group_eb0f4039c6",
-    "category": "Politika",
-    "articles_count": 3,
-    "articles": [
-      {
-        "source": "Telex - Belföld",
-        "title": "Szombattól tilos kivinni az országból két hasnyálmirigy-gyógyszert",
-        "link": "https://telex.hu/belfold/2026/12/04/szombattol-tilos-kivinni-az-orszagbol-ezt-a-ket-hasnyalmirigy-gyogyszert",
-        "image": "https://assets.telex.hu/images/20261204/1796415867-temp-5a2utr2s80tf3ppkheg_cimlap-normal.jpg",
-        "summary": "A Kreon és a Pangrol nevű készítmények kiviteli tilalma fél évig tart.",
-        "category": "Politika",
-        "published_at": 1796416067
-      },
-      {
-        "source": "Portfolio - Gazdaság",
-        "title": "Rendkívüli döntést hoztak: két gyógyszert tilos kivinni Magyarországról szombattól",
-        "link": "https://www.portfolio.hu/gazdasag/20261204/rendkivuli-dontest-hoztak-ket-gyogyszert-tilos-kivinni-magyarorszagrol-szombattol-881554",
-        "image": "https://pcdn.hu/articles/images-xl/p/_/0/p-039491-00-52-01-original-158186-828328.jpg",
-        "summary": "Szombattól tilos a Kreon és a Pangrol gyógyszerek kivitele kereskedelmi forgalmazás keretében az országból, mert az gyógyszerellátási zavart idézhet elő - közölte az Országos Gyógyszerészeti Intézet (OGYI) a honlapján pénteken.",
-        "category": "Gazdaság",
-        "published_at": 1796419080
-      },
-      {
-        "source": "HVG - Itthon",
-        "title": "Megtiltották két hiánycikknek számító gyógyszer kivitelét",
-        "link": "https://hvg.hu/itthon/20261204_megtiltottak-ket-hianycikknek-szamito-gyogyszer-kivitelet",
-        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/4b861ec2-73d0-4ae9-bd73-bee7ba0e6fc9.jpg",
-        "summary": "A Kreon és a Pangrol esetében ellátási zavar miatt hozta meg a rendkívüli intézkedést az Országos Gyógyszerészeti Intézet.",
-        "category": "Politika",
-        "published_at": 1796421567
       }
     ]
   },
@@ -405,6 +339,31 @@
     ]
   },
   {
+    "group_id": "group_eb0f4039c6",
+    "category": "Gazdaság",
+    "articles_count": 2,
+    "articles": [
+      {
+        "source": "Portfolio - Gazdaság",
+        "title": "Rendkívüli döntést hoztak: két gyógyszert tilos kivinni Magyarországról szombattól",
+        "link": "https://www.portfolio.hu/gazdasag/20261204/rendkivuli-dontest-hoztak-ket-gyogyszert-tilos-kivinni-magyarorszagrol-szombattol-881554",
+        "image": "https://pcdn.hu/articles/images-xl/p/_/0/p-039491-00-52-01-original-158186-828328.jpg",
+        "summary": "Szombattól tilos a Kreon és a Pangrol gyógyszerek kivitele kereskedelmi forgalmazás keretében az országból, mert az gyógyszerellátási zavart idézhet elő - közölte az Országos Gyógyszerészeti Intézet (OGYI) a honlapján pénteken.",
+        "category": "Gazdaság",
+        "published_at": 1796419080
+      },
+      {
+        "source": "HVG - Itthon",
+        "title": "Megtiltották két hiánycikknek számító gyógyszer kivitelét",
+        "link": "https://hvg.hu/itthon/20261204_megtiltottak-ket-hianycikknek-szamito-gyogyszer-kivitelet",
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/4b861ec2-73d0-4ae9-bd73-bee7ba0e6fc9.jpg",
+        "summary": "A Kreon és a Pangrol esetében ellátási zavar miatt hozta meg a rendkívüli intézkedést az Országos Gyógyszerészeti Intézet.",
+        "category": "Politika",
+        "published_at": 1796421567
+      }
+    ]
+  },
+  {
     "group_id": "group_9ec80004d4",
     "category": "Politika",
     "articles_count": 1,
@@ -518,7 +477,7 @@
   {
     "group_id": "group_9711bbc914",
     "category": "Politika",
-    "articles_count": 1,
+    "articles_count": 2,
     "articles": [
       {
         "source": "Telex - Belföld",
@@ -528,6 +487,15 @@
         "summary": "Várhatóan egy kivégzőosztag lövi majd agyon a tömeggyilkosságért elítélt férfit.",
         "category": "Politika",
         "published_at": 1796423418
+      },
+      {
+        "source": "Index - Címlap",
+        "title": "Kivégezték Nidal Hasant, a Ford Hood-i tömeggyilkost",
+        "link": "https://index.hu/kulfold/2026/12/05/egyesult-allamok-nidal-hasan-texas-kivegzes-fort-hood/",
+        "image": "https://kep.index.hu/1/0/7283/72839/728396/72839699_5365639_57663fb63e9490f24fadfd7a201d338a_wm.jpg",
+        "summary": "A kivégzést Donald Trump hagyta jóvá októberben, a Legfelsőbb Bíróság az utolsó fellebbezést is elutasította.",
+        "category": "Politika",
+        "published_at": 1796502420
       }
     ]
   },
@@ -8059,7 +8027,7 @@
   {
     "group_id": "group_5a4bd8abe8",
     "category": "Politika",
-    "articles_count": 1,
+    "articles_count": 2,
     "articles": [
       {
         "source": "Telex - Belföld",
@@ -8069,6 +8037,15 @@
         "summary": "Hasannal katonai kivégzőosztag végzett. Az ő kivégzését akarta nyilvánosan közvetíteni Trump.",
         "category": "Politika",
         "published_at": 1796498940
+      },
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Kivégezték a 13 embert agyon lövő Nidal Hasant Fort Hoodban",
+        "link": "https://24.hu/kulfold/2026/12/05/kivegeztek-nidal-hasant-fort-hood/",
+        "image": "https://s.24.hu/app/uploads/2026/12/afp__20261205__d9lf9kv__v1__highres__usmilitaryexecution-e1796502140364-1024x575.jpg",
+        "summary": "Kivégző osztag általi halál, 65 év óta az első eset a hadseregben. The post Kivégezték a 13 embert agyon lövő Nidal Hasant Fort Hoodban first appeared on 24.hu.",
+        "category": "Általános",
+        "published_at": 1796502158
       }
     ]
   },
@@ -8309,6 +8286,54 @@
         "summary": "Maradt egy fontos rizikó.",
         "category": "Gazdaság",
         "published_at": 1796501573
+      }
+    ]
+  },
+  {
+    "group_id": "group_4f39963b60",
+    "category": "Általános",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Index - Címlap",
+        "title": "Megható pillanatokat mutatott meg Krausz Gábor, ilyen nagy már Hannaróza",
+        "link": "https://index.hu/mindekozben/poszt/2026/12/05/meghato-pillanatokat-mutatott-meg-krausz-gabor-ilyen-nagy-mar-hannaroza/",
+        "image": "https://kep.index.hu/1/0/7283/72836/728362/72836255_862b2dda6c8d4d74ae7473cc4b42470a_wm.jpg",
+        "summary": "",
+        "category": "Általános",
+        "published_at": 1796502253
+      }
+    ]
+  },
+  {
+    "group_id": "group_0bd88d7127",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Telex - Belföld",
+        "title": "Mátyásföldi civilek tiltakoznak egy nagy beruházás ellen, a tulajdonos földjén védett élőlények ezrei élnek",
+        "link": "https://telex.hu/techtud/2026/12/05/matyasfold-bokenyfoldi-ut-vedett-novenyek-allatok-beruhazas-xvi-keruleti-onkormanyzat-polgarmester",
+        "image": "https://assets.telex.hu/images/20261201/1796131290-temp-al8cc6falahc4kjffhf_cimlap-normal.jpg",
+        "summary": "Nagyszabású építkezés készülődik bevásárlóközponttal és lakóparkkal egy 21 hektáros zöldfelületen, a helyiek úgy vélik, el akarják venni tőlük a maradék zöldet is. A hivatalok egymásnak passzolgatják az ügyet, miközben az önkormányzat szerint ők már mindent megtettek, hogy minél kisebb területet építsenek be, és szerintük védett természeti értékeket a bevásárlóközpont tervezett helyén nem találtak.",
+        "category": "Politika",
+        "published_at": 1796502626
+      }
+    ]
+  },
+  {
+    "group_id": "group_9847c87539",
+    "category": "Kultúra",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Rakéta.hu",
+        "title": "Ezzel a rejtett beállítással sokkal gyorsabbnak érezheted az androidos telefonodat",
+        "link": "https://raketa.hu/animaciok-beallitas-android-sebesseg/",
+        "image": "https://raketa.hu/uploads/2026/12/android.jpg",
+        "summary": "Ha úgy érzed, hogy az androidos mobilod az utóbbi időben egyre lassabban reagál, nem feltétlenül kell új készüléket vásárolnod, vagy különféle gyorsítóalkalmazásokkal kísérletezned. Létezik egy egyszerű trükk, amelyhez még extra alkalmazást sem kell telepíteni.",
+        "category": "Kultúra",
+        "published_at": 1796502656
       }
     ]
   }
