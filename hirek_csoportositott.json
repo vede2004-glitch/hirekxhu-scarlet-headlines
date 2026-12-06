@@ -1,30 +1,5 @@
 [
   {
-    "group_id": "group_97dd3668c9",
-    "category": "Általános",
-    "articles_count": 2,
-    "articles": [
-      {
-        "source": "Index - Címlap",
-        "title": "Borult, ködös idő várható a hétvégén, ónos szitálással és hószállingózással",
-        "link": "https://index.hu/belfold/2026/12/05/idojaras-elorejelzes-radar-onos-szitalas-havas-eso-havazas/",
-        "image": "https://kep.index.hu/1/0/4702/47029/470294/47029482_3585850_5641e9aa9b2d56e2a6a69b5e9d8553ef_wm.jpg",
-        "summary": "A nappali csúcs mínusz 5 és 0 fok között alakul.",
-        "category": "Általános",
-        "published_at": 1796447880
-      },
-      {
-        "source": "ATV",
-        "title": "Ma délután kisüthet a nap, de kellemetlen meglepetést tartogat az időjárás",
-        "link": "https://www.atv.hu/belfold/20261206/delutan-kisut-nap-idojaras/",
-        "image": "https://www.youtube.com/embed/_aRi-UVv67s",
-        "summary": "Borult, párás időre számíthatunk vasárnap, de keleten a nap is előbújhat. Több helyen ónos szitálás, hószállingózás, a keleti és déli országrészben pedig kisebb havazás is előfordulhat. A hőmérséklet napközben mínusz 3 és plusz 1 fok között alakul.",
-        "category": "Általános",
-        "published_at": 1796531700
-      }
-    ]
-  },
-  {
     "group_id": "group_18071609d3",
     "category": "Általános",
     "articles_count": 3,
@@ -55,56 +30,6 @@
         "summary": "A balesetben tűz keletkezett, amelyben a vészhelyzeti minisztérium szerint a vállalat kísérleti összeszerelő részlegének öt munkatársa életét vesztette.",
         "category": "Kultúra",
         "published_at": 1796529818
-      }
-    ]
-  },
-  {
-    "group_id": "group_bc28378764",
-    "category": "Politika",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Index - Címlap",
-        "title": "Robbanás rázta meg Putyin atomfegyver-üzemét, brit–francia terv miatt küldött felszólítást a Kreml",
-        "link": "https://index.hu/kulfold/2026/12/05/oroszorszag-ukrajna-haboru-orosz-ukran-konfliktus-vlagyimir-putyin-volodimir-zelenszkij-egyesult-allamok-donald-trump/",
-        "image": "https://kep.index.hu/1/0/7283/72830/728305/72830587_5364967_09a4fc4beaddc2b08f702e46e2cedb44_wm.jpg",
-        "summary": "A balti államok figyelmeztették Kijevet a háború kiterjesztésének veszélyeire.",
-        "category": "Politika",
-        "published_at": 1796448120
-      }
-    ]
-  },
-  {
-    "group_id": "group_180ffee3ad",
-    "category": "Általános",
-    "articles_count": 3,
-    "articles": [
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "Javította Magyarország kilátásait a harmadik nagy nemzetközi hitelminősítő is",
-        "link": "https://24.hu/fn/gazdasag/2026/12/05/fitch-ratings-hitelminosito-javitotta-magyarorszag-kilatasait/",
-        "image": "https://s.24.hu/app/uploads/2026/12/central-1098291895-e1796447998598-1024x575.jpg",
-        "summary": "Harmadik nagy hitelminősítőként a FItch Ratings is negatívról stabilra javította Magyarország gazdasági kilátásait – jelentette be a pénzügyminiszter. The post Javította Magyarország kilátásait a harmadik nagy nemzetközi hitelminősítő is first appeared on 24.hu.",
-        "category": "Általános",
-        "published_at": 1796448136
-      },
-      {
-        "source": "Telex - Belföld",
-        "title": "Kármán az újabb pozitív hitelminősítésről: A magyar gazdaság fordulata megkezdődött",
-        "link": "https://telex.hu/gazdasag/2026/12/05/karman-andras-penzugyminiszter-fitch-hitelminosites-kapitany-istvan",
-        "image": "https://assets.telex.hu/images/20261205/1796457563-temp-ea1gj2djv0etfmhkmaf_cimlap-normal.jpg",
-        "summary": "Három a magyar igazság, reagált a pénzügyminiszter, miután a harmadik nagy hitelminősítő is stabilra javította az országra vonatkozó kilátásait.",
-        "category": "Politika",
-        "published_at": 1796457602
-      },
-      {
-        "source": "Vadhajtások",
-        "title": "Kármán Maugli nagyon optimista: szerinte \"pozitív fordulat\" jön a magyar gazdaságban",
-        "link": "https://www.vadhajtasok.hu/2026/12/05/karman-maugli-nagyon-optimista-szerinte-pozitiv-fordulat-jon-a-magyar-gazdasagban",
-        "image": "",
-        "summary": "Deák Dániel bejegyzése a Facebookon.Kármán András rendkívül optimista: a pénzügyminiszter szerint már a gazdasági növekedéshez kell hozzászoknunk, és megkezdődött a pozitív fordulat Magyarországon!Egymást követik Kármá...",
-        "category": "Politika",
-        "published_at": 1796467980
       }
     ]
   },
@@ -1645,6 +1570,31 @@
         "summary": "Két héten belül a harmadik hitelminősítő intézet mondott ítéletet.",
         "category": "Politika",
         "published_at": 1796457480
+      }
+    ]
+  },
+  {
+    "group_id": "group_180ffee3ad",
+    "category": "Politika",
+    "articles_count": 2,
+    "articles": [
+      {
+        "source": "Telex - Belföld",
+        "title": "Kármán az újabb pozitív hitelminősítésről: A magyar gazdaság fordulata megkezdődött",
+        "link": "https://telex.hu/gazdasag/2026/12/05/karman-andras-penzugyminiszter-fitch-hitelminosites-kapitany-istvan",
+        "image": "https://assets.telex.hu/images/20261205/1796457563-temp-ea1gj2djv0etfmhkmaf_cimlap-normal.jpg",
+        "summary": "Három a magyar igazság, reagált a pénzügyminiszter, miután a harmadik nagy hitelminősítő is stabilra javította az országra vonatkozó kilátásait.",
+        "category": "Politika",
+        "published_at": 1796457602
+      },
+      {
+        "source": "Vadhajtások",
+        "title": "Kármán Maugli nagyon optimista: szerinte \"pozitív fordulat\" jön a magyar gazdaságban",
+        "link": "https://www.vadhajtasok.hu/2026/12/05/karman-maugli-nagyon-optimista-szerinte-pozitiv-fordulat-jon-a-magyar-gazdasagban",
+        "image": "",
+        "summary": "Deák Dániel bejegyzése a Facebookon.Kármán András rendkívül optimista: a pénzügyminiszter szerint már a gazdasági növekedéshez kell hozzászoknunk, és megkezdődött a pozitív fordulat Magyarországon!Egymást követik Kármá...",
+        "category": "Politika",
+        "published_at": 1796467980
       }
     ]
   },
@@ -8148,6 +8098,22 @@
     ]
   },
   {
+    "group_id": "group_97dd3668c9",
+    "category": "Általános",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "ATV",
+        "title": "Ma délután kisüthet a nap, de kellemetlen meglepetést tartogat az időjárás",
+        "link": "https://www.atv.hu/belfold/20261206/delutan-kisut-nap-idojaras/",
+        "image": "https://www.youtube.com/embed/_aRi-UVv67s",
+        "summary": "Borult, párás időre számíthatunk vasárnap, de keleten a nap is előbújhat. Több helyen ónos szitálás, hószállingózás, a keleti és déli országrészben pedig kisebb havazás is előfordulhat. A hőmérséklet napközben mínusz 3 és plusz 1 fok között alakul.",
+        "category": "Általános",
+        "published_at": 1796531700
+      }
+    ]
+  },
+  {
     "group_id": "group_1f65f2cfac",
     "category": "Kultúra",
     "articles_count": 1,
@@ -8159,7 +8125,7 @@
         "image": "https://raketa.hu/uploads/2021/08/hajgyoker.jpg",
         "summary": "A biológia tele van olyan tévhitekkel, amelyeket újra és újra hallunk, mégis messze állnak a valóságtól. Teszteld a tudásodat, és derítsd ki, mennyire igazodsz el az élővilág rejtélyei között!",
         "category": "Kultúra",
-        "published_at": 1796534192
+        "published_at": 1796534686
       }
     ]
   },
@@ -8400,6 +8366,22 @@
         "summary": "2027-ben várhatóan az egészséges életmód egyszerűbb, kevésbé költséges formái kerülnek előtérbe, és a pihenés is nagyobb szerepet kap. Öt olyan egészségtrendet mutatunk, amelyet érdemes lesz beépíteni a mindennapjainkba. The post Búcsút inthetünk a lépésszámlálásnak: egészen új egészségtrendeket hoz 2027 first appeared on nlc.",
         "category": "Bulvár",
         "published_at": 1796533380
+      }
+    ]
+  },
+  {
+    "group_id": "group_9ca2a1135c",
+    "category": "Általános",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Index - Címlap",
+        "title": "Gólzápor, VAR-fordulat és Raphinha-mérföldkő: könnyedén nyert a Barcelona a Celta Vigo ellen",
+        "link": "https://index.hu/sport/futball/2026/12/06/barcelona-celta-vigo-raphinha-szazadik-gol-gavi-la-liga/",
+        "image": "https://kep.index.hu/1/0/7284/72840/728403/72840307_5365669_c8b08acb6ee612503330ab8cae8f4d70_wm.jpg",
+        "summary": "Ontja a gólokat Hansi Flick legénysége, hajszál híján megvan a négyes gólátlag.",
+        "category": "Általános",
+        "published_at": 1796534340
       }
     ]
   }
