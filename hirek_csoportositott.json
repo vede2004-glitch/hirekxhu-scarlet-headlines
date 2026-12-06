@@ -16,22 +16,6 @@
     ]
   },
   {
-    "group_id": "group_180ffee3ad",
-    "category": "Politika",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Vadhajtások",
-        "title": "Kármán Maugli nagyon optimista: szerinte \"pozitív fordulat\" jön a magyar gazdaságban",
-        "link": "https://www.vadhajtasok.hu/2026/12/05/karman-maugli-nagyon-optimista-szerinte-pozitiv-fordulat-jon-a-magyar-gazdasagban",
-        "image": "",
-        "summary": "Deák Dániel bejegyzése a Facebookon.Kármán András rendkívül optimista: a pénzügyminiszter szerint már a gazdasági növekedéshez kell hozzászoknunk, és megkezdődött a pozitív fordulat Magyarországon!Egymást követik Kármá...",
-        "category": "Politika",
-        "published_at": 1796467980
-      }
-    ]
-  },
-  {
     "group_id": "group_244d041db7",
     "category": "Politika",
     "articles_count": 1,
@@ -44,22 +28,6 @@
         "summary": "Az állam 1,98 milliárd forintos tőkeemeléssel 50 százalékos tulajdonrészt szerzett a Budapesti Közlekedési Központban. Eközben átfogó országos programmal alakítja át a közétkeztetési rendszert a kabinet az ellátás minőségének javítása, a szerződések átláthatósága és a korrupció visszaszorítása érdekében, az MVM pedig kikapcsolási moratóriumot hirdetett a december 14. és január 4. közötti ünnepi időszakra. Magyar Péter miniszterelnök felhívta a figyelmet: január 15-éig várják az észrevételeket az alkotmányozás kereteit meghatározó törvényhez. Szombati kormányzati híreink percről percre.",
         "category": "Politika",
         "published_at": 1796500440
-      }
-    ]
-  },
-  {
-    "group_id": "group_ef9dd90ad0",
-    "category": "Politika",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Index - Címlap",
-        "title": "Meglepő részletekre hívta fel a figyelmet Török Gábor Magyar Péter alkotmányozási terve kapcsán",
-        "link": "https://index.hu/belfold/2026/12/05/torok-gabor-elemzes-alkotmanyozas-magyar-peter/",
-        "image": "https://kep.index.hu/1/0/7283/72834/728341/72834189_5365231_ef37d484d947fb2d6b3646789021e148_wm.jpg",
-        "summary": "A politikai elemző kellemes csalódásról számolt be.",
-        "category": "Politika",
-        "published_at": 1796468100
       }
     ]
   },
@@ -92,22 +60,6 @@
         "summary": "Idén is tíz kategóriában adták át a Prima és Prima Primissima díjakat a magyar szellemi élet, a művészet, a tudomány és a sport “kiemelkedő képviselőinek” - számolt be a szivárványos Telex.A Művészetek Palotájában megtartott pénteki díjátadón...",
         "category": "Politika",
         "published_at": 1796469660
-      }
-    ]
-  },
-  {
-    "group_id": "group_5dc1dee45e",
-    "category": "Gazdaság",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Portfolio - Gazdaság",
-        "title": "Váratlan fordulat az európai nagyhatalom piacán: megindult a rali, de a neheze még hátravan",
-        "link": "https://www.portfolio.hu/gazdasag/20261205/varatlan-fordulat-az-europai-nagyhatalom-piacan-megindult-a-rali-de-a-neheze-meg-hatravan-881612",
-        "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-976199210-683249.jpg",
-        "summary": "Bár a francia államkötvények az utóbbi hetekben kiemelkedően teljesítettek, ez nem oszlatta el a befektetői aggodalmakat az ország feszített költségvetési helyzetével és megosztott belpolitikájával kapcsolatban. A piaci szereplők továbbra is óvatosak, és a jövő évi elnökválasztás közeledtével vonakodnak az újabb vásárlásoktól - írja a Reuters.",
-        "category": "Gazdaság",
-        "published_at": 1796467980
       }
     ]
   },
@@ -396,7 +348,7 @@
   {
     "group_id": "group_95678b15b0",
     "category": "Általános",
-    "articles_count": 4,
+    "articles_count": 6,
     "articles": [
       {
         "source": "Index - Címlap",
@@ -433,6 +385,24 @@
         "summary": "A magyar sportoló 1.44.40-es világrekorddal diadalmaskodott a pekingi rövidpályás vb-n.",
         "category": "Politika",
         "published_at": 1796554202
+      },
+      {
+        "source": "Telex - Belföld",
+        "title": "Kós Hubert világcsúccsal nyert vb-címet Pekingben",
+        "link": "https://telex.hu/sport/2026/12/06/kos-hubert-vilagcsuccsal-nyert-vb-cimet-pekingben",
+        "image": "",
+        "summary": "200 méteres hátúszásban győzött a magyar úszó, aki három ezüstérmet is szerzett a rövidpályá vb-n.",
+        "category": "Politika",
+        "published_at": 1796554667
+      },
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Kós Hubert világcsúccsal védte meg a vb-címét 200 háton",
+        "link": "https://24.hu/sport/2026/12/06/kos-hubert-200-hat-vilagcsucs-aranyerem-rovidpalyas-uszo-vb/",
+        "image": "https://s.24.hu/app/uploads/2026/12/afp__20261204__kmsp_002721_0059__v1__highres__2026beijingworldaquaticsswimmingchampi-1024x576.jpg",
+        "summary": "Három ezüst után jött az arany, de milyen úszással! The post Kós Hubert világcsúccsal védte meg a vb-címét 200 háton first appeared on 24.hu.",
+        "category": "Általános",
+        "published_at": 1796554412
       }
     ]
   },
@@ -8297,7 +8267,7 @@
         "image": "https://raketa.hu/uploads/2026/12/kibertamadas.jpg",
         "summary": "A Microsoft egyik vezetője szerint a kiberbiztonság az egyik legsürgetőbb feladattá vált, Magyarország helyezése pedig azt mutatja, hogy nekünk is komolyan kell vennünk a fenyegetést.",
         "category": "Kultúra",
-        "published_at": 1796554330
+        "published_at": 1796554751
       }
     ]
   },
@@ -8505,7 +8475,7 @@
   {
     "group_id": "group_c21457dd4b",
     "category": "Általános",
-    "articles_count": 1,
+    "articles_count": 2,
     "articles": [
       {
         "source": "24.hu - Legfrissebb",
@@ -8515,6 +8485,15 @@
         "summary": "Frissült az eredeti Facebook-bejegyzés, amiben szerepelt az a felhívás, miszerint a két fiatal 2026 The post Megtalálták a Börzsönyben eltűnt túrázó fiatalokat first appeared on 24.hu.",
         "category": "Általános",
         "published_at": 1796552960
+      },
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Így találtak rá a Börzsönyben eltűnt túrázó fiatalokra",
+        "link": "https://24.hu/kozelet/2026/12/06/borzsony-eltunt-fiatalok-megtalalas-reszletek-breaking/",
+        "image": "https://s.24.hu/app/uploads/2026/12/dkcsz20260101014-e1796554170476-1024x575.jpg",
+        "summary": "A rendőrség a 24.hu megkeresésére arról is részleteket árult el, hogy a pár miként vészelhette át az éjszakát a hegységben. The post Így találtak rá a Börzsönyben eltűnt túrázó fiatalokra first appeared on 24.hu.",
+        "category": "Általános",
+        "published_at": 1796554280
       }
     ]
   },
@@ -8595,6 +8574,102 @@
         "summary": "Hófödte középkori utcák, fényárban úszó karácsonyi vásárok, gőzölgő termálfürdők és az északi fény különleges ragyogása. Európa számos városa éppen a hideg hónapokban mutatja meg legvarázslatosabb arcát. Egy nemzetközi utazási magazin tizenöt olyan úti célt gyűjtött össze, ahol a tél nem kellemetlen akadály, hanem maga a legfőbb látványosság. A válogatásba Budapest is bekerült. The post A téli Európa mesekönyvbe illő oldala: 15 város, amely ilyenkor a leglátványosabb first appeared on nlc.",
         "category": "Bulvár",
         "published_at": 1796553900
+      }
+    ]
+  },
+  {
+    "group_id": "group_abac22129c",
+    "category": "Általános",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Index - Címlap",
+        "title": "Kós Hubert világcsúccsal lett aranyérmes királyszámában a pekingi világbajnokságon",
+        "link": "https://index.hu/sport/uszas/2026/12/06/pekingi-rovidpalyas-uszo-vilagbajnoksag-2026-kos-hubert-200-meter-hat-donto/",
+        "image": "https://kep.index.hu/1/0/6173/61737/617372/61737291_4567247_ec292d038d120cbdbbf0349f7c68df43_wm.jpg",
+        "summary": "Három ezüst után ért a csúcsra a kínai városban.",
+        "category": "Általános",
+        "published_at": 1796554200
+      }
+    ]
+  },
+  {
+    "group_id": "group_a1e998cb57",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "444.hu",
+        "title": "Kioktatta a keményvonalas ajatollah az elnököt, nem tarthat koncertet híres népzenész, hiába játssza a számait a rezsim tévéje is",
+        "link": "https://444.hu/2026/12/06/kioktatta-a-kemenyvonalas-ajatollah-az-elnokot-nem-tarthat-koncertet-hires-nepzenesz-hiaba-jatssza-a-szamait-a-rezsim-teveje-is?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+        "image": "",
+        "summary": "Milyen a hétköznapi élet Iránban manapság? A tömegtüntetések véres leverése óta kevés szivárog ki a vallási diktatúrából, egy friss belpolitikai kultúrbotrány viszont vet némi fényt a hatalmi viszonyokra, például arra, hogy a szélsőséges papság hatalma meghatározó maradt.",
+        "category": "Politika",
+        "published_at": 1796554506
+      }
+    ]
+  },
+  {
+    "group_id": "group_b21d01d28f",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Magyar Nemzet",
+        "title": "Ennek a fele sem tréfa: terrorszervezeteknek adhat muníciót a csádi ügyben Ruszin-Szendi és Magyar Péter",
+        "link": "https://magyarnemzet.hu/belfold/2026/12/ennek-a-fele-sem-trefa-terrorszervezeteknek-adhat-municiot-a-csadi-ugyben-ruszin-szendi-es-magyar-peter?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+        "image": "https://cdn.magyarnemzet.hu/2026/07/xJqA_HBtCBYtI43rFZROgq1tQQLu8-M9LZAILUnPa0w/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMDcvMzAvNjUzYzdmNTA5OWJjMmM5YjVmOGFmZDgxZjQyNDg3ODUxN2RiMmJmZmQzZWMxZDIwMDU2YjA3YmQ5ZGUxN2FmNA.jpg",
+        "summary": "Ruszin-ügy: a szakértő szerint súlyos nemzetbiztonsági következményei lehetnek a napok óta tartó botránynak.",
+        "category": "Politika",
+        "published_at": 1796554713
+      }
+    ]
+  },
+  {
+    "group_id": "group_855c67a989",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Magyar Nemzet",
+        "title": "Marokkói kémek Ceutában: akár az afrikai hírszerzők is tervezhették a migránsválságot",
+        "link": "https://magyarnemzet.hu/kulfold/2026/12/marokkoi-kemek-ceutaban-akar-az-afrikai-hirszerzok-is-tervezhettek-a-migransvalsagot?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+        "image": "https://cdn.magyarnemzet.hu/2026/09/Ht0QxjYA_bzPW0vmmo9hgGKNw5YifgQXEJJihEO7u2c/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMDkvMzAvYzQ3YWUxNjRkMjZjZjc1MDA5ZjZkZTQ0NmY4M2ZhZGE2N2Y1YTc4ZTNlNDlmODlmYmE4YzU5NDY5NDdhNzQ2Nw.jpg",
+        "summary": "Spanyolország a migránsválság miatt kapott mentességet az EU-tól.",
+        "category": "Politika",
+        "published_at": 1796554541
+      }
+    ]
+  },
+  {
+    "group_id": "group_9cc9d6a9eb",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Magyar Nemzet",
+        "title": "Szenzáció: megtalálhatták a világ első hivatásos régésznőjének földi maradványait Erdélyben",
+        "link": "https://magyarnemzet.hu/kultura/2026/12/torma-zsofia-elso-regeszno-erdely-megtalalhattak?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+        "image": "https://cdn.magyarnemzet.hu/2026/12/HuAcSMXQQa-q_Fn0ZLNeE5Sw4D2_KmbUB9JE_r4Nhkg/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTIvMDYvODM4ZjJiOTYwMGI1NzdmZDk3YjQ3ZDEzNGU3ZDNmNDhlOGVkZmI3ZTc5YjU0M2Y5YmYwZmJhNWE4MjAxNjVjYg.jpg",
+        "summary": "Torma Zsófia nem csak a sumér-magyar rokonságot vizsgálta, de régészeti kutatásai során geológusokkal és orvosokkal is együttműködött, ami a 19. században komoly nóvumnak számított.",
+        "category": "Politika",
+        "published_at": 1796554496
+      }
+    ]
+  },
+  {
+    "group_id": "group_c38ffa5aee",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Hír TV",
+        "title": "Földi László: Feltételezett bűncselekmények miatt nem lehet titkos adatokat nyilvánosságra hozni",
+        "link": "https://hirtv.origo.hu/ahirtvhirei/2026/12/foldi-laszlo-titkosszolgalat-allamtitoksertes",
+        "image": "https://cdn.hirtv.hu/2026/12/vxNjyVmikEKueRtVA21_x69W2_OToFQPa6CtZwvFY2o/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1oaXJ0di9pbWFnZXMvMjAyNi8xMi8wNi81ODNhN2E5YzFjYmI4NjRkNmVlOTE5YTNmNTAzZThlY2RmM2U4NmU3YTNlMzdiN2Y4OGRiMTk0Y2FhYTZkNmU4.jpg",
+        "summary": "Államtitoksértést követhet el a kormány.",
+        "category": "Politika",
+        "published_at": 1796554496
       }
     ]
   }
