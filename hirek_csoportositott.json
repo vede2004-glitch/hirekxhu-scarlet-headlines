@@ -1,21 +1,5 @@
 [
   {
-    "group_id": "group_a38e72b5c6",
-    "category": "Gazdaság",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "ATV",
-        "title": "Banki csalóhálózatra csaptak le a rendőrök, közel 200 millió forint kárt okozhattak",
-        "link": "https://www.atv.hu/belfold/20261205/banki-csalo-halozat-rendor/",
-        "image": "https://www.youtube.com/embed/jNAhBGZ8_S0",
-        "summary": "Elfogták a rendőrök annak a szervezetnek a vezetőit, amelynek tagjai közel 200 millió forintot csaltak ki áldozataiktól - közölte a Budapesti Rendőr-főkapitányság pénteken a police.hu oldalon.",
-        "category": "Gazdaság",
-        "published_at": 1796443500
-      }
-    ]
-  },
-  {
     "group_id": "group_789ce0118b",
     "category": "Kultúra",
     "articles_count": 1,
@@ -429,7 +413,7 @@
         "image": "https://raketa.hu/uploads/2026/12/sarov.jpg",
         "summary": "A balesetben tűz keletkezett, amelyben a vészhelyzeti minisztérium szerint a vállalat kísérleti összeszerelő részlegének öt munkatársa életét vesztette.",
         "category": "Kultúra",
-        "published_at": 1796529807
+        "published_at": 1796529818
       }
     ]
   },
@@ -8336,7 +8320,39 @@
         "image": "https://raketa.hu/uploads/2026/12/asvanyborze.webp",
         "summary": "Aranymosás, meteoritbemutató, kígyósimogató és több tudományos előadás is várja az érdeklődőket a téli Lelkes Ásvány Börzén, amelyet december 12-én és 13-án rendeznek meg a budapesti Lurdy Házban.",
         "category": "Kultúra",
-        "published_at": 1796529807
+        "published_at": 1796530191
+      }
+    ]
+  },
+  {
+    "group_id": "group_0b735556a0",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "ATV",
+        "title": "Egészséges karácsonyi ajándékok: tényleg jobb választás az aszalt gyümölcs és a magkeverék?",
+        "link": "https://www.atv.hu/egyeb/20261206/egeszseges-karacsonyi-ajandekok/",
+        "image": "",
+        "summary": "Az egészséges karácsonyi ajándékok egyre népszerűbbek az ünnepek előtt, mégsem biztos, hogy mindenkinek jó ötlet egy magvakkal, aszalványokkal vagy cukormentes édességekkel teli csomag. Mielőtt leemelnénk a polcról, érdemes átgondolni, kinek szánjuk, van-e allergiája belefér-e az étrendjébe, és valóban örül-e majd neki.",
+        "category": "Politika",
+        "published_at": 1796529900
+      }
+    ]
+  },
+  {
+    "group_id": "group_fabed0cb96",
+    "category": "Kultúra",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Rakéta.hu",
+        "title": "A kilencvenes évek egyik legmenőbb számítógépes funkciója mára szinte teljesen eltűnt, pedig jó oka volt a létezésének",
+        "link": "https://raketa.hu/kepernyokimelok-windows-screensavers-szamitogep-monitorok/",
+        "image": "https://raketa.hu/uploads/2026/12/halacskakjpg.jpg",
+        "summary": "A képernyővédők szinte észrevétlenül kikoptak a mindennapjainkból, mivel az eredeti céljuk egyre inkább értelmét vesztette a technológia fejlődésével.",
+        "category": "Kultúra",
+        "published_at": 1796530191
       }
     ]
   }
