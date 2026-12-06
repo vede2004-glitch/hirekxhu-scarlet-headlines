@@ -1,39 +1,5 @@
 [
   {
-    "group_id": "group_18071609d3",
-    "category": "Általános",
-    "articles_count": 3,
-    "articles": [
-      {
-        "source": "Index - Címlap",
-        "title": "Kiderült, mi okozta a robbanást az orosz nukleáris kutatóintézetben",
-        "link": "https://index.hu/kulfold/2026/12/05/szarov-oroszorszag-robbanas-nuklearis-intezet/",
-        "image": "https://kep.index.hu/1/0/7283/72830/728309/72830951_5364993_a344717341508a79ef1b84a84d1fb7c1_wm.jpg",
-        "summary": "Öten haltak meg a detonációt követő tűzben.",
-        "category": "Általános",
-        "published_at": 1796448540
-      },
-      {
-        "source": "Magyar Nemzet",
-        "title": "Robbanás az atomlétesítményben Oroszországban – Újabb részletek derültek ki, öt ember vesztette életét",
-        "link": "https://magyarnemzet.hu/kulfold/2026/12/robbanas-az-atomletesitmenyben-oroszorszagban?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-        "image": "https://cdn.magyarnemzet.hu/2026/12/0HvCrCylLlUhT-Xu1tDBDbE1j3m-iPiCzMzCfiORKYg/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTIvMDUvNTZhYTVhYTExOGQ5YTBkZWY3Njc2M2RkZTQ5MGY2MWI3N2MyMGY1OTg5M2ExODQ1OWY1YjQ1ZDU4MzdiYWFkNg.jpg",
-        "summary": "Orosz és nemzetközi szervezetek is tájékoztatást adtak.",
-        "category": "Politika",
-        "published_at": 1796455512
-      },
-      {
-        "source": "Rakéta.hu",
-        "title": "A szövetségi nukleáris központ szerint egy hagyományos lőportöltet felrobbanása okozta a szarovi balesetet",
-        "link": "https://raketa.hu/a-szovetsegi-nuklearis-kozpont-szerint-egy-hagyomanyos-loportoltet-felrobbanasa-okozta-a-szarovi-balesetet/",
-        "image": "https://raketa.hu/uploads/2026/12/sarov.jpg",
-        "summary": "A balesetben tűz keletkezett, amelyben a vészhelyzeti minisztérium szerint a vállalat kísérleti összeszerelő részlegének öt munkatársa életét vesztette.",
-        "category": "Kultúra",
-        "published_at": 1796529818
-      }
-    ]
-  },
-  {
     "group_id": "group_9904a87f4e",
     "category": "Általános",
     "articles_count": 4,
@@ -1283,6 +1249,31 @@
         "summary": "Vádat emeltek a nő ellen.",
         "category": "Általános",
         "published_at": 1796455560
+      }
+    ]
+  },
+  {
+    "group_id": "group_18071609d3",
+    "category": "Politika",
+    "articles_count": 2,
+    "articles": [
+      {
+        "source": "Magyar Nemzet",
+        "title": "Robbanás az atomlétesítményben Oroszországban – Újabb részletek derültek ki, öt ember vesztette életét",
+        "link": "https://magyarnemzet.hu/kulfold/2026/12/robbanas-az-atomletesitmenyben-oroszorszagban?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+        "image": "https://cdn.magyarnemzet.hu/2026/12/0HvCrCylLlUhT-Xu1tDBDbE1j3m-iPiCzMzCfiORKYg/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTIvMDUvNTZhYTVhYTExOGQ5YTBkZWY3Njc2M2RkZTQ5MGY2MWI3N2MyMGY1OTg5M2ExODQ1OWY1YjQ1ZDU4MzdiYWFkNg.jpg",
+        "summary": "Orosz és nemzetközi szervezetek is tájékoztatást adtak.",
+        "category": "Politika",
+        "published_at": 1796455512
+      },
+      {
+        "source": "Rakéta.hu",
+        "title": "A szövetségi nukleáris központ szerint egy hagyományos lőportöltet felrobbanása okozta a szarovi balesetet",
+        "link": "https://raketa.hu/a-szovetsegi-nuklearis-kozpont-szerint-egy-hagyomanyos-loportoltet-felrobbanasa-okozta-a-szarovi-balesetet/",
+        "image": "https://raketa.hu/uploads/2026/12/sarov.jpg",
+        "summary": "A balesetben tűz keletkezett, amelyben a vészhelyzeti minisztérium szerint a vállalat kísérleti összeszerelő részlegének öt munkatársa életét vesztette.",
+        "category": "Kultúra",
+        "published_at": 1796529818
       }
     ]
   },
@@ -8125,7 +8116,7 @@
         "image": "https://raketa.hu/uploads/2021/08/hajgyoker.jpg",
         "summary": "A biológia tele van olyan tévhitekkel, amelyeket újra és újra hallunk, mégis messze állnak a valóságtól. Teszteld a tudásodat, és derítsd ki, mennyire igazodsz el az élővilág rejtélyei között!",
         "category": "Kultúra",
-        "published_at": 1796534686
+        "published_at": 1796535078
       }
     ]
   },
