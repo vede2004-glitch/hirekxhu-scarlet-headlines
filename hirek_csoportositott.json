@@ -4662,7 +4662,7 @@
   {
     "group_id": "group_864afd7ca8",
     "category": "Gazdaság",
-    "articles_count": 4,
+    "articles_count": 5,
     "articles": [
       {
         "source": "Portfolio - Befektetés",
@@ -4699,6 +4699,15 @@
         "summary": "Újabb aggasztó fejlemény borzolja a kedélyeket a kriptovaluták piacán: az elmúlt napokban több mint ezer olyan bitcointárcából indítottak tranzakciókat, amelyekhez évek óta nem nyúltak hozzá. Az átmozgatott bitcoinok értéke eléri az 1,2 milliárd dollárt, mindez pedig éppen akkor történik, amikor a titkosítási rendszerek biztonságával kapcsolatos félelmek miatt valóságos összeomlás bontakozott ki a kriptopiacon – írja a Bloomberg.",
         "category": "Gazdaság",
         "published_at": 1796506260
+      },
+      {
+        "source": "Index - Címlap",
+        "title": "Évek óta nem látott mélységekben a Bitcoin jegyzése",
+        "link": "https://index.hu/gazdasag/2026/12/06/bitcoin-ethereum-arfolyam-kriptovaluta/",
+        "image": "https://kep.index.hu/1/0/7283/72837/728374/72837445_5365457_02c7205b6ea402ee9e70f466ff5ec227_wm.jpg",
+        "summary": "Az ethereum ára szintén esett.",
+        "category": "Általános",
+        "published_at": 1796533980
       }
     ]
   },
@@ -6337,7 +6346,7 @@
   {
     "group_id": "group_d7e9ef501c",
     "category": "Gazdaság",
-    "articles_count": 1,
+    "articles_count": 2,
     "articles": [
       {
         "source": "Portfolio - Gazdaság",
@@ -6347,6 +6356,15 @@
         "summary": "Egy amerikai–európai befektetői csoport vásárolná meg a Gazpromnyefy szerbiai olajipari vállalatban (NIS) meglévő részesedését - értesült a Nedeljnik.rs.",
         "category": "Gazdaság",
         "published_at": 1796490780
+      },
+      {
+        "source": "Index - Címlap",
+        "title": "Egy éve nem jut dűlőre a Mol és a Gazpromnyeft a szerb olajcég felvásárlásáról, már egy amerikai érdeklődő is megjelent",
+        "link": "https://index.hu/gazdasag/2026/12/06/szerbia-nis-mol-gazprom-felvasarlas-ofac/",
+        "image": "https://kep.index.hu/1/0/7283/72839/728394/72839497_5365627_89d3259ef22cfe2ac851d51622d4d08e_wm.jpg",
+        "summary": "A Mol tárgyalási engedélye december tizenegyedikén lejár.",
+        "category": "Általános",
+        "published_at": 1796534040
       }
     ]
   },
@@ -8141,7 +8159,7 @@
         "image": "https://raketa.hu/uploads/2021/08/hajgyoker.jpg",
         "summary": "A biológia tele van olyan tévhitekkel, amelyeket újra és újra hallunk, mégis messze állnak a valóságtól. Teszteld a tudásodat, és derítsd ki, mennyire igazodsz el az élővilág rejtélyei között!",
         "category": "Kultúra",
-        "published_at": 1796533846
+        "published_at": 1796534192
       }
     ]
   },
@@ -8318,6 +8336,70 @@
         "summary": "Csak néhány apróságon múlik, hogy öregít az ősz haj, vagy modern, sikkes hatást kelt, például egy új frizura segítségével. A fodrász tippjei beválnak.",
         "category": "Bulvár",
         "published_at": 1796533500
+      }
+    ]
+  },
+  {
+    "group_id": "group_c30dd9ac17",
+    "category": "Általános",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Index - Címlap",
+        "title": "Komoly figyelmeztetést adott ki a WHO, rákkeltő lehet a kannabisz szívása",
+        "link": "https://index.hu/tudomany/2026/12/06/cannabis-rak-kutatas-tanulmany-who/",
+        "image": "https://kep.index.hu/1/0/7283/72836/728369/72836961_5365435_8784adfbeb7e6035285239a345f0318c_wm.jpg",
+        "summary": "A pszichoaktív szer bekerült a veszélyes anyagok listájába.",
+        "category": "Általános",
+        "published_at": 1796533980
+      }
+    ]
+  },
+  {
+    "group_id": "group_dabd41baa6",
+    "category": "Általános",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Index - Címlap",
+        "title": "Több ezer éves kannabiszmagokat találtak, de akár annál is régebb óta füstölhetünk",
+        "link": "https://index.hu/tudomany/2026/12/06/kannbisz-hasznalat-gyogyitas-drog-kotel-sziberia-lelet-temetkezes/",
+        "image": "https://kep.index.hu/1/0/7278/72785/727853/72785337_5361933_114f66f1685d9c6ce30951277f701a16_wm.png",
+        "summary": "Boldog utolsó perceket szereztek az embereknek és a lovaknak 2800 évvel ezelőtt.",
+        "category": "Általános",
+        "published_at": 1796533920
+      }
+    ]
+  },
+  {
+    "group_id": "group_0788f75c80",
+    "category": "Általános",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Kevés helyen lesz ma mínusz feletti hőmérséklet",
+        "link": "https://24.hu/tudomany/2026/12/06/idojaras-elorejelzes-december-6/",
+        "image": "https://s.24.hu/app/uploads/2026/12/central-1067950776-e1796533534884-1024x574.jpg",
+        "summary": "Az előejelzés szerint december 6-án nagyobbrészt borult, párás, helyenként ködös idő várható országszerte. The post Kevés helyen lesz ma mínusz feletti hőmérséklet first appeared on 24.hu.",
+        "category": "Általános",
+        "published_at": 1796533625
+      }
+    ]
+  },
+  {
+    "group_id": "group_137ae7998d",
+    "category": "Bulvár",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "NLC (Nők Lapja Café)",
+        "title": "Búcsút inthetünk a lépésszámlálásnak: egészen új egészségtrendeket hoz 2027",
+        "link": "https://nlc.hu/eletmod/20261206/egeszseg-trendek-2027/wb1rm2y",
+        "image": "",
+        "summary": "2027-ben várhatóan az egészséges életmód egyszerűbb, kevésbé költséges formái kerülnek előtérbe, és a pihenés is nagyobb szerepet kap. Öt olyan egészségtrendet mutatunk, amelyet érdemes lesz beépíteni a mindennapjainkba. The post Búcsút inthetünk a lépésszámlálásnak: egészen új egészségtrendeket hoz 2027 first appeared on nlc.",
+        "category": "Bulvár",
+        "published_at": 1796533380
       }
     ]
   }
