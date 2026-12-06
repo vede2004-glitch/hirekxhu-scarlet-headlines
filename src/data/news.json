@@ -442,7 +442,7 @@
     "title_hu": "Épségben megtalálták a Börzsönyben eltűnt két fiatalt",
     "lead_hu": "Hidegkuti Luca és Gregus Balázs szombaton indult kirándulni a Börzsönybe, de nem tértek vissza a megbeszélt időben. A hegyimentők vasárnap 11:15-kor közölték, hogy mindkettőjüket épségben megtalálták.",
     "content_hu": "• **A fiatalok előkerültek:** A Börzsönyi Hegyimentő Szolgálat vasárnap azt jelentette, hogy Hidegkuti Luca és Gregus Balázs 11:15-kor épen és sértetlenül meglett. A szolgálat arra kérte a segíteni indulókat, hogy ne menjenek a helyszínre.\n\n• **A kirándulás terve:** A két fiatal szombat délután indult a Börzsönybe, és a beszámolók szerint néhány órás túrára készültek. Kutyájuk is velük tartott.\n\n• **A keresés körülményei:** Utoljára 12:30 körül jelentkeztek, és a feltételezések szerint 14 óra tájban kezdhették meg az erdei túrát. Gregus Balázs 2019-es, szürke Tesla Model 3 autóját Nagybörzsönyben, a Petőfi utcai parkolóban találták meg.\n\n• **A keresésben részt vevő egységek:** A Pest megyei rendőrség koordinálta a munkát, amelybe a Börzsönyi Hegyimentő Szolgálat, a Pest Megyei Kutató-Mentő Szolgálat és a Mantrailing Akadémia Alapítvány is bekapcsolódott. Személykövető kutyát indítottak a járműnél rögzített szagminta alapján.\n\n• **A keresés lezárult:** A rendőrség korábban nem tudta bemérni a fiatalok telefonjait. A hegyimentők a megtalálásuk után jelezték, hogy már nincs szükség további helyszíni segítségre.",
-    "importance_score": 85.0,
+    "importance_score": 78.0,
     "top_rank": 6,
     "is_top_hero": false,
     "is_top_list": true
@@ -1683,42 +1683,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_cc8c4810a6",
-    "slug": "tovabbra-sem-tisztazott-a-napi-egymillio-euros-migracios-birsag-megszuntetese-cc8c48",
-    "tags": [
-      "orban-anita",
-      "migracios-paktum",
-      "eu-birsag",
-      "europai-bizottsag"
-    ],
-    "fingerprint": "ff4037f882843e86dff8b7922c05f406",
-    "category": "Politika",
-    "image": "https://cdn.magyarnemzet.hu/2026/11/Tziluos1jcNIKm49-Fcp_ItGeLnVvhR4-RiBkdZoc_A/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTEvMjMvYjI1YmFjNDlhN2M3NDAxZWZmODQ0N2NjNmQyMGY5ZjBiOGYwOTZjYmU5NjJjNTI5NjM0ZDI1N2JjNGM5NWIxMQ.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Magyar Nemzet",
-        "title": "Orbán Anita lebuktatta a kormányt: továbbra sem sikerült megegyezni az Európai Bizottsággal",
-        "link": "https://magyarnemzet.hu/belfold/2026/12/orban-anita-lebuktatta-a-kormanyt-tovabbra-sem-sikerult-megegyezni-az-europai-bizottsaggal?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "Hír TV",
-        "title": "Orbán Anita: Az előző kormány nem készítette elő a migrációs paktum végrehajtását",
-        "link": "https://hirtv.origo.hu/ahirtvhirei/2026/12/migracios-paktum-orban-anita-birsag"
-      }
-    ],
-    "published_at": 1796551043,
-    "title_hu": "Továbbra sem tisztázott a napi egymillió eurós migrációs bírság megszüntetése",
-    "lead_hu": "Orbán Anita külügyminiszter a migrációs szabályok miatt kiszabott, napi egymillió eurós bírságról beszélt. A beszámolók szerint még nem ismert, milyen feltételek teljesítésével lehetne elérni a büntetés megszüntetését.",
-    "content_hu": "• **Napi egymillió eurós büntetés** Az Európai Unió Bírósága 2024 júniusában 200 millió eurós egyszeri összeget és napi egymillió eurós kényszerítő bírságot szabott ki Magyarországra a menekültügyi szabályok megsértése miatt.\n\n• **A megszüntetés feltételei** Orbán Anita arról tájékoztatott, hogy a Belügyminisztérium dolgozik a bírság megszüntetésén, de egyelőre nem közölte, milyen kötelezettségeket kell ehhez teljesíteni.\n\n• **A migrációs paktum előkészítése** A külügyminiszter szerint az előző kormány nem készítette elő a paktum végrehajtását. A Hír TV beszámolója azt is felidézte, hogy Magyarország és Lengyelország a minősített többséggel elfogadott paktum ellen szavazott.",
-    "importance_score": 35.0,
-    "top_rank": 34,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_e866f7f3e9",
     "slug": "titkositasi-gyenge-pontokat-talalt-az-openai-es-az-anthropic-e866f7",
     "tags": [
@@ -1750,7 +1714,7 @@
     "lead_hu": "Az OpenAI és az Anthropic december 5-én közölte, hogy egymástól függetlenül hibákat fedeztek fel az internetes titkosítási rendszerek matematikai alapjaiban. A vállalatok értesítették az amerikai kormányt, és 2027 első felére gyorsítják saját átállásukat a kvantumrezisztens titkosításra.",
     "content_hu": "• **Független felfedezések** Az OpenAI és az Anthropic még nem publikált modellek tesztelése során azonosított sebezhetőségeket az internetes biztonságot szolgáló titkosítási eljárásokban. A cégek szerint a hibák a rendszerek matematikai alapjaiban találhatók.\n\n• **Értesítették az amerikai kormányt** A vállalatok a közleményükben megerősítették, hogy beszámoltak a felfedezésekről az Egyesült Államok kormányának. Az NSA december 2-án a kvantumrezisztens titkosítási szabványokra való átállás felgyorsítását szorgalmazta.\n\n• **Nincs közvetlen veszély** A feltárt problémák nem érintik a NIST kvantumrezisztens szabványait, és a cégek tájékoztatása szerint nem jelentenek közvetlen fenyegetést a nyilvánosságra.\n\n• **2027 első felére ütemezett átállás** Az OpenAI és az Anthropic a korábban több évre tervezett folyamatot saját rendszereik esetében 2027 első felére hozná előre. A cégek emellett tovább erősítik legfejlettebb modelljeik biztonságát, a sebezhetőségek megtalálásának módszerét pedig nem teszik közzé.",
     "importance_score": 33.0,
-    "top_rank": 35,
+    "top_rank": 34,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1791,7 +1755,7 @@
     "lead_hu": "Magyar Péter bejelentette az alkotmányozás előkészítésének megkezdését, és a folyamatba pártokat, állampolgárokat, valamint társadalmi szervezeteket is bevonna. A keretekről szóló javaslatokat január 15-ig lehet véleményezni; az új alaptörvény elfogadásáról végül az Országgyűlés döntene.",
     "content_hu": "• **Az előkészítés megkezdése** Magyar Péter elindítaná az alkotmányozási folyamatot, amelynek célja egy széles körű támogatással rendelkező alaptörvény kialakítása.\n\n• **Véleményezési határidő** Az eljárás kereteit rögzítő javaslathoz január 15-ig várnak észrevételeket az anyaországi és külhoni magyaroktól, a külföldön élő magyaroktól, valamint a társadalmi szervezetektől. A véleményeket online és személyesen is be lehet nyújtani.\n\n• **A közös szabályok kialakítása** A részletes munka előtt tisztáznák az eljárás menetét, a megvitatandó témákat, továbbá az Országgyűlés, a tudományos élet és az állampolgárok szerepét.\n\n• **A tervezet parlamenti útja** A kormányzati tervezetet az Országgyűlés alkotmányügyi bizottsága vizsgálná meg, és kiegészítéseket tehetne hozzá, mielőtt a dokumentum a parlament elé kerül. Az elfogadásról az Országgyűlés határozna.\n\n• **A részvételre szóló felhívás** A kezdeményezés a pártokat és a magyar állampolgárokat is arra kéri, hogy osszák meg elképzeléseiket az ország jövőjéről és a közös értékekről.",
     "importance_score": 33.0,
-    "top_rank": 36,
+    "top_rank": 35,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1832,7 +1796,7 @@
     "lead_hu": "Szombathely polgármestere vitatja, hogy a város pályázata a túl alacsony önrész miatt lett érvénytelen. Nemény András szerint a pályázati feltételek és a minisztériumtól kapott tájékoztatás nem írt elő kötelező, legalább 30 százalékos hozzájárulást; azt kéri, hogy bírálják el a kérelmet, vagy írjanak ki új pályázatot.",
     "content_hu": "• **Az önrész körüli vita** Magyar Péter pénteken azt mondta, Szombathely azért esett ki a pályázatból, mert a kötelező 30 százalék helyett 10 százalékos önerőt vállalt. Nemény András szerint a város a minisztérium tájékoztatása alapján járt el: Hoffman István államtitkár a polgármester beszámolója szerint azt közölte, hogy a megyei jogú városoknak legfeljebb 30 százalékos önrészt kell biztosítaniuk.\n\n• **Eltérő szabályok és tájékoztatás** Nemény szerint a pályázati feltételek és az előző nap kiadott miniszteri rendelet nem egyezett az önrészre vonatkozóan. A város a pályázat benyújtása előtt tisztázó kérdéseket küldött a minisztériumnak; a polgármester a miniszterelnök téves tájékoztatását ennek az ellentmondásnak tulajdonítja.\n\n• **A polgármester kérése és Magyar válasza** Nemény azt kérte a kormánytól, hogy fogadják el és bírálják el Szombathely pályázatát, vagy írjanak ki új felhívást. Magyar Péter a polgármester bejegyzése alatt arra hivatkozott, hogy több önkormányzat sikeresen pályázott.\n\n• **A városra háruló teher** Szombathely 10 százalékos önrésze 250 millió forintot jelentett volna. Nemény szerint a város az azbesztszennyezés által leginkább érintett település, és ez az összeg is jelentősen megterhelné a költségvetést.\n\n• **A pályázat eredményei** A 35 önkormányzati kérelemből 10 kapott támogatást. A hárommilliárd forintos keretből eddig 700 millió forintot osztottak ki, miközben az igénylések összértéke meghaladta az 5,5 milliárd forintot.",
     "importance_score": 30.0,
-    "top_rank": 37,
+    "top_rank": 36,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1873,6 +1837,42 @@
     "lead_hu": "Rétvári Bence két uniós tanácsi dokumentumot tett közzé, és ezek alapján azt állítja, hogy a december 3-i magyar vállalás a migrációs paktum hatálya alá vonta az országot. Magyar Péter ezt vitatja; a vita tárgya az is, milyen kötelezettségekkel jár a vállalás.",
     "content_hu": "• **A korábbi magyar álláspont** Rétvári, a KDNP frakcióvezetője és a Belügyminisztérium korábbi miniszterhelyettese szerint az előző évi uniós dokumentumban nem szerepelt magyar vállalás, és Magyarország nem nyújtott be végrehajtási tervet. Állítása szerint a többi tagállam ilyen tervei között részletes és csupán formai tartalmú is volt. Felidézte azt is, hogy Magyarország korábban bíróságon támadta a paktumot.\n\n• **A két dokumentum és az idei vállalás** Rétvári közösségi oldalán tette közzé a paktum éves vállalási keretét bemutató két tanácsi iratot. Értelmezése szerint az idei dokumentumban 9,96 millió euró értékű magyar vállalás szerepel, míg a tavalyiban nem volt ilyen; a választott megoldást a balti országokéhoz és Szlovákiáéhoz hasonlította.\n\n• **Eltérő értelmezések a vállalásról** Rétvári a vállalást a paktum elfogadásaként értékeli, és úgy véli, hogy az uniós szabályok magyarországi alkalmazását is lehetővé teszi. Magyar Péter tagadta, hogy Magyarország csatlakozott volna, és azt mondta, nem bevándorlók átvételéről vagy pénzfizetésről, hanem eszközök felajánlásáról van szó. A Világgazdaság ismertetése szerint a korábbi tagállami segítség önkéntes volt, míg a paktum állandó, kötelező szolidaritási rendszert hozott létre.\n\n• **Rétvári által felvetett következmények** A politikus lehetséges pénzügyi kötelezettségekről, határ menti táborokról, tömeges menekültügyi eljárásokról és kötelező áttelepítésekről beszélt. Azt állította, hogy a vállalással az EU szerepet kap a migráció magyarországi kezelésében, és Magyarország mozgástere szűkülhet abban, hogy kik telepedhetnek le az országban. Rétvári szerint a Tisza-kormány belügyi vezetése megpróbálta eltitkolni a vállalást.",
     "importance_score": 30.0,
+    "top_rank": 37,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_cc8c4810a6",
+    "slug": "tovabbra-sem-tisztazott-a-napi-egymillio-euros-migracios-birsag-megszuntetese-cc8c48",
+    "tags": [
+      "orban-anita",
+      "migracios-paktum",
+      "eu-birsag",
+      "europai-bizottsag"
+    ],
+    "fingerprint": "ff4037f882843e86dff8b7922c05f406",
+    "category": "Politika",
+    "image": "https://cdn.magyarnemzet.hu/2026/11/Tziluos1jcNIKm49-Fcp_ItGeLnVvhR4-RiBkdZoc_A/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTEvMjMvYjI1YmFjNDlhN2M3NDAxZWZmODQ0N2NjNmQyMGY5ZjBiOGYwOTZjYmU5NjJjNTI5NjM0ZDI1N2JjNGM5NWIxMQ.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Magyar Nemzet",
+        "title": "Orbán Anita lebuktatta a kormányt: továbbra sem sikerült megegyezni az Európai Bizottsággal",
+        "link": "https://magyarnemzet.hu/belfold/2026/12/orban-anita-lebuktatta-a-kormanyt-tovabbra-sem-sikerult-megegyezni-az-europai-bizottsaggal?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "Hír TV",
+        "title": "Orbán Anita: Az előző kormány nem készítette elő a migrációs paktum végrehajtását",
+        "link": "https://hirtv.origo.hu/ahirtvhirei/2026/12/migracios-paktum-orban-anita-birsag"
+      }
+    ],
+    "published_at": 1796551043,
+    "title_hu": "Továbbra sem tisztázott a napi egymillió eurós migrációs bírság megszüntetése",
+    "lead_hu": "Orbán Anita külügyminiszter a migrációs szabályok miatt kiszabott, napi egymillió eurós bírságról beszélt. A beszámolók szerint még nem ismert, milyen feltételek teljesítésével lehetne elérni a büntetés megszüntetését.",
+    "content_hu": "• **Napi egymillió eurós büntetés** Az Európai Unió Bírósága 2024 júniusában 200 millió eurós egyszeri összeget és napi egymillió eurós kényszerítő bírságot szabott ki Magyarországra a menekültügyi szabályok megsértése miatt.\n\n• **A megszüntetés feltételei** Orbán Anita arról tájékoztatott, hogy a Belügyminisztérium dolgozik a bírság megszüntetésén, de egyelőre nem közölte, milyen kötelezettségeket kell ehhez teljesíteni.\n\n• **A migrációs paktum előkészítése** A külügyminiszter szerint az előző kormány nem készítette elő a paktum végrehajtását. A Hír TV beszámolója azt is felidézte, hogy Magyarország és Lengyelország a minősített többséggel elfogadott paktum ellen szavazott.",
+    "importance_score": 28.0,
     "top_rank": 38,
     "is_top_hero": false,
     "is_top_list": true
@@ -2755,6 +2755,84 @@
     "top_rank": 63,
     "is_top_hero": false,
     "is_top_list": true
+  },
+  {
+    "group_id": "group_6815ec95da",
+    "slug": "eleg-abbol-hogy-egyesek-politikai-lajkokert-aldoznak-be-nemzetstrategiai-erdekek-6815ec",
+    "tags": [
+      "politika"
+    ],
+    "category": "Politika",
+    "image": "https://cdn.magyarnemzet.hu/2026/09/8vml7pKJx6RbcfHTVS_c12bCAQ3RdjzOnLC2Wyzak2E/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMDkvMjQvOTc2Yjg5OGIyZTFhYTYwODRlOWU3OTE3NWY3OWYzZWNjNDkzOWU1NzI5NzAxMGE1NGU5ZTBiYTNiNDQ3OWJkOQ.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Magyar Nemzet",
+        "title": "„Elég abból, hogy egyesek politikai lájkokért áldoznak be nemzetstratégiai érdekeket” – kitálalt a szakértő a Ruszin-Szendi-ügyről",
+        "link": "https://magyarnemzet.hu/belfold/2026/12/eleg-abbol-hogy-egyesek-politikai-lajkokert-aldoznak-be-nemzetstrategiai-erdekeket-kitalalt-a-szakerto-a-ruszin-szendi-ugyrol?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1796561574,
+    "title_hu": "„Elég abból, hogy egyesek politikai lájkokért áldoznak be nemzetstratégiai érdekeket” – kitálalt a szakértő a Ruszin-Szendi-ügyről",
+    "lead_hu": "Horváth József szerint Ruszin-Szendi Romulusz korábbi szakmai álláspontját mára felülírhatták a politikai érdekek....",
+    "content_hu": "Horváth József szerint Ruszin-Szendi Romulusz korábbi szakmai álláspontját mára felülírhatták a politikai érdekek.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_530a7b5155",
+    "slug": "a-fovarosi-tisza-frakciovezetoje-epp-akkor-kert-milliokat-szakertokre-amikor-kid-530a7b",
+    "tags": [
+      "politika"
+    ],
+    "category": "Politika",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "444.hu",
+        "title": "A fővárosi Tisza frakcióvezetője épp akkor kért milliókat szakértőkre, amikor kiderült, hogy 100 álláshelyet kell megszüntetni spórolási céllal",
+        "link": "https://444.hu/2026/12/06/a-fovarosi-tisza-frakciovezetoje-epp-akkor-kert-milliokat-szakertokre-amikor-kiderult-hogy-100-allashelyet-kell-megszuntetni-sporolasi-cellal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+      }
+    ],
+    "published_at": 1796561537,
+    "title_hu": "A fővárosi Tisza frakcióvezetője épp akkor kért milliókat szakértőkre, amikor kiderült, hogy 100 álláshelyet kell megszüntetni spórolási céllal",
+    "lead_hu": "Úgy, hogy még állítása szerint is meg lehetne ezt oldani máshogy is....",
+    "content_hu": "Úgy, hogy még állítása szerint is meg lehetne ezt oldani máshogy is.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_7fd1ea2ae4",
+    "slug": "itt-van-kapitany-istvan-ajanlata-rengeteg-penzt-igert-a-telepuleseknek-akik-enge-7fd1ea",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "https://cdn.vg.hu/2026/09/w24S_FJxWd8rSS1hUJOTDuREROXnjRw0SqJiqdCXxlU/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC12aWxhZ2dhemRhc2FnL2ltYWdlcy8yMDI2LzA5LzEwLzhiNjg5N2MzMTk1NjYwODE5YzU1ZjIyZDE2NWIxMWVkMmI4YTJhYTNkZjQwZjMyNjBhM2U0YWQ4ZDk1MWQyODY.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Világgazdaság",
+        "title": "Itt van Kapitány István ajánlata: rengeteg pénzt ígért a településeknek, akik engedik, hogy széltornyokat építsenek náluk – '\"Tízezer euró a beugró\"",
+        "link": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/kapitany-istvan-szelenergia-szeltorony-telepulesek-penz?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1796561271,
+    "title_hu": "Itt van Kapitány István ajánlata: rengeteg pénzt ígért a településeknek, akik engedik, hogy széltornyokat építsenek náluk – '\"Tízezer euró a beugró\"",
+    "lead_hu": "",
+    "content_hu": "",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_d1466aafe0",
@@ -13047,110 +13125,6 @@
     "title_hu": "A klímaválságot tényleg kezelheti a technológiai innováció? Mi a baj Bjorn Lomborg érvelésével?",
     "lead_hu": "Bjorn Lomborg kudarcos ENSZ-klímacsúcsról (COP31) szóló, nemrégiben a Portfolio-n megjelent írása néhány energetikai és pénzügyi adat ismertetése után arra a következtetésre jut, hogy inkább az olyan …",
     "content_hu": "Bjorn Lomborg kudarcos ENSZ-klímacsúcsról (COP31) szóló, nemrégiben a Portfolio-n megjelent írása néhány energetikai és pénzügyi adat ismertetése után arra a következtetésre jut, hogy inkább az olyan valóban működő megoldások segítenének a klímaválság kezelésében, mint a technológiai innováció, a reziliencia vagy a gazdasági növekedés. Kérdés, hogy a technológiai innováció vagy a reziliencia valóban működnek-e?",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_9ffb6a419d",
-    "slug": "testsulya-miatt-alazta-meg-a-gyor-noi-kezilabdazoj-9ffb6a",
-    "tags": [
-      "politika"
-    ],
-    "category": "Politika",
-    "image": "https://cdn.magyarnemzet.hu/2026/12/6S09YiGJFNPe7dyjSyHBsE6gTwzPHH6Z-4HW3DgNAnk/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTIvMDUvNTkzODkyYjU1NmU5MTM2OGE5ODRjY2FlYjJkYWZkMGMwNDM3MmZhZTMyMTg3MjI5NGNiMmYzNTY0NjVmMDgxYg.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Magyar Nemzet",
-        "title": "Testsúlya miatt alázta meg a Győr női kézilabdázóját a legendás edző",
-        "link": "https://magyarnemzet.hu/sport/2026/12/gyor-eto-sarah-bouktit-testsuly-megszegyenites-krumbholz?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1796475554,
-    "title_hu": "Testsúlya miatt alázta meg a Győr női kézilabdázóját a legendás edző",
-    "lead_hu": "Még a válogatottság lemondását is fontolgatta, a folyamatos megszégyenítés hatására enni is alig bírt.",
-    "content_hu": "Még a válogatottság lemondását is fontolgatta, a folyamatos megszégyenítés hatására enni is alig bírt.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_dccd4c9450",
-    "slug": "a-gorillaz-frontembere-153-kmoras-sebesseggel-repe-dccd4c",
-    "tags": [
-      "politika"
-    ],
-    "category": "Politika",
-    "image": "https://assets.telex.hu/images/20261205/1796475314-temp-puqtd9dccendalahmch_cimlap-normal.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Telex - Belföld",
-        "title": "A Gorillaz frontembere 153 km/órás sebességgel repesztett, amikor megelőzött egy rendőrautót",
-        "link": "https://telex.hu/after/2026/12/05/a-gorillaz-frontembere-153-km-oras-sebesseggel-repesztett-amikor-megelozott-egy-rendorautot"
-      }
-    ],
-    "published_at": 1796475504,
-    "title_hu": "A Gorillaz frontembere 153 km/órás sebességgel repesztett, amikor megelőzött egy rendőrautót",
-    "lead_hu": "Damon Albarn egy G-osztályú Mercedesszel száguldozott egy főúton, hat hónapra ugorhat a jogosítványa.",
-    "content_hu": "Damon Albarn egy G-osztályú Mercedesszel száguldozott egy főúton, hat hónapra ugorhat a jogosítványa.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_3bd7e09f5d",
-    "slug": "hiaba-a-miniszterelnk-szigoru-szavai-rohamtempoban-3bd7e0",
-    "tags": [
-      "politika"
-    ],
-    "category": "Politika",
-    "image": "https://cdn.magyarnemzet.hu/2026/11/V4OHu_GOavBfBmaufPgvY_wa9gyYzhPqcNrLCHhP4NE/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTEvMDUvZDk3YTk3ZGNkMDdhZDRhOWJjZDk2MGI1ZDU1YzFhZjUxYjJkMGRkZTBiNWJlMWQ3Mjg1MjExYWFiMjc3Mzk5NQ.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Magyar Nemzet",
-        "title": "Hiába a miniszterelnök szigorú szavai: rohamtempóban vágják ki a védett erdőket",
-        "link": "https://magyarnemzet.hu/belfold/2026/12/hiaba-a-miniszterelnok-szigoru-szavai-rohamtempoban-vagjak-ki-a-vedett-erdoket?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1796475478,
-    "title_hu": "Hiába a miniszterelnök szigorú szavai: rohamtempóban vágják ki a védett erdőket",
-    "lead_hu": "A tűzifaellátásra hivatkozva értékes erdőterületek kerülnek fejszevégre.",
-    "content_hu": "A tűzifaellátásra hivatkozva értékes erdőterületek kerülnek fejszevégre.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_019473a30a",
-    "slug": "tbbtonnas-tulsullyal-bukott-le-a-faszallito-masods-019473",
-    "tags": [
-      "politika"
-    ],
-    "category": "Politika",
-    "image": "https://cdn.magyarnemzet.hu/2026/12/A8rThMRV-MgOIMCCBFLClSski1ZVpqNllxlLH21BGjs/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTIvMDUvN2RjM2QxNWRjMmQxMThhNGY2MDBlODRkNzQ4ZWRlMDljNWY4Y2M2NmNhZjliODVmNjc4NWJlMGU4YjcxYWEyNg.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Magyar Nemzet",
-        "title": "Többtonnás túlsúllyal bukott le a faszállító, másodszor is rajtakapták a sofőrt",
-        "link": "https://magyarnemzet.hu/belfold/2026/12/tobbtonnas-tulsullyal-bukott-le-a-faszallito-masodszor-is-rajtakaptak-a-sofort?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1796475359,
-    "title_hu": "Többtonnás túlsúllyal bukott le a faszállító, másodszor is rajtakapták a sofőrt",
-    "lead_hu": "Közlekedőket veszélyeztetett a járművezető.",
-    "content_hu": "Közlekedőket veszélyeztetett a járművezető.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
