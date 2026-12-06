@@ -1,30 +1,5 @@
 [
   {
-    "group_id": "group_5b3b42342d",
-    "category": "Politika",
-    "articles_count": 2,
-    "articles": [
-      {
-        "source": "ATV",
-        "title": "Üvöltözött, majd ököllel ütötte meg a jegyellenőrt egy részeg utas, felfüggesztett börtönt kaphat",
-        "link": "https://www.atv.hu/belfold/20261205/utotte-jegyellenort-reszeg-utas/",
-        "image": "https://www.youtube.com/embed/WCHkQfWaLJA",
-        "summary": "A Monori Járási Ügyészség vádat emelt az ittas nő ellen, aki nem okozott komolyabb sérülést az ellenőrnek.",
-        "category": "Politika",
-        "published_at": 1796439840
-      },
-      {
-        "source": "Index - Címlap",
-        "title": "Ordítozott, majd ököllel ütötte a kalauzt a részeg utas a szolnoki vonaton",
-        "link": "https://index.hu/belfold/2026/12/05/vademeles-reszeg-no-kalauz-bantalmazas-rendorseg/",
-        "image": "https://kep.index.hu/1/0/6314/63143/631437/63143771_4669425_70fa6aa3a0d855f0dbe98f573a9e7282_wm.jpg",
-        "summary": "Vádat emeltek a nő ellen.",
-        "category": "Általános",
-        "published_at": 1796455560
-      }
-    ]
-  },
-  {
     "group_id": "group_c87ce32154",
     "category": "Kultúra",
     "articles_count": 1,
@@ -484,7 +459,7 @@
   {
     "group_id": "group_18071609d3",
     "category": "Általános",
-    "articles_count": 2,
+    "articles_count": 3,
     "articles": [
       {
         "source": "Index - Címlap",
@@ -503,6 +478,15 @@
         "summary": "Orosz és nemzetközi szervezetek is tájékoztatást adtak.",
         "category": "Politika",
         "published_at": 1796455512
+      },
+      {
+        "source": "Rakéta.hu",
+        "title": "A szövetségi nukleáris központ szerint egy hagyományos lőportöltet felrobbanása okozta a szarovi balesetet",
+        "link": "https://raketa.hu/a-szovetsegi-nuklearis-kozpont-szerint-egy-hagyomanyos-loportoltet-felrobbanasa-okozta-a-szarovi-balesetet/",
+        "image": "https://raketa.hu/uploads/2026/12/sarov.jpg",
+        "summary": "A balesetben tűz keletkezett, amelyben a vészhelyzeti minisztérium szerint a vállalat kísérleti összeszerelő részlegének öt munkatársa életét vesztette.",
+        "category": "Kultúra",
+        "published_at": 1796526560
       }
     ]
   },
@@ -1781,6 +1765,22 @@
         "summary": "Újabb jogszabályok sorát módosította a Tisza-kormány a történelmi elnevezések eltörlése miatt",
         "category": "Politika",
         "published_at": 1796455038
+      }
+    ]
+  },
+  {
+    "group_id": "group_5b3b42342d",
+    "category": "Általános",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Index - Címlap",
+        "title": "Ordítozott, majd ököllel ütötte a kalauzt a részeg utas a szolnoki vonaton",
+        "link": "https://index.hu/belfold/2026/12/05/vademeles-reszeg-no-kalauz-bantalmazas-rendorseg/",
+        "image": "https://kep.index.hu/1/0/6314/63143/631437/63143771_4669425_70fa6aa3a0d855f0dbe98f573a9e7282_wm.jpg",
+        "summary": "Vádat emeltek a nő ellen.",
+        "category": "Általános",
+        "published_at": 1796455560
       }
     ]
   },
@@ -8346,6 +8346,22 @@
         "summary": "A DVSC labdarúgócsapatának vezetőedzője váratlan kritikával rukkolt elő. The post „Debrecen elég nagy város ahhoz, hogy többen legyenek a stadionban” first appeared on 24.hu.",
         "category": "Általános",
         "published_at": 1796524450
+      }
+    ]
+  },
+  {
+    "group_id": "group_5934c26446",
+    "category": "Általános",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "ATV",
+        "title": "Több mint húsz új fekete lyukat találtak, magyar kutatók is közreműködtek a felfedezésben",
+        "link": "https://www.atv.hu/kulfold/20261206/fekete-lyuk-magyar-kutato-felfedez/",
+        "image": "https://www.youtube.com/embed/HxckPPinKPE",
+        "summary": "Az Európai Űrügynökség (ESA) szerdán tette közzé az űrtávcső 11 éves küldetése során gyűjtött adatok első felét. A munkában magyar kutatók is részt vettek. Az adatok más csillagok körül keringő bolygókat és fekete lyukakat mutatnak be, valamint átfogó képet adnak a galaxisról és annak környezetéről.",
+        "category": "Általános",
+        "published_at": 1796526240
       }
     ]
   }
