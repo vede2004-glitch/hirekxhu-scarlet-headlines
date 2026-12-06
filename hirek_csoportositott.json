@@ -16,47 +16,6 @@
     ]
   },
   {
-    "group_id": "group_a0c520b1a0",
-    "category": "Politika",
-    "articles_count": 2,
-    "articles": [
-      {
-        "source": "ATV",
-        "title": "Megkérdeztük a GVH-t, mit szólnak Magyar Péter bejelentéséhez: ezt közölték a hivatal jövőjéről",
-        "link": "https://www.atv.hu/belfold/20261205/gvh-magyar-peter-hirado/",
-        "image": "",
-        "summary": "A Gazdasági Versenyhivatal elnökének és a Versenytanács elnökének megbízatása is megszűnhet január 1-jén, ha az Országgyűlés elfogadja a Tisza képviselőinek törvénymódosító javaslatát. A GVH híradónk megkeresésére közölte: elnöke esküjéhez hűen vezeti a hivatalt, ugyanakkor folyamatban lévő törvényjavaslatokat pártpolitikai szereplők előterjesztése alapján nem kommentál.",
-        "category": "Politika",
-        "published_at": 1796441640
-      },
-      {
-        "source": "Index - Címlap",
-        "title": "Magyar Péter bukását is okozhatja, ha nem nő föl a feladathoz",
-        "link": "https://index.hu/belfold/2026/12/05/csatater-magyar-peter-nagy-ervin-alkotmanybirosag-baka-andras-facebook-forbes-kulturalis-tamogatasok-miniszterelnok/",
-        "image": "https://kep.index.hu/1/0/7282/72825/728255/72825575_5364633_78502262dc24f16457ea19ae213ff668_wm.jpg",
-        "summary": "El kellett volna fogadni Nagy Ervin lemondását, változtatnia kell-e Magyar Péternek a viselkedésén? Ezekről is szó volt a Csatatérben.",
-        "category": "Politika",
-        "published_at": 1796446920
-      }
-    ]
-  },
-  {
-    "group_id": "group_2b30f34ec0",
-    "category": "Gazdaság",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "HVG - Gazdaság",
-        "title": "Már itthon is a kínai kocsik nyomják a gázt, a Suzuki elvesztette az elsőségét",
-        "link": "https://hvg.hu/cegauto/20261205_uj-auto-piac-eladasok-markak-modellek-toplistak-tobbeves-csucs",
-        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/fce4df54-5256-4e3f-8079-8bf19f5be2c9.jpg",
-        "summary": "A magyar újautó-eladások darabszáma már nem sokkal marad el a járvány előtti szinttől, és a piacon már szemmel jól látható a kínai modellek súlya. Szétszedtük az újautó-értékesítési statisztikákat.",
-        "category": "Gazdaság",
-        "published_at": 1796441700
-      }
-    ]
-  },
-  {
     "group_id": "group_a38e72b5c6",
     "category": "Gazdaság",
     "articles_count": 1,
@@ -393,6 +352,22 @@
     ]
   },
   {
+    "group_id": "group_a0c520b1a0",
+    "category": "Politika",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Index - Címlap",
+        "title": "Magyar Péter bukását is okozhatja, ha nem nő föl a feladathoz",
+        "link": "https://index.hu/belfold/2026/12/05/csatater-magyar-peter-nagy-ervin-alkotmanybirosag-baka-andras-facebook-forbes-kulturalis-tamogatasok-miniszterelnok/",
+        "image": "https://kep.index.hu/1/0/7282/72825/728255/72825575_5364633_78502262dc24f16457ea19ae213ff668_wm.jpg",
+        "summary": "El kellett volna fogadni Nagy Ervin lemondását, változtatnia kell-e Magyar Péternek a viselkedésén? Ezekről is szó volt a Csatatérben.",
+        "category": "Politika",
+        "published_at": 1796446920
+      }
+    ]
+  },
+  {
     "group_id": "group_6211134a92",
     "category": "Kultúra",
     "articles_count": 1,
@@ -486,7 +461,7 @@
         "image": "https://raketa.hu/uploads/2026/12/sarov.jpg",
         "summary": "A balesetben tűz keletkezett, amelyben a vészhelyzeti minisztérium szerint a vállalat kísérleti összeszerelő részlegének öt munkatársa életét vesztette.",
         "category": "Kultúra",
-        "published_at": 1796527907
+        "published_at": 1796528332
       }
     ]
   },
@@ -8362,6 +8337,38 @@
         "summary": "Az Európai Űrügynökség (ESA) szerdán tette közzé az űrtávcső 11 éves küldetése során gyűjtött adatok első felét. A munkában magyar kutatók is részt vettek. Az adatok más csillagok körül keringő bolygókat és fekete lyukakat mutatnak be, valamint átfogó képet adnak a galaxisról és annak környezetéről.",
         "category": "Általános",
         "published_at": 1796526240
+      }
+    ]
+  },
+  {
+    "group_id": "group_636fc72440",
+    "category": "Általános",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "ATV",
+        "title": "Mikulásnak öltözött futók lepik el Budapestet, több helyen forgalomkorlátozásra kell készülni",
+        "link": "https://www.atv.hu/belfold/20261206/mikulas-futo-forgalomkorlatozas/",
+        "image": "https://www.youtube.com/embed/6JjPXn3aLNI",
+        "summary": "A Budapesti Közlekedési Központ (BKK) tájékoztatása szerint a mai nap folyamán Mikulásfutás miatt lezárják az autósok elől a Pesti alsó rakpartot a Közraktár utca és a Jászai Mari tér közötti szakaszon.",
+        "category": "Általános",
+        "published_at": 1796528040
+      }
+    ]
+  },
+  {
+    "group_id": "group_4880e872d0",
+    "category": "Kultúra",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Rakéta.hu",
+        "title": "Most már egészen biztosak lehetünk benne, hogy egy hét múlva Budapesten meteoritokat is láthatunk a Lurdy Házban",
+        "link": "https://raketa.hu/most-mar-egeszen-biztosak-lehetunk-benne-hogy-egy-het-mulva-budapesten-meteoritokat-is-lathatunk-a-lurdy-hazban/",
+        "image": "https://raketa.hu/uploads/2026/12/asvanyborze.webp",
+        "summary": "Aranymosás, meteoritbemutató, kígyósimogató és több tudományos előadás is várja az érdeklődőket a téli Lelkes Ásvány Börzén, amelyet december 12-én és 13-án rendeznek meg a budapesti Lurdy Házban.",
+        "category": "Kultúra",
+        "published_at": 1796528332
       }
     ]
   }
