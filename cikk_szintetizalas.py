@@ -8,6 +8,7 @@ from bs4 import BeautifulSoup
 from difflib import SequenceMatcher
 from concurrent.futures import ThreadPoolExecutor
 from openai import OpenAI
+from archivalas import archive_items
 
 # ==============================================================================
 # 1. KONFIGURÁCIÓ
@@ -469,6 +470,13 @@ def run_synthesis_direct():
 
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
         json.dump(final_sorted_list, f, ensure_ascii=False, indent=2)
+
+    # Tartós archívum: a 24 órás ablakból kieső cikkek oldalai is elérhetők maradnak.
+    try:
+        archived = archive_items(final_sorted_list)
+        print(f"🗄️ Archívum frissítve: {archived} cikk változott.")
+    except Exception as e:
+        print(f"⚠️ Archiválási hiba (a news.json ettől még elkészült): {e}")
 
     print("\n==================================================================")
     print(f"🎉 FOLYAMAT SIKERESEN BEFEJEZŐDÖTT! Mentve: {len(final_sorted_list)} friss cikk.")
