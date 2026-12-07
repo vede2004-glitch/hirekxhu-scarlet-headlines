@@ -4,7 +4,8 @@ import { useEffect } from "react";
 import { newsSlug } from "@/lib/news-slug";
 import { ArrowLeft, ExternalLink, Sparkles } from "lucide-react";
 import { SiteMenu } from "@/components/SiteMenu";
-import { ensureHistory, getNews, tagLabel, timeAgo, tr } from "@/lib/news";
+import { ensureHistory, getNews, normalizeNewsList, tagLabel, timeAgo, tr } from "@/lib/news";
+import { getArchivedNews } from "@/lib/news-archive.functions";
 import { heroPhoto } from "@/lib/news-covers";
 import { getLiveNews } from "@/lib/news-live.functions";
 import { RichText, plainBold } from "@/components/RichText";
@@ -23,6 +24,17 @@ export const Route = createFileRoute("/hir/$id")({
     if (!item) {
       await ensureHistory();
       item = getNews(params.id);
+    }
+    // 24 óránál régebbi AI-összesített cikk: a tartós archívumból (archive/).
+    if (!item) {
+      const json = await getArchivedNews({ data: params.id }).catch(() => null);
+      if (json) {
+        try {
+          item = normalizeNewsList([JSON.parse(json)])[0];
+        } catch {
+          // hibás archív bejegyzés → 404
+        }
+      }
     }
     if (!item) throw notFound();
     return item;

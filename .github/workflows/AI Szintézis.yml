@@ -38,7 +38,7 @@ jobs:
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
           # ÚJ, MAGYAROSÍTOTT FÁJLOK HÁTTÉR-HOZZÁADÁSA (HIÁNYZÓ FÁJL ESETÉN SEM ÁLL LE)
-          git add hirek_*.json src/data/*.json 2>/dev/null || true
+          git add hirek_*.json src/data/*.json archive/ 2>/dev/null || true
           if git diff --staged --quiet; then
             echo "Nincs valtozas, commit es push kihagyva."
             exit 0
