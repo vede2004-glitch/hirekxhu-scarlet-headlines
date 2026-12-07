@@ -10,6 +10,29 @@ import { ensureHistory, getNews, tr } from "@/lib/news";
 const DEFAULT_GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/openai";
 const DEFAULT_GEMINI_MODEL = "gemini-3.1-flash-lite";
 
+// A végpontot jelenleg a frontend nem használja. Alapból kikapcsolva, hogy
+// kívülről ne lehessen a Gemini-kulcsot használni; bekapcsolás: ASK_ENABLED=true.
+const isEnabled = () => process.env["ASK_ENABLED"] === "true";
+
+// Egyszerű, memóriában tartott sebességkorlát IP-címenként (példányonként érvényes,
+// de a tömeges visszaélést így is megfogja).
+const WINDOW_MS = 60 * 1000;
+const MAX_PER_WINDOW = 8;
+const MAX_PER_DAY = 60;
+const hits = new Map<string, { minuteStart: number; minute: number; dayStart: number; day: number }>();
+
+function rateLimited(ip: string): boolean {
+  const now = Date.now();
+  if (hits.size > 5000) hits.clear();
+  const h = hits.get(ip) ?? { minuteStart: now, minute: 0, dayStart: now, day: 0 };
+  if (now - h.minuteStart > WINDOW_MS) { h.minuteStart = now; h.minute = 0; }
+  if (now - h.dayStart > 24 * 60 * 60 * 1000) { h.dayStart = now; h.day = 0; }
+  h.minute += 1;
+  h.day += 1;
+  hits.set(ip, h);
+  return h.minute > MAX_PER_WINDOW || h.day > MAX_PER_DAY;
+}
+
 const Body = z.object({
   id: z.string().min(1).max(200),
   question: z.string().trim().min(1).max(500),
@@ -21,6 +44,11 @@ export const Route = createFileRoute("/api/ask")({
   server: {
     handlers: {
       POST: async ({ request }) => {
+        if (!isEnabled()) return new Response("Nem található.", { status: 404 });
+        const ip = request.headers.get("cf-connecting-ip") ?? request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ?? "ismeretlen";
+        if (rateLimited(ip)) {
+          return new Response("Túl sok kérdés rövid idő alatt, kérlek, próbáld újra később.", { status: 429, headers: { "retry-after": "60" } });
+        }
         try {
           const parsed = Body.safeParse(await request.json().catch(() => null));
           if (!parsed.success) return new Response("Érvénytelen kérés.", { status: 400 });
@@ -42,7 +70,7 @@ export const Route = createFileRoute("/api/ask")({
 
           if (!apiKey) {
             return new Response(
-              lang === "ro" ? "Serviciul AI nu este configurat." : "Az AI szolgáltatás nincs beállítva (hiányzik a Gemini API kulcs).",
+              lang === "ro" ? "Serviciul AI nu este configurat." : "Az AI szolgáltatás nincs beállítva.",
               { status: 500 }
             );
           }
@@ -74,9 +102,10 @@ export const Route = createFileRoute("/api/ask")({
           });
 
           return result.toTextStreamResponse();
-        } catch (err: any) {
+        } catch (err: unknown) {
+          // A részletek csak a szervernaplóba kerülnek, a látogató nem látja őket.
           console.error("Szerver hiba:", err);
-          return new Response(`Szerver hiba: ${err?.message || err}`, { status: 500 });
+          return new Response("Szerver hiba, kérlek, próbáld újra később.", { status: 500 });
         }
       },
     },

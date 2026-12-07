@@ -13,6 +13,7 @@ from email.utils import parsedate_to_datetime
 from bs4 import BeautifulSoup
 from concurrent.futures import ThreadPoolExecutor
 from sentence_transformers import SentenceTransformer
+from rangsor import apply_ranking
 
 # ==============================================================================
 # 1. KONFIGURÁCIÓ (MAGYAR RSS HÍRFORRÁSOK)
@@ -80,10 +81,14 @@ RSS_FEEDS = {
 
 MEMORY_FILE = "hirek_memoria.json"
 GROUPED_FILE = "hirek_csoportositott.json"
-ARCHIVE_FILE = "hirek_archivum.json"
+# A 24 óránál régebbi nyers cikkek havi fájlokba kerülnek (hirek_archivum/ÉÉÉÉ-HH.json),
+# így egy futás csak a kis aktuális havi fájlt írja újra, nem a teljes archívumot.
+# A régi, egyben tárolt hirek_archivum.json már nem íródik.
+ARCHIVE_DIR = "hirek_archivum"
 OUTPUT_FILE = "src/data/news.json"
-MANUAL_TOP_FILE = "manual_top.json"
-TOP_SELECTOR_FILE = "top_valaszto.json"
+# Az embeddingek nem kerülnek gitbe: a GitHub Actions cache őrzi őket a futások
+# között. Ha a cache üres, a hiányzó embeddingek egyszerűen újraszámolódnak.
+EMBEDDING_CACHE_FILE = ".cache/embeddings.json"
 
 SIMILARITY_THRESHOLD_CROSS_SOURCE = 0.72
 SIMILARITY_THRESHOLD_SAME_SOURCE = 0.80
@@ -95,12 +100,12 @@ HEADERS = {
 CATEGORIES = {
     "Politika": [
         "kormány", "parlament", "választás", "párt", "politika", "miniszter", "miniszterelnök", 
-        "döntés", "törvény", "fidesz", "kdnp", "dk", "tisza", "momentum", "mi hazánk", 
-        "brüsszel", "eu", "orbán", "szijjártó", "magyar péter", "gyurcsány", "ellenzék", 
+        "törvény", "fidesz", "kdnp", "tisza párt", "momentum", "mi hazánk",
+        "brüsszel", "orbán", "szijjártó", "magyar péter", "gyurcsány", "ellenzék", 
         "szavazás", "frakció", "országgyűlés", "polgármester", "főpolgármester", "képviselő",
         "parlamenti", "ügyészség", "ötpárti", "politikus", "kabinet", "államtitkár", "voks",
         "demokrata", "republikánus", "trump", "biden", "fehér ház", "kongresszus", "szankció",
-        "kína", "háború", "hadsereg", "honvédség", "nato", "putin", "zelenszkij", "ukrajna"
+        "hadsereg", "honvédség", "nato", "putin", "zelenszkij"
     ],
     "Gazdaság": ["pénz", "euró", "forint", "huf", "infláció", "befektetés", "gazdaság", "cégek", "üzlet", "piac", "drágulás", "árak", "bank", "fizetés", "bér", "kamat", "mnb", "tőzsde", "gázár", "benzin"],
     "Sport": ["foci", "labdarúgás", "mérkőzés", "bajnokság", "edző", "győzelem", "vereség", "liga", "kupa", "meccs", "gól", "kézilabda", "kosárlabda", "jégkorong", "hoki", "formai-1", "f1", "tenisz"],
@@ -162,29 +167,38 @@ def load_json_file(filename):
             return []
     return []
 
-def load_manual_top_ids(filename) -> list:
-    """Biztonságosan kiolvassa a kézzel kiemelt group_id-kat a manual_top.json fájlból."""
-    if not os.path.exists(filename):
-        return []
-    try:
-        with open(filename, "r", encoding="utf-8") as f:
-            data = json.load(f)
-        raw_ids = []
-        if isinstance(data, list):
-            raw_ids = data
-        elif isinstance(data, dict):
-            if "group_ids" in data and isinstance(data["group_ids"], list):
-                raw_ids = data["group_ids"]
-            elif "group_id" in data and data["group_id"]:
-                raw_ids = [data["group_id"]]
-        return [str(gid).strip() for gid in raw_ids if str(gid).strip()]
-    except Exception as e:
-        print(f"⚠️ Hiba a(z) {filename} beolvasásakor: {e}")
-        return []
-
 def save_json_file(filename, data):
-    with open(filename, "w", encoding="utf-8") as f:
+    tmp = f"{filename}.tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
+    os.replace(tmp, filename)
+
+def load_embedding_cache() -> dict:
+    data = load_json_file(EMBEDDING_CACHE_FILE)
+    return data if isinstance(data, dict) else {}
+
+def save_embedding_cache(memory: list):
+    os.makedirs(os.path.dirname(EMBEDDING_CACHE_FILE), exist_ok=True)
+    cache = {m["link"]: m["embedding"] for m in memory if m.get("link") and m.get("embedding")}
+    with open(EMBEDDING_CACHE_FILE, "w", encoding="utf-8") as f:
+        json.dump(cache, f)
+
+def append_raw_archive(items: list):
+    """24 óránál régebbi nyers cikkek mentése havi fájlokba (embedding nélkül)."""
+    if not items:
+        return
+    os.makedirs(ARCHIVE_DIR, exist_ok=True)
+    by_month = {}
+    for it in items:
+        month = datetime.utcfromtimestamp(int(it.get("fetched_at", 0) or 0)).strftime("%Y-%m")
+        by_month.setdefault(month, []).append({k: v for k, v in it.items() if k != "embedding"})
+    for month, new_items in by_month.items():
+        path = os.path.join(ARCHIVE_DIR, f"{month}.json")
+        existing = load_json_file(path)
+        known = {a.get("link") for a in existing}
+        added = [a for a in new_items if a.get("link") not in known]
+        if added:
+            save_json_file(path, existing + added)
 
 def clean_text(text):
     if not text:
@@ -196,25 +210,29 @@ def is_political_text(text):
     return any(re.search(r'\b' + re.escape(kw) + r'\b', text_lower) for kw in CATEGORIES["Politika"])
 
 def classify_article(title, summary, source_name):
-    text = f"{title} {summary}"
+    """Kategória egy cikkhez.
 
-    if is_political_text(text) or source_name in [
-        "Vadhajtások", "Magyar Jelen", "Konfront", "Mandiner", "444.hu", 
-        "Híradó.hu (MTI)", "Magyar Nemzet", "HVG - Itthon", "Telex - Belföld", 
-        "Hír TV", "Ellenpólus", "Infostart", "RTL.hu"
-    ]:
-        return "Politika"
-
+    1. A tematikus források (sport, gazdaság, bulvár, tech) rovata dönt – egy
+       sportcikk akkor is Sport, ha szerepel benne a "kormány" szó.
+    2. Ezután a politikai kulcsszavak a CÍMBEN (a lead gyakran említ politikát
+       mellékesen, ezért az nem elég a Politika besoroláshoz).
+    3. Végül a többi kategória kulcsszavai címben + leadben.
+    Az általános hírforrások (Telex, 444, RTL…) már nem kerülnek automatikusan
+    a Politika kategóriába.
+    """
     if "Sport" in source_name or source_name in ["Nemzeti Sport", "M4 Sport"]:
         return "Sport"
-    if "Gazdaság" in source_name or source_name in ["Portfolio - Gazdaság", "Portfolio - Befektetés", "Világgazdaság"]:
+    if "Gazdaság" in source_name or source_name in ["Portfolio - Befektetés", "Világgazdaság"]:
         return "Gazdaság"
     if source_name in ["Blikk", "Bors", "Femina", "Velvet", "Ripost", "NLC (Nők Lapja Café)"]:
         return "Bulvár"
     if "Tech" in source_name or source_name in ["HWSW", "Prohardver", "Rakéta.hu", "PC World"]:
         return "Kultúra"
 
-    text_lower = text.lower()
+    if is_political_text(title):
+        return "Politika"
+
+    text_lower = f"{title} {summary}".lower()
     for category, keywords in CATEGORIES.items():
         if category in ["Politika", "Általános"]:
             continue
@@ -303,28 +321,6 @@ def fetch_single_feed(item_and_cutoff):
             
     return extracted
 
-def calculate_importance_score(item):
-    sources_count = item.get("sources_count", 1)
-    if sources_count <= 1:
-        return 0.0
-
-    score = sources_count * 10.0
-    text = f"{item.get('title_hu', '')} {item.get('lead_hu', '')}".lower()
-    
-    if any(kw in text for kw in ["rendkívüli", "bejelentés", "friss", "döntés", "kormány", "háború", "katasztrófa", "baleset"]):
-        score += 5.0
-
-    pub_time = item.get("published_at", 0)
-    age_hours = (time.time() - pub_time) / 3600.0
-    if age_hours < 3:
-        score += 15.0
-    elif age_hours < 6:
-        score += 8.0
-    elif age_hours < 12:
-        score += 3.0
-
-    return score
-
 # ==============================================================================
 # 3. FŐ FOLYAMAT
 # ==============================================================================
@@ -334,19 +330,37 @@ def run_pipeline():
 
     cutoff_24h = int(time.time()) - (24 * 3600)
     memory = load_json_file(MEMORY_FILE)
-    archive = load_json_file(ARCHIVE_FILE)
+
+    # Embeddingek visszatöltése a cache-ből (a régi, embeddinget tartalmazó memóriafájl is működik).
+    emb_cache = load_embedding_cache()
+    for m in memory:
+        if not m.get("embedding") and m.get("link") in emb_cache:
+            m["embedding"] = emb_cache[m["link"]]
 
     fetched_articles = []
     feed_items = [((src, url), cutoff_24h) for src, url in RSS_FEEDS.items()]
-    
+
     with ThreadPoolExecutor(max_workers=min(len(RSS_FEEDS), 15)) as executor:
         results = executor.map(fetch_single_feed, feed_items)
 
     for article_list in results:
         fetched_articles.extend(article_list)
 
+    by_link = {m["link"]: m for m in memory if m.get("link")}
+
+    # Normalizált embedding-mátrix a gyors hasonlóságkereséshez (ugyanaz a koszinusz, mint eddig).
+    for m in memory:
+        if not m.get("embedding"):
+            m["embedding"] = get_embedding(m["title"], m.get("summary", ""))
+    vec_rows = [m for m in memory if m.get("embedding")]
+    def _norm(v):
+        a = np.asarray(v, dtype=np.float32)
+        n = np.linalg.norm(a)
+        return a / n if n else a
+    matrix = np.vstack([_norm(m["embedding"]) for m in vec_rows]) if vec_rows else None
+
     for art in fetched_articles:
-        existing_item = next((m for m in memory if m["link"] == art["link"]), None)
+        existing_item = by_link.get(art["link"])
         if existing_item:
             if art["published_at"] > existing_item.get("fetched_at", 0):
                 existing_item["title"] = art["title"]
@@ -363,16 +377,14 @@ def run_pipeline():
         best_match_group_id = None
         highest_similarity = -1.0
         best_match_source = ""
+        art_vec = _norm(art_embedding)
 
-        for m_item in memory:
-            if "embedding" not in m_item or not m_item["embedding"]:
-                m_item["embedding"] = get_embedding(m_item['title'], m_item.get('summary', ''))
-
-            sim = cosine_similarity(art_embedding, m_item["embedding"])
-            if sim > highest_similarity:
-                highest_similarity = sim
-                best_match_group_id = m_item["group_id"]
-                best_match_source = m_item["source"]
+        if matrix is not None and len(vec_rows):
+            sims = matrix @ art_vec
+            best = int(np.argmax(sims))
+            highest_similarity = float(sims[best])
+            best_match_group_id = vec_rows[best]["group_id"]
+            best_match_source = vec_rows[best]["source"]
 
         required_threshold = SIMILARITY_THRESHOLD_SAME_SOURCE if art["source"] == best_match_source else SIMILARITY_THRESHOLD_CROSS_SOURCE
 
@@ -382,7 +394,7 @@ def run_pipeline():
             link_hash = hashlib.md5(art["link"].encode("utf-8")).hexdigest()[:10]
             group_id = f"group_{link_hash}"
 
-        memory.append({
+        new_item = {
             "group_id": group_id,
             "source": art["source"],
             "title": art["title"],
@@ -392,26 +404,18 @@ def run_pipeline():
             "category": art["category"],
             "embedding": art_embedding,
             "fetched_at": art["published_at"]
-        })
+        }
+        memory.append(new_item)
+        by_link[art["link"]] = new_item
+        vec_rows.append(new_item)
+        matrix = art_vec[None, :] if matrix is None else np.vstack([matrix, art_vec])
 
-    # ARCHIVÁLÁS
-    fresh_memory = []
-    archive_updated = False
-    existing_archive_links = {a["link"] for a in archive}
+    # ARCHIVÁLÁS (havi fájlok) ÉS MEMÓRIA MENTÉSE (embedding nélkül)
+    fresh_memory = [item for item in memory if item.get("fetched_at", 0) >= cutoff_24h]
+    append_raw_archive([item for item in memory if item.get("fetched_at", 0) < cutoff_24h])
 
-    for item in memory:
-        if item.get("fetched_at", 0) >= cutoff_24h:
-            fresh_memory.append(item)
-        else:
-            if item["link"] not in existing_archive_links:
-                clean_arch_item = {k: v for k, v in item.items() if k != "embedding"}
-                archive.append(clean_arch_item)
-                existing_archive_links.add(item["link"])
-                archive_updated = True
-
-    save_json_file(MEMORY_FILE, fresh_memory)
-    if archive_updated:
-        save_json_file(ARCHIVE_FILE, archive)
+    save_embedding_cache(fresh_memory)
+    save_json_file(MEMORY_FILE, [{k: v for k, v in m.items() if k != "embedding"} for m in fresh_memory])
 
     # CSOPORTOSÍTOTT MEMÓRIA
     grouped_dictionary = {}
@@ -465,7 +469,7 @@ def run_pipeline():
             elif "slug" not in news_map[g_id]:
                 clean_slug = slugify(item.get("title", ""))
                 news_map[g_id]["slug"] = f"{clean_slug}-{short_id}" if clean_slug else g_id
-            
+
             if "tags" not in news_map[g_id] or not news_map[g_id]["tags"]:
                 cat_tag = slugify(item.get("category", "Általános"))
                 news_map[g_id]["tags"] = [cat_tag] if cat_tag else ["hirek"]
@@ -491,87 +495,11 @@ def run_pipeline():
 
     valid_news_list = [item for item in news_map.values() if item.get("published_at", 0) >= cutoff_24h]
 
-    for item in valid_news_list:
-        item["sources_count"] = len(item.get("sources", []))
-        full_text = f"{item.get('title_hu', '')} {item.get('lead_hu', '')} {item.get('content_hu', '')}"
-        if is_political_text(full_text):
-            item["category"] = "Politika"
-
-    # SÚLYOZÁS ÉS RENDEZÉS
-    for item in valid_news_list:
-        item["importance_score"] = calculate_importance_score(item)
-
-    valid_news_list.sort(key=lambda x: (x.get("importance_score", 0), x.get("published_at", 0)), reverse=True)
-
-    # KÉZI FELÜLBÍRÁLÁS (MANUAL TOP)
-    forced_group_ids = load_manual_top_ids(MANUAL_TOP_FILE)
-    if forced_group_ids:
-        print(f"📌 Kézzel kiemelt csoportok betöltve ({MANUAL_TOP_FILE}): {forced_group_ids}")
-
-    final_sorted_list = []
-    forced_items = []
-
-    for item in valid_news_list:
-        if item.get("group_id") in forced_group_ids:
-            forced_items.append(item)
-        else:
-            final_sorted_list.append(item)
-
-    if forced_items:
-        forced_items.sort(key=lambda x: forced_group_ids.index(x.get("group_id")) if x.get("group_id") in forced_group_ids else 999)
-        final_sorted_list = forced_items + final_sorted_list
-
-    # FORRÁS KIEGYENSÚLYOZÁS (a kézzel kiemelteket nem bontja meg)
-    balanced_list = []
-    skipped_items = []
-
-    for item in final_sorted_list:
-        if item.get("group_id") in forced_group_ids:
-            balanced_list.append(item)
-            continue
-
-        item_source = item.get("sources", [{}])[0].get("source")
-        if (
-            len(balanced_list) >= 2 
-            and balanced_list[-1].get("sources", [{}])[0].get("source") == item_source
-            and balanced_list[-2].get("sources", [{}])[0].get("source") == item_source
-        ):
-            skipped_items.append(item)
-        else:
-            balanced_list.append(item)
-
-    final_list = balanced_list + skipped_items
-
-    # 🎯 TOP_RANK SORSZÁM ÉS ÁTLÁTHATÓ GROUP_ID LISTA GENERÁLÁSA
-    top_valaszto_lista = []
-    current_rank = 1
-
-    for idx, item in enumerate(final_list):
-        is_forced = item.get("group_id") in forced_group_ids
-        is_multi_source = item.get("sources_count", 1) >= 2
-        
-        if is_forced or is_multi_source or (idx < 12):
-            item["top_rank"] = current_rank
-            item["is_top_hero"] = (current_rank == 1)
-            item["is_top_list"] = True
-            current_rank += 1
-        else:
-            item["top_rank"] = None
-            item["is_top_hero"] = False
-            item["is_top_list"] = False
-
-        top_valaszto_lista.append({
-            "top_helyezes": item["top_rank"] if item["top_rank"] else "Nincs a Top listán",
-            "cim": item.get("title_hu", ""),
-            "group_id": item.get("group_id"),
-            "forrasok_szama": item.get("sources_count", 1),
-            "kategoria": item.get("category", "Általános"),
-            "kezileg_kiemelve": is_forced
-        })
-
-    save_json_file(TOP_SELECTOR_FILE, top_valaszto_lista)
+    # A kategóriát már a besorolás (egyforrású hír) vagy az AI (összesített hír)
+    # adta meg – itt nem írjuk felül kulcsszavak alapján.
+    final_list = apply_ranking(valid_news_list)
     save_json_file(OUTPUT_FILE, final_list)
-    print(f"⚡ Magyar hírfrissítés kész! Megőrizve {len(final_list)} cikk a {OUTPUT_FILE}-ban, és {len(top_valaszto_lista)} ID a {TOP_SELECTOR_FILE}-ban.")
+    print(f"⚡ Magyar hírfrissítés kész! Megőrizve {len(final_list)} cikk a {OUTPUT_FILE}-ban.")
 
 if __name__ == "__main__":
     run_pipeline()

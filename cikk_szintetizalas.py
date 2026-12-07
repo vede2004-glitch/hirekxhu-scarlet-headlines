@@ -9,6 +9,7 @@ from difflib import SequenceMatcher
 from concurrent.futures import ThreadPoolExecutor
 from openai import OpenAI
 from archivalas import archive_items
+from rangsor import apply_ranking
 
 # ==============================================================================
 # 1. KONFIGURÁCIÓ
@@ -28,16 +29,6 @@ HEADERS = {
 }
 
 ALLOWED_CATEGORIES = ["Politika", "Gazdaság", "Sport", "Kultúra", "Bulvár", "Általános"]
-
-POLITICAL_KEYWORDS = [
-    "kormány", "parlament", "választás", "párt", "politika", "miniszter", "miniszterelnök", 
-    "döntés", "törvény", "fidesz", "kdnp", "dk", "tisza", "momentum", "mi hazánk", 
-    "brüsszel", "eu", "orbán", "szijjártó", "magyar péter", "gyurcsány", "ellenzék", 
-    "szavazás", "frakció", "országgyűlés", "polgármester", "főpolgármester", "képviselő",
-    "parlamenti", "ügyészség", "ötpárti", "politikus", "kabinet", "államtitkár", "voks",
-    "demokrata", "republikánus", "trump", "biden", "fehér ház", "kongresszus", "szankció",
-    "kína", "háború", "hadsereg", "honvédség", "nato", "putin", "zelenszkij", "ukrajna"
-]
 
 # ==============================================================================
 # 2. SEGÉDFUNKCIÓK
@@ -69,13 +60,6 @@ def fix_hungarian_names(text: str) -> str:
         if wrong in text:
             text = text.replace(wrong, correct)
     return text
-
-def is_political_text(text: str) -> bool:
-    """Szigorú ellenőrző a politika kiszűrésére."""
-    if not text:
-        return False
-    text_lower = text.lower()
-    return any(re.search(r'\b' + re.escape(kw) + r'\b', text_lower) for kw in POLITICAL_KEYWORDS)
 
 def calculate_similarity(text1: str, text2: str) -> float:
     if not text1 or not text2:
@@ -292,10 +276,6 @@ def process_group_direct(g_id: str, articles: list, existing_synthesized: dict, 
         lead_hu = fix_hungarian_names(parsed_article.get("lead_hu", ""))
         content_hu = fix_hungarian_names(parsed_article.get("content_hu", ""))
 
-        full_text_to_check = f"{title_hu} {lead_hu} {content_hu}"
-        if is_political_text(full_text_to_check):
-            ai_category = "Politika"
-
         raw_tags = parsed_article.get("tags", [])
         clean_tags = [slugify(t) for t in raw_tags if slugify(t)]
         if not clean_tags:
@@ -370,9 +350,8 @@ def run_synthesis_direct():
             lead = (summ[:200] + "…") if len(summ) > 200 else summ
             title = fix_hungarian_names(art.get("title", ""))
             
+            # A scraper már besorolta a cikket (forrás + cím alapján).
             cat = art.get("category", "Általános")
-            if is_political_text(f"{title} {summ}"):
-                cat = "Politika"
 
             short_id = g_id.replace("group_", "")[:6]
             clean_slug = slugify(title)
@@ -462,11 +441,9 @@ def run_synthesis_direct():
         if item.get("published_at", 0) >= RETENTION_CUTOFF and not item.get("rejected")
     ]
 
-    final_sorted_list = sorted(
-        fresh_items, 
-        key=lambda x: x.get("published_at", 0), 
-        reverse=True
-    )
+    # Toplista újraszámolása, hogy az új AI-cikkek azonnal bekerüljenek
+    # (korábban a következő scraper-futásig rangsor nélkül maradtak).
+    final_sorted_list = apply_ranking(fresh_items)
 
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
         json.dump(final_sorted_list, f, ensure_ascii=False, indent=2)
