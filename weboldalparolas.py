@@ -77,6 +77,40 @@ RSS_FEEDS = {
     "Ripost": "https://ripost.hu/feed",
     "NLC (Nők Lapja Café)": "https://nlc.hu/feed/",
     "24.hu - Élet-Stílus": "https://24.hu/elet-stilus/feed/"
+        # --- ÚJ: ORSZÁGOS ---
+    "Magyar Hang": "https://hang.hu/rss/",
+
+    # --- ÚJ: VIDÉK (megyei portálok) ---
+    "ZAOL (Zala)": "https://www.zaol.hu/feed",
+    "HAON (Hajdú-Bihar)": "https://www.haon.hu/feed",
+    "Délmagyar (Csongrád)": "https://www.delmagyar.hu/feed",
+    "BAMA (Baranya)": "https://www.bama.hu/feed",
+    "Kisalföld (Győr)": "https://www.kisalfold.hu/feed",
+    "BOON (Borsod)": "https://www.boon.hu/feed",
+    "BAON (Bács-Kiskun)": "https://www.baon.hu/feed",
+    "BEOL (Békés)": "https://www.beol.hu/feed",
+    "FEOL (Fejér)": "https://www.feol.hu/feed",
+    "HEOL (Heves)": "https://www.heol.hu/feed",
+    "KEMMA (Komárom)": "https://www.kemma.hu/feed",
+    "NOOL (Nógrád)": "https://www.nool.hu/feed",
+    "SONLINE (Somogy)": "https://www.sonline.hu/feed",
+    "SZOLJON (Szolnok)": "https://www.szoljon.hu/feed",
+    "SZON (Szabolcs)": "https://www.szon.hu/feed",
+    "TEOL (Tolna)": "https://www.teol.hu/feed",
+    "VAOL (Vas)": "https://www.vaol.hu/feed",
+    "VEOL (Veszprém)": "https://www.veol.hu/feed",
+    "DUOL (Dunaújváros)": "https://www.duol.hu/feed",
+
+    # --- ÚJ: ERDÉLY ---
+    "Maszol": "https://maszol.ro/rss",
+    "Maszol Gazdaság": "https://maszol.ro/gazdasag/rss",
+    "Maszol Sport": "https://maszol.ro/sport/rss",
+    "Transtelex": "https://transtelex.ro/rss",
+    "Hargita Népe": "https://hargitanepe.ro/rss",
+    "Manna": "https://manna.ro/feed/",
+    "Kolozsvári Rádió": "https://www.kolozsvariradio.ro/feed/",
+    "Marosvásárhelyi Rádió": "https://www.marosvasarhelyiradio.ro/feed/",
+    "Vásárhely.ma": "https://www.vasarhely.ma/feed/",
 }
 
 MEMORY_FILE = "hirek_memoria.json"
