@@ -281,13 +281,8 @@ def process_group_direct(g_id: str, articles: list, existing_synthesized: dict, 
         if not clean_tags:
             clean_tags = [slugify(ai_category)]
 
-        short_id = g_id.replace("group_", "")[:6]
-        clean_slug = slugify(title_hu)
-        final_slug = f"{clean_slug}-{short_id}" if clean_slug else g_id
-
         synthesized_entry = {
             "group_id": g_id,
-            "slug": final_slug,
             "tags": clean_tags,
             "fingerprint": group_fingerprint,
             "category": ai_category,
@@ -354,13 +349,8 @@ def run_synthesis_direct():
             # A scraper már besorolta a cikket (forrás + cím alapján).
             cat = art.get("category", "Általános")
 
-            short_id = g_id.replace("group_", "")[:6]
-            clean_slug = slugify(title)
-            final_slug = f"{clean_slug}-{short_id}" if clean_slug else g_id
-
             single_results.append({
                 "group_id": g_id,
-                "slug": final_slug,
                 "tags": [slugify(cat)],
                 "category": cat,
                 "image": art.get("image"),
