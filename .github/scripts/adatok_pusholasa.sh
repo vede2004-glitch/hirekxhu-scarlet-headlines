@@ -3,7 +3,7 @@
 set -u
 git config --local user.email "action@github.com"
 git config --local user.name "GitHub Action"
-DATA="hirek_memoria.json hirek_archivum src/data/news.json archive pipeline_allapot.json"
+DATA="hirek_memoria.json hirek_archivum src/data/news.json archive pipeline_allapot.json szintezis_elutasitott.json"
 # Fájlonként adjuk hozzá: egy még nem létező útvonal (pl. az első futáskor)
 # nem akadályozhatja a többi fájl commitolását.
 for p in $DATA; do
