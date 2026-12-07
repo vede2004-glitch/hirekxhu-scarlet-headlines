@@ -67,6 +67,15 @@ def _save(path, data):
     os.replace(tmp, path)
 
 
+DAY_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+
+
+def _list_fields(it: dict) -> dict:
+    """Az indexben a listázó oldalaknak (/osszes, /tag) szükséges mezők."""
+    return {"h": it.get("title_hu") or "", "c": it.get("category") or "Általános",
+            "g": it.get("tags") or [], "n": len(it.get("sources") or [])}
+
+
 def archive_items(items: list) -> int:
     """Szintetizált cikkek felvétele / frissítése az archívumban. Visszaadja a változott cikkek számát."""
     candidates = [
@@ -74,9 +83,6 @@ def archive_items(items: list) -> int:
         if isinstance(it, dict) and it.get("is_synthesized") and not it.get("rejected")
         and it.get("group_id") and it.get("title_hu") and it.get("published_at")
     ]
-    if not candidates:
-        return 0
-
     os.makedirs(ARCHIVE_DIR, exist_ok=True)
     index = _load(INDEX_FILE, {"items": {}, "slugs": {}})
     index.setdefault("items", {})
@@ -87,6 +93,22 @@ def archive_items(items: list) -> int:
     dirty_days: set = set()
     changed = 0
 
+    def load_day(day):
+        if day not in day_files:
+            day_files[day] = {
+                a["group_id"]: a
+                for a in _load(os.path.join(ARCHIVE_DIR, f"{day}.json"), [])
+                if isinstance(a, dict) and a.get("group_id")
+            }
+        return day_files[day]
+
+    # A listázó mezők (h, c, g, n) nélküli régi bejegyzések pótlása a napi fájlokból.
+    for g_id, meta in index["items"].items():
+        if "h" not in meta and DAY_RE.match(meta.get("d", "")):
+            a = load_day(meta["d"]).get(g_id)
+            if a:
+                meta.update(_list_fields(a))
+
     for it in candidates:
         g_id = it["group_id"]
         entry = {k: it.get(k) for k in KEEP_FIELDS if k in it}
@@ -95,24 +117,13 @@ def archive_items(items: list) -> int:
         known = index["items"].get(g_id)
         day = known["d"] if known else _day_of(it["published_at"])
 
-        if day not in day_files:
-            day_files[day] = {
-                a["group_id"]: a
-                for a in _load(os.path.join(ARCHIVE_DIR, f"{day}.json"), [])
-                if isinstance(a, dict) and a.get("group_id")
-            }
-
-        if day_files[day].get(g_id) != entry:
+        if load_day(day).get(g_id) != entry:
             day_files[day][g_id] = entry
             dirty_days.add(day)
             changed += 1
 
         # A listázó oldalak (/osszes, /tag) csak az indexből dolgoznak, napi fájlok nélkül.
-        index["items"][g_id] = {
-            "d": day, "s": slug, "t": int(it["published_at"]),
-            "h": it["title_hu"], "c": it.get("category") or "Általános",
-            "g": it.get("tags") or [], "n": len(it.get("sources") or []),
-        }
+        index["items"][g_id] = {"d": day, "s": slug, "t": int(it["published_at"]), **_list_fields(it)}
         index["slugs"][slug] = g_id
 
     for day in dirty_days:
