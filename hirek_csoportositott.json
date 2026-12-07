@@ -70,22 +70,6 @@
     ]
   },
   {
-    "group_id": "group_3527a1688d",
-    "category": "Bulvár",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Femina",
-        "title": "Fagyos időben is megéri kirándulni: 5 gyönyörű hazai táj télen",
-        "link": "https://femina.hu/karacsony/teli-kirandulohelyek-magyarorszagon-fagyos-ido/",
-        "image": "https://femina.hu/neon/media/renditions/440/440050/0b4989fb49fba3e3.jpg",
-        "summary": "Deres faágak, hóval borított ösvények, jégszilánkos patakok és kékes fényekben úszó panorámák.",
-        "category": "Bulvár",
-        "published_at": 1796558700
-      }
-    ]
-  },
-  {
     "group_id": "group_9e092d748b",
     "category": "Politika",
     "articles_count": 1,
@@ -278,38 +262,6 @@
         "summary": "Bejrútban tüntettek a terrorszervezet mellett, a demonstrációk helyenként a hadsereggel való összecsapásokba torkolltak.",
         "category": "Politika",
         "published_at": 1796559697
-      }
-    ]
-  },
-  {
-    "group_id": "group_99460fb339",
-    "category": "Politika",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Telex - Belföld",
-        "title": "Az egészségügyben folytatódik a kormányzati hadjárat a NER gazdasági hátországa ellen",
-        "link": "https://telex.hu/g7/kozelet/2026/12/06/kozbeszerzes-bn-korhaz-egeszsegugy-hegedus-zsolt",
-        "image": "https://assets.telex.hu/images/20261206/1796539647-temp-ddmmk06q50agfddcegg_cimlap-normal.jpg",
-        "summary": "Átalakítja az egészségügyi intézmények takarítási, karbantartási és üzemeltetési rendszerét a kormány. A lépése vesztese a B+N cégcsoport lehet, amely a Fidesz kormányzása alatt nőtt hatalmasra.",
-        "category": "Politika",
-        "published_at": 1796558918
-      }
-    ]
-  },
-  {
-    "group_id": "group_77472b45a1",
-    "category": "Politika",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "Telex - Belföld",
-        "title": "A kis bank kis probléma, a nagy bank nagy probléma: se veled, se nélküled helyzetbe került Svájc a UBS-szel",
-        "link": "https://telex.hu/nevertek/2026/12/06/credit-suisse-svajc-ubs-osszeomlas-szabalyozas",
-        "image": "https://assets.telex.hu/images/20261204/1796374474-temp-gsidnmn7adaldlmlfmf_cimlap-normal.jpg",
-        "summary": "Mi történik, ha egyetlen bank súlya akkorára nő, hogy az már nem tartható az iparági szabályozás és felügyelet szakmai keretei között, hanem egyenesen politikai kérdéssé válik?",
-        "category": "Politika",
-        "published_at": 1796558894
       }
     ]
   },
@@ -8319,7 +8271,7 @@
         "image": "https://raketa.hu/uploads/2026/12/revohiba.jpg",
         "summary": "Nem lehet pénzt kivenni a megtakarítási számlákról, a délelőtt jelentkezett problémát egyelőre kora délutánra se sikerült megoldani.",
         "category": "Kultúra",
-        "published_at": 1796644992
+        "published_at": 1796645400
       }
     ]
   },
@@ -10648,6 +10600,54 @@
         "summary": "Herceg Erika sejtelmesen fogalmazott a Megasztárról.",
         "category": "Bulvár",
         "published_at": 1796644800
+      }
+    ]
+  },
+  {
+    "group_id": "group_111a8b0101",
+    "category": "Gazdaság",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "HVG - Gazdaság",
+        "title": "Schmidt Mária félti az államot, hogy nem lesz elég pénz a Terror Háza Múzeum könyveiből",
+        "link": "https://hvg.hu/gazdasag/20261207_schmidt-maria-terror-haza-muzeum-konyv-bevetel",
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/eeb1554a-9587-49b4-b616-2a72d20d92bd.jpg",
+        "summary": "Aggódni kezdett a költségvetésért a Terror Háza Múzeum egykori vezetője.",
+        "category": "Gazdaság",
+        "published_at": 1796644982
+      }
+    ]
+  },
+  {
+    "group_id": "group_ec3e8ac9c8",
+    "category": "Kultúra",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "HVG - Tudomány & Tech",
+        "title": "Nem készült környezeti hatástanulmány, jogi lépéseket indítanának egy adatközpont-projekt ellen Angliában",
+        "link": "https://hvg.hu/tudomany/20261207_anglia-bedfordshire-adatkozpont-epites-kornyezeti-hatasok-jogi-eljaras",
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/50dd0203-4cb7-4cec-87d9-a7c5ca5679af.jpg",
+        "summary": "Akár évi 117 000 tonnányi szén-dioxid kibocsátását is eredményezheti az a hatalmas adatközpont, amit Bedfordshire-ben építenének.",
+        "category": "Kultúra",
+        "published_at": 1796644980
+      }
+    ]
+  },
+  {
+    "group_id": "group_6f27edf2c8",
+    "category": "Bulvár",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Femina",
+        "title": "A hét szettje: Penélope Cruz 49 éves húga, Mónica káprázatos vörös ruhában tündökölt",
+        "link": "https://femina.hu/retikul/penelope-cruz-huga-monica-voros-ruhaban/",
+        "image": "https://femina.hu/neon/media/renditions/440/440433/0a37dc29506b3486.jpg",
+        "summary": "Penélope Cruz testvére, Mónica a szezon legdögösebb árnyalata mellett döntött, egy különleges vörös ruhában jelent meg a L'Oreal díjátadó ünnepségén.",
+        "category": "Bulvár",
+        "published_at": 1796645100
       }
     ]
   }
