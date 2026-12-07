@@ -76,8 +76,9 @@ RSS_FEEDS = {
     "Velvet": "https://rssamplifier.com/velvet-hu",
     "Ripost": "https://ripost.hu/feed",
     "NLC (Nők Lapja Café)": "https://nlc.hu/feed/",
-    "24.hu - Élet-Stílus": "https://24.hu/elet-stilus/feed/"
-        # --- ÚJ: ORSZÁGOS ---
+    "24.hu - Élet-Stílus": "https://24.hu/elet-stilus/feed/",
+
+    # --- ÚJ: ORSZÁGOS ---
     "Magyar Hang": "https://hang.hu/rss/",
 
     # --- ÚJ: VIDÉK (megyei portálok) ---
