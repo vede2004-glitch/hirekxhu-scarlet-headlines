@@ -78,7 +78,8 @@ RSS_FEEDS = {
     "NLC (Nők Lapja Café)": "https://nlc.hu/feed/",
     "24.hu - Élet-Stílus": "https://24.hu/elet-stilus/feed/",
 
-
+  # --- ÚJ: ORSZÁGOS ---
+    "Magyar Hang": "https://hang.hu/rss/",
 
     # --- ÚJ: VIDÉK (megyei portálok) ---
     "ZAOL (Zala)": "https://www.zaol.hu/feed",
