@@ -311,7 +311,11 @@ def fetch_single_feed(item_and_cutoff):
     
     try:
         response = session.get(feed_url, timeout=12, allow_redirects=True)
-        feed = feedparser.parse(response.content if response.status_code == 200 else feed_url)
+        # Nem 200-as válasznál kihagyjuk: a feedparser saját letöltésének nincs időkorlátja.
+        if response.status_code != 200:
+            print(f"⚠️ {source_name}: HTTP {response.status_code}, kihagyva")
+            return extracted
+        feed = feedparser.parse(response.content)
         for entry in feed.entries:
             art = extract_article_data(entry, source_name, cutoff_24h)
             if art and art["title"]:

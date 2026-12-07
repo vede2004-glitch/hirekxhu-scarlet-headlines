@@ -332,6 +332,7 @@ def run_synthesis_direct():
 
     multi_groups = []
     single_results = []
+    checked_fingerprints = {}
     
     CURRENT_TIME = int(time.time())
     AI_PROCESS_CUTOFF = CURRENT_TIME - (12 * 3600)
@@ -388,23 +389,11 @@ def run_synthesis_direct():
             
             similarity = calculate_similarity(new_text, existing_summary)
 
-            if similarity > 0.85:
-                for a in articles:
-                    src_entry = {"source": a.get("source", ""), "title": a.get("title", ""), "link": a.get("link", "")}
-                    if src_entry not in existing_synth.get("sources", []):
-                        existing_synth.setdefault("sources", []).append(src_entry)
-                existing_synth["sources_count"] = len(existing_synth["sources"])
+            # Nincs új tény: nem írjuk újra, csak megjegyezzük az ujjlenyomatot, hogy a
+            # következő órában ne vizsgáljuk (és ne kérdezzük az AI-t) újra. A forrásokat a scraper frissíti.
+            if similarity > 0.85 or (similarity > 0.40 and not check_has_new_info_with_ai(existing_summary, new_text)):
+                checked_fingerprints[g_id] = current_fingerprint
                 continue
-
-            elif similarity > 0.40:
-                has_new_info = check_has_new_info_with_ai(existing_summary, new_text)
-                if not has_new_info:
-                    for a in articles:
-                        src_entry = {"source": a.get("source", ""), "title": a.get("title", ""), "link": a.get("link", "")}
-                        if src_entry not in existing_synth.get("sources", []):
-                            existing_synth.setdefault("sources", []).append(src_entry)
-                    existing_synth["sources_count"] = len(existing_synth["sources"])
-                    continue
 
         if latest_timestamp >= AI_PROCESS_CUTOFF:
             multi_groups.append((g_id, articles, existing_synth, current_fingerprint))
@@ -435,6 +424,9 @@ def run_synthesis_direct():
         all_final_results[item["group_id"]] = item
     for item in synthesized_results:
         all_final_results[item["group_id"]] = item
+    for g_id, fingerprint in checked_fingerprints.items():
+        if g_id in all_final_results:
+            all_final_results[g_id]["fingerprint"] = fingerprint
 
     fresh_items = [
         item for item in all_final_results.values() 

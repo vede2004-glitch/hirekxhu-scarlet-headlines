@@ -1,10 +1,7 @@
 import raw from "@/data/news.json";
-import type { Lang } from "@/lib/lang";
-import { localTz } from "@/lib/lang";
 import { newsSlug } from "@/lib/news-slug";
 
 export type NewsSource = { source: string; title: string; link: string };
-export type LangContent = { title: string; lead: string; content: string };
 
 type RawItem = {
   group_id: string;
@@ -24,13 +21,9 @@ type RawItem = {
   title_hu?: string;
   lead_hu?: string;
   content_hu?: string;
-  // Lapos román mezők
-  title_ro?: string;
-  lead_ro?: string;
-  content_ro?: string;
 };
 
-export type NewsItem = Omit<RawItem, "title_hu" | "lead_hu" | "content_hu" | "title_ro" | "lead_ro" | "content_ro" | "category"> & {
+export type NewsItem = Omit<RawItem, "title_hu" | "lead_hu" | "content_hu" | "category"> & {
   // Magyar alapértelmezések (kereséshez, AI-hoz, SEO-hoz)
   title: string;
   lead: string;
@@ -38,7 +31,6 @@ export type NewsItem = Omit<RawItem, "title_hu" | "lead_hu" | "content_hu" | "ti
   category: string;
   is_top_hero: boolean;
   top_rank: number | null;
-  i18n: Record<Lang, LangContent>;
 };
 
 export const CATEGORIES = ["Általános", "Politika", "Gazdaság", "Sport", "Kultúra", "Bulvár"] as const;
@@ -82,23 +74,6 @@ export function normalizeTags(tags: unknown, category: string): string[] {
 }
 
 function normalize(r: RawItem): NewsItem {
-  const huContent: LangContent = {
-    title: r.title_hu ?? "",
-    lead: clean(r.lead_hu),
-    content: r.content_hu ?? "",
-  };
-
-  const roContent: LangContent = {
-    title: r.title_ro ?? r.title_hu ?? "",
-    lead: clean(r.lead_ro || r.lead_hu),
-    content: r.content_ro ?? r.content_hu ?? "",
-  };
-
-  const i18n: Record<Lang, LangContent> = {
-    hu: huContent,
-    ro: roContent,
-  };
-
   return {
     group_id: r.group_id,
     slug: r.slug ?? null,
@@ -110,23 +85,10 @@ function normalize(r: RawItem): NewsItem {
     sources_count: r.sources_count,
     sources: r.sources || [],
     published_at: r.published_at ?? tsFromId(r.group_id),
-    title: huContent.title,
-    lead: huContent.lead,
-    content: huContent.content,
+    title: r.title_hu ?? "",
+    lead: clean(r.lead_hu),
+    content: r.content_hu ?? "",
     category: normCategory(r.category),
-    i18n,
-  };
-}
-
-/** Kiválasztott nyelv, hiányzó mezőnként magyar fallback. */
-export function tr(n: NewsItem, lang: Lang): LangContent {
-  const hu = n.i18n.hu;
-  const l = n.i18n[lang];
-  if (!l) return hu;
-  return {
-    title: l.title.trim() || hu.title,
-    lead: l.lead.trim() || hu.lead,
-    content: l.content.trim() || hu.content,
   };
 }
 
@@ -141,46 +103,25 @@ export const news = normalizeNewsList(raw);
 // A) csoportosított, AI által összefűzött hírek (2+ forrás)
 export const synthesized = news.filter((n) => n.is_synthesized);
 
-// Magyar nyelvű források – a HU nézet élő sávjába csak ezek kerülhetnek
-export const HUNGARIAN_SOURCES = [
-  "Maszol",
-  "Transtelex",
-  "Hargita Népe",
-  "Szatmári Friss",
-  "Manna",
-  "MTI",
-  "Kolozsvári Rádió",
-  "Szatmári Sport",
-  "Krónika",
-  "Romkat",
-  "Vásárhely.ma",
-  "Mediatica.ro"
-];
-
-export const isHungarianSource = (n: NewsItem) =>
-  n.sources.some((s) => HUNGARIAN_SOURCES.some((h) => s.source.toLocaleLowerCase("hu").includes(h.toLocaleLowerCase("hu"))));
-
 // B) egyedi, egyforrású hírek → élő idősáv
 export const singles = news
   .filter((n) => !n.is_synthesized)
   .sort((a, b) => (b.published_at ?? 0) - (a.published_at ?? 0));
 
 
-export function timeAgo(ts: number | null | undefined, lang: Lang = "hu") {
-  if (!ts) return lang === "ro" ? "Recent" : "Friss";
+export function timeAgo(ts: number | null | undefined) {
+  if (!ts) return "Friss";
   const min = Math.max(1, Math.round((Date.now() / 1000 - ts) / 60));
-  if (min < 60) return lang === "ro" ? `acum ${min} min.` : `${min} perce`;
+  if (min < 60) return `${min} perce`;
   const h = Math.round(min / 60);
-  if (lang === "ro") return h < 24 ? `acum ${h} ore` : `acum ${Math.round(h / 24)} zile`;
   return h < 24 ? `${h} órája` : `${Math.round(h / 24)} napja`;
 }
 
-/** Pontos dátum + időpont, pl. „okt. 5. 14:20" */
-export function formatDate(ts: number | null | undefined, lang: Lang = "hu") {
+/** Pontos dátum + időpont magyar idő szerint, pl. „okt. 5. 14:20" (szerveren és böngészőben ugyanaz). */
+export function formatDate(ts: number | null | undefined) {
   if (!ts) return "";
-  return new Date(ts * 1000).toLocaleString(lang === "ro" ? "ro-RO" : "hu-HU", {
-    month: "short", day: "numeric", hour: "2-digit", minute: "2-digit",
-    ...(localTz ? {} : { timeZone: "Europe/Bucharest" }),
+  return new Date(ts * 1000).toLocaleString("hu-HU", {
+    month: "short", day: "numeric", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Budapest",
   });
 }
 
@@ -219,7 +160,7 @@ const buildArchive = (current: NewsItem[], hist: NewsItem[]) => {
   }
   return [...archiveGroups.entries()].map(([id, arts]) => {
     const first = arts[0] ?? {};
-    const c: LangContent = { title: first.title ?? "", lead: clean(first.summary?.slice(0, 220)), content: first.summary ?? "" };
+    const c = { title: first.title ?? "", lead: clean(first.summary?.slice(0, 220)), content: first.summary ?? "" };
     return {
       group_id: id,
       image: arts.find((x) => x.image)?.image ?? null,
@@ -230,8 +171,7 @@ const buildArchive = (current: NewsItem[], hist: NewsItem[]) => {
       published_at: Math.max(...arts.map((x) => x.fetched_at ?? 0)) || null,
       title: c.title, lead: c.lead, content: c.content,
       category: normCategory(first.category),
-      i18n: { hu: c, ro: c },
-    };
+        };
   });
 };
 

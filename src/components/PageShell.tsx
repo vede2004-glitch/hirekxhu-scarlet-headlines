@@ -1,12 +1,9 @@
 import { BrandLogo } from "@/components/BrandLogo";
 import { Link } from "@tanstack/react-router";
 import type { ReactNode } from "react";
-import { Button } from "@/components/ui/button";
 import { SiteMenu } from "@/components/SiteMenu";
-import { LANGS, setLang, useLang } from "@/lib/lang";
 
 export function PageShell({ eyebrow, title, intro, children }: { eyebrow: string; title: string; intro?: string; children: ReactNode }) {
-  const lang = useLang();
   return (
     <div className="min-h-screen bg-background font-sans text-foreground antialiased">
       <header className="sticky top-0 z-50 border-b border-border bg-background/90 backdrop-blur-xl">
