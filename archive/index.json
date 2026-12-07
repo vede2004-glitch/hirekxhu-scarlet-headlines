@@ -1334,9 +1334,9 @@
   },
   "group_f80cfe56e3": {
    "d": "2026-12-07",
-   "s": "modositottak-a-2027-es-koltsegvetest-pocs-janost-harom-ulesnapra-kitiltottak-2026-12-07-21-24-00",
+   "s": "modositottak-a-koltsegvetest-pocs-janos-harom-ulesnapra-nem-mehet-be-a-parlamentbe-2026-12-07-21-24-00",
    "t": 1796678640,
-   "h": "Módosították a 2027-es költségvetést, Pócs Jánost három ülésnapra kitiltották",
+   "h": "Módosították a költségvetést, Pócs János három ülésnapra nem mehet be a parlamentbe",
    "c": "Politika",
    "g": [
     "orszaggyules",
@@ -3095,15 +3095,29 @@
   },
   "group_3f587d2450": {
    "d": "2026-12-07",
-   "s": "panaszok-es-hatosagi-megallapitasok-a-byd-szegedi-epitkezesen-2026-12-07-21-42-00",
+   "s": "sulyos-munkajogi-panaszokrol-szamolt-be-a-szakszervezet-a-byd-szegedi-epitkezesen-2026-12-07-21-42-00",
    "t": 1796679720,
-   "h": "Panaszok és hatósági megállapítások a BYD szegedi építkezésén",
+   "h": "Súlyos munkajogi panaszokról számolt be a szakszervezet a BYD szegedi építkezésén",
    "c": "Gazdaság",
    "g": [
     "byd",
     "szeged",
     "munkajog",
     "szakszervezet"
+   ],
+   "n": 2
+  },
+  "group_b1df29fd96": {
+   "d": "2026-12-07",
+   "s": "megrongaltak-es-elegettek-a-normafai-padokat-2026-12-07-22-16-30",
+   "t": 1796681790,
+   "h": "Megrongálták és elégették a normafai padokat",
+   "c": "Általános",
+   "g": [
+    "normafa",
+    "rongalas",
+    "anna-ret",
+    "hegyvidek"
    ],
    "n": 2
   }
@@ -3416,6 +3430,9 @@
   "a-remeny-gyertyajat-gyujtottak-meg-dunaujvaros-adventi-rendezvenyen-2026-12-07-17-58-28": "group_e115989dc8",
   "a-szocialistak-egyelore-nem-tamogatjak-a-magyar-hetes-cikkes-eljaras-lezarasat-2026-12-07-16-36-10": "group_3868115883",
   "modositottak-a-2027-es-koltsegvetest-pocs-janost-harom-ulesnapra-kitiltottak-2026-12-07-21-24-00": "group_f80cfe56e3",
-  "panaszok-es-hatosagi-megallapitasok-a-byd-szegedi-epitkezesen-2026-12-07-21-42-00": "group_3f587d2450"
+  "panaszok-es-hatosagi-megallapitasok-a-byd-szegedi-epitkezesen-2026-12-07-21-42-00": "group_3f587d2450",
+  "modositottak-a-koltsegvetest-pocs-janos-harom-ulesnapra-nem-mehet-be-a-parlamentbe-2026-12-07-21-24-00": "group_f80cfe56e3",
+  "megrongaltak-es-elegettek-a-normafai-padokat-2026-12-07-22-16-30": "group_b1df29fd96",
+  "sulyos-munkajogi-panaszokrol-szamolt-be-a-szakszervezet-a-byd-szegedi-epitkezesen-2026-12-07-21-42-00": "group_3f587d2450"
  }
 }
