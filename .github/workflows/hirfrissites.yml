@@ -1,0 +1,106 @@
+name: Hírfrissítés (scraper + AI szintézis)
+
+# Egyetlen workflow a két korábbi helyett. A külső időzítő ugyanazokat a
+# repository_dispatch eseményeket küldheti, mint eddig:
+#   rss-scraper-trigger  → scraper (10 percenként)
+#   ai-synthesis-trigger → scraper + AI szintézis (óránként)
+# A concurrency csoport miatt a futások sosem fedik egymást, így nem írják
+# felül egymás JSON-fájljait.
+on:
+  repository_dispatch:
+    types: [rss-scraper-trigger, ai-synthesis-trigger]
+  workflow_dispatch:
+    inputs:
+      szintezis:
+        description: "AI szintézis futtatása is"
+        type: boolean
+        default: true
+
+concurrency:
+  group: hirfrissites
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+
+    steps:
+      - name: Kód letöltése
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Python környezet (pip cache-sel)
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Függőségek telepítése
+        run: pip install -r requirements.txt
+
+      - name: AI modell cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: hf-paraphrase-multilingual-MiniLM-L12-v2
+
+      - name: Embedding cache visszatöltése
+        uses: actions/cache/restore@v4
+        with:
+          path: .cache/embeddings.json
+          key: embeddings-${{ github.run_id }}
+          restore-keys: embeddings-
+
+      - name: Scraper futtatása
+        run: python weboldalparolas.py
+
+      - name: Friss adatok pusholása (scraper után, azonnal)
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          bash .github/scripts/adatok_pusholasa.sh "update: friss hirek"
+
+      - name: Kell-e AI szintézis?
+        id: szint
+        run: |
+          # Óránkénti esemény, kézi indítás, vagy ha a legutóbbi szintézis óta
+          # több mint 70 perc telt el (pl. egy sorban álló esemény elmaradt).
+          python - <<'EOF' >> "$GITHUB_OUTPUT"
+          import json, os, time
+          event = os.environ.get("EVENT_ACTION", "")
+          manual = os.environ.get("MANUAL", "") == "true"
+          try:
+              last = json.load(open("pipeline_allapot.json")).get("utolso_szintezis", 0)
+          except Exception:
+              last = 0
+          run = event == "ai-synthesis-trigger" or manual or time.time() - last > 70 * 60
+          print(f"run={'true' if run else 'false'}")
+          EOF
+        env:
+          EVENT_ACTION: ${{ github.event.action }}
+          MANUAL: ${{ github.event_name == 'workflow_dispatch' && inputs.szintezis }}
+
+      - name: AI szintézis
+        if: steps.szint.outputs.run == 'true'
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: |
+          python cikk_szintetizalas.py
+          python -c "import json,time; json.dump({'utolso_szintezis': int(time.time())}, open('pipeline_allapot.json','w'))"
+
+      - name: Embedding cache mentése
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: .cache/embeddings.json
+          key: embeddings-${{ github.run_id }}
+
+      - name: Friss adatok pusholása (szintézis után)
+        if: steps.szint.outputs.run == 'true'
+        run: |
+          bash .github/scripts/adatok_pusholasa.sh "update: friss hirek + AI szintezis"
