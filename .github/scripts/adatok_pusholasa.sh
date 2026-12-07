@@ -13,7 +13,9 @@ if git diff --staged --quiet; then
   echo "Nincs változás, commit és push kihagyva."
   exit 0
 fi
-git commit -q -m "${1:-update: friss hirek} [skip ci]"
+# A [skip ci] a commit-üzenet ELEJÉN kell legyen: a Cloudflare csak előtagként
+# veszi figyelembe (a GitHub Actions bárhol). Így az adatfrissítés nem indít buildet.
+git commit -q -m "[skip ci] ${1:-update: friss hirek}"
 for i in 1 2 3 4 5; do
   git fetch -q --depth=20 origin main
   if ! git rebase origin/main; then
