@@ -1735,6 +1735,70 @@
     ]
   },
   {
+    "group_id": "group_81c6600e9b",
+    "slug": "robbanas-trtent-egy-kispesti-tarsashazban-egy-ember-megserult-81c660",
+    "tags": [
+      "robbanas",
+      "kispest",
+      "tarsashaz",
+      "katasztrofavedelem"
+    ],
+    "fingerprint": "6706b3f631e9f860bf4e206a03c6cf92",
+    "category": "Általános",
+    "image": "",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 6,
+    "sources": [
+      {
+        "source": "Telex - Belföld",
+        "title": "Robbanás történt egy kispesti családi házban",
+        "link": "https://telex.hu/belfold/2026/12/07/robbanas-kispest-csaladi-haz"
+      },
+      {
+        "source": "Index - Címlap",
+        "title": "Robbanás történt egy kispesti házban, a romok alól kellett kihúzni egy embert",
+        "link": "https://index.hu/belfold/2026/12/07/budapest-kispest-xix.-ker-tuzoltosag-mentokutya/"
+      },
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Kispesti robbanás: Két lakás lakhatatlanná vált, egy embert a romok alól húztak ki",
+        "link": "https://24.hu/belfold/2026/12/07/kispest-robbanas-mentes-atmeneti-elhelyezes/"
+      },
+      {
+        "source": "BEOL (Békés)",
+        "title": "Robbanás volt egy gyulai házban, úgy szedtek ki egy embert a tűzoltók",
+        "link": "https://www.beol.hu/helyi-kek-hirek/2026/12/gyula-tuzolto-robbanas-kazanhaz?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "NOOL (Nógrád)",
+        "title": "Tűz pusztított egy családi házban Etesen – egy embert kórházba vittek",
+        "link": "https://www.nool.hu/helyi-kek-hirek/2026/12/riasztas-tuzeset-baleset-hetvege-nogradi-tuzoltok?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "VAOL (Vas)",
+        "title": "Családi ház kapott lángra Bozsokon: nagy erőkkel dolgoznak a tűzoltók a lángok megfékezésén",
+        "link": "https://www.vaol.hu/helyi-kek-hirek/2026/12/csaladi-haz-kapott-langra-bozsokon-nagy-erokkel-dolgoznak-a-tuzoltok-a-langok-megfekezesen?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1796631347,
+    "title_hu": "Robbanás történt egy kispesti társasházban, egy ember megsérült",
+    "lead_hu": "Hétfőre virradóra robbanás rongált meg egy ötlakásos társasházat Budapest XIX. kerületében, a Kisviola utcában. Egy embert a romok alól mentettek ki, a mentők a helyszínen látták el.",
+    "content_hu": "• **A robbanás helyszíne** Budapest XIX. kerületében, a Kisviola utcában álló ötlakásos társasház volt; az eset hétfőre virradóra történt, és egy házrész romba dőlt.\n\n• **Egy embert kimentettek a romok alól**; a sérültet a mentők a helyszínen látták el.\n\n• **A mentést követően is vizsgálják a területet**: a katasztrófavédelem keresőkutyát vet be, a gáz- és áramszolgáltató szakembereit is a helyszínre hívták, a környéket lezárták.\n\n• **Két lakás vált lakhatatlanná**: a robbanással érintett lakás melletti fal kidőlt, az ott élő öt embernek átmeneti elhelyezésre van szüksége. A többi lakás lakói rokonoknál oldják meg az elhelyezésüket.",
+    "importance_score": 60.0,
+    "top_rank": 18,
+    "is_top_hero": false,
+    "is_top_list": true,
+    "synth_links": [
+      "https://24.hu/belfold/2026/12/07/kispest-robbanas-mentes-atmeneti-elhelyezes/",
+      "https://index.hu/belfold/2026/12/07/budapest-kispest-xix.-ker-tuzoltosag-mentokutya/",
+      "https://telex.hu/belfold/2026/12/07/robbanas-kispest-csaladi-haz",
+      "https://www.beol.hu/helyi-kek-hirek/2026/12/gyula-tuzolto-robbanas-kazanhaz?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+      "https://www.nool.hu/helyi-kek-hirek/2026/12/riasztas-tuzeset-baleset-hetvege-nogradi-tuzoltok?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+      "https://www.vaol.hu/helyi-kek-hirek/2026/12/csaladi-haz-kapott-langra-bozsokon-nagy-erokkel-dolgoznak-a-tuzoltok-a-langok-megfekezesen?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+    ]
+  },
+  {
     "group_id": "group_2b92153469",
     "tags": [
       "magyar-posta",
@@ -1786,8 +1850,8 @@
     "title_hu": "December 18-ig érdemes feladni a karácsonyi csomagokat",
     "lead_hu": "A Magyar Posta tájékoztatása szerint a december 18-ig átadott belföldi csomagok még megérkezhetnek karácsonyig. A társaság az automatás küldemények gyors átvételét kéri, és közzétette az ünnepi postai nyitvatartást, valamint a külföldi csomagok vámkezelésének tudnivalóit.",
     "content_hu": "• **December 18. a javasolt határidő**: a Posta szerint az eddig átadott belföldi csomagok még karácsonyig célba érhetnek. Online vásárlás előtt érdemes tájékozódni a várható szállítási időről.\n\n• **Az automatás csomagokat 24 órán belül kérik átvenni** az értesítés kézhezvétele után. A forgalmas helyszíneknél december 23-ig mobil átvételi pontok is működnek; a lehetséges átirányításról telefonon keresik meg az érintett címzetteket.\n\n• **Az ünnepi nyitvatartás több napon eltér a megszokottól**: december 24-én, 25-én és 26-án, valamint 2027. január 1-jén zárva lesznek a posták. December 23-án az adott napi munkarend érvényes, december 27-én a vasárnap is nyitva tartó posták legfeljebb 13 óráig, december 31-én pedig legfeljebb délig fogadnak ügyfeleket. A két ünnep között és január 2-től a szokásos nyitvatartás lesz érvényben.\n\n• **A vámkezeléshez az NS-PID és az M-PID9 megadása kötelező**, az S-PID-et pedig akkor kell feltüntetni, ha rendelkezésre áll. Hiányzó azonosítók esetén a vásárló az eladótól vagy a webáruháztól kérheti be az adatokat; ezek nélkül nem indulhat el a vámkezelés. Ha a szükséges iratok az első értesítéstől számított 21. napig sem érkeznek be, a küldeményt visszaküldik a feladónak.\n\n• **November 1-jétől uniós kezelési díj fizetendő**: összege a vám-árunyilatkozat minden tételsora után 2 eurónak megfelelő forintösszeg.",
-    "importance_score": 65.0,
-    "top_rank": 18,
+    "importance_score": 58.0,
+    "top_rank": 19,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1843,74 +1907,10 @@
     "title_hu": "Orbán Viktor pécsi találkozóján a Fidesz állapotáról is szó esett",
     "lead_hu": "Orbán Viktor hétfő este a pécsi Littke Pezsgőházban találkozott baranyai fideszes politikusokkal. Havasi Bertalan a párt helyzetét kiválónak minősítette, és a tízes skálán a legmagasabb értéket adta neki.",
     "content_hu": "• **Pécsi találkozó:** Orbán Viktor hétfő kora este a Littke Pezsgőházban vett részt egy szűk körű összejövetelen, amelyen baranyai fideszes politikusok is jelen voltak.\n\n• **Újságírói kérdések:** A helyszínen a Telex tudósítója a Fidesz állapotáról és Orbán esetleges visszatérésének időzítéséről próbált érdeklődni. Nagy Csaba magánjellegű eseményként írta le a találkozót; a visszatérésre vonatkozó kérdés nem hangzott el.\n\n• **Havasi értékelése:** Havasi Bertalan a pártot kiváló állapotúnak nevezte, majd tízből tízre értékelte a helyzetét.\n\n• **A videó bizonytalansága:** A felvételen hallható egyetértő megjegyzés beszélője nem azonosítható egyértelműen.",
-    "importance_score": 65.0,
-    "top_rank": 19,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_81c6600e9b",
-    "slug": "robbanas-trtent-egy-kispesti-tarsashazban-egy-ember-megserult-81c660",
-    "tags": [
-      "robbanas",
-      "kispest",
-      "tarsashaz",
-      "katasztrofavedelem"
-    ],
-    "fingerprint": "6706b3f631e9f860bf4e206a03c6cf92",
-    "category": "Általános",
-    "image": "",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 6,
-    "sources": [
-      {
-        "source": "Telex - Belföld",
-        "title": "Robbanás történt egy kispesti családi házban",
-        "link": "https://telex.hu/belfold/2026/12/07/robbanas-kispest-csaladi-haz"
-      },
-      {
-        "source": "Index - Címlap",
-        "title": "Robbanás történt egy kispesti házban, a romok alól kellett kihúzni egy embert",
-        "link": "https://index.hu/belfold/2026/12/07/budapest-kispest-xix.-ker-tuzoltosag-mentokutya/"
-      },
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "Kispesti robbanás: Két lakás lakhatatlanná vált, egy embert a romok alól húztak ki",
-        "link": "https://24.hu/belfold/2026/12/07/kispest-robbanas-mentes-atmeneti-elhelyezes/"
-      },
-      {
-        "source": "BEOL (Békés)",
-        "title": "Robbanás volt egy gyulai házban, úgy szedtek ki egy embert a tűzoltók",
-        "link": "https://www.beol.hu/helyi-kek-hirek/2026/12/gyula-tuzolto-robbanas-kazanhaz?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "NOOL (Nógrád)",
-        "title": "Tűz pusztított egy családi házban Etesen – egy embert kórházba vittek",
-        "link": "https://www.nool.hu/helyi-kek-hirek/2026/12/riasztas-tuzeset-baleset-hetvege-nogradi-tuzoltok?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "VAOL (Vas)",
-        "title": "Családi ház kapott lángra Bozsokon: nagy erőkkel dolgoznak a tűzoltók a lángok megfékezésén",
-        "link": "https://www.vaol.hu/helyi-kek-hirek/2026/12/csaladi-haz-kapott-langra-bozsokon-nagy-erokkel-dolgoznak-a-tuzoltok-a-langok-megfekezesen?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1796631347,
-    "title_hu": "Robbanás történt egy kispesti társasházban, egy ember megsérült",
-    "lead_hu": "Hétfőre virradóra robbanás rongált meg egy ötlakásos társasházat Budapest XIX. kerületében, a Kisviola utcában. Egy embert a romok alól mentettek ki, a mentők a helyszínen látták el.",
-    "content_hu": "• **A robbanás helyszíne** Budapest XIX. kerületében, a Kisviola utcában álló ötlakásos társasház volt; az eset hétfőre virradóra történt, és egy házrész romba dőlt.\n\n• **Egy embert kimentettek a romok alól**; a sérültet a mentők a helyszínen látták el.\n\n• **A mentést követően is vizsgálják a területet**: a katasztrófavédelem keresőkutyát vet be, a gáz- és áramszolgáltató szakembereit is a helyszínre hívták, a környéket lezárták.\n\n• **Két lakás vált lakhatatlanná**: a robbanással érintett lakás melletti fal kidőlt, az ott élő öt embernek átmeneti elhelyezésre van szüksége. A többi lakás lakói rokonoknál oldják meg az elhelyezésüket.",
-    "importance_score": 60.0,
+    "importance_score": 58.0,
     "top_rank": 20,
     "is_top_hero": false,
-    "is_top_list": true,
-    "synth_links": [
-      "https://24.hu/belfold/2026/12/07/kispest-robbanas-mentes-atmeneti-elhelyezes/",
-      "https://index.hu/belfold/2026/12/07/budapest-kispest-xix.-ker-tuzoltosag-mentokutya/",
-      "https://telex.hu/belfold/2026/12/07/robbanas-kispest-csaladi-haz",
-      "https://www.beol.hu/helyi-kek-hirek/2026/12/gyula-tuzolto-robbanas-kazanhaz?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-      "https://www.nool.hu/helyi-kek-hirek/2026/12/riasztas-tuzeset-baleset-hetvege-nogradi-tuzoltok?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-      "https://www.vaol.hu/helyi-kek-hirek/2026/12/csaladi-haz-kapott-langra-bozsokon-nagy-erokkel-dolgoznak-a-tuzoltok-a-langok-megfekezesen?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-    ]
+    "is_top_list": true
   },
   {
     "group_id": "group_329d091664",
@@ -2770,6 +2770,41 @@
     ]
   },
   {
+    "group_id": "group_b1df29fd96",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/fda69e96-f5f4-4199-9fd9-6a273485462e.jpg",
+    "is_synthesized": false,
+    "sources_count": 3,
+    "sources": [
+      {
+        "source": "HVG - Itthon",
+        "title": "Szétszedték az erdei bútorokat Normafán, majd tüzet raktak belőle",
+        "link": "https://hvg.hu/itthon/20261207_normafa-erdei-butor-tuz"
+      },
+      {
+        "source": "Telex - Belföld",
+        "title": "Ismeretlenek a tölgyfa padokból raktak tüzet a Normafán",
+        "link": "https://telex.hu/belfold/2026/12/07/normafa-vandalok-tuz"
+      },
+      {
+        "source": "Telex - Belföld",
+        "title": "Ismeretlenek a tölgyfa padokból raktak tüzet a Normafán",
+        "link": "https://telex.hu/szepkilatas/2026/12/07/normafa-vandalok-tuz"
+      }
+    ],
+    "published_at": 1796672520,
+    "title_hu": "Szétszedték az erdei bútorokat Normafán, majd tüzet raktak belőle",
+    "lead_hu": "A kár százezres nagyságrendű, keresik az elkövetőket.",
+    "content_hu": "A kár százezres nagyságrendű, keresik az elkövetőket.",
+    "importance_score": 45.0,
+    "top_rank": 37,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_c392ad9b0e",
     "slug": "ismeretlen-utasokkal-erkezett-amerikai-kormanygep-moszkvaba-c392ad",
     "tags": [
@@ -2811,7 +2846,7 @@
     "lead_hu": "Vasárnap este egy, az amerikai igazságügyi tárca által üzemeltetett repülőgép landolt Moszkvában. A gép rövid idő után visszaindult Rigába, az utasok kilétéről nem közöltek információt.",
     "content_hu": "• **Moszkvai út** Az N874TW lajstromjelű amerikai kormányzati repülőgép vasárnap este Rigából érkezett az orosz fővárosba.\n\n• **Rövid tartózkodás** A Boeing 757-200-as alig több mint egy órát töltött Moszkvában, majd visszatért a lett fővárosba.\n\n• **Nem ismert az utasok kiléte** Az utazást nem előzte meg hivatalos bejelentés, és nem derült ki, ki tartózkodott a fedélzeten.",
     "importance_score": 45.0,
-    "top_rank": 37,
+    "top_rank": 38,
     "is_top_hero": false,
     "is_top_list": true,
     "synth_links": [
@@ -2862,7 +2897,7 @@
     "lead_hu": "A Premier League 958 oldalas jelentése szerint a Manchester City legalább kilenc jelenlegi vagy korábbi vezetője tudott a klub pénzügyeit érintő szabálytalanságokról. A dokumentum Simon Pearce és Ferran Soriano szerepét is részletezi, miközben a testület Mansour sejk tudomására nem talált bizonyítékot.",
     "content_hu": "• **A klub 2008 után került az ADUG-hoz** Az Egyesült Arab Emírségek fejlesztési és beruházási alapja a tulajdonosváltást követően vette át a Manchester Cityt.\n\n• **A konstrukció a bevételek növelését és a kiadások mérséklését szolgálta** A jelentés a 2009 és 2018 közötti időszakban benyújtott hamis beszámolókról és színlelt szponzori megállapodásokról ír.\n\n• **Simon Pearce-t a rendszer kulcsfigurájaként azonosították** A klubigazgatót 860 alkalommal említi a dokumentum, és a bizottság szerint meghatározó szerepe volt a rejtett finanszírozási konstrukció működtetésében. A testület a vallomását is megbízhatatlannak ítélte.\n\n• **Ferran Soriano is a rendszerről tudó vezetők közé tartozott** A 2012 óta vezérigazgatóként dolgozó sportvezető a jelentés szerint ismerte a finanszírozás működését, és a bizottság megítélése szerint nem adott pontos képet a tudásáról.\n\n• **Garry Cook korábbi vezérigazgató szintén értesült a szponzori ügyletekről** Távozása körül két, egyenként 500 ezer fontos végkielégítést kapott, emellett az al-Dzsazira csapatánál évi 500 ezer fontos tanácsadói megbízása volt.\n\n• **Khaldoon al Mubarak elnöki jóváhagyása szerepet kapott a jelentésben** A bizottság szerint a pénzügyi konstrukciók az ő jóváhagyásával működtek; a dokumentum azt is rögzíti, hogy 2008 óta tölti be a klubelnöki tisztséget.",
     "importance_score": 43.0,
-    "top_rank": 38,
+    "top_rank": 39,
     "is_top_hero": false,
     "is_top_list": true,
     "synth_links": [
@@ -2915,7 +2950,7 @@
     "lead_hu": "Magyar Péter hétfői parlamenti felszólalásában a csádi misszióval kapcsolatos titkosszolgálati vizsgálatokról is beszélt. A korábbi vitához kapcsolódóan Deák Dániel és Dornfeld László politikai szándékot tulajdonított a Tisza kezdeményezésének, miközben Magyar a vagyonadó bevezetését is megerősítette.",
     "content_hu": "• **Magyar Péter Orbán Viktort kérdezte a csádi misszióról** A Tisza Párt elnöke a miniszterelnök családjának afrikai kapcsolatairól ígért további részleteket, és a teveborjak ügyét is szóba hozta. Hatvanpusztát, illetve az ott tartott zebrákat is megemlítette.\n\n• **A honvédelmi tárca korábbi vezetőjét is bírálta** Magyar Péter Szalay-Bobrovniczky Kristóf felelősségét firtatta, és azt állította, hogy a misszió előkészítésekor háttérbe kerültek a szakmai szempontok, a tervet ellenzőket pedig eltávolították.\n\n• **Orbán Gáspár feladatköreit és tapasztalatát is vitatta** Magyar szerint a százados ténylegesen irányította a missziót, és a teve-mintagazdaság terveit is felügyelte, noha nem rendelkezett a szükséges felkészültséggel. Azt is állította, hogy a csádi vezetés nem támogatta a magyar katonák kitelepülését.\n\n• **A kormány jelentést készít a katonai szerepvállalásról** A dokumentum nyilvánosságra hozható részeiről az Országgyűlés Nemzetbiztonsági Bizottsága előzetesen tárgyal; csak a nemzetbiztonsági érdeket nem veszélyeztető tartalom válhat hozzáférhetővé.\n\n• **Eltérően ítélik meg a misszió előkészítésének felelőseit** Havasi Bertalan és Szalay-Bobrovniczky Kristóf Ruszin-Szendi Romulusz korábbi vezérkari főnök szerepét hangsúlyozta. Ruszin-Szendi ezt vitatta: elmondása szerint a tervezés a Karmelitában folyt, ahol Orbán Gáspár irodát kapott és tábornokoknak adott utasításokat. Saját javaslatai szerinte több milliárd forintos megtakarítást eredményezhettek volna.\n\n• **A Fidesz Ruszin-Szendi lemondását sürgeti** A párt egy 2024-es felvételre hivatkozva bírálta a volt vezérkari főnököt. Deák Dániel szerint Ruszin-Szendi korábban támogatóan nyilatkozott az afrikai missziókról, és a Tisza Párthoz való csatlakozása után kezdte kritizálni azokat. Az elemző arra is rámutatott, hogy a hivatkozott titkos iratokat a nyilvánosság nem ismerheti meg.\n\n• **Dornfeld László szerint a Tisza politikai célra használja a csádi ügyet** Az elemző úgy vélte, a misszióról szóló vita Orbán Viktor lejáratását és Orbán Gáspár nyomás alá helyezését szolgálja. Deák Dániel azt állította, hogy Magyar Péter a Nagy Ervinhez kötött pénzosztási ügytől akarta elterelni a figyelmet; az ATV beszámolója szerint a vita ehelyett Ruszin-Szendi szerepére terelődött.\n\n• **Magyar hétfőn a parlamentben is beszélt a titkosszolgálati vizsgálatokról** A „Közös remény” című felszólalásában a csádi missziót is érintette, és három olyan ügyet jelölt meg, amelyekben szerinte pártpolitikai különbségektől függetlenül együttműködésre lenne szükség. Beszédének online közvetítését egy időpontban több mint 11 ezren követték.\n\n• **Magyar 2027. január 1-jétől vezetné be a vagyonadót** A parlamenti beszédben ismertetett példája szerint 1,1 milliárd forintos vagyon esetén az egymilliárd forint feletti rész után egymillió forintot kellene fizetni.",
     "importance_score": 43.0,
-    "top_rank": 39,
+    "top_rank": 40,
     "is_top_hero": false,
     "is_top_list": true,
     "synth_links": [
@@ -2961,7 +2996,7 @@
     "lead_hu": "Volodimir Zelenszkij londoni látogatásán Andy Burnhammel tárgyalt, és Vilmos herceggel is találkozott. A brit kormány újabb Storm Shadow rakétákat helyezett kilátásba, a következő szállítmány januárban érkezhet.",
     "content_hu": "• **Londoni találkozók** Zelenszkij Andy Burnham brit miniszterelnökkel tárgyalt, emellett Vilmos herceggel is találkozott.\n\n• **Újabb rakétaszállítmány** Nagy-Britannia további Storm Shadow cirkálórakétákat küld Ukrajnának; a következő szállítmány januárban érkezhet.\n\n• **Támogatás Ukrajnának** Burnham a téli időszakban is fontosnak nevezte a katonai segítséget, és arról beszélt, hogy London az ország újjáépüléséig támogatja Kijevet.\n\n• **Orosz fenyegetés és dezinformáció** A tárgyalásokon szóba került az orosz agresszió, valamint az európai országokat célzó dezinformáció is.\n\n• **Kötetlen program** A látogatás során Zelenszkij pingpongozott is.",
     "importance_score": 40.0,
-    "top_rank": 40,
+    "top_rank": 41,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3007,7 +3042,7 @@
     "lead_hu": "A SIPRI adatai alapján a világ száz legnagyobb hadiipari vállalatának összesített árbevétele 2025-ben 766 milliárd dollárra emelkedett. A bővüléshez az európai cégek járultak hozzá a legnagyobb mértékben, miközben az amerikai vállalatok aránya 46 százalékra csökkent.",
     "content_hu": "• **766 milliárd dolláros rekordbevétel** A száz vállalat együttes hadiipari árbevétele 7,7 százalékkal haladta meg az előző évit, és közülük 85-nél nőtt ez a mutató.\n\n• **Európai cégek húzták a növekedést** A 27, Oroszországon kívüli európai vállalat bevétele összesen 13 százalékkal, 182 milliárd dollárra emelkedett. Ez a teljes összeg 24 százaléka, legalább 2015 óta a legmagasabb arány; a bővüléshez az ukrajnai háború kereslete és a növekvő katonai kiadások is hozzájárultak. Az európai cégek közel kétharmada kétszámjegyű növekedést ért el, az uniós védelmi ipari programok pedig további megrendeléseket hozhatnak.\n\n• **Az amerikai részesedés 46 százalékra esett** Az Egyesült Államok vállalatainak hadiipari bevétele 3,6 százalékos emelkedéssel 352 milliárd dollár lett. A legnagyobb amerikai szereplő, a Lockheed Martin 68,3 milliárd dollárt ért el. Az Anduril Industries és a Palantir Technologies először került fel a száz cég listájára: bevételük 115, illetve 67 százalékkal nőtt.\n\n• **Oroszországban és Kínában is emelkedtek az összegek** A két rangsorolt orosz vállalat összesített bevétele 21 százalékkal, 45,5 milliárd dollárra nőtt. A Rostec 24 százalékos bővüléssel 40,3 milliárd dollárt ért el, és harmadik lett a listán; a United Shipbuilding Corporation bevétele 4,6 százalékkal, 5,2 milliárdra emelkedett. A nyolc kínai vállalat együtt 98 milliárd dollárt ért el, 3,2 százalékos növekedéssel.\n\n• **Gyorsan bővülő európai cégek** A cseh Czechoslovak Group 54 százalékos növekedésével egymás után második éve volt a rangsor leggyorsabban fejlődő európai vállalata. Az ukrán állami JSC Ukrainian Defense Industry bevétele 31 százalékkal, 4,3 milliárd dollárra nőtt.",
     "importance_score": 40.0,
-    "top_rank": 41,
+    "top_rank": 42,
     "is_top_hero": false,
     "is_top_list": true,
     "synth_links": [
@@ -3059,7 +3094,7 @@
     "lead_hu": "Októberben 12,2 százalékkal nőtt az ipari termelés éves összevetésben, a havi bővülés pedig 2,8 százalékot ért el. A javulásban az autóipari és elektronikai kapacitások szerepe is jelentős lehet, miközben az év első tíz hónapjának eredménye még csak 0,9 százalékkal múlta felül a két évvel korábbit.",
     "content_hu": "• **Októberi adatok:** A KSH nyers adatai szerint az ipari termelés 9,1 százalékkal haladta meg az egy évvel korábbit, munkanaphatással kiigazítva pedig 12,2 százalékos volt a növekedés. Szeptemberhez képest 2,8 százalékos bővülést mértek.\n\n• **Több hónapja tartó javulás:** Havi alapon július óta folyamatosan emelkedik a kibocsátás, éves összevetésben pedig öt egymást követő hónapban regisztráltak növekedést. Az októberi éves adatot az is befolyásolja, hogy az előző év azonos hónapjában 3,2 százalékkal csökkent a termelés.\n\n• **Eltérő ágazati teljesítmény:** A járműgyártás, az elektronikai és optikai termékek, valamint a villamos berendezések előállítása bővült. Az élelmiszer-, ital- és dohánytermék-gyártás visszaesett; a részletes ágazati adatokat később teszi közzé a KSH.\n\n• **Az autóipar és az elektronika szerepe:** A növekedés hátterében a BMW gyártásának elindulása, a Mercedes kapacitásbővítése, valamint a Foxconn adatközpontokhoz kapcsolódó beszállítói tevékenysége is állhat. Ezek a fejlemények új nemzetközi értékláncokhoz kapcsolják a hazai termelést.\n\n• **Kétéves összevetés:** Az év első tíz hónapjában 4,6 százalékkal nőtt a termelés az előző év azonos időszakához mérten. Mivel az azt megelőző év azonos időszakában 3,5 százalékos csökkenés történt, a teljesítmény két év alatt összesen 0,9 százalékkal emelkedett.\n\n• **A gazdasági növekedéshez való hozzájárulás:** Az első kilenc hónapban a GDP 1,7 százalékkal bővült, a harmadik negyedévben pedig az előző negyedévhez viszonyított növekedés 0,1 százalék volt. Az ipar idei teljesítménye a GDP bővüléséhez is hozzájárult, miközben a mezőgazdaságot az aszály sújtotta.",
     "importance_score": 40.0,
-    "top_rank": 42,
+    "top_rank": 43,
     "is_top_hero": false,
     "is_top_list": true,
     "synth_links": [
@@ -3106,7 +3141,7 @@
     "lead_hu": "Nem mindennapi látvány fogadta a gyöngyösi kórház gyermekosztályán fekvő kis betegeket: a Mikulás ezúttal egy tűzoltóautó emelőkosarával, az ablakon keresztül érkezett hozzájuk.",
     "content_hu": "Nem mindennapi látvány fogadta a gyöngyösi kórház gyermekosztályán fekvő kis betegeket: a Mikulás ezúttal egy tűzoltóautó emelőkosarával, az ablakon keresztül érkezett hozzájuk.",
     "importance_score": 40.0,
-    "top_rank": 43,
+    "top_rank": 44,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3152,7 +3187,7 @@
     "lead_hu": "Péntek este két maszkos férfi öngyújtóval és pillangókéssel kergetett egy gyereket a budai Városmajorban. A fiú a Nyúl utcai villamosmegállónál kért segítséget; a rendőrség garázdaság miatt nyomoz, az elkövetőket keresi.",
     "content_hu": "• **Üldözés a Városmajorban** Péntek este két maszkot viselő férfi öngyújtóval és pillangókéssel fenyegette, majd üldözte a kisfiút; egyikük símaszkot viselt.\n\n• **Segítség a Nyúl utcai megállónál** A gyermek az 59-es villamos megállójáig jutott, ahol egy fiatal nőnek szólt, és elmondta, mi történt. A férfiak ekkor abbahagyták az üldözést.\n\n• **A villamosra nem jutottak fel** A két férfi megpróbált felszállni az 59-esre, de a vezető zárva tartotta az ajtókat, így elmenekültek. A BRFK garázdaság miatt indított büntetőeljárást; az ügyben folyik a nyomozás, a férfiakat keresik.\n\n• **Másik incidens a 4–6-oson** Néhány nappal korábban egy félmeztelen férfi randalírozott a villamoson, és megütött egy utast.",
     "importance_score": 40.0,
-    "top_rank": 44,
+    "top_rank": 45,
     "is_top_hero": false,
     "is_top_list": true,
     "synth_links": [
@@ -3202,7 +3237,7 @@
     "lead_hu": "Volodimir Zelenszkij a The Telegraphnak adott interjújában arra figyelmeztetett, hogy Oroszország az Egyesült Királyságot is ellenségként kezeli. Az ukrán elnök szerint a lehetséges hibrid műveletek a londoni pénzügyi központot is érinthetik.",
     "content_hu": "• **Lehetséges célpontok** Zelenszkij úgy vélte, Moszkva hibrid támadásokkal próbálhatja destabilizálni Nagy-Britanniát, és a pénzügyi piacok meggyengítésére is törekedhet.\n\n• **Brit hírszerzési figyelmeztetés** Az interjú előtt Blaise Metreweli, az MI6 vezetője további, Oroszországból érkező támadások veszélyére hívta fel a figyelmet.\n\n• **Befagyasztott orosz vagyon** Az ukrán elnök ismét arra kérte a nyugati országokat, hogy tegyék hozzáférhetővé Ukrajnának a befagyasztott orosz eszközöket. A forrás szerint ezek értéke összesen mintegy 300 milliárd euró, ebből körülbelül 28 milliárd font van az Egyesült Királyságban.",
     "importance_score": 38.0,
-    "top_rank": 45,
+    "top_rank": 46,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3247,7 +3282,7 @@
     "lead_hu": "Jessica Lancini, akit volt férje megölése miatt harminc év szabadságvesztésre ítéltek, egy családi látogatás során szökött meg a brüsszeli Haren börtönből. A belga hatóságok keresik, és vizsgálatot indítottak a történtek miatt.",
     "content_hu": "• **A szökés módja:** Lancini a látogatás alatt ruhát cserélt 15 éves lányával, majd a fiatal helyét átvéve kijutott a börtönből.\n\n• **A családtagok:** A nő a párjával és fiatalabb lányával távozott; idősebb gyermeke az intézetben maradt, ahol kihallgatták.\n\n• **Az elítélés:** A 44 éves Lancinit volt férje 2019-es meggyilkolása miatt ítélték harminc évre. Fellebbezését elutasították.\n\n• **A hatósági intézkedések:** Lancini továbbra is szökésben van, a belga igazságügyi tárca pedig vizsgálatot rendelt el az eset körülményeinek feltárására.",
     "importance_score": 38.0,
-    "top_rank": 46,
+    "top_rank": 47,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3292,7 +3327,7 @@
     "lead_hu": "Több áruházlánc meghosszabbítja a nyitvatartását az ünnep előtti napokban, így késő este is elintézhető a bevásárlás. A nagyobb élelmiszerüzletek december 24. és 26. között zárva tartanak, ezért az utolsó nagy bevásárlási nap december 23-a lesz.",
     "content_hu": "• **December 23-ig lehet intézni az utolsó nagy bevásárlást:** a nagyobb élelmiszerüzletek december 24-én, 25-én és 26-án zárva lesznek.\n\n• **A Tesco hipermarketjei hosszabb ideig tartanak nyitva:** december 18. és 23. között jellemzően reggel 5-től este 11-ig várják a vásárlókat.\n\n• **A Lidl, az Aldi és a Penny esti nyitvatartással készül:** a Lidl december 23-án este 10-ig, az Aldi december 21–23. között legalább este 9-ig, a Penny pedig december 21–22-én este 9-ig, 23-án este 10-ig lesz nyitva.\n\n• **A METRO áruházak december 21–23. között reggel 5:30-tól este 11-ig működnek.** A SPAR és az INTERSPAR egyes üzletei az ünnep előtti napokon este 9–10 óráig fogadhatják a vásárlókat.\n\n• **December 27-én nyitnak ki újra az üzletek:** a SPAR-üzletek pontos ünnepi nyitvatartása helyszínenként eltérhet, ezért érdemes előre tájékozódni.",
     "importance_score": 38.0,
-    "top_rank": 47,
+    "top_rank": 48,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3336,7 +3371,7 @@
     "lead_hu": "A Magyar Kétfarkú Kutya Párt jelentkezett az Alkotmányozási Testületbe. A párt széles körű társadalmi és szakmai egyeztetést tart szükségesnek az új alkotmány kidolgozásához.",
     "content_hu": "• **Jelentkezés a testületbe** A Magyar Kétfarkú Kutya Párt benyújtotta jelentkezését az Alkotmányozási Testület munkájában való részvételre.\n\n• **Széles körű egyeztetés** A párt álláspontja szerint az új alkotmánynak társadalmi és szakmai párbeszéd eredményeként kell megszületnie, és minden ember jogait egyenlően kell védenie.\n\n• **Negyventagú testület terve** A kormány elképzelése szerint a testület 40 tagból állna; a kormánypártok, az ellenzék, civil és jogi szakmai szervezetek, valamint tudományos és felsőoktatási intézmények is delegálhatnának tagokat.",
     "importance_score": 38.0,
-    "top_rank": 48,
+    "top_rank": 49,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3377,7 +3412,7 @@
     "lead_hu": "A több mint 200 millió euróra becsült trieszti kikötőfejlesztés folytatásáról a magyar kormány még nem döntött. Az olasz kikötői hatóság részletes ütemtervet kért, és a koncesszió megszüntetését is kilátásba helyezte.",
     "content_hu": "• **A projekt folytatása kérdéses** – A Közlekedési Minisztérium a beruházás pénzügyi, műszaki és piaci megalapozottságának vizsgálata után határoz a következő lépésekről.\n\n• **Az olasz hatóság határidős tervet kért** – Az Adria Port Zrt. olasz leányvállalatának, az Aquila Srl.-nek részletes ütemezést és finanszírozási hátteret kellett bemutatnia. A koncesszió megszüntetése is felmerült; az Adria Port a Portfolio beszámolója szerint határidőre elküldte az új ütemtervet.\n\n• **A beruházás 2019-ben indult** – Magyarország mintegy 32 hektárnyi terület megszerzéséről állapodott meg Triesztben, a partszakaszra pedig 2020-ban 60 éves koncessziót véglegesítettek az Adria Port javára.\n\n• **A költség meghaladja a 200 millió eurót** – Az eredeti, körülbelül 100 millió eurós becslés időközben több mint kétszeresére nőtt. A terminál korábbi tervek szerint 2028-ban kezdhette volna meg működését.\n\n• **Olaszország megkezdte a saját infrastruktúra-fejlesztését** – A kikötői hatóság 45 millió euróból 245 méteres rakpartot épített, a medret pedig 11,7 méter mélyre kotorták.",
     "importance_score": 38.0,
-    "top_rank": 49,
+    "top_rank": 50,
     "is_top_hero": false,
     "is_top_list": true,
     "synth_links": [
@@ -3423,7 +3458,7 @@
     "lead_hu": "Heidl György szerint a NER időszakában a kormányzati ideológia a támogatások odaítélésére is hatással volt, az egyházak mozgósító képessége pedig a politikai stabilitást segíthette. A 2027-es költségvetésben kevesebb jut felekezeti támogatásokra, de Heidl szerint a választási évnek számító 2026 nem megfelelő összehasonlítási alap.",
     "content_hu": "• **Ideológiai szempontok a pályázatoknál** Heidl szerint a rendszerváltás utáni időszakban a NER alatt jelent meg a legnyilvánvalóbban a kormányzati ideológia a támogatáspolitikában. A Bethlen Gábor Alapnál előnyt jelenthetett, ha a pályázat nemzeti, keresztény vagy életvédő célokat jelölt meg.\n\n• **Korábbi szabályozás és támogatások** Az egyházi finanszírozás alapjait az 1997-es vatikáni megállapodás és az ahhoz kapcsolódó szabályok már a NER előtt rögzítették. Az elmúlt tizenhat évben az egyházak olyan beruházások támogatásában is részesültek, amelyekre korábban nem volt példa; egyes állami ingatlanokat később értékesítettek.\n\n• **Politikai stabilitás és közösségek** Heidl úgy látja, a támogatások egyik politikai indoka az volt, hogy az egyházak mozgósító erejük révén hozzájárulhatnak a hatalom stabilitásához. Szerinte az egyházak sem jártak jól ezzel: több épület megújult, miközben egyes helyeken a közösségi élet nem erősödött meg.\n\n• **A 2027-es támogatások összevetése** A 2027-es költségvetés kevesebb felekezeti forrást tartalmaz, de Heidl szerint a választási év miatt rendkívüli 2026-os keret nem megfelelő viszonyítási pont. A korábbi nagy beruházások közül több is befejeződött.\n\n• **Normatívák és igazságos elosztás** Heidl cáfolta, hogy az egyházak általánosan kétszeres normatívát kaptak volna: az év közben más közfeladatot ellátó intézményeknek juttatott többlet után az egyházi intézmények utólag részesültek kiegészítésben. Szerinte világos szabályokkal kell biztosítani az arányos elosztást, miközben a történelmi egyházak kulturális, oktatási és örökségvédelmi szerepe különleges jelentőségű.\n\n• **Enyhülő bizalmatlanság az új kormánnyal szemben** Heidl tapasztalatai szerint az egyházi vezetők egy részénél a személyével és a Tisza-kormánnyal kapcsolatos előítéletek a találkozások során mérséklődnek. Úgy véli, egyesek az igazságosabb forráselosztást és az állam, illetve az egyház szétválasztását tévesen üldöztetésként értelmezik.",
     "importance_score": 38.0,
-    "top_rank": 50,
+    "top_rank": 51,
     "is_top_hero": false,
     "is_top_list": true,
     "synth_links": [
@@ -3467,7 +3502,7 @@
     "lead_hu": "December közepén éri el aktivitásának csúcsát a Geminidák, amelynek meteorjai derült, sötét égbolton különösen jól megfigyelhetők. A maximum december 14-én délután várható, de az esti és éjszakai órákban is érdemes az eget figyelni.",
     "content_hu": "• **A raj aktivitása** A Geminidák december 4. és 20. között figyelhető meg, legnagyobb aktivitása pedig december 14-én, várhatóan 15 órakor lesz. Az esti órákban már megkezdhető a megfigyelés.\n\n• **Várható látvány** Kedvező körülmények között óránként akár 100–120 meteor is feltűnhet. A raj tagjai mintegy 35 kilométeres másodpercenkénti sebességgel érkeznek, és közülük sok fényes nyomot hagy.\n\n• **Megfigyelési körülmények** A Hold várhatóan este 21 óra körül lenyugszik, így az éjszaka hátralévő részében kevésbé zavarja a halványabb meteorok észlelését. A legjobb esélyt a tiszta égbolt, a városi fényektől távoli helyszín és a szabad szemmel végzett megfigyelés adja.",
     "importance_score": 35.0,
-    "top_rank": 51,
+    "top_rank": 52,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3506,7 +3541,7 @@
     "lead_hu": "Pogány Judit az Örkény Színház közösségi oldalán közzétett videóban beszélt arról, hogyan tölti az ünnepeket. A 82 éves színésznőnek ma már nem fontos a karácsonyi dekoráció és a faállítás.",
     "content_hu": "• **Az ünneplés megváltozott** Pogány Judit szerint a karácsony akkor kapott nagyobb szerepet az életében, amikor fia és unokái még gyerekek voltak; ma már mindannyian felnőttek.\n\n• **Egyszerű ünnep** A színésznő általában egyedül tölti a karácsonyt, és nem díszíti fel az otthonát, illetve karácsonyfát sem állít. Legfeljebb egy gyertyát gyújt.\n\n• **Nevelőanyja szerepe** Korábban azért tartotta fontosnak a családi karácsonyt, mert nevelőanyja számára jelentős volt az ünnep; akkor fenyőfa, ajándékok és ünnepi étel is része volt a készülődésnek.\n\n• **A nyugalmat választja** Pogány Judit elmondása szerint szeret egyedül lenni, az ünnepnapon pihen és csendben marad. Mások karácsonyi szokásait tiszteletben tartja.",
     "importance_score": 35.0,
-    "top_rank": 52,
+    "top_rank": 53,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3545,7 +3580,7 @@
     "lead_hu": "Régészek megtalálták Szahuré fáraó valódi sírkamráját az egyiptomi Abuszírban álló piramisban. A kamrát korábban több méternyi törmelék takarta, és csaknem két évszázadon át másik helyiséget tartottak az uralkodó nyughelyének.",
     "content_hu": "• **A sírkamra helye** A kutatók az abuszíri piramisban, a korábban sírkamrának vélt helyiségtől nyugatra, a törmelék alatt azonosították Szahuré valódi nyughelyét.\n\n• **A korábbi tévedés** John Perring egyiptológus a 19. században egy előkamrát azonosított a fáraó sírkamrájaként.\n\n• **A feltárás előzményei** A piramis belsejének kutatását, restaurálását és megóvását célzó program 2019-ben indult; azóta több addig ismeretlen kamrát és átjárót is felfedeztek.\n\n• **A kamra mérete és állapota** A hozzávetőleg 32 négyzetméteres helyiség a jelenleg ismert legnagyobb sírkamra az 5. és 6. dinasztia uralkodói közül. Több mészkőgerenda, valamint a nyugati fal és az északi fal egy része fennmaradt.\n\n• **A szarkofág nyomai** A feltárás során egy bazitból készült szarkofág nagyobb darabjait találták meg, és arra utaló jeleket is észleltek, hogy a sírt korábban megbolygatták.",
     "importance_score": 35.0,
-    "top_rank": 53,
+    "top_rank": 54,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3584,7 +3619,7 @@
     "lead_hu": "A szabadkai felső ügyészség hét embert vádol azzal, hogy Oroszországból robbanóanyagokat és drónokat juttattak Szerbiába, majd onnan uniós országokba. A BIRN értesülései szerint a vádirat a Magyarkanizsa közelében, a Török Áramlat vezeték mellett talált robbanóanyag ügyére is kiterjedhet.",
     "content_hu": "• **Hét vádlott** A 30 és 69 év közötti emberek a gyanú szerint 2025 decembere és 2026 októbere között szervezték a robbanóanyagok és drónok Oroszországból Szerbiába, majd az Európai Unió tagállamaiba történő továbbítását.\n\n• **Többféle bűncselekmény gyanúja** Az ügyészség illegális fegyver- és robbanóanyag-előállítással, birtoklással és szállítással, valamint bűncselekmény elkövetésére irányuló szervezkedéssel vádolja őket. Két vádlottal szemben további vádak is szerepelnek: egyikük ellen okirat-hamisítás, másikuk ellen kábítószer birtoklása miatt.\n\n• **Magyarkanizsai szál** A BIRN értesülése szerint a vádirat az április 5-én, a Török Áramlat magyarországi földgázellátást is biztosító szerbiai szakaszának közelében talált robbanóanyag ügyére is kiterjedhet. A lelet egy héttel a magyar országgyűlési választás előtt került elő, és politikai visszhangot váltott ki.\n\n• **Intézkedések a vádlottakkal szemben** Az ügyészség hat ember előzetes letartóztatásának meghosszabbítását, a hetedik gyanúsított letartóztatását pedig indítványozta.",
     "importance_score": 35.0,
-    "top_rank": 54,
+    "top_rank": 55,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3622,36 +3657,6 @@
     "title_hu": "Két másodperccel a vonat érkezése előtt mentettek ki egy motorost a sínekről",
     "lead_hu": "December 2-án a vietnámi Da Nangban egy motoros a leengedett sorompónak ütközött, majd eszméletlenül a sínekre zuhant. Egy arra járó férfi a közeledő vonat előtt két másodperccel húzta biztonságba.",
     "content_hu": "• **A baleset Da Nangban történt:** a 60 éves motoros nagy sebességgel nekihajtott a leengedett vasúti sorompónak, és a vágányokra esett.\n\n• **Egy 59 éves férfi mentette meg:** a szemtanú a sínekhez rohant, és a kamerafelvételek szerint két másodperccel a vonat áthaladása előtt lehúzta a sérültet a vágányokról.\n\n• **A vonatot már nem lehetett időben megállítani:** a vezető dudált és vészfékezett, de a szerelvény továbbhaladt a helyszínen.\n\n• **A motoros túlélte a balesetet:** három bordája eltört, emellett könnyebb fej-, orr- és lábsérüléseket szenvedett.",
-    "importance_score": 35.0,
-    "top_rank": 55,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_b1df29fd96",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/fda69e96-f5f4-4199-9fd9-6a273485462e.jpg",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "HVG - Itthon",
-        "title": "Szétszedték az erdei bútorokat Normafán, majd tüzet raktak belőle",
-        "link": "https://hvg.hu/itthon/20261207_normafa-erdei-butor-tuz"
-      },
-      {
-        "source": "Telex - Belföld",
-        "title": "Ismeretlenek a tölgyfa padokból raktak tüzet a Normafán",
-        "link": "https://telex.hu/belfold/2026/12/07/normafa-vandalok-tuz"
-      }
-    ],
-    "published_at": 1796672520,
-    "title_hu": "Szétszedték az erdei bútorokat Normafán, majd tüzet raktak belőle",
-    "lead_hu": "A kár százezres nagyságrendű, keresik az elkövetőket.",
-    "content_hu": "A kár százezres nagyságrendű, keresik az elkövetőket.",
     "importance_score": 35.0,
     "top_rank": 56,
     "is_top_hero": false,
@@ -6073,7 +6078,7 @@
     "title_hu": "Tízmilliárdos fejlesztéssel javítanák a kórházi étkeztetést",
     "lead_hu": "A közétkeztetés megújítására tízmilliárd forintos többletforrást terveznek fordítani, miközben 2027. április 30-ig több mint ezer konyhát ellenőriznek. A program részeként nyilvános minősítési rendszert vezetnek be, és közzéteszik több ezer közétkeztetési szerződés fő adatait.",
     "content_hu": "• **Tízmilliárdos többletforrás** A Hugonnai Vilma-program keretében frissebb és változatosabb ételeket, jobb tápértéket, valamint korszerűbb konyhai és tálalási körülményeket szeretnének biztosítani.\n\n• **Több mint ezer konyha vizsgálata** Hegedűs Zsolt egészségügyi miniszter közlése szerint 2027. április 30-ig több mint ezer közétkeztető konyhát ellenőriznek. A vizsgálatok az élelmiszer-biztonságra, a higiéniára, az ételek tápértékére és a speciális étrendek biztosítására is kiterjednek.\n\n• **Nyilvános minősítések** A konyhák arany-, ezüst- vagy bronzbesorolást kaphatnak. A hiányosságokat feltáró intézményeknek 60 napjuk lesz a szükséges intézkedések megtételére.\n\n• **Decemberben indult a mintaprogram** A kezdeményezésben 23 intézmény vesz részt, köztük hat kórház. A tapasztalatokat az országos minőségi követelmények kidolgozásához használják fel.\n\n• **Szerződéses adatok közzététele** Nyilvánosságra hozzák a 2021 és 2026 között megkötött közel 8500 közétkeztetési szerződés főbb adatait.",
-    "importance_score": 23.0,
+    "importance_score": 20.0,
     "top_rank": 117,
     "is_top_hero": false,
     "is_top_list": true,
@@ -6116,7 +6121,7 @@
     "title_hu": "Két év után is nyitott kérdések övezik a romániai választás érvénytelenítését",
     "lead_hu": "A román alkotmánybíróság 2024-ben, a második forduló előtt érvénytelenítette az elnökválasztást, amelynek első fordulóját Călin Georgescu nyerte. Nicușor Dan államfő orosz dezinformációs műveletekről beszélt, de a körülményeket részletező jelentést továbbra sem hozták nyilvánosságra.",
     "content_hu": "• **Érvénytelenített választás:** A román alkotmánybíróság 2024-ben a második forduló előtt semmisítette meg az elnökválasztás eredményét; az első fordulóban Călin Georgescu végzett az élen.\n\n• **Orosz befolyás gyanúja:** Nicușor Dan december 3-án azt mondta, Georgescunak kapcsolatai voltak Oroszországgal, és orosz dezinformációs műveletek zajlottak a választás előtt, illetve a kampány során. Az államfő nem ismertetett további részleteket.\n\n• **Elmaradt jelentés:** Dan másfél éve ígéri a választás érvénytelenítésének körülményeit összegző dokumentum nyilvánosságra hozatalát, de az még nem jelent meg.\n\n• **Folyamatban lévő ügyek:** Georgescu három büntetőügyben került bíróság elé; egyik perében egy román zsoldosvezérrel együtt szerepel. Októberben vádat emeltek az egyik fontos TikTok-támogatója ellen.\n\n• **Vita a beavatkozásról:** Az AUR egy több mint négyszáz oldalas dokumentumban vitatta az orosz beavatkozásra vonatkozó állításokat.",
-    "importance_score": 23.0,
+    "importance_score": 20.0,
     "top_rank": 118,
     "is_top_hero": false,
     "is_top_list": true
