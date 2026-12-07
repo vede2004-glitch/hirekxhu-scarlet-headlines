@@ -1,9 +1,7 @@
 import { Analytics } from "@vercel/analytics/react";
 import { SpeedInsights } from "@vercel/speed-insights/react";
 import { useTheme } from "@/lib/theme";
-import { initDomainLang } from "@/lib/lang";
 import { HU_ORIGIN } from "@/lib/domains";
-import { getDomainLang } from "@/lib/domain.functions";
 import { hydrateLiveNews, refreshNews } from "@/lib/news-live";
 import { getLiveNews } from "@/lib/news-live.functions";
 import { Toaster } from "@/components/ui/sonner";
@@ -85,11 +83,8 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
   loader: async ({ location }) => {
     // Csak a szerveroldali első betöltéskor: a friss hírek már a HTML-ben érkeznek.
-    const [domainLang, liveNews] = await Promise.all([
-      getDomainLang(),
-      typeof window === "undefined" ? getLiveNews().catch(() => null) : Promise.resolve(null),
-    ]);
-    return { domainLang, path: location.pathname, liveNews };
+    const liveNews = typeof window === "undefined" ? await getLiveNews().catch(() => null) : null;
+    return { path: location.pathname, liveNews };
   },
   head: ({ loaderData }) => {
     const path = loaderData?.path ?? "/";
@@ -154,7 +149,6 @@ function RootShell({ children }: { children: ReactNode }) {
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
   const loaderData = Route.useLoaderData();
-  initDomainLang(loaderData?.domainLang ?? null);
   hydrateLiveNews(loaderData?.liveNews);
   useTheme();
   // A böngésző a kiszolgált, legfrissebb hír-adatokat kapja meg – gyorsítótár nélkül.
