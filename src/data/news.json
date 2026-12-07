@@ -801,7 +801,7 @@
     "category": "Gazdaság",
     "image": "https://cdn.baon.hu/2026/12/XHy-MkRTd1i9jlsnsv_DpIN_tql-ouPFRL7HBVxBfUw/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1rcGkvaW1hZ2VzLzIwMjYvMTIvMDcvODVjYzc3YTYwNjAwODM0NjhhY2Q2OGFlNDBlM2U2YzBiZmUyNzQzOTMzNGE2YjQyZDdlOWM5N2RjYjEyZDMzOQ.jpg",
     "is_synthesized": false,
-    "sources_count": 7,
+    "sources_count": 8,
     "sources": [
       {
         "source": "BAON (Bács-Kiskun)",
@@ -837,13 +837,18 @@
         "source": "DUOL (Dunaújváros)",
         "title": "612 forint volt, 407 lett, kedden akár 571 is lehet: mi történik a margarinnal az árrésstop után?",
         "link": "https://www.duol.hu/orszag-vilag/2026/12/arresstop-utan-mi-tortenik-az-arakkal?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "HEOL (Heves)",
+        "title": "612 forint volt, 407 lett, kedden akár 571 is lehet: mi történik a margarinnal az árrésstop után?",
+        "link": "https://www.heol.hu/orszag-vilag/2026/12/arresstop-utan-mi-tortenik-az-arakkal?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
       }
     ],
     "published_at": 1796669721,
     "title_hu": "612 forint volt, 407 lett, kedden akár 571 is lehet: mi történik a margarinnal az árrésstop után?",
     "lead_hu": "Megszűnik az árrésstop: a margarin akár 50%-kal drágulhat, de a láncok óvatosak az emeléssel....",
     "content_hu": "Megszűnik az árrésstop: a margarin akár 50%-kal drágulhat, de a láncok óvatosak az emeléssel.",
-    "importance_score": 85.0,
+    "importance_score": 95.0,
     "top_rank": 8,
     "is_top_hero": false,
     "is_top_list": true
@@ -1163,6 +1168,62 @@
     ]
   },
   {
+    "group_id": "group_329d091664",
+    "tags": [
+      "jysk",
+      "termekvisszahivas",
+      "azbeszt",
+      "karacsonyi-dekoracio"
+    ],
+    "fingerprint": "cd46c4b7b49ddbedcc7c2a158dfdd455",
+    "synth_links": [
+      "https://index.hu/belfold/2026/12/07/termekvisszahivas-jysk-azbeszt-karacsonyi-mano/",
+      "https://nlc.hu/otthon/20261207/azbesztet-talaltak-a-jysk-karacsonyi-manojaban-visszahivjak/lsd2ncq",
+      "https://telex.hu/gazdasag/2026/12/07/azbeszttartalmu-karacsonyi-manot-hiv-vissza-a-jysk-butoraruhaz-larvikit-homok-krizotil",
+      "https://www.veol.hu/helyi-kozelet/2026/12/karacsonyi-mano-jysk-azbeszt?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+    ],
+    "category": "Általános",
+    "image": "https://assets.telex.hu/images/20261207/1796661979-temp-92mah1cnkqfg0olcdde_cimlap-normal.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 5,
+    "sources": [
+      {
+        "source": "Index - Címlap",
+        "title": "Azbeszttel szennyezett karácsonyi manót hívott vissza a JYSK",
+        "link": "https://index.hu/belfold/2026/12/07/termekvisszahivas-jysk-azbeszt-karacsonyi-mano/"
+      },
+      {
+        "source": "Telex - Belföld",
+        "title": "Azbeszttartalmú karácsonyi manót hív vissza a Jysk",
+        "link": "https://telex.hu/gazdasag/2026/12/07/azbeszttartalmu-karacsonyi-manot-hiv-vissza-a-jysk-butoraruhaz-larvikit-homok-krizotil"
+      },
+      {
+        "source": "NLC (Nők Lapja Café)",
+        "title": "Azbesztet találtak a JYSK karácsonyi dekorációjában, azonnal visszahívják a terméket",
+        "link": "https://nlc.hu/otthon/20261207/azbesztet-talaltak-a-jysk-karacsonyi-manojaban-visszahivjak/lsd2ncq"
+      },
+      {
+        "source": "VEOL (Veszprém)",
+        "title": "Azbesztet találtak a Jysk karácsonyi manójában, visszahívják a terméket",
+        "link": "https://www.veol.hu/helyi-kozelet/2026/12/karacsonyi-mano-jysk-azbeszt?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "HEOL (Heves)",
+        "title": "Azbesztriadó! Azonnal visszahívták a népszerű áruház karácsonyi dekorációját",
+        "link": "https://www.heol.hu/helyi-kozelet/2026/12/jysk-termekvisszahivas-karacsonyi-mano-veszelyes?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1796667180,
+    "title_hu": "Azbeszt miatt visszahívja a JYSK a LARVIKIT karácsonyi manót",
+    "lead_hu": "A JYSK visszahívja a 6112251 cikkszámú LARVIKIT karácsonyi manót, miután krizotilt mutattak ki a figura homoktöltetében. A vásárlókat arra kérik, hogy ne használják tovább a terméket, és vigyék vissza valamelyik áruházba, ahol visszakapják az árát.",
+    "content_hu": "• **Az érintett termék** a 6112251 cikkszámú LARVIKIT manó, amelyet 2024. szeptember 1. és 2026. november 30. között értékesítettek. A cikkszám a termék címkéjén vagy az alján lévő matricán található.\n\n• **Azbesztet találtak a töltetben.** A homokban természetes eredetű krizotilt, más néven fehér azbesztet azonosítottak. A töltet műanyag tasakban van, de a figura sérülése esetén fennállhat az anyaggal való érintkezés veszélye.\n\n• **A terméket használat nélkül kell visszavinni.** A JYSK útmutatása szerint a manót két műanyag zacskóba kell tenni, mindkettőt le kell zárni, majd vissza kell vinni egy áruházba.\n\n• **A vételár blokk nélkül is visszajár.** A visszatérítés akkor is igényelhető, ha a cikkszám már nem olvasható a terméken.\n\n• **A 2026-os, 6112322 cikkszámú változat nem érintett.** A JYSK tájékoztatása szerint ez másik gyárban, eltérő alapanyagokból készült, és biztonságos.",
+    "importance_score": 65.0,
+    "top_rank": 14,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_5365fc2f39",
     "tags": [
       "nvb",
@@ -1215,7 +1276,7 @@
     "lead_hu": "A Nemzeti Választási Bizottság nem hitelesítette a fizetéskor megjelenő borravalókérés betiltására irányuló népszavazási kérdést. A testület szerint az ügy uniós szabályozást is érint, a megfogalmazás pedig nem kellően egyértelmű.",
     "content_hu": "• **Az NVB hétfőn elutasította a kezdeményezést:** a testület nem hitelesítette azt a kérdést, amely a vendéglátóhelyeken, elektronikus fizetéskor a POS-terminálon megjelenő borravalókérés megtiltásáról szólt.\n\n• **A szabályozás uniós hatáskört is érinthet:** az NVB indoklása szerint a cél eléréséhez az uniós előírások megváltoztatására is szükség lehet, ilyen módosításra pedig az uniós intézmények jogosultak.\n\n• **A kérdés megfogalmazása többféleképpen értelmezhető:** nem volt világos, hogy a tilalom csak a különálló kijelzőkre vagy a terminál saját képernyőjén, elkülönített nézetben megjelenő kérésre is vonatkozna-e.\n\n• **A döntés ellen még lehet jogorvoslatot kérni:** az NVB határozata nem jogerős, a Kúriához 15 napon belül lehet fordulni.",
     "importance_score": 65.0,
-    "top_rank": 14,
+    "top_rank": 15,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1271,7 +1332,7 @@
     "lead_hu": "Hétfőre virradóra robbanás rongált meg egy ötlakásos társasházat Budapest XIX. kerületében, a Kisviola utcában. Egy embert a romok alól mentettek ki, a mentők a helyszínen látták el.",
     "content_hu": "• **A robbanás helyszíne** Budapest XIX. kerületében, a Kisviola utcában álló ötlakásos társasház volt; az eset hétfőre virradóra történt, és egy házrész romba dőlt.\n\n• **Egy embert kimentettek a romok alól**; a sérültet a mentők a helyszínen látták el.\n\n• **A mentést követően is vizsgálják a területet**: a katasztrófavédelem keresőkutyát vet be, a gáz- és áramszolgáltató szakembereit is a helyszínre hívták, a környéket lezárták.\n\n• **Két lakás vált lakhatatlanná**: a robbanással érintett lakás melletti fal kidőlt, az ott élő öt embernek átmeneti elhelyezésre van szüksége. A többi lakás lakói rokonoknál oldják meg az elhelyezésüket.",
     "importance_score": 63.0,
-    "top_rank": 15,
+    "top_rank": 16,
     "is_top_hero": false,
     "is_top_list": true,
     "synth_links": [
@@ -1324,7 +1385,7 @@
     "lead_hu": "Egymásnak ütközött két autó Zalaegerszegen....",
     "content_hu": "Egymásnak ütközött két autó Zalaegerszegen.",
     "importance_score": 58.0,
-    "top_rank": 16,
+    "top_rank": 17,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1375,7 +1436,7 @@
     "lead_hu": "A Pécsi Ellátó Központ 36 munkatársa hétfőn egynapos sztrájkot tartott. A fenntartó tiszteletben tartja a dolgozók munkabeszüntetéshez való jogát, miközben gondoskodott a legfontosabb szolgáltatások működéséről.",
     "content_hu": "• **Harminchat dolgozó sztrájkolt hétfőn**: a Pécsi Ellátó Központ munkatársai az alacsony bérekkel, a cafeteriajuttatás hiányával és az elavult eszközökkel indokolták az egynapos munkabeszüntetést.\n\n• **A fenntartó tiszteletben tartja a munkavállalók jogát**: az önkormányzat tudomásul vette a dolgozók által jelzett problémákat, és fontosnak nevezte a lakosságot közvetlenül érintő alapvető szolgáltatások fenntartását.\n\n• **A gyermekétkeztetés és a lakásügyek korlátozottan működtek**: az online szülői felület elérhető maradt, a személyes befizetést viszont szüneteltették. A sürgős önkormányzati bérlakásügyek kezelésére telefonos ügyeletet tartottak fenn.\n\n• **A sürgős intézményi jelzésekben a városháza is közreműködött**: az önkormányzat főosztályai elektronikus úton, a szoc.igazgatas@ph.pecs.hu címen nyújtottak segítséget.\n\n• **A halasztható feladatokat a sztrájk után pótolják**: az egyéb megkereséseket a következő munkanapon továbbították az illetékes munkatársaknak, az elmaradt ügyintézést pedig ekkor végezték el.",
     "importance_score": 58.0,
-    "top_rank": 17,
+    "top_rank": 18,
     "is_top_hero": false,
     "is_top_list": true,
     "synth_links": [
@@ -1433,7 +1494,7 @@
     "lead_hu": "A Fidesz Ruszin-Szendi Romuluszt tette felelőssé a csádi katonai szerepvállalás kezdeményezéséért, miközben sajtóértesülések Orbán Gáspár koordináló szerepéről szóló kormányzati iratokat ismertettek. A 2023-as parlamenti jóváhagyás a beszámolók szerint nem a folyamat kezdete, hanem annak egyik későbbi állomása volt.",
     "content_hu": "• **A Fidesz Ruszin-Szendit okolja** A párt állítása szerint a volt vezérkari főnök vetette fel a politikai vezetésnek a csádi, illetve más afrikai katonai szerepvállalást. Orbán Gáspárt utasításokat végrehajtó katonaként mutatták be, Magyar Pétert pedig azzal vádolták, hogy kérdéseivel eltereli a figyelmet Ruszin-Szendi felelősségéről.\n\n• **A Fidesz a titkosszolgálatok eredményeire és emberéletekre hivatkozott** A párt szerint Magyar Péter videója veszélyeztetheti a magyar szolgálatok korábbi eredményeit, nemzetközi tekintélyét és emberéleteket. A Fidesz arra is emlékeztetett, hogy az Országgyűlés 2023. november 6-án szavazott a misszióról.\n\n• **Iratok Orbán Gáspár koordináló szerepét jelzik** A 444 által ismertetett kormányzati dokumentumok szerint Orbán Gáspár tagja volt a 2392/2023-as határozattal létrehozott Afrika Munkacsoportnak, és közreműködött az előkészítés összehangolásában. A beszámoló alapján bizonyos folyamatok az ő jóváhagyásától függtek. A HVG korábbi ismertetése századosként a misszió tényleges irányításában és egy teve-mintagazdaság vezetésében is szerepet tulajdonított neki.\n\n• **A parlamenti határozat nem az előkészítés kezdetét jelentette** A képviselők 2023. november 6-án 143 igen, 30 nem szavazattal és két tartózkodással legfeljebb 200 katona csádi szolgálatát engedélyezték; a váltás időszakára 400 fős felső létszámot szabtak meg. A 444 szerint ez a Magyar Honvédség első kétoldalú missziója lett volna, de a jóváhagyás előtt már kormányzati utakra került sor, és több százmillió forintot fordítottak csádi projektekre. A teljes ráfordítás a lap szerint megközelítette a négymilliárd forintot, miközben a tervezett katonai művelet nem valósult meg.\n\n• **Magyar Péter Orbán Gáspár felhatalmazásáról érdeklődött** Azt kérdezte, kikkel tartotta a kapcsolatot Orbán Viktor fia, milyen megbízás alapján és milyen céllal járt el, továbbá a Hatvanpusztára szánt teveborjakról is beszélt. Egy másik beszámoló szerint azt ígérte, hogy a misszió ügyének részletei később tisztázódnak.\n\n• **Ruszin-Szendi vitatta a neki tulajdonított kezdeményező szerepet** Korábban azt mondta, hogy a tervezés kikerült a vezérkar hatásköréből, és a Karmelitába került. A szerinte valótlan, jó hírnevét sértő kijelentések miatt jogi lépéseket helyezett kilátásba.",
     "importance_score": 58.0,
-    "top_rank": 18,
+    "top_rank": 19,
     "is_top_hero": false,
     "is_top_list": true,
     "synth_links": [
@@ -1491,7 +1552,7 @@
     "lead_hu": "Az LG Energy Solution vasárnap hajnalban támadást észlelt informatikai rendszereiben, ezért világszerte felfüggesztette a termelést. A dél-koreai akkumulátorgyártó hatósági bejelentést tett, és az ellenőrzések után fokozatosan indítaná újra üzemeit.",
     "content_hu": "• **Világszerte szünetel a gyártás** – Az LG Energy Solution hétfőn közölte, hogy a további károk megelőzésére valamennyi hazai és külföldi üzemében leállította a termelést.\n\n• **Vasárnap hajnalban észlelték a támadást** – A vállalat informatikai hálózatát érő külső behatolás gyanúja miatt lekapcsolta a hálózatait. Az esetet jelezte az illetékes hatóságoknak, és vizsgálja a körülményeket, valamint a lehetséges károkat.\n\n• **Több LG-vállalat felhőrendszere érintett lehet** – Az LG CNS, a csoport informatikai szolgáltatója, több társaság felhőalapú rendszereiben észlelt gyanús jeleket. Az érintett rendszereket leállították, a dolgozói hozzáféréseket ideiglenesen korlátozták; egyes rendszerek helyreálltak. Személyes vagy ügyféladatok kiszivárgását nem igazolták.\n\n• **A kiesés a bevétel jelentős részét érintheti** – Az érintett létesítmények a vállalat tavalyi, 23,6 billió vonos árbevételének csaknem egyharmadát adták. A cég nem nevezte meg, mely gyárakat érintette közvetlenül az incidens. Üzemei Dél-Koreában, az Egyesült Államokban, Kínában, Lengyelországban és Kanadában működnek.\n\n• **Biztonsági vizsgálatok után indulhat újra a termelés** – Az újraindítás időpontját nem közölték. A vállalat éjjel-nappal működő válságkezelő csapatot állított fel, és a gyárak ellenőrzését követően fokozatosan állítaná helyre a termelést.\n\n• **A cég fontos autóipari beszállító** – Az LG Energy Solution többek között a Tesla, a General Motors és a Hyundai számára is gyárt akkumulátorokat. A hírek nyomán részvénye napközben több mint 5 százalékot veszített értékéből a szöuli tőzsdén.",
     "importance_score": 58.0,
-    "top_rank": 19,
+    "top_rank": 20,
     "is_top_hero": false,
     "is_top_list": true,
     "synth_links": [
@@ -1501,57 +1562,6 @@
       "https://transtelex.ro/gazdasag/2026/12/07/kibertamadas-erte-az-lg-t-vilagszerte-leallt-a-gyartas",
       "https://www.portfolio.hu/gazdasag/20261207/sulyos-kibertamadas-erte-az-akkumulatoripari-oriast-vilagszerte-lealltak-a-gyarai-881764"
     ]
-  },
-  {
-    "group_id": "group_329d091664",
-    "tags": [
-      "jysk",
-      "termekvisszahivas",
-      "azbeszt",
-      "karacsonyi-dekoracio"
-    ],
-    "fingerprint": "cd46c4b7b49ddbedcc7c2a158dfdd455",
-    "synth_links": [
-      "https://index.hu/belfold/2026/12/07/termekvisszahivas-jysk-azbeszt-karacsonyi-mano/",
-      "https://nlc.hu/otthon/20261207/azbesztet-talaltak-a-jysk-karacsonyi-manojaban-visszahivjak/lsd2ncq",
-      "https://telex.hu/gazdasag/2026/12/07/azbeszttartalmu-karacsonyi-manot-hiv-vissza-a-jysk-butoraruhaz-larvikit-homok-krizotil",
-      "https://www.veol.hu/helyi-kozelet/2026/12/karacsonyi-mano-jysk-azbeszt?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-    ],
-    "category": "Általános",
-    "image": "https://assets.telex.hu/images/20261207/1796661979-temp-92mah1cnkqfg0olcdde_cimlap-normal.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 4,
-    "sources": [
-      {
-        "source": "Index - Címlap",
-        "title": "Azbeszttel szennyezett karácsonyi manót hívott vissza a JYSK",
-        "link": "https://index.hu/belfold/2026/12/07/termekvisszahivas-jysk-azbeszt-karacsonyi-mano/"
-      },
-      {
-        "source": "Telex - Belföld",
-        "title": "Azbeszttartalmú karácsonyi manót hív vissza a Jysk",
-        "link": "https://telex.hu/gazdasag/2026/12/07/azbeszttartalmu-karacsonyi-manot-hiv-vissza-a-jysk-butoraruhaz-larvikit-homok-krizotil"
-      },
-      {
-        "source": "NLC (Nők Lapja Café)",
-        "title": "Azbesztet találtak a JYSK karácsonyi dekorációjában, azonnal visszahívják a terméket",
-        "link": "https://nlc.hu/otthon/20261207/azbesztet-talaltak-a-jysk-karacsonyi-manojaban-visszahivjak/lsd2ncq"
-      },
-      {
-        "source": "VEOL (Veszprém)",
-        "title": "Azbesztet találtak a Jysk karácsonyi manójában, visszahívják a terméket",
-        "link": "https://www.veol.hu/helyi-kozelet/2026/12/karacsonyi-mano-jysk-azbeszt?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1796667180,
-    "title_hu": "Azbeszt miatt visszahívja a JYSK a LARVIKIT karácsonyi manót",
-    "lead_hu": "A JYSK visszahívja a 6112251 cikkszámú LARVIKIT karácsonyi manót, miután krizotilt mutattak ki a figura homoktöltetében. A vásárlókat arra kérik, hogy ne használják tovább a terméket, és vigyék vissza valamelyik áruházba, ahol visszakapják az árát.",
-    "content_hu": "• **Az érintett termék** a 6112251 cikkszámú LARVIKIT manó, amelyet 2024. szeptember 1. és 2026. november 30. között értékesítettek. A cikkszám a termék címkéjén vagy az alján lévő matricán található.\n\n• **Azbesztet találtak a töltetben.** A homokban természetes eredetű krizotilt, más néven fehér azbesztet azonosítottak. A töltet műanyag tasakban van, de a figura sérülése esetén fennállhat az anyaggal való érintkezés veszélye.\n\n• **A terméket használat nélkül kell visszavinni.** A JYSK útmutatása szerint a manót két műanyag zacskóba kell tenni, mindkettőt le kell zárni, majd vissza kell vinni egy áruházba.\n\n• **A vételár blokk nélkül is visszajár.** A visszatérítés akkor is igényelhető, ha a cikkszám már nem olvasható a terméken.\n\n• **A 2026-os, 6112322 cikkszámú változat nem érintett.** A JYSK tájékoztatása szerint ez másik gyárban, eltérő alapanyagokból készült, és biztonságos.",
-    "importance_score": 55.0,
-    "top_rank": 20,
-    "is_top_hero": false,
-    "is_top_list": true
   },
   {
     "group_id": "group_496e5c6b08",
@@ -4752,46 +4762,6 @@
     ]
   },
   {
-    "group_id": "group_111a8b0101",
-    "slug": "schmidt-maria-a-terror-haza-knyveinek-elmarado-forgalmarol-kerdezett-111a8b",
-    "tags": [
-      "schmidt-maria",
-      "terror-haza",
-      "tarr-zoltan",
-      "konyvkiadas"
-    ],
-    "fingerprint": "09e7690346f96fb0b111dfe2b953223b",
-    "category": "Politika",
-    "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/eeb1554a-9587-49b4-b616-2a72d20d92bd.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "HVG - Gazdaság",
-        "title": "Schmidt Mária félti az államot, hogy nem lesz elég pénz a Terror Háza Múzeum könyveiből",
-        "link": "https://hvg.hu/gazdasag/20261207_schmidt-maria-terror-haza-muzeum-konyv-bevetel"
-      },
-      {
-        "source": "Index - Címlap",
-        "title": "Schmidt Mária szerint az állam is bukhat azon, hogy nem árulják a Terror Háza könyveit",
-        "link": "https://index.hu/belfold/2026/12/07/schmidt-maria-terror-haza-muzeum-koltsegvetes-miniszter-konyv-eladas/"
-      }
-    ],
-    "published_at": 1796648700,
-    "title_hu": "Schmidt Mária a Terror Háza könyveinek elmaradó forgalmáról kérdezett",
-    "lead_hu": "Schmidt Mária közösségi oldalán arról érdeklődött, mekkora bevételtől eshet el az állam, mert a Terror Háza Múzeum könyvei továbbra sem kaphatók. A múzeumot működtető alapítvány 2025-ös beszámolója 875 millió forint árbevételt rögzített.",
-    "content_hu": "• **Schmidt Mária kérdése** A Terror Háza Múzeum korábbi igazgatója egy miniszterhez fordult a közösségi médiában, és az intézmény könyveinek elérhetetlenségéből eredő állami bevételkiesésről érdeklődött. A címzett személyét nem nevezte meg; a múzeum felügyelete miatt a sajtó Tarr Zoltánt tartja lehetséges címzettnek.\n\n• **A 2025-ös pénzügyi adatok** A múzeumot működtető alapítvány beszámolója szerint az árbevétel 875 millió forint volt. Ebből 788 millió forint a belépőkből, 83 millió forint pedig a vállalkozási tevékenységből származott, amelybe a könyvkiadás is beletartozik.\n\n• **Az alapítvány támogatása** A 83 millió forintos vállalkozási bevétel az alapítvány 6 milliárd 956 millió forintos támogatásának 0,85 százalékát tette ki; a támogatás jelentős része állami forrásból érkezett.",
-    "importance_score": 28.0,
-    "top_rank": 96,
-    "is_top_hero": false,
-    "is_top_list": true,
-    "synth_links": [
-      "https://hvg.hu/gazdasag/20261207_schmidt-maria-terror-haza-muzeum-konyv-bevetel",
-      "https://index.hu/belfold/2026/12/07/schmidt-maria-terror-haza-muzeum-koltsegvetes-miniszter-konyv-eladas/"
-    ]
-  },
-  {
     "group_id": "group_1b202cf0c6",
     "tags": [
       "altalanos"
@@ -4817,7 +4787,7 @@
     "lead_hu": "Mindössze másfél perce állt a munkaterületet biztosító teherautó az autópályán, amikor egy furgon fékezés nélkül belerohant....",
     "content_hu": "Mindössze másfél perce állt a munkaterületet biztosító teherautó az autópályán, amikor egy furgon fékezés nélkül belerohant.",
     "importance_score": 28.0,
-    "top_rank": 97,
+    "top_rank": 96,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4847,7 +4817,7 @@
     "lead_hu": "​Csőstül jön a baj! Újabb baleset történt, ezúttal a Balaton közelébe siettek a hatóságok.",
     "content_hu": "​Csőstül jön a baj! Újabb baleset történt, ezúttal a Balaton közelébe siettek a hatóságok.",
     "importance_score": 28.0,
-    "top_rank": 98,
+    "top_rank": 97,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4883,12 +4853,52 @@
     "lead_hu": "Gadi Ejzenkot szerint előbb egy új, rendkívüli helyzetre szánt kormányt kell létrehozni Izraelben, és csak ezt követően folytatódhatnak a kabinet bővítéséről szóló egyeztetések. A nemzeti egységkormány terve nem kapott elegendő támogatást, az ultraortodox pártokkal pedig még nincs megállapodás.",
     "content_hu": "• **A kormányalakítás terve** Ejzenkot vasárnap este arról beszélt, hogy első lépésként szükségkormányt állítana fel, majd annak megerősödése után tárgyalna a kabinet szélesítéséről.\n\n• **Elmaradt az egységkormány** A politikus közlése szerint kezdeményezését több felkért fél is elutasította, ezért nem sikerült nemzeti egységkormányt létrehozni.\n\n• **Nyitva hagyta a csatlakozás lehetőségét** A kneszet szavazásáig Ejzenkot további pártokkal, köztük a Likuddal is kész egyeztetni.\n\n• **Vita a sorkatonaságról** Az ultraortodox pártokkal folytatott tárgyalások még nem hoztak eredményt. Ejzenkot a besorozási törvény ügyében a hadsereg létszámának növelését és megerősítését támogatja.",
     "importance_score": 25.0,
-    "top_rank": 99,
+    "top_rank": 98,
     "is_top_hero": false,
     "is_top_list": true,
     "synth_links": [
       "https://hvg.hu/vilag/20261207_ejzenkot-kormanyalakitas-izrael-likud",
       "https://magyarnemzet.hu/kulfold/2026/12/veszhelyzeti-kormany-alakulhat-izraelben?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+    ]
+  },
+  {
+    "group_id": "group_111a8b0101",
+    "slug": "schmidt-maria-a-terror-haza-knyveinek-elmarado-forgalmarol-kerdezett-111a8b",
+    "tags": [
+      "schmidt-maria",
+      "terror-haza",
+      "tarr-zoltan",
+      "konyvkiadas"
+    ],
+    "fingerprint": "09e7690346f96fb0b111dfe2b953223b",
+    "category": "Politika",
+    "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/eeb1554a-9587-49b4-b616-2a72d20d92bd.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "HVG - Gazdaság",
+        "title": "Schmidt Mária félti az államot, hogy nem lesz elég pénz a Terror Háza Múzeum könyveiből",
+        "link": "https://hvg.hu/gazdasag/20261207_schmidt-maria-terror-haza-muzeum-konyv-bevetel"
+      },
+      {
+        "source": "Index - Címlap",
+        "title": "Schmidt Mária szerint az állam is bukhat azon, hogy nem árulják a Terror Háza könyveit",
+        "link": "https://index.hu/belfold/2026/12/07/schmidt-maria-terror-haza-muzeum-koltsegvetes-miniszter-konyv-eladas/"
+      }
+    ],
+    "published_at": 1796648700,
+    "title_hu": "Schmidt Mária a Terror Háza könyveinek elmaradó forgalmáról kérdezett",
+    "lead_hu": "Schmidt Mária közösségi oldalán arról érdeklődött, mekkora bevételtől eshet el az állam, mert a Terror Háza Múzeum könyvei továbbra sem kaphatók. A múzeumot működtető alapítvány 2025-ös beszámolója 875 millió forint árbevételt rögzített.",
+    "content_hu": "• **Schmidt Mária kérdése** A Terror Háza Múzeum korábbi igazgatója egy miniszterhez fordult a közösségi médiában, és az intézmény könyveinek elérhetetlenségéből eredő állami bevételkiesésről érdeklődött. A címzett személyét nem nevezte meg; a múzeum felügyelete miatt a sajtó Tarr Zoltánt tartja lehetséges címzettnek.\n\n• **A 2025-ös pénzügyi adatok** A múzeumot működtető alapítvány beszámolója szerint az árbevétel 875 millió forint volt. Ebből 788 millió forint a belépőkből, 83 millió forint pedig a vállalkozási tevékenységből származott, amelybe a könyvkiadás is beletartozik.\n\n• **Az alapítvány támogatása** A 83 millió forintos vállalkozási bevétel az alapítvány 6 milliárd 956 millió forintos támogatásának 0,85 százalékát tette ki; a támogatás jelentős része állami forrásból érkezett.",
+    "importance_score": 23.0,
+    "top_rank": 99,
+    "is_top_hero": false,
+    "is_top_list": true,
+    "synth_links": [
+      "https://hvg.hu/gazdasag/20261207_schmidt-maria-terror-haza-muzeum-konyv-bevetel",
+      "https://index.hu/belfold/2026/12/07/schmidt-maria-terror-haza-muzeum-koltsegvetes-miniszter-konyv-eladas/"
     ]
   },
   {
@@ -5632,6 +5642,81 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_9a09acd2c1",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.hirtv.hu/2026/12/fZoUb-n_MdvwaukNVbzaNkF6Mv6F4lCNhYCJMmARYS0/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1oaXJ0di9pbWFnZXMvMjAyNi8xMi8wNy8yZWRiZjMwMGU5ODhjZjk4Y2U2OTc4NWMzYTliYTQzMjk5M2Y1N2U2YTg2Mzc5MDY3YzdiODE1MDg4Mjc5YjMz.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Hír TV",
+        "title": "Ruszin-Szendi korábban méltatta a csádi missziót: mi változott?",
+        "link": "https://hirtv.origo.hu/ahirtvhirei/2026/12/csadi-misszio-ruszin-szendi-migracios-paktum"
+      }
+    ],
+    "published_at": 1796670439,
+    "title_hu": "Ruszin-Szendi korábban méltatta a csádi missziót: mi változott?",
+    "lead_hu": "Csádi misszió: mi változott? Nagy Ervin ügye és a migráció is téma....",
+    "content_hu": "Csádi misszió: mi változott? Nagy Ervin ügye és a migráció is téma.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_a2a7581586",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://kep.index.hu/1/0/7282/72820/728208/72820819_5364291_42649cb47deaac5e74bd5bd9dac3faf0_wm.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Index - Címlap",
+        "title": "Durva fegyverrel támadja a konkurenciát a Xiaomi, teszten az új zászlóshajó",
+        "link": "https://index.hu/tech/cellanaplo/2026/12/07/xiaomi-18-pro-max-teszt/"
+      }
+    ],
+    "published_at": 1796670300,
+    "title_hu": "Durva fegyverrel támadja a konkurenciát a Xiaomi, teszten az új zászlóshajó",
+    "lead_hu": "Hátlapi kijelzővel és két 200 megapixeles kamerával támad a Xiaomi 18 Pro Max....",
+    "content_hu": "Hátlapi kijelzővel és két 200 megapixeles kamerával támad a Xiaomi 18 Pro Max.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_8a73a5f8fd",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://kep.index.hu/1/0/6922/69226/692265/69226531_5109011_b82b970a87a2f8497dc8f15cd2c2acf4_wm.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Index - Címlap",
+        "title": "Több mint százezer négyzetmétert kellett lefedni az egészségkárosító anyag miatt, de a város fennakadt a pályázaton",
+        "link": "https://index.hu/belfold/2026/12/07/azbeszt-szombathely-azbesztszennyezes-azbesztmentesitesi-alap-elo-kornyezetert-felelos-miniszterium/"
+      }
+    ],
+    "published_at": 1796670240,
+    "title_hu": "Több mint százezer négyzetmétert kellett lefedni az egészségkárosító anyag miatt, de a város fennakadt a pályázaton",
+    "lead_hu": "Lapunk kérdéseire az illetékes minisztérium és az önkormányzat is válaszolt....",
+    "content_hu": "Lapunk kérdéseire az illetékes minisztérium és az önkormányzat is válaszolt.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_9327d4ac8e",
     "tags": [
       "altalanos"
@@ -5651,6 +5736,56 @@
     "title_hu": "Visszatér a liberálisokhoz Ludovic Orban",
     "lead_hu": "A Jobboldal Ereje beolvad a Nemzeti Liberális Pártba....",
     "content_hu": "A Jobboldal Ereje beolvad a Nemzeti Liberális Pártba.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_06739b8c1a",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Portfolio - Gazdaság",
+        "title": "Eladták Michael Jackson piros dzsekijét - Ki nem találnád, hogy mennyiért",
+        "link": "https://www.portfolio.hu/gazdasag/20261207/eladtak-michael-jackson-piros-dzsekijet-ki-nem-talalnad-hogy-mennyiert-881980"
+      }
+    ],
+    "published_at": 1796670180,
+    "title_hu": "Eladták Michael Jackson piros dzsekijét - Ki nem találnád, hogy mennyiért",
+    "lead_hu": "Michael Jackson legendás piros borjúbőr dzsekije, amelyet a Thriller című videóklipjében viselt, 13,3 millió dollárért, azaz mintegy 4,5 milliárd forintért kelt el egy árverésen az Egyesült Arab Emírs...",
+    "content_hu": "Michael Jackson legendás piros borjúbőr dzsekije, amelyet a Thriller című videóklipjében viselt, 13,3 millió dollárért, azaz mintegy 4,5 milliárd forintért kelt el egy árverésen az Egyesült Arab Emírségekben.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_1f89458028",
+    "tags": [
+      "kultura"
+    ],
+    "category": "Kultúra",
+    "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/2ee72e7a-c726-4931-a69d-02b2e8205942.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "HVG - Tudomány & Tech",
+        "title": "Megnézték, miért olyan jó a szuperidősek memóriája, két dolgot is találtak",
+        "link": "https://hvg.hu/tudomany/20261207_oregedes-emlekezet-memoria"
+      }
+    ],
+    "published_at": 1796670180,
+    "title_hu": "Megnézték, miért olyan jó a szuperidősek memóriája, két dolgot is találtak",
+    "lead_hu": "Cseh kutatók vizsgálata segíthet jobban megérteni a jövőben, hogy mi mindent érdemes megtenni idős korban az agy egészsége érdekében....",
+    "content_hu": "Cseh kutatók vizsgálata segíthet jobban megérteni a jövőben, hogy mi mindent érdemes megtenni idős korban az agy egészsége érdekében.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -5751,6 +5886,31 @@
     "title_hu": "Kapitány István közölte: örömmel fizeti be a vagyonadót, csak azt felejtette el hozzátenni, hogy 1,5 milliárdot keresett a Shell részvényein a minisztersége óta",
     "lead_hu": "A gazdasági és energetikai miniszter a Facebookon állt ki a vagyonadó mellett....",
     "content_hu": "A gazdasági és energetikai miniszter a Facebookon állt ki a vagyonadó mellett.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_b9dc72d887",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.heol.hu/2026/12/Xym5JVdZq6AFZL-8moXRurHP7KsFq9rDbDNNxC-Oke0/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1oZW9sL2ltYWdlcy8yMDI2LzEyLzA0Lzg3ODJlY2NlYTkxYzFlOWJiMGNhOGJlOGVhZmJiOWEwMzQxYzQwMmM1ZGMwZWE2MzQ5MjM5NTQ4MjNiMDU0YWY.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "HEOL (Heves)",
+        "title": "Nagyot nézhetsz, ha halászlét főznél karácsonyra – mutatjuk, melyik halat mennyiért kínálják Heves megyében!",
+        "link": "https://www.heol.hu/helyi-kozelet/2026/12/hal-halaszle-arak-heves-megye-karacsony-ma-hal?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1796669737,
+    "title_hu": "Nagyot nézhetsz, ha halászlét főznél karácsonyra – mutatjuk, melyik halat mennyiért kínálják Heves megyében!",
+    "lead_hu": "Megnéztük, milyen árakkal találkozhatnak a Heves megyei vásárlók a piacokon, üzletláncokban....",
+    "content_hu": "Megnéztük, milyen árakkal találkozhatnak a Heves megyei vásárlók a piacokon, üzletláncokban.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -5976,6 +6136,31 @@
     "title_hu": "6 karácsonyi ajándék, ami totális red flag: te kaptál már ilyet?",
     "lead_hu": "Ezek a karácsonyi ajándékok szakítást jósolnak....",
     "content_hu": "Ezek a karácsonyi ajándékok szakítást jósolnak.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_f11cff5c29",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.heol.hu/2026/12/9M7NhP-ig8V3hMzDzlHjonZsdI0LmkG2W-Ijy4pe7jw/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1oZW9sL2ltYWdlcy8yMDI2LzEyLzA3L2Q4NDdhMDY2MmFiNzM1OGFjYTQ1NTA2ZjU4NWRmNjBmYzdlYzAwMTFjZDQ2MDA5NzdmNWEyYzY0YThhNTQwYmQ.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "HEOL (Heves)",
+        "title": "Gyalogosgázolás Heves megyében: többen is megsérültek a zebrán – rendőrségi videóval",
+        "link": "https://www.heol.hu/helyi-kek-hirek/2026/12/gyalogos-gazolas-zebra-heves-megye-rendorseg-video?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1796668383,
+    "title_hu": "Gyalogosgázolás Heves megyében: többen is megsérültek a zebrán – rendőrségi videóval",
+    "lead_hu": "A balesetek megelőzése érdekében figyelemfelhívó videót osztott meg a Heves megyei rendőrség....",
+    "content_hu": "A balesetek megelőzése érdekében figyelemfelhívó videót osztott meg a Heves megyei rendőrség.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -7101,6 +7286,31 @@
     "title_hu": "Megnyitják a Stonehenge-et az esküvők előtt",
     "lead_hu": "6,6 millió forintnyi fontért bárki kimondhatja a boldogító igent az ötezer éves kőépítménynél.",
     "content_hu": "6,6 millió forintnyi fontért bárki kimondhatja a boldogító igent az ötezer éves kőépítménynél.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_f7fffd5946",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.heol.hu/2026/12/1go6a9pCilKqhu66IpFipF1yWV6BHdoueHBxinpU-Rg/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1oZW9sL2ltYWdlcy8yMDI2LzEyLzA3L2VkZWVhM2Y0YzUxMjA2ZmM5ZWQzYjI4OWJkMzQyNGRkY2ZjOWFjNWRjZWYyYjA2ZDVhZjhkMGNjMmZjZDA3MDE.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "HEOL (Heves)",
+        "title": "Itt van a friss előrejelzés: mutatjuk, mekkora hó érheti el hamarosan Heves megyét!",
+        "link": "https://www.heol.hu/helyi-idojaras/2026/12/idojaras-holnap-elorejelzes-heves-megye-ho?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1796665917,
+    "title_hu": "Itt van a friss előrejelzés: mutatjuk, mekkora hó érheti el hamarosan Heves megyét!",
+    "lead_hu": "Fagyos reggel, borult égbolt és fagypont körüli hőmérséklet várja Heves megye lakóit holnap....",
+    "content_hu": "Fagyos reggel, borult égbolt és fagypont körüli hőmérséklet várja Heves megye lakóit holnap.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -28357,56 +28567,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_8ba665ab10",
-    "tags": [
-      "politika"
-    ],
-    "category": "Politika",
-    "image": "https://assets.telex.hu/images/20261206/1796582069-temp-1ii9hdsp9vfrcnimhpd_cimlap-normal.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Telex - Belföld",
-        "title": "„Óriási nyomás volt rajtam” – Forsthoffer Ágnes egyik legnehezebb házelnöki napját Hankó Balázsnak köszönheti",
-        "link": "https://telex.hu/belfold/2026/12/06/forsthoffer-agnes-interju-magyar-peter-stilus-gunynevek-orszaggyules-nojogi-intezkedesek"
-      }
-    ],
-    "published_at": 1796584049,
-    "title_hu": "„Óriási nyomás volt rajtam” – Forsthoffer Ágnes egyik legnehezebb házelnöki napját Hankó Balázsnak köszönheti",
-    "lead_hu": "Magyar Péter stílusáról és a női politikusi lét nehézségeiről is beszélt a Tisza Párt politikusa, az Országgyűlés házelnöke.",
-    "content_hu": "Magyar Péter stílusáról és a női politikusi lét nehézségeiről is beszélt a Tisza Párt politikusa, az Országgyűlés házelnöke.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_ac1543073b",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://kep.index.hu/1/0/7284/72849/728499/72849925_5366399_74b2ad883b1a5f0f5cc6d3a18d39de41_wm.png",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Index - Címlap",
-        "title": "Dróntámadás érte Rijád egyik legismertebb felhőkarcolóját",
-        "link": "https://index.hu/kulfold/2026/12/06/drontamadas-rijad-felhokarcolo-jemen-huszik/"
-      }
-    ],
-    "published_at": 1796584020,
-    "title_hu": "Dróntámadás érte Rijád egyik legismertebb felhőkarcolóját",
-    "lead_hu": "Az épületben irodák, luxusbevásárlóközpont és lakóegységek is működnek.",
-    "content_hu": "Az épületben irodák, luxusbevásárlóközpont és lakóegységek is működnek.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_dc0b5f2957",
     "tags": [
       "karacsony",
@@ -29106,7 +29266,7 @@
     "title_hu": "Korábbi interjúja került elő a csádi misszió vitájában",
     "lead_hu": "Ruszin-Szendi Romulusz egy 2024-es beszélgetésben kedvező lehetőségként értékelte a magyar katonák önálló csádi szerepvállalását. A misszió előkészítéséről szóló politikai vitában Szalay-Bobrovniczky Kristóf dokumentumokra hivatkozva az egykori vezérkari főnök és munkatársai kezdeményezéséről beszélt, Ruszin-Szendi pedig perrel fenyegetőzik.",
     "content_hu": "• **A csádi szerepvállalás indokai** Egy 2024-es interjúban Ruszin-Szendi a katonai jelenlét lehetséges gazdasági és geopolitikai előnyeit ismertette. A magyar mezőgazdasági és mérnöki tapasztalat átadását, a csádi nyersanyagokat, valamint az orosz és kínai térnyerést is említette.\n\n• **Mali helyett Csád** Elmondása szerint először Maliban vizsgálták a magyar katonai jelenlét lehetőségét, de végül Csád került előtérbe. Ott Magyarország önállóbb küldetésben vehetett volna részt, nem egy már működő nemzetközi misszióhoz csatlakozva.\n\n• **Politikai vita a kezdeményezésről** Szalay-Bobrovniczky Kristóf szerint iratok támasztják alá, hogy Ruszin-Szendi és munkatársai vetették fel az afrikai katonai jelenlétet. A jelenlegi tárcavezető korábbi vizsgálati kezdeményezésről beszélt, de azt állította, hogy ez nem jelentette a csádi misszió elindítását.",
-    "importance_score": 193.0,
+    "importance_score": 190.0,
     "top_rank": 124,
     "is_top_hero": false,
     "is_top_list": true
