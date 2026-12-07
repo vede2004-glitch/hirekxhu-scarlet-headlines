@@ -1,14 +1,18 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageShell } from "@/components/PageShell";
-import { newsByTag, tagLabel, tagSlug, timeAgo } from "@/lib/news";
+import { newsByTag, normalizeNewsList, tagLabel, tagSlug, timeAgo } from "@/lib/news";
+import { getArchivedList } from "@/lib/news-archive.functions";
 import { plainBold } from "@/components/RichText";
 import { newsSlug } from "@/lib/news-slug";
 import { SITE_URL } from "@/lib/article-schema";
 
 export const Route = createFileRoute("/tag/$tagName")({
-  loader: ({ params }) => {
+  loader: async ({ params }) => {
     const tag = tagSlug(decodeURIComponent(params.tagName));
-    return { tag, items: newsByTag(tag) };
+    const fresh = newsByTag(tag);
+    const ids = new Set(fresh.map((n) => n.group_id));
+    const archived = normalizeNewsList(JSON.parse(await getArchivedList({ data: tag }).catch(() => "[]"))).filter((n) => !ids.has(n.group_id));
+    return { tag, items: [...fresh, ...archived].sort((a, b) => (b.published_at ?? 0) - (a.published_at ?? 0)) };
   },
   head: ({ loaderData, params }) => {
     const label = tagLabel(loaderData?.tag ?? params.tagName);

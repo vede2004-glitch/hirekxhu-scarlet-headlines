@@ -3,17 +3,14 @@ import { RichText } from "@/components/RichText";
 import { useMemo, useState } from "react";
 import { PageShell } from "@/components/PageShell";
 import { Button } from "@/components/ui/button";
-import { ALL, CATEGORIES, byRelevance, ensureHistory, formatDate } from "@/lib/news";
+import { ALL, CATEGORIES, byRelevanceCmp, formatDate, news, normalizeNewsList } from "@/lib/news";
+import { getArchivedList } from "@/lib/news-archive.functions";
 import { useNewsVersion } from "@/lib/news-live";
 import { newsSlug } from "@/lib/news-slug";
 
 export const Route = createFileRoute("/osszes")({
-  loader: async () => {
-    // Szerveren megvárjuk (teljes lista az első betöltéskor), böngészőben háttérben frissül.
-    if (typeof window === "undefined") await ensureHistory();
-    else void ensureHistory();
-    return null;
-  },
+  // A friss 24 óra mellé az archívum utolsó 30 napja.
+  loader: async () => ({ archived: await getArchivedList({ data: "" }).catch(() => "[]") }),
   head: () => ({
     meta: [
       { title: "Minden hír relevancia szerint – HIREKX.hu" },
@@ -31,10 +28,16 @@ function AllNews() {
   const [category, setCategory] = useState<string>(ALL);
   const [query, setQuery] = useState("");
   const [kind, setKind] = useState<"all" | "ai" | "single">("all");
+  const [limit, setLimit] = useState(100);
   const newsVersion = useNewsVersion();
+  const { archived } = Route.useLoaderData();
+  const all = useMemo(() => {
+    const ids = new Set(news.map((n) => n.group_id));
+    return [...news, ...normalizeNewsList(JSON.parse(archived)).filter((n) => !ids.has(n.group_id))].sort(byRelevanceCmp);
+  }, [archived, newsVersion]);
   const list = useMemo(
-    () => byRelevance.filter((n) => (kind === "all" || (kind === "ai") === n.is_synthesized) && (category === ALL || n.category === category) && `${n.title} ${n.lead}`.toLocaleLowerCase("hu").includes(query.toLocaleLowerCase("hu"))),
-    [category, query, kind, newsVersion],
+    () => all.filter((n) => (kind === "all" || (kind === "ai") === n.is_synthesized) && (category === ALL || n.category === category) && `${n.title} ${n.lead}`.toLocaleLowerCase("hu").includes(query.toLocaleLowerCase("hu"))),
+    [all, category, query, kind],
   );
 
   return (
@@ -58,14 +61,14 @@ function AllNews() {
       </div>
       <p className="mb-4 text-xs font-bold uppercase text-muted-foreground">{list.length} {"hír"}</p>
       <ol className="divide-y divide-border rounded-lg border border-border bg-card">
-        {list.map((n) => (
+        {list.slice(0, limit).map((n) => (
           <li key={n.group_id}>
             <Link to="/hir/$id" params={{ id: newsSlug(n) }} className="group flex gap-4 p-4">
               <span className="hidden w-1 shrink-0 rounded-full bg-primary/30 transition-colors group-hover:bg-primary sm:block" />
               <div className="min-w-0">
                 <p className="text-[10px] font-bold uppercase text-muted-foreground">
                   {n.is_synthesized && <span className="text-primary">✨ AI · </span>}
-                  {n.category} · {formatDate(n.published_at)} · {n.sources.length > 1 ? (`${n.sources.length} forrás`) : n.sources[0]?.source}
+                  {n.category} · {formatDate(n.published_at)} · {(n.sources_count ?? n.sources.length) > 1 ? `${n.sources_count ?? n.sources.length} forrás` : n.sources[0]?.source}
                 </p>
                 <h2 className="mt-1 font-display text-base font-bold leading-snug transition-colors group-hover:text-primary"><RichText text={n.title} /></h2>
                 <p className="mt-1 line-clamp-2 text-sm text-muted-foreground"><RichText text={n.lead} /></p>
@@ -75,6 +78,7 @@ function AllNews() {
         ))}
         {!list.length && <li className="p-8 text-center text-sm text-muted-foreground">Nincs találat.</li>}
       </ol>
+      {list.length > limit && <div className="mt-6 flex justify-center"><Button variant="outline" onClick={() => setLimit((n) => n + 100)}>További hírek</Button></div>}
     </PageShell>
   );
 }

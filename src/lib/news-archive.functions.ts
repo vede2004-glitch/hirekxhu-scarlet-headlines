@@ -9,3 +9,11 @@ export const getArchivedNews = createServerFn({ method: "GET" })
     const raw = await findArchivedRaw(data);
     return raw ? JSON.stringify(raw) : null;
   });
+
+// Az archivált cikkek listája az Összes hír és a címkeoldalakhoz ("" = utolsó 30 nap).
+export const getArchivedList = createServerFn({ method: "GET" })
+  .inputValidator((tag: string) => String(tag).slice(0, 200))
+  .handler(async ({ data }): Promise<string> => {
+    const { listArchivedRaw } = await import("@/lib/news-archive.server");
+    return JSON.stringify(await listArchivedRaw(data));
+  });

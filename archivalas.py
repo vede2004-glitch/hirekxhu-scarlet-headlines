@@ -7,7 +7,8 @@ egy nap után 404-et adnának. Ez a modul minden szintetizált cikket elment:
   archive/ÉÉÉÉ-HH-NN.json   – az adott (UTC) napon először megjelent cikkek
   archive/index.json        – keresőtábla a frontend számára:
       {
-        "items": { "<group_id>": {"d": "ÉÉÉÉ-HH-NN", "s": "<aktuális slug>", "t": <published_at>} },
+        "items": { "<group_id>": {"d": "ÉÉÉÉ-HH-NN", "s": "<aktuális slug>", "t": <published_at>,
+                                  "h": "<cím>", "c": "<kategória>", "g": [<címkék>], "n": <források száma>} },
         "slugs": { "<bármely korábbi vagy mostani slug>": "<group_id>" }
       }
 
@@ -26,7 +27,7 @@ INDEX_FILE = os.path.join(ARCHIVE_DIR, "index.json")
 
 # Ezek a mezők kerülnek az archívumba (a news.json elemeinek szerkezete).
 KEEP_FIELDS = [
-    "group_id", "slug", "tags", "category", "image", "is_synthesized",
+    "group_id", "tags", "category", "image", "is_synthesized",
     "sources_count", "sources", "published_at", "title_hu", "lead_hu", "content_hu",
 ]
 
@@ -106,7 +107,12 @@ def archive_items(items: list) -> int:
             dirty_days.add(day)
             changed += 1
 
-        index["items"][g_id] = {"d": day, "s": slug, "t": int(it["published_at"])}
+        # A listázó oldalak (/osszes, /tag) csak az indexből dolgoznak, napi fájlok nélkül.
+        index["items"][g_id] = {
+            "d": day, "s": slug, "t": int(it["published_at"]),
+            "h": it["title_hu"], "c": it.get("category") or "Általános",
+            "g": it.get("tags") or [], "n": len(it.get("sources") or []),
+        }
         index["slugs"][slug] = g_id
 
     for day in dirty_days:

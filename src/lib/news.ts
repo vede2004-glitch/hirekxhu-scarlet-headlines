@@ -5,7 +5,6 @@ export type NewsSource = { source: string; title: string; link: string };
 
 type RawItem = {
   group_id: string;
-  slug?: string | null;
   tags?: string[] | null;
   category?: string | null;
   image: string | null;
@@ -58,13 +57,8 @@ export function tagSlug(tag: string) {
 /** Címkéből olvasható felirat: "orban-aron" → "Orban Aron". */
 export const tagLabel = (tag: string) => tag.split("-").filter(Boolean).map((w) => w.charAt(0).toLocaleUpperCase("hu") + w.slice(1)).join(" ");
 
-/** Az összes cikk, amely a címkét viseli (újak elöl, ismétlés nélkül). */
-export function newsByTag(tag: string): NewsItem[] {
-  const seen = new Set<string>();
-  return [...news, ...history, ...archive]
-    .filter((n) => n.tags?.includes(tag) && !seen.has(n.group_id) && seen.add(n.group_id))
-    .sort((a, b) => (b.published_at ?? 0) - (a.published_at ?? 0));
-}
+/** A friss (24 órás) cikkek, amelyek a címkét viselik; az archívumot a címkeoldal teszi hozzá. */
+export const newsByTag = (tag: string) => news.filter((n) => n.tags?.includes(tag));
 
 /** Hírgyűjtő címkéi tisztítva; ha nincsenek, a téma lesz a címke (mint a STIRIX-en). */
 export function normalizeTags(tags: unknown, category: string): string[] {
@@ -76,7 +70,6 @@ export function normalizeTags(tags: unknown, category: string): string[] {
 function normalize(r: RawItem): NewsItem {
   return {
     group_id: r.group_id,
-    slug: r.slug ?? null,
     tags: normalizeTags(r.tags, normCategory(r.category)),
     image: r.image,
     is_synthesized: r.is_synthesized,
@@ -133,62 +126,12 @@ export const RECENT_HOURS = 12;
 export const isRecent = (n: NewsItem) =>
   !n.published_at || Date.now() / 1000 - n.published_at <= RECENT_HOURS * 3600;
 
-/** Archív cikkek (weboldalparolas.py → src/data/archive.json), group_id szerint összevonva. */
-type ArchiveRaw = {
-  group_id?: string; source?: string; title?: string; link?: string;
-  image?: string | null; summary?: string; category?: string | null; fetched_at?: number;
-};
+export const getNews = (id: string) => news.find((n) => n.group_id === id) ?? news.find((n) => newsSlug(n) === id);
 
-/** Minden valaha elkészült kártya (cikk_szintetizalas.py → news_archive.json), a friss news.json felülírja. */
-// A nagy archív fájlok nincsenek a kódba építve (szerver-csomag méretkorlát):
-// futásidőben töltjük be őket a repóból, lásd ensureHistory().
-let historyRaw: RawItem[] = [];
-let archiveRaw: ArchiveRaw[] = [];
-
-const buildHistory = (current: NewsItem[]) => {
-  const currentIds = new Set(current.map((n) => n.group_id));
-  return historyRaw.filter((r) => r.group_id && !currentIds.has(r.group_id)).map(normalize);
-};
-
-const buildArchive = (current: NewsItem[], hist: NewsItem[]) => {
-  const knownIds = new Set([...current, ...hist].map((n) => n.group_id));
-  const archiveGroups = new Map<string, ArchiveRaw[]>();
-  for (const a of archiveRaw) {
-    const id = a.group_id || a.link;
-    if (!id || knownIds.has(id)) continue;
-    archiveGroups.set(id, [...(archiveGroups.get(id) ?? []), a]);
-  }
-  return [...archiveGroups.entries()].map(([id, arts]) => {
-    const first = arts[0] ?? {};
-    const c = { title: first.title ?? "", lead: clean(first.summary?.slice(0, 220)), content: first.summary ?? "" };
-    return {
-      group_id: id,
-      image: arts.find((x) => x.image)?.image ?? null,
-      is_synthesized: false,
-      is_top_hero: false,
-      top_rank: null,
-      sources: arts.map((x) => ({ source: x.source ?? "", title: x.title ?? "", link: x.link ?? "" })),
-      published_at: Math.max(...arts.map((x) => x.fetched_at ?? 0)) || null,
-      title: c.title, lead: c.lead, content: c.content,
-      category: normCategory(first.category),
-        };
-  });
-};
-
-export const history = buildHistory(news);
-export const archive: NewsItem[] = buildArchive(news, history);
-
-export const getNews = (id: string) => {
-  const items = [...news, ...history, ...archive];
-  return items.find(n => n.group_id === id) ?? items.find(n => newsSlug(n) === id);
-};
-
-/** Relevancia: több forrás + AI összefűzés előre, azon belül frissebb előre. Az archívumot is tartalmazza. */
-const byRelevanceCmp = (a: NewsItem, b: NewsItem) =>
-  (b.sources.length + (b.is_synthesized ? 1 : 0)) - (a.sources.length + (a.is_synthesized ? 1 : 0)) ||
+/** Relevancia: több forrás + AI összefűzés előre, azon belül frissebb előre. */
+export const byRelevanceCmp = (a: NewsItem, b: NewsItem) =>
+  ((b.sources_count ?? b.sources.length) + (b.is_synthesized ? 1 : 0)) - ((a.sources_count ?? a.sources.length) + (a.is_synthesized ? 1 : 0)) ||
   (b.published_at ?? 0) - (a.published_at ?? 0);
-
-export const byRelevance = [...news, ...history, ...archive].sort(byRelevanceCmp);
 
 // ---------------------------------------------------------------------------
 // Élő frissítés: a böngésző a kiszolgált news.json tartalmát használja, ha az
@@ -231,25 +174,8 @@ export function applyLiveNews(items: NewsItem[]): boolean {
   news.splice(0, news.length, ...items);
   synthesized.splice(0, synthesized.length, ...news.filter((n) => n.is_synthesized));
   singles.splice(0, singles.length, ...news.filter((n) => !n.is_synthesized).sort((a, b) => (b.published_at ?? 0) - (a.published_at ?? 0)));
-  const hist = buildHistory(news);
-  history.splice(0, history.length, ...hist);
-  const arch = buildArchive(news, hist);
-  archive.splice(0, archive.length, ...arch);
-  byRelevance.splice(0, byRelevance.length, ...[...news, ...hist, ...arch].sort(byRelevanceCmp));
 
   newsVersion++;
   for (const fn of newsListeners) fn();
   return true;
-}
-
-// A külső archívum-betöltés kikapcsolva: a helyi src/data/news.json az egyetlen
-// hírforrás, így a régi távoli archívumok nem töltődnek be többé.
-export function applyHistory(hist: unknown[], arch: unknown[]) {
-  void hist;
-  void arch;
-}
-
-/** Nem tölt már külső archívumot – a news.json a teljes híranyag. */
-export function ensureHistory(): Promise<void> {
-  return Promise.resolve();
 }

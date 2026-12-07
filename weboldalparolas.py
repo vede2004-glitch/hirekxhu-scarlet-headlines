@@ -80,10 +80,8 @@ RSS_FEEDS = {
 }
 
 MEMORY_FILE = "hirek_memoria.json"
-GROUPED_FILE = "hirek_csoportositott.json"
 # A 24 óránál régebbi nyers cikkek havi fájlokba kerülnek (hirek_archivum/ÉÉÉÉ-HH.json),
 # így egy futás csak a kis aktuális havi fájlt írja újra, nem a teljes archívumot.
-# A régi, egyben tárolt hirek_archivum.json már nem íródik.
 ARCHIVE_DIR = "hirek_archivum"
 OUTPUT_FILE = "src/data/news.json"
 # Az embeddingek nem kerülnek gitbe: a GitHub Actions cache őrzi őket a futások
@@ -421,31 +419,6 @@ def run_pipeline():
     save_embedding_cache(fresh_memory)
     save_json_file(MEMORY_FILE, [{k: v for k, v in m.items() if k != "embedding"} for m in fresh_memory])
 
-    # CSOPORTOSÍTOTT MEMÓRIA
-    grouped_dictionary = {}
-    for item in fresh_memory:
-        g_id = item["group_id"]
-        clean_item = {
-            "source": item["source"],
-            "title": item["title"],
-            "link": item["link"],
-            "image": item["image"],
-            "summary": item["summary"],
-            "category": item["category"],
-            "published_at": item["fetched_at"]
-        }
-        if g_id not in grouped_dictionary:
-            grouped_dictionary[g_id] = {
-                "group_id": g_id,
-                "category": item["category"],
-                "articles_count": 0,
-                "articles": []
-            }
-        grouped_dictionary[g_id]["articles"].append(clean_item)
-        grouped_dictionary[g_id]["articles_count"] += 1
-
-    save_json_file(GROUPED_FILE, list(grouped_dictionary.values()))
-
     # NEWS.JSON FRISSÍTÉS
     os.makedirs("src/data", exist_ok=True)
     existing_news = load_json_file(OUTPUT_FILE)
@@ -454,7 +427,6 @@ def run_pipeline():
     for item in fresh_memory:
         g_id = item.get("group_id")
         pub_time = int(item.get("fetched_at", 0))
-        short_id = g_id.replace("group_", "")[:6]
 
         if g_id in news_map:
             existing_sources = {s.get("link") for s in news_map[g_id].get("sources", [])}
@@ -467,24 +439,15 @@ def run_pipeline():
                 })
             news_map[g_id]["sources_count"] = len(news_map[g_id]["sources"])
 
-            if news_map[g_id].get("is_synthesized") and news_map[g_id].get("title_hu"):
-                clean_slug = slugify(news_map[g_id]["title_hu"])
-                news_map[g_id]["slug"] = f"{clean_slug}-{short_id}" if clean_slug else g_id
-            elif "slug" not in news_map[g_id]:
-                clean_slug = slugify(item.get("title", ""))
-                news_map[g_id]["slug"] = f"{clean_slug}-{short_id}" if clean_slug else g_id
-
             if "tags" not in news_map[g_id] or not news_map[g_id]["tags"]:
                 cat_tag = slugify(item.get("category", "Általános"))
                 news_map[g_id]["tags"] = [cat_tag] if cat_tag else ["hirek"]
         else:
             sources_list = [{"source": item.get("source"), "title": item.get("title"), "link": item.get("link")}]
-            clean_slug = slugify(item.get("title", ""))
             cat_tag = slugify(item.get("category", "Általános"))
 
             news_map[g_id] = {
                 "group_id": g_id,
-                "slug": f"{clean_slug}-{short_id}" if clean_slug else g_id,
                 "tags": [cat_tag] if cat_tag else ["hirek"],
                 "category": item.get("category", "Általános"),
                 "image": item.get("image", ""),

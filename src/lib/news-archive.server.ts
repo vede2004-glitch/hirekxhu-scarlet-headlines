@@ -3,7 +3,8 @@
 import { fetchRepoText } from "@/lib/news-source.server";
 
 export type ArchiveIndex = {
-  items: Record<string, { d: string; s: string; t: number }>;
+  // h: cím, c: kategória, g: címkék, n: források száma (a régebbi bejegyzésekből hiányozhatnak)
+  items: Record<string, { d: string; s: string; t: number; h?: string; c?: string; g?: string[]; n?: number }>;
   slugs: Record<string, string>;
 };
 
@@ -40,4 +41,21 @@ export async function findArchivedRaw(id: string): Promise<Record<string, unknow
   } catch {
     return null;
   }
+}
+
+// shortcut: az Összes hír oldal az utolsó 30 nap archívumát kapja meg egyben (kb. 250 KB);
+// ha az archívum nagyon megnő, a keresést szerveroldalra kell tenni.
+const LIST_DAYS = 30;
+
+/** Archivált cikkek news.json-szerkezetben: címkére szűrve az összes, különben az utolsó 30 nap. */
+export async function listArchivedRaw(tag: string): Promise<Record<string, unknown>[]> {
+  const index = await getArchiveIndex();
+  if (!index) return [];
+  const since = Date.now() / 1000 - LIST_DAYS * 24 * 60 * 60;
+  return Object.entries(index.items)
+    .filter(([, m]) => m.h && (tag ? m.g?.includes(tag) : m.t >= since))
+    .map(([group_id, m]) => ({
+      group_id, title_hu: m.h, category: m.c, tags: m.g, published_at: m.t,
+      is_synthesized: true, image: null, sources: [], sources_count: m.n,
+    }));
 }

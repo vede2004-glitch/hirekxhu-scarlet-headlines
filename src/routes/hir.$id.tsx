@@ -4,7 +4,7 @@ import { useEffect } from "react";
 import { newsSlug } from "@/lib/news-slug";
 import { ArrowLeft, ExternalLink, Sparkles } from "lucide-react";
 import { SiteMenu } from "@/components/SiteMenu";
-import { ensureHistory, getNews, normalizeNewsList, tagLabel, timeAgo } from "@/lib/news";
+import { getNews, normalizeNewsList, tagLabel, timeAgo } from "@/lib/news";
 import { getArchivedNews } from "@/lib/news-archive.functions";
 import { heroPhoto } from "@/lib/news-covers";
 import { getLiveNews } from "@/lib/news-live.functions";
@@ -18,11 +18,6 @@ export const Route = createFileRoute("/hir/$id")({
     // Friss, még be nem égetett cikk: a szerver előbb átveszi a repó adatait.
     if (!item && typeof window === "undefined") {
       hydrateLiveNews(await getLiveNews().catch(() => null));
-      item = getNews(params.id);
-    }
-    // Régebbi cikk: az archívum futásidőben töltődik be.
-    if (!item) {
-      await ensureHistory();
       item = getNews(params.id);
     }
     // 24 óránál régebbi AI-összesített cikk: a tartós archívumból (archive/).

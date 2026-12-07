@@ -1,5 +1,5 @@
 import { describe, expect, test } from "vitest";
-import { applyLiveNews, archive, byRelevance, bundledNewsMeta, getNewsVersion, history, news, normalizeNewsList, singles, synthesized } from "./news";
+import { applyLiveNews, bundledNewsMeta, getNews, getNewsVersion, news, normalizeNewsList, singles, synthesized } from "./news";
 
 const FRESH_ID = "group_2000000000_1";
 const freshRaw = [
@@ -37,8 +37,7 @@ describe("elo news.json frissites", () => {
     expect(news[0]?.group_id).toBe(FRESH_ID);
     expect(synthesized.map((n) => n.group_id)).toEqual([FRESH_ID]);
     expect(singles.length).toBe(0);
-    expect(byRelevance.some((n) => n.group_id === FRESH_ID)).toBe(true);
-    expect(history.some((n) => n.group_id === FRESH_ID)).toBe(false);
+    expect(getNews(FRESH_ID)?.group_id).toBe(FRESH_ID);
   });
 
   test("a mar bevett ujabb lista nem noveli tobbbsszor a verziot", () => {

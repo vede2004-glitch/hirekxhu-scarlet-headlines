@@ -18,7 +18,6 @@ import { Route as RolunkRouteImport } from './routes/rolunk'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as TamogatasRouteImport } from './routes/tamogatas'
 import { Route as VisszajelzesRouteImport } from './routes/visszajelzes'
-import { Route as ApiAskRouteImport } from './routes/api/ask'
 import { Route as HirIdRouteImport } from './routes/hir.$id'
 import { Route as TagTagNameRouteImport } from './routes/tag.$tagName'
 import { Route as ApiPublicNewsRouteImport } from './routes/api/public/news'
@@ -68,11 +67,6 @@ const VisszajelzesRoute = VisszajelzesRouteImport.update({
   path: '/visszajelzes',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ApiAskRoute = ApiAskRouteImport.update({
-  id: '/api/ask',
-  path: '/api/ask',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const HirIdRoute = HirIdRouteImport.update({
   id: '/hir/$id',
   path: '/hir/$id',
@@ -99,7 +93,6 @@ export interface FileRoutesByFullPath {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/tamogatas': typeof TamogatasRoute
   '/visszajelzes': typeof VisszajelzesRoute
-  '/api/ask': typeof ApiAskRoute
   '/hir/$id': typeof HirIdRoute
   '/tag/$tagName': typeof TagTagNameRoute
   '/api/public/news': typeof ApiPublicNewsRoute
@@ -114,7 +107,6 @@ export interface FileRoutesByTo {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/tamogatas': typeof TamogatasRoute
   '/visszajelzes': typeof VisszajelzesRoute
-  '/api/ask': typeof ApiAskRoute
   '/hir/$id': typeof HirIdRoute
   '/tag/$tagName': typeof TagTagNameRoute
   '/api/public/news': typeof ApiPublicNewsRoute
@@ -130,7 +122,6 @@ export interface FileRoutesById {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/tamogatas': typeof TamogatasRoute
   '/visszajelzes': typeof VisszajelzesRoute
-  '/api/ask': typeof ApiAskRoute
   '/hir/$id': typeof HirIdRoute
   '/tag/$tagName': typeof TagTagNameRoute
   '/api/public/news': typeof ApiPublicNewsRoute
@@ -147,7 +138,6 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/tamogatas'
     | '/visszajelzes'
-    | '/api/ask'
     | '/hir/$id'
     | '/tag/$tagName'
     | '/api/public/news'
@@ -162,7 +152,6 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/tamogatas'
     | '/visszajelzes'
-    | '/api/ask'
     | '/hir/$id'
     | '/tag/$tagName'
     | '/api/public/news'
@@ -177,7 +166,6 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/tamogatas'
     | '/visszajelzes'
-    | '/api/ask'
     | '/hir/$id'
     | '/tag/$tagName'
     | '/api/public/news'
@@ -193,7 +181,6 @@ export interface RootRouteChildren {
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   TamogatasRoute: typeof TamogatasRoute
   VisszajelzesRoute: typeof VisszajelzesRoute
-  ApiAskRoute: typeof ApiAskRoute
   HirIdRoute: typeof HirIdRoute
   TagTagNameRoute: typeof TagTagNameRoute
   ApiPublicNewsRoute: typeof ApiPublicNewsRoute
@@ -264,13 +251,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof VisszajelzesRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/api/ask': {
-      id: '/api/ask'
-      path: '/api/ask'
-      fullPath: '/api/ask'
-      preLoaderRoute: typeof ApiAskRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/hir/$id': {
       id: '/hir/$id'
       path: '/hir/$id'
@@ -305,7 +285,6 @@ const rootRouteChildren: RootRouteChildren = {
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   TamogatasRoute: TamogatasRoute,
   VisszajelzesRoute: VisszajelzesRoute,
-  ApiAskRoute: ApiAskRoute,
   HirIdRoute: HirIdRoute,
   TagTagNameRoute: TagTagNameRoute,
   ApiPublicNewsRoute: ApiPublicNewsRoute,

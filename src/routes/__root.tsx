@@ -1,5 +1,3 @@
-import { Analytics } from "@vercel/analytics/react";
-import { SpeedInsights } from "@vercel/speed-insights/react";
 import { useTheme } from "@/lib/theme";
 import { HU_ORIGIN } from "@/lib/domains";
 import { hydrateLiveNews, refreshNews } from "@/lib/news-live";
@@ -161,8 +159,6 @@ function RootComponent() {
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
       <Outlet />
       <Toaster />
-      <Analytics />
-      <SpeedInsights />
     </QueryClientProvider>
   );
 }
