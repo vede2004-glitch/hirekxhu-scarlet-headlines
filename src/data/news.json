@@ -573,7 +573,7 @@
     "title_hu": "Novák Katalin az örökbefogadási szabályok szigorítása ellen foglalt állást",
     "lead_hu": "Novák Katalint december 8-án hallgatta meg a parlament gyermekvédelmi vizsgálóbizottsága, az ülés kevesebb mint egy órán át tartott. A volt köztársasági elnök az örökbefogadásról és korábbi kormányzati munkájáról beszélt, a meghallgatás után viszont nem válaszolt az újságíróknak.",
     "content_hu": "• **A meghallgatás körülményei** Diószegi Judit bizottsági elnök közölte, hogy az ülés a gyermekvédelmi rendszerre és az örökbefogadásra összpontosít; Novákot a kegyelmi ügyről nem kérdezték. A december 8-i meghallgatás kevesebb mint egy óráig tartott, és korábbi államtitkári, illetve miniszteri feladatait is érintette. Novák érkezésekor jelezte, hogy válaszol a kérdésekre, az ülés után azonban nem nyilatkozott a sajtónak, mert úgy vélte, már nem számít közszereplőnek.\n\n• **Szakember- és forráshiány** Novák szerint kormányzati időszakában a gyermekvédelem finanszírozása elégtelen volt, és nem állt rendelkezésre elég szakember. A pénzügyi feltételek 2014 után javultak, de szerinte továbbra sem voltak megfelelőek.\n\n• **Vita az egyedülállók örökbefogadásáról** Novák elmondása szerint ő és a szakma sem támogatta azt a 2021-től érvényes szabályt, amely miniszteri jóváhagyáshoz kötötte az egyedülállók örökbefogadását. Úgy emlékezett, Orbán Viktor a változtatás mellett állt, ő pedig nem tudta érvényesíteni az álláspontját. Azt mondta, nem ő indítványozta a módosítást, a kérelmek ügyében beosztottja járt el, és hivatali ideje alatt egyetlen ilyen kérelmet sem utasítottak el.\n\n• **Örökbefogadási adatok** Jakab Zsuzsanna a 2025 végi nyilvántartás alapján 2416 örökbe fogadható gyermeket és 1478 megfelelőnek minősített lehetséges szülőt említett. Novák a 2021 utáni adatokat már nem a saját időszakához kötötte, és azt mondta, korábban nőtt az örökbefogadásra alkalmas szülők száma.\n\n• **Korábbi intézkedések** Novák a folyamat egyszerűsítését és gyorsítását célzó lépéseket sorolt fel: bővült a tanácsadók és pszichológusok köre, emelkedett a fizetésük, a tanácsadókra kiterjesztették a pedagógus-életpályát, és bevezették az örökbefogadói díjat. Az örökbefogadó családok a korábbiaknál több családtámogatásra is jogosultak lettek. A Magyar Hang beszámolója szerint Novák azt közölte, hogy döntéshozói időszakában másfélszeresére emelkedett az örökbefogadások száma.",
-    "importance_score": 400.0,
+    "importance_score": 393.0,
     "top_rank": 2,
     "is_top_hero": false,
     "is_top_list": true
@@ -4450,51 +4450,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_668e190816",
-    "tags": [
-      "integritas-hatosag",
-      "kozbeszerzes",
-      "korrupcio",
-      "mesterseges-intelligencia"
-    ],
-    "fingerprint": "9e6f217b2b73876b8cd16384a0006904",
-    "synth_links": [
-      "https://hvg.hu/itthon/20261208_mi-segitseg-minden-kozbeszerzes-melyseg-resztvevo-hatter-felderites-ellenorzes-integritas-hatosag",
-      "https://telex.hu/techtud/2026/12/08/integritas-hatosag-mesterseges-intelligencia-kockazatelemzo-rendszer-korrupcio-szerzodeskotes",
-      "https://www.portfolio.hu/gazdasag/20261208/ai-val-is-keresi-a-korrupcios-kockazatokat-az-integritas-hatosag-882260"
-    ],
-    "category": "Politika",
-    "image": "https://pcdn.hu/articles/images-xl/d/_/m/d-mtz20261008002-876260.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 3,
-    "sources": [
-      {
-        "source": "HVG - Itthon",
-        "title": "Az AI segítségével minden egyes uniós közbeszerzést mélységében és a résztvevők hátterének felderítésével ellenőrizne az Integritás Hatóság",
-        "link": "https://hvg.hu/itthon/20261208_mi-segitseg-minden-kozbeszerzes-melyseg-resztvevo-hatter-felderites-ellenorzes-integritas-hatosag"
-      },
-      {
-        "source": "Telex - Belföld",
-        "title": "Rejtett korrupciós hálózatokra vadászik az Integritás Hatóság saját fejlesztésű mesterséges intelligenciája",
-        "link": "https://telex.hu/techtud/2026/12/08/integritas-hatosag-mesterseges-intelligencia-kockazatelemzo-rendszer-korrupcio-szerzodeskotes"
-      },
-      {
-        "source": "Portfolio - Gazdaság",
-        "title": "AI-val is keresi a korrupciós kockázatokat az Integritás Hatóság",
-        "link": "https://www.portfolio.hu/gazdasag/20261208/ai-val-is-keresi-a-korrupcios-kockazatokat-az-integritas-hatosag-882260"
-      }
-    ],
-    "published_at": 1796754024,
-    "title_hu": "Mesterséges intelligenciával keresi a korrupciós kockázatokat az Integritás Hatóság",
-    "lead_hu": "Az Integritás Hatóság saját fejlesztésű, mesterséges intelligenciával támogatott rendszere uniós közbeszerzések adatait elemzi, és lehetséges visszaélésekre utaló kapcsolatokat tár fel. A szoftver jelzései alapján a vizsgálatokról és a jogi lépésekről továbbra is szakemberek döntenek.",
-    "content_hu": "• **A rendszer célja a kockázatok korai felismerése** – Az Integritás Hatóság eszköze közbeszerzési, támogatási és cégadatokat kapcsol össze, valamint dokumentumokat vizsgál, hogy összefüggéseket és lehetséges szabálytalanságokat jelezzen.\n\n• **A fejlesztés házon belül készült** – A hatóság saját informatikai infrastruktúráján működteti a rendszert; a munkát az Európai Bizottság és az OECD szakmai támogatása is segítette.\n\n• **Az ellenőrzések az eljárás korai szakaszában indulnak** – A hatóság közbeszerzésenként átlagosan száz automatizált vizsgálatot végez, miközben az ajánlattételi határidőig jellemzően 10–30 nap áll rendelkezésére.\n\n• **A végső döntés emberi szakértőké** – A rendszer által jelzett információkat a hatóság munkatársai értékelik, a döntési és jogi felelősség náluk marad.\n\n• **Egy óvodai beszerzés kiírását visszavonták** – A rendszer egy korábban jogsértőnek minősített feltételhez hasonló kikötésre hívta fel a figyelmet; a hatóság ajánlása után az ajánlatkérő még a szerződéskötés előtt visszavonta a felhívást.",
-    "importance_score": 45.0,
-    "top_rank": 52,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_c392ad9b0e",
     "tags": [
       "moszkva",
@@ -4540,7 +4495,7 @@
     "lead_hu": "Egy, az amerikai igazságügyi minisztérium által működtetett Boeing 757-es vasárnap, majd kedden is megfordult Moszkvában. Az utasok személye és az utak célja nem vált ismertté.",
     "content_hu": "• **Két moszkvai út** A repüléskövetési adatok szerint a Boeing vasárnap valamivel több mint egy órát töltött a Vnukovo repülőtéren, majd Rigába indult vissza. Kedden ismét a lett fővárosból érkezett az orosz fővárosba.\n\n• **Ismeretlen utasok és cél** Nem derült ki, kik utaztak a gépen, illetve miért repültek Moszkvába. Dmitrij Peszkov, a Kreml szóvivője nem kommentálta az utat.\n\n• **Korábbi amerikai járatok** A Reuters adatai szerint 2022 óta több mint tíz amerikai lajstromozású repülőgép érkezett Oroszországba; ezek közül többön Steve Witkoff, Donald Trump különmegbízottja utazott.",
     "importance_score": 45.0,
-    "top_rank": 53,
+    "top_rank": 52,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4585,7 +4540,7 @@
     "lead_hu": "Egy autó a 6208-as úton, Adony térségében a vasúti sorompónak csapódott. A baleset miatt lezárták az érintett útszakaszt, a vasúti közlekedésben pedig sebességkorlátozásra készültek.",
     "content_hu": "• **A baleset helyszíne** A gépkocsi a 6208-as út 3. és 4. kilométerszelvénye között, a vasúti átjárónál ütközött a sorompónak.\n\n• **A jármű utasa** Az autóban a vezető tartózkodott; a pusztaszabolcsi hivatásos tűzoltók áramtalanították a járművet.\n\n• **Forgalmi korlátozások** A 6208-as út érintett részét lezárták. A vasúttársaság szakembereit a sorompó sérülésének felmérése és a vonatok sebességének korlátozása miatt értesítették.",
     "importance_score": 43.0,
-    "top_rank": 54,
+    "top_rank": 53,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4635,7 +4590,7 @@
     "lead_hu": "A tartományi parlament 44 szavazattal Ulrich Siegmundot, az AfD politikusát választotta meg Szász-Anhalt miniszterelnökének. Ezzel első alkalommal kerül AfD-s politikus egy német tartomány élére.",
     "content_hu": "• **Megválasztás:** Ulrich Siegmund 44 voksot kapott, kettővel többet a szükséges abszolút többségnél.\n\n• **Történelmi fordulat:** Siegmund megválasztásával először lett AfD-politikus egy német tartomány miniszterelnöke.\n\n• **Ellenjelöltek:** A Baloldal jelöltje, Eva von Angern kilenc, a CDU-s Tamara Zieschang pedig 25 szavazatot szerzett.\n\n• **Szavazási háttér:** A titkos voksolás miatt nem ismert, mely más frakciók képviselői támogatták Siegmundot; a megválasztásához legalább öt, más frakcióhoz tartozó képviselő voksára volt szükség.",
     "importance_score": 43.0,
-    "top_rank": 55,
+    "top_rank": 54,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4685,7 +4640,7 @@
     "lead_hu": "December 8-án a benzin országos átlagára két forinttal emelkedett, a gázolajé pedig négy forinttal csökkent a szombati szinthez képest. Eközben a nemzetközi olajárak is mérséklődtek, bár a forint gyengülése tompíthatja ennek hazai hatását.",
     "content_hu": "• **December 8-i üzemanyagárak** A 95-ös benzin literenkénti országos átlagára két forinttal nőtt, míg a dízelé négy forinttal csökkent a szombati értékhez képest.\n\n• **Árkülönbség** A benzin és a gázolaj között literenként 97 forint volt az eltérés, ami egy 50 literes tankolásnál 4850 forintot jelent.\n\n• **Olajpiaci változások** A Brent jegyzése négy egymást követő kereskedési napon csökkent, és hordónként 90 dollár alá került. Egy másik elemzés szerint az elmúlt hónapban a Brent és a WTI ára 15–17 százalékkal esett.\n\n• **Árfolyamhatás és kockázatok** A dollárral szembeni forintárfolyam befolyásolja, hogy a világpiaci olajár csökkenése mennyire jelenik meg a hazai árakban. A geopolitikai feszültségek továbbra is bizonytalanságot jelentenek az energiapiacon.",
     "importance_score": 43.0,
-    "top_rank": 56,
+    "top_rank": 55,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4736,37 +4691,7 @@
     "lead_hu": "A Kúria tárgyalja annak a volt rendőrnek az ügyét, akit másodfokon kilenc év fegyházra ítéltek. Az ügyészség további bűnösség megállapítását és súlyosabb büntetést indítványozott, míg a férfi és védője enyhítést kért.",
     "content_hu": "• **A másodfokú ítélet** A Fővárosi Ítélőtábla katonai tanácsa kilenc év fegyházbüntetésre ítélte a volt rendőrt, és 11 millió forint értékű vagyonelkobzást rendelt el. Egy korábban bizonyítottság hiányában elutasított rablási vádpontban is bűnösnek mondta ki.\n\n• **A fellebbezések** Az ügyészség további bűnösség megállapítását és súlyosabb büntetést kért. A vádlott és védője részfelmentésért, valamint enyhébb minősítésért és büntetésért fellebbezett; az ügy harmadfokon a Kúriához került.\n\n• **A bankrablások** A férfi 2020 májusában egy pécsi bankfiókból mintegy 5,7 millió forintot vitt el, 2021 augusztusában pedig egy budapesti fiókot rabolt ki, ahonnan körülbelül 3,4 millió forintot szerzett. A beszámolók szerint a szerencsejáték miatt felhalmozott adósságai álltak az elkövetések hátterében.\n\n• **A rendőrségi rendszerek használata** A vádlott rendőri hozzáférésével utánanézett a pécsi rablás nyomozásának a Robotzsaru rendszerben, továbbá egy ismerőse kérésére adatokat kért le a központi gépjármű-nyilvántartásból.",
     "importance_score": 43.0,
-    "top_rank": 57,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_87289bfb77",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.feol.hu/2026/12/zgBI-YaXV49LFnh8wxq3BMH0KljilPw9eUoZq_3viQQ/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1mZW9sL2ltYWdlcy8yMDI2LzEyLzA4L2FhZjhhNzExZWI2M2E3YTJjZGE0ZDBmYTJlMzYyMmViMjkxNjBkMWIxMzc5ZGZhNTRmNDYwNTkyZjNmMjBmMDc.jpg",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "FEOL (Fejér)",
-        "title": "Teljesen lezárták a Szárcsa utcát – két autó ütközött a forgalmas útszakaszon",
-        "link": "https://www.feol.hu/helyi-kek-hirek/2026/12/baleset-a-szarcsa-utcat-ket-auto-utkozott-a-forgalmas-utszakaszon?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "VAOL (Vas)",
-        "title": "Ké autó ütközött Szombathelyen, törmelék borítja az utat+helyszíni fotók",
-        "link": "https://www.vaol.hu/helyi-kozelet/2026/12/ke-auto-utkozott-szombathelyen-tormelek-boritja-az-utathelyszini-fotok?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1796754001,
-    "title_hu": "Teljesen lezárták a Szárcsa utcát – két autó ütközött a forgalmas útszakaszon",
-    "lead_hu": "Baleset történt Székesfehérvár egyik forgalmas útszakaszán....",
-    "content_hu": "Baleset történt Székesfehérvár egyik forgalmas útszakaszán.",
-    "importance_score": 40.0,
-    "top_rank": 58,
+    "top_rank": 56,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4817,7 +4742,7 @@
     "lead_hu": "A Tisza Szigetek tagjai szavazással dönthetnek arról, ki legyen a közösség országos koordinátora. Az öt jelölt nevét a nyilvánosság nem ismerheti meg; a voksolás a Tisza Világ alkalmazásban és a párt weboldalán zajlik.",
     "content_hu": "• **Öt jelölt indul** A Tisza Párt elnöksége kiválasztási folyamat után állította össze a jelöltek listáját. A nevüket csak a szavazásra jogosult szigettagok láthatják.\n\n• **Két napig tart a voksolás** A tagok a Tisza Világ alkalmazásban vagy a tiszavilag.hu oldalon adhatják le szavazatukat. A részvétel feltétele, hogy valaki december 6-án délelőttig valamelyik Tisza Sziget tagja legyen.\n\n• **Átalakul a közösségek feladata** Magyar Péter szerint a kampányban fontos szerepet betöltő Tisza Szigetek munkája a kormányváltás után új szakaszba lép, az országos koordinátor pedig irányítja majd a szervezeteket.\n\n• **Regionális vezetők is következnek** Az országos koordinátor megválasztása után a regionális koordinátorok személyéről is döntenek.",
     "importance_score": 40.0,
-    "top_rank": 59,
+    "top_rank": 57,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4867,6 +4792,100 @@
     "lead_hu": "A fenyőgyanta, a vörösbor, a viasz és a zsiradék eltávolításához eltérő módszerekre lehet szükség. A terítő anyagának kímélése érdekében a kezelési útmutatót is érdemes figyelembe venni.",
     "content_hu": "• **Fenyőgyanta:** Hűtsd le jégkockával, majd miután megkeményedett, óvatosan kapard le a textíliáról.\n\n• **Vörösbor:** Itasd fel a folyadékot nedvszívó papírral vagy kendővel, dörzsölés nélkül, aztán öblítsd át hideg vízzel. A sózás vagy a szódával való kezelés nem feltétlenül tünteti el a foltot.\n\n• **Gyertyaviasz:** Várd meg, amíg megszilárdul, távolítsd el a nagyobb darabokat, a maradékot pedig papírtörlővel és alacsony hőfokra állított vasalóval szívd fel.\n\n• **Zsiradék:** Néhány csepp kézi mosogatószert finoman dolgozz a szennyeződésbe, majd öblítsd ki az anyagot.\n\n• **Mosás:** A több mosószer és a magasabb hőfok nem garantál jobb eredményt; a textília címkéje alapján válassz programot.",
     "importance_score": 40.0,
+    "top_rank": 58,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_0e4defa221",
+    "tags": [
+      "idojaras",
+      "havazas",
+      "onos-szitalas",
+      "hungaromet"
+    ],
+    "fingerprint": "6602c051228f613df135946cbf50f8fc",
+    "synth_links": [
+      "https://index.hu/belfold/2026/12/08/idojaras-elorejelzes-radar-borult-ido-onos-eso-havazas-jo/",
+      "https://www.portfolio.hu/gazdasag/20261207/orakon-belul-erkezik-a-ho-magyarorszagra-kiadtak-a-figyelmeztetest-882016"
+    ],
+    "category": "Általános",
+    "image": "https://pcdn.hu/articles/images-xl/z/o/l/zold-vilag-idojaras-kozlekedes-havazas-hohelyzet-utinform-magyar-kozut-ho-borsod-abauj-873604.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 4,
+    "sources": [
+      {
+        "source": "Index - Címlap",
+        "title": "Ónos esővel és havazással indul a kedd Magyarországon",
+        "link": "https://index.hu/belfold/2026/12/08/idojaras-elorejelzes-radar-borult-ido-onos-eso-havazas-jo/"
+      },
+      {
+        "source": "Portfolio - Gazdaság",
+        "title": "Órákon belül érkezik a hó Magyarországra - Kiadták a figyelmeztetést",
+        "link": "https://www.portfolio.hu/gazdasag/20261207/orakon-belul-erkezik-a-ho-magyarorszagra-kiadtak-a-figyelmeztetest-882016"
+      },
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Így érkezik a havazás Magyarországra",
+        "link": "https://24.hu/tudomany/2026/12/08/idojaras-havazas-hotakaro-csapadek/"
+      },
+      {
+        "source": "Portfolio - Gazdaság",
+        "title": "Megjött a friss hótérkép: mutatjuk, hol hullhat a legtöbb hó Magyarországon",
+        "link": "https://www.portfolio.hu/gazdasag/20261208/megjott-a-friss-hoterkep-mutatjuk-hol-hullhat-a-legtobb-ho-magyarorszagon-882384"
+      }
+    ],
+    "published_at": 1796706900,
+    "title_hu": "Havazás és ónos szitálás is várható kedden",
+    "lead_hu": "Kedden többfelé borult, ködös idővel indulhat a nap, helyenként ónos szitálás és hószállingózás is előfordulhat. Délután főként az ország keleti és északkeleti részén várható gyenge havazás, máshol eső vagy havas eső valószínű.",
+    "content_hu": "• **Ónos szitálás és hószállingózás** A HungaroMet szerint kedd délelőttig a borult, ködös tájakon ezek mellett zúzmaraképződés is előfordulhat.\n\n• **Havazás a keleti országrészben** Délelőttől estig elsősorban északkeleten, keleten és a Dunántúli-középhegység magasabban fekvő részein lehet gyenge havazás. A legtöbb helyen legfeljebb két centiméter hó várható, az északkeleti határvidéken ennél több is eshet.\n\n• **Vegyes csapadék és hőmérséklet** Az ország más részein főként eső vagy havas eső valószínű. A nappali csúcshőmérséklet mínusz 2 és plusz 4 fok között alakulhat.\n\n• **Alacsony veszélyjelzési esély** A meteorológiai szolgálat tájékoztatása szerint a kritériumokat elérő veszélyes időjárási jelenségek kialakulásának valószínűsége alacsony.",
+    "importance_score": 40.0,
+    "top_rank": 59,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_668e190816",
+    "tags": [
+      "integritas-hatosag",
+      "kozbeszerzes",
+      "korrupcio",
+      "mesterseges-intelligencia"
+    ],
+    "fingerprint": "9e6f217b2b73876b8cd16384a0006904",
+    "synth_links": [
+      "https://hvg.hu/itthon/20261208_mi-segitseg-minden-kozbeszerzes-melyseg-resztvevo-hatter-felderites-ellenorzes-integritas-hatosag",
+      "https://telex.hu/techtud/2026/12/08/integritas-hatosag-mesterseges-intelligencia-kockazatelemzo-rendszer-korrupcio-szerzodeskotes",
+      "https://www.portfolio.hu/gazdasag/20261208/ai-val-is-keresi-a-korrupcios-kockazatokat-az-integritas-hatosag-882260"
+    ],
+    "category": "Politika",
+    "image": "https://pcdn.hu/articles/images-xl/d/_/m/d-mtz20261008002-876260.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 3,
+    "sources": [
+      {
+        "source": "HVG - Itthon",
+        "title": "Az AI segítségével minden egyes uniós közbeszerzést mélységében és a résztvevők hátterének felderítésével ellenőrizne az Integritás Hatóság",
+        "link": "https://hvg.hu/itthon/20261208_mi-segitseg-minden-kozbeszerzes-melyseg-resztvevo-hatter-felderites-ellenorzes-integritas-hatosag"
+      },
+      {
+        "source": "Telex - Belföld",
+        "title": "Rejtett korrupciós hálózatokra vadászik az Integritás Hatóság saját fejlesztésű mesterséges intelligenciája",
+        "link": "https://telex.hu/techtud/2026/12/08/integritas-hatosag-mesterseges-intelligencia-kockazatelemzo-rendszer-korrupcio-szerzodeskotes"
+      },
+      {
+        "source": "Portfolio - Gazdaság",
+        "title": "AI-val is keresi a korrupciós kockázatokat az Integritás Hatóság",
+        "link": "https://www.portfolio.hu/gazdasag/20261208/ai-val-is-keresi-a-korrupcios-kockazatokat-az-integritas-hatosag-882260"
+      }
+    ],
+    "published_at": 1796754024,
+    "title_hu": "Mesterséges intelligenciával keresi a korrupciós kockázatokat az Integritás Hatóság",
+    "lead_hu": "Az Integritás Hatóság saját fejlesztésű, mesterséges intelligenciával támogatott rendszere uniós közbeszerzések adatait elemzi, és lehetséges visszaélésekre utaló kapcsolatokat tár fel. A szoftver jelzései alapján a vizsgálatokról és a jogi lépésekről továbbra is szakemberek döntenek.",
+    "content_hu": "• **A rendszer célja a kockázatok korai felismerése** – Az Integritás Hatóság eszköze közbeszerzési, támogatási és cégadatokat kapcsol össze, valamint dokumentumokat vizsgál, hogy összefüggéseket és lehetséges szabálytalanságokat jelezzen.\n\n• **A fejlesztés házon belül készült** – A hatóság saját informatikai infrastruktúráján működteti a rendszert; a munkát az Európai Bizottság és az OECD szakmai támogatása is segítette.\n\n• **Az ellenőrzések az eljárás korai szakaszában indulnak** – A hatóság közbeszerzésenként átlagosan száz automatizált vizsgálatot végez, miközben az ajánlattételi határidőig jellemzően 10–30 nap áll rendelkezésére.\n\n• **A végső döntés emberi szakértőké** – A rendszer által jelzett információkat a hatóság munkatársai értékelik, a döntési és jogi felelősség náluk marad.\n\n• **Egy óvodai beszerzés kiírását visszavonták** – A rendszer egy korábban jogsértőnek minősített feltételhez hasonló kikötésre hívta fel a figyelmet; a hatóság ajánlása után az ajánlatkérő még a szerződéskötés előtt visszavonta a felhívást.",
+    "importance_score": 38.0,
     "top_rank": 60,
     "is_top_hero": false,
     "is_top_list": true
@@ -5366,45 +5385,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_ff45a9af04",
-    "tags": [
-      "merkely-bela",
-      "felsooktatas",
-      "kinavix",
-      "vizsgalat"
-    ],
-    "fingerprint": "f86fbf4ec97732413d85baba11a2e465",
-    "synth_links": [
-      "https://24.hu/belfold/2026/12/08/merkely-bela-felmentes-semmelweis-egyetem-osszeferhetetlenseg/",
-      "https://www.atv.hu/belfold/20261208/merkely-vizsgalat-miniszterium/"
-    ],
-    "category": "Politika",
-    "image": "https://s.24.hu/app/uploads/2026/12/d_sos20261028034-e1796746369363-1024x575.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "ATV",
-        "title": "Vizsgálatot indítottak Merkely Béla ellen, közölte a felmentés részleteit az Egészségügyi Minisztérium",
-        "link": "https://www.atv.hu/belfold/20261208/merkely-vizsgalat-miniszterium/"
-      },
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "Közzétette a minisztérium, mi áll Merkely Béla eltávolításának hátterében",
-        "link": "https://24.hu/belfold/2026/12/08/merkely-bela-felmentes-semmelweis-egyetem-osszeferhetetlenseg/"
-      }
-    ],
-    "published_at": 1796753940,
-    "title_hu": "Vizsgálat indult Merkely Béla ügyében, a klinikai vezetői posztja is veszélybe került",
-    "lead_hu": "Az Egészségügyi Minisztérium közlése szerint a kuratórium kezdeményezi Merkely Béla igazgatói megbízatásának megszüntetését a Városmajori Szívklinikán. A rektori feladataival összefüggő feltételezett munkajogi szabálytalanságokat is vizsgálják.",
-    "content_hu": "• **Klinikai megbízatás** A kuratórium a feltárt szabálytalanságokra hivatkozva kezdeményezi Merkely Béla igazgatói pozíciójának megszüntetését a Városmajori Szívklinikán.\n\n• **Vizsgálat és felmentés** A feltételezett munkajogi kötelezettségszegések kivizsgálása alatt Merkelyt felmentették a rektori vezetői feladatokhoz kapcsolódó munkavégzés és rendelkezésre állás alól.\n\n• **KinaviX-ügy** A tárca szerint összeférhetetlenségi kérdéseket vetett fel, hogy Merkely nem jelentette be időben fia, a KinaviX-ben meglévő tulajdonrészét, miközben az egyetem és a vállalat közösen nyert támogatást. A rektor 2025 októberében maga is tulajdonos volt a cégben.\n\n• **Támogatás** A Hankó Balázs által három részletben megítélt, összesen 600 millió forintos támogatás áprilisi részletét az új Tudományos és Technológiai Minisztérium szakmailag indokolatlannak és aggályosnak ítélte.\n\n• **Korábbi lemondási terv** Merkely novemberben jelentette be, hogy lemond, és távozását 2027. január 1-jére tervezte; akkor a kuratóriummal fennálló bizalmi nehézségekre hivatkozott.",
-    "importance_score": 35.0,
-    "top_rank": 73,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_7b70f2e2a5",
     "tags": [
       "helyi-adok",
@@ -5444,7 +5424,7 @@
     "lead_hu": "Luca Niculescu román miniszterelnök közölte, hogy egyelőre nem küldik kihirdetésre a helyi adók inflációkövető indexálásáról szóló sürgősségi rendeletet. A kormány az önkormányzatok képviselőivel és a pénzügyminiszterrel egyeztet a szabályozásról.",
     "content_hu": "• **A rendelet kihirdetése elmarad egyelőre:** Niculescu hétfő este Párizsban arról beszélt, hogy a pénteken elfogadott jogszabályt nem továbbítják a Hivatalos Közlönynek.\n\n• **Egyeztetések következnek:** A pénzügyminiszter hamarosan tárgyal az önkormányzatok képviselőivel, majd a kabinet visszatér a szabályozásra.\n\n• **A bevételek helyben maradnak:** A miniszterelnök szerint a helyi adókból származó összegek az önkormányzati költségvetéseket gyarapítják, nem a központi büdzsét.\n\n• **Az indexálási rendszer felülvizsgálata a cél:** Niculescu elmondása szerint a kormány a 2016 óta alkalmazott inflációkövető mechanizmushoz kívánt visszatérni, miután tavaly módosítottak rajta.",
     "importance_score": 35.0,
-    "top_rank": 74,
+    "top_rank": 73,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5488,7 +5468,7 @@
     "lead_hu": "A debreceni önkormányzat Gajdos László miniszter vízigénnyel kapcsolatos felvetéseire reagálva közölte: a város kapacitása elegendő a lakosság és az engedéllyel működő gazdasági szereplők ellátására. A város emellett szürkevízrendszer kialakításán dolgozik, amely mérsékelheti az ipari felhasználás természetes vízbázisokra gyakorolt hatását.",
     "content_hu": "• **Elegendő kapacitás** Az önkormányzat és a Debreceni Vízmű szerint a város vízellátása a lakossági igények és az engedéllyel működő vállalkozások szükségleteinek egyidejű kiszolgálására is elegendő.\n\n• **A lakossági vízellátás elsőbbsége** A vonatkozó szabályok szerint vízhiány esetén az alapvető lakossági, közegészségügyi és katasztrófavédelmi vízigényeket kell előnyben részesíteni a gazdasági felhasználással szemben.\n\n• **Szürkevízrendszer készül** Debrecen kommunális szennyvíz tisztítására és újrahasznosítására szolgáló rendszer kialakításán dolgozik; a tisztított vizet ipari hűtési célokra is felhasználhatják.\n\n• **A miniszteri felvetés** Gajdos László arra figyelmeztetett, hogy egyes ipari parkok vízigénye jelentős, és aszály idején a nagy terhelés a lakossági hálózatot is érintheti.",
     "importance_score": 35.0,
-    "top_rank": 75,
+    "top_rank": 74,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5532,6 +5512,36 @@
     "lead_hu": "A Salgótarjáni Járásbíróság első fokon sikkasztás vétségében bűnösnek találta Nagy-Majdon Józsefet, Bátonyterenye korábbi fideszes polgármesterét. A bíróság 600 ezer forint pénzbüntetést szabott ki rá a 2023-as, önkormányzati költségen finanszírozott leverkuseni út miatt.",
     "content_hu": "• **Az ítélet** A bíróság sikkasztás vétsége miatt 600 ezer forint pénzbüntetésre ítélte Nagy-Majdon Józsefet; a csalás vádja alól felmentette.\n\n• **A leverkuseni út** 2023-ban Nagy-Majdon egy közeli település falubuszával utazott ki rokonával és több barátjával a Ferencváros németországi Európa-liga-mérkőzésére. A busz használatának, az üzemanyagnak és az osztrák autópályadíjnak a költségeit Bátonyterenye önkormányzata állta.\n\n• **A jogorvoslat** Az ügyész súlyosabb büntetésért fellebbezett, Nagy-Majdon pedig három nap gondolkodási időt kért, mielőtt nyilatkozik a fellebbezésről. Az ítélet első fokú, így még nem jogerős.",
     "importance_score": 35.0,
+    "top_rank": 75,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_87289bfb77",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.feol.hu/2026/12/zgBI-YaXV49LFnh8wxq3BMH0KljilPw9eUoZq_3viQQ/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1mZW9sL2ltYWdlcy8yMDI2LzEyLzA4L2FhZjhhNzExZWI2M2E3YTJjZGE0ZDBmYTJlMzYyMmViMjkxNjBkMWIxMzc5ZGZhNTRmNDYwNTkyZjNmMjBmMDc.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "FEOL (Fejér)",
+        "title": "Teljesen lezárták a Szárcsa utcát – két autó ütközött a forgalmas útszakaszon",
+        "link": "https://www.feol.hu/helyi-kek-hirek/2026/12/baleset-a-szarcsa-utcat-ket-auto-utkozott-a-forgalmas-utszakaszon?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "VAOL (Vas)",
+        "title": "Ké autó ütközött Szombathelyen, törmelék borítja az utat+helyszíni fotók",
+        "link": "https://www.vaol.hu/helyi-kozelet/2026/12/ke-auto-utkozott-szombathelyen-tormelek-boritja-az-utathelyszini-fotok?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1796754001,
+    "title_hu": "Teljesen lezárták a Szárcsa utcát – két autó ütközött a forgalmas útszakaszon",
+    "lead_hu": "Baleset történt Székesfehérvár egyik forgalmas útszakaszán....",
+    "content_hu": "Baleset történt Székesfehérvár egyik forgalmas útszakaszán.",
+    "importance_score": 33.0,
     "top_rank": 76,
     "is_top_hero": false,
     "is_top_list": true
@@ -6442,45 +6452,40 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_0e4defa221",
+    "group_id": "group_ff45a9af04",
     "tags": [
-      "idojaras",
-      "havazas",
-      "onos-szitalas",
-      "hungaromet"
+      "merkely-bela",
+      "felsooktatas",
+      "kinavix",
+      "vizsgalat"
     ],
-    "fingerprint": "6602c051228f613df135946cbf50f8fc",
+    "fingerprint": "f86fbf4ec97732413d85baba11a2e465",
     "synth_links": [
-      "https://index.hu/belfold/2026/12/08/idojaras-elorejelzes-radar-borult-ido-onos-eso-havazas-jo/",
-      "https://www.portfolio.hu/gazdasag/20261207/orakon-belul-erkezik-a-ho-magyarorszagra-kiadtak-a-figyelmeztetest-882016"
+      "https://24.hu/belfold/2026/12/08/merkely-bela-felmentes-semmelweis-egyetem-osszeferhetetlenseg/",
+      "https://www.atv.hu/belfold/20261208/merkely-vizsgalat-miniszterium/"
     ],
-    "category": "Általános",
-    "image": "https://pcdn.hu/articles/images-xl/z/o/l/zold-vilag-idojaras-kozlekedes-havazas-hohelyzet-utinform-magyar-kozut-ho-borsod-abauj-873604.jpg",
+    "category": "Politika",
+    "image": "https://s.24.hu/app/uploads/2026/12/d_sos20261028034-e1796746369363-1024x575.jpg",
     "is_synthesized": true,
     "rejected": false,
-    "sources_count": 3,
+    "sources_count": 2,
     "sources": [
       {
-        "source": "Index - Címlap",
-        "title": "Ónos esővel és havazással indul a kedd Magyarországon",
-        "link": "https://index.hu/belfold/2026/12/08/idojaras-elorejelzes-radar-borult-ido-onos-eso-havazas-jo/"
-      },
-      {
-        "source": "Portfolio - Gazdaság",
-        "title": "Órákon belül érkezik a hó Magyarországra - Kiadták a figyelmeztetést",
-        "link": "https://www.portfolio.hu/gazdasag/20261207/orakon-belul-erkezik-a-ho-magyarorszagra-kiadtak-a-figyelmeztetest-882016"
+        "source": "ATV",
+        "title": "Vizsgálatot indítottak Merkely Béla ellen, közölte a felmentés részleteit az Egészségügyi Minisztérium",
+        "link": "https://www.atv.hu/belfold/20261208/merkely-vizsgalat-miniszterium/"
       },
       {
         "source": "24.hu - Legfrissebb",
-        "title": "Így érkezik a havazás Magyarországra",
-        "link": "https://24.hu/tudomany/2026/12/08/idojaras-havazas-hotakaro-csapadek/"
+        "title": "Közzétette a minisztérium, mi áll Merkely Béla eltávolításának hátterében",
+        "link": "https://24.hu/belfold/2026/12/08/merkely-bela-felmentes-semmelweis-egyetem-osszeferhetetlenseg/"
       }
     ],
-    "published_at": 1796706900,
-    "title_hu": "Havazás és ónos szitálás is várható kedden",
-    "lead_hu": "Kedden többfelé borult, ködös idővel indulhat a nap, helyenként ónos szitálás és hószállingózás is előfordulhat. Délután főként az ország keleti és északkeleti részén várható gyenge havazás, máshol eső vagy havas eső valószínű.",
-    "content_hu": "• **Ónos szitálás és hószállingózás** A HungaroMet szerint kedd délelőttig a borult, ködös tájakon ezek mellett zúzmaraképződés is előfordulhat.\n\n• **Havazás a keleti országrészben** Délelőttől estig elsősorban északkeleten, keleten és a Dunántúli-középhegység magasabban fekvő részein lehet gyenge havazás. A legtöbb helyen legfeljebb két centiméter hó várható, az északkeleti határvidéken ennél több is eshet.\n\n• **Vegyes csapadék és hőmérséklet** Az ország más részein főként eső vagy havas eső valószínű. A nappali csúcshőmérséklet mínusz 2 és plusz 4 fok között alakulhat.\n\n• **Alacsony veszélyjelzési esély** A meteorológiai szolgálat tájékoztatása szerint a kritériumokat elérő veszélyes időjárási jelenségek kialakulásának valószínűsége alacsony.",
-    "importance_score": 30.0,
+    "published_at": 1796753940,
+    "title_hu": "Vizsgálat indult Merkely Béla ügyében, a klinikai vezetői posztja is veszélybe került",
+    "lead_hu": "Az Egészségügyi Minisztérium közlése szerint a kuratórium kezdeményezi Merkely Béla igazgatói megbízatásának megszüntetését a Városmajori Szívklinikán. A rektori feladataival összefüggő feltételezett munkajogi szabálytalanságokat is vizsgálják.",
+    "content_hu": "• **Klinikai megbízatás** A kuratórium a feltárt szabálytalanságokra hivatkozva kezdeményezi Merkely Béla igazgatói pozíciójának megszüntetését a Városmajori Szívklinikán.\n\n• **Vizsgálat és felmentés** A feltételezett munkajogi kötelezettségszegések kivizsgálása alatt Merkelyt felmentették a rektori vezetői feladatokhoz kapcsolódó munkavégzés és rendelkezésre állás alól.\n\n• **KinaviX-ügy** A tárca szerint összeférhetetlenségi kérdéseket vetett fel, hogy Merkely nem jelentette be időben fia, a KinaviX-ben meglévő tulajdonrészét, miközben az egyetem és a vállalat közösen nyert támogatást. A rektor 2025 októberében maga is tulajdonos volt a cégben.\n\n• **Támogatás** A Hankó Balázs által három részletben megítélt, összesen 600 millió forintos támogatás áprilisi részletét az új Tudományos és Technológiai Minisztérium szakmailag indokolatlannak és aggályosnak ítélte.\n\n• **Korábbi lemondási terv** Merkely novemberben jelentette be, hogy lemond, és távozását 2027. január 1-jére tervezte; akkor a kuratóriummal fennálló bizalmi nehézségekre hivatkozott.",
+    "importance_score": 28.0,
     "top_rank": 98,
     "is_top_hero": false,
     "is_top_list": true
@@ -6789,45 +6794,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_597ae8849c",
-    "tags": [
-      "semmelweis-egyetem",
-      "merkely-bela",
-      "munkajogi-vizsgalat",
-      "felsooktatas"
-    ],
-    "fingerprint": "1aeae87552af352092fdeffa3e622b19",
-    "synth_links": [
-      "https://hvg.hu/itthon/20261208_merkely-semmelweis-fenntarto-munkajogi-kotelezettsegszeges",
-      "https://telex.hu/belfold/2026/12/08/felfuggesztette-merkely-belat-a-semmelweis-egyetem-fenntartoja-munkajogi-vizsgalat-indul-a-rektor-ellen"
-    ],
-    "category": "Általános",
-    "image": "https://assets.telex.hu/images/20261207/1796672985-temp-d9s747ik07pladclime_cimlap-normal.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "HVG - Itthon",
-        "title": "Merkely Béla ügyében munkajogi kötelezettségszegéseket vizsgál a Semmelweis Egyetem kuratóriuma",
-        "link": "https://hvg.hu/itthon/20261208_merkely-semmelweis-fenntarto-munkajogi-kotelezettsegszeges"
-      },
-      {
-        "source": "Telex - Belföld",
-        "title": "Felfüggesztette Merkely Bélát a Semmelweis Egyetem fenntartója, munkajogi vizsgálat indul a rektor ellen",
-        "link": "https://telex.hu/belfold/2026/12/08/felfuggesztette-merkely-belat-a-semmelweis-egyetem-fenntartoja-munkajogi-vizsgalat-indul-a-rektor-ellen"
-      }
-    ],
-    "published_at": 1796743267,
-    "title_hu": "Vizsgálat indul Merkely Béla ügyében, a rektori feladatokat más veszi át",
-    "lead_hu": "A Semmelweis Egyetemet fenntartó alapítvány kuratóriuma munkajogi vizsgálatot indított Merkely Béla rektorral kapcsolatban. Az eljárás idejére mentesítették a rektori vezetői feladatok ellátása alól.",
-    "content_hu": "• **Vizsgálat indul** A Nemzeti Egészségügyi és Orvosképzésért Alapítvány kuratóriuma keddi rendkívüli ülésén döntött a feltételezett munkajogi kötelezettségszegések kivizsgálásáról.\n\n• **Feladatmentesítés** Merkely Bélának a vizsgálat lezárásáig nem kell ellátnia a rektori vezetői feladatokhoz kapcsolódó rendelkezésre állási és munkavégzési kötelezettségeit.\n\n• **Helyettesítés** A rektori teendőket az eljárás idején Bánhidy Ferenc általános rektorhelyettes látja el.\n\n• **Klinikai vezetői poszt** Magyar Péter miniszterelnök közlése szerint kezdeményezik Merkely Városmajori Klinikán betöltött igazgatói tisztségének megszüntetését is.\n\n• **Korábbi lemondás** Merkely november 5-én bejelentette, hogy 2027. január 1-jével távozik a rektori posztról.",
-    "importance_score": 28.0,
-    "top_rank": 107,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_fbe0ff175d",
     "tags": [
       "altalanos"
@@ -6853,7 +6819,7 @@
     "lead_hu": "A döntés végleges, a párbeszéd lehetősége fennmarad.",
     "content_hu": "A döntés végleges, a párbeszéd lehetősége fennmarad.",
     "importance_score": 28.0,
-    "top_rank": 108,
+    "top_rank": 107,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6892,7 +6858,7 @@
     "lead_hu": "A tartományi parlament Ulrich Siegmundot, az AfD politikusát választotta Szász-Anhalt kormányfőjévé. A második szavazási fordulóban 44 képviselő támogatta, így a párt történetében először került AfD-s politikus egy német tartomány élére.",
     "content_hu": "• **Megválasztás:** Ulrich Siegmundot a szeptemberi tartományi választás után Szász-Anhalt miniszterelnökévé választották.\n\n• **Szavazás:** Az első fordulóban egy voks hiányzott a szükséges 42-höz; a másodikban 44 képviselő szavazott rá.\n\n• **Történelmi fejlemény:** Siegmund az első AfD-politikus, aki német tartomány kormányfője lett. A szélsőjobboldali politikai irányzat képviselője a második világháború óta először tölti be ezt a tisztséget.",
     "importance_score": 28.0,
-    "top_rank": 109,
+    "top_rank": 108,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6931,7 +6897,7 @@
     "lead_hu": "Egy Nvidia-részvényes Delaware államban indított pert a vállalat és igazgatótanácsa ellen, amiért Jensen Huangot ismét vezérigazgatóvá nevezték ki. A kereset szerint a döntés előtt nem zárult le a Huangot érintő vizsgálat.",
     "content_hu": "• **A per tárgya** Egy részvényes azt kifogásolja, hogy az Nvidia igazgatótanácsa Jensen Huangot visszahelyezte a vezérigazgatói posztra.\n\n• **A kereset állításai** A felperes szerint Huang nem hozott nyilvánosságra minden, Alice Huanggal és a Megaspeeddel kapcsolatos információt, a tanács pedig a belső vizsgálat befejezése előtt döntött a visszatéréséről.\n\n• **A kártérítési igény** A beadvány a részvényeseket ért károk megtérítését kéri, és vitatja az igazgatótanács tagjainak Huangtól való függetlenségét is.",
     "importance_score": 28.0,
-    "top_rank": 110,
+    "top_rank": 109,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6961,7 +6927,7 @@
     "lead_hu": "Vidám karácsonyi dekorációnak tűnik, de komoly veszélyt rejthet. A rénszarvasagancsos autódísz akár balesetet is okozhat.",
     "content_hu": "Vidám karácsonyi dekorációnak tűnik, de komoly veszélyt rejthet. A rénszarvasagancsos autódísz akár balesetet is okozhat.",
     "importance_score": 28.0,
-    "top_rank": 111,
+    "top_rank": 110,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7001,7 +6967,7 @@
     "lead_hu": "Juhász Hajnalka szerint Rétvári Bence támogatja nemzetközi szerepléseit. A KDNP képviselője azért nem volt jelen a hétfői rendkívüli parlamenti ülésen, mert Abu-Dzabiban tartózkodott, ahol másnap az ENSZ víz világkonferenciáján szólalt fel.",
     "content_hu": "• **Juhász Hajnalka távollétének oka** A KDNP országgyűlési képviselője hétfő este azt írta, hogy nem azért hiányzott a rendkívüli parlamenti ülésről, mert nem engedték be az ülésterembe: Abu-Dzabiban volt.\n\n• **Magyar Péter állítása** A miniszterelnök a parlamentben arról beszélt, hogy Juhász Hajnalka nem kapott lehetőséget a terembe való belépésre és felszólalásra. Azt is megjegyezte, hogy örültek volna, ha női frakcióvezetője lenne a KDNP-nek.\n\n• **Juhász reakciója** A képviselő közlése szerint Rétvári Bence támogatja nemzetközi szerepléseit, és büszke rá.\n\n• **Abu-dzabi program** Juhász Hajnalka bejegyzése szerint másnap felszólalt az ENSZ víz világkonferenciáján.",
     "importance_score": 28.0,
-    "top_rank": 112,
+    "top_rank": 111,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7031,7 +6997,7 @@
     "lead_hu": "Félpályás útlezárásra kell készülni....",
     "content_hu": "Félpályás útlezárásra kell készülni.",
     "importance_score": 28.0,
-    "top_rank": 113,
+    "top_rank": 112,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7061,7 +7027,7 @@
     "lead_hu": "Idén is meglepetéssel készül az önkormányzat karácsony közeledtével....",
     "content_hu": "Idén is meglepetéssel készül az önkormányzat karácsony közeledtével.",
     "importance_score": 25.0,
-    "top_rank": 114,
+    "top_rank": 113,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7100,7 +7066,7 @@
     "lead_hu": "Magyar Péter azt állította, hogy a titkosszolgálatok átvilágítása során bizonyítékokat találtak ellenzékiek és újságírók megfigyelésére. A két forrás ugyanerről a bejelentésről közölt politikai véleménycikket.",
     "content_hu": "• **A bejelentés** Magyar Péter szerint az átvilágítás során olyan bizonyítékok kerültek elő, amelyek ellenzéki szereplők és újságírók megfigyelésére utalnak.\n\n• **A Tisza Párt** Magyar Péter azt is állította, hogy a pártot a választás előtt megpróbálták ellehetetleníteni.\n\n• **További érintettek** A politikus közlése szerint művészek, influenszerek és újságírók is célponttá válhattak, és ő maga is úgy vélte, hogy dolgoztak ellene.\n\n• **A források jellege** Mindkét cikk kommentárként tárgyalta Magyar Péter állításait; az írások vitatták, illetve bírálták a politikus megközelítését.",
     "importance_score": 25.0,
-    "top_rank": 115,
+    "top_rank": 114,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7130,7 +7096,7 @@
     "lead_hu": "A vállalat tájékoztatása szerint a magyarországi adottságok már jelentősen eltérnek a beruházás megvalósításához szükséges feltételektől.",
     "content_hu": "A vállalat tájékoztatása szerint a magyarországi adottságok már jelentősen eltérnek a beruházás megvalósításához szükséges feltételektől.",
     "importance_score": 25.0,
-    "top_rank": 116,
+    "top_rank": 115,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7169,6 +7135,45 @@
     "lead_hu": "Radomir Saičić lesz az Egyetemista Lista jelöltje a december 27-i szerbiai elnökválasztáson. A politikus korábbi, a jugoszláv háborúhoz, Bosznia-Hercegovinához és Koszovóhoz kapcsolódó szerepe, illetve kijelentései vitákat váltottak ki a térségben.",
     "content_hu": "• **Saičić az Egyetemista Lista jelöltje** A vegyész végzettségű egyetemi tanár indul az államfői tisztségért a december 27-re kitűzött választáson. Korábban részt vett a Vučić távozását követelő tiltakozásokban, és a mozgalom parlamenti kampányában is szerepet vállalt.\n\n• **A mozgalom választási sikert ért el** Az Egyetemista Lista a szeptemberi parlamenti választáson győzte le a Szerb Haladó Pártot, amely 14 éven át vezette az országot. Aleksandar Vučić összesen 12 évig volt szerb miniszterelnök, majd államfő.\n\n• **A jelölt múltja bírálatokat váltott ki** Saičić jugoszláv háború alatti katonai szerepe, valamint Bosznia-Hercegovináról és Koszovóról tett korábbi megnyilvánulásai figyelmet és kritikát kaptak a szomszédos országokban.\n\n• **Az ellenzéki formáció vezetése még nem tisztázott** Az Egyetemista Lista új parlamenti szerepe mellett sem nevezett meg egyértelmű vezetőt. Dejan Šoškić közgazdász lehetséges kormányfői jelöltségéről is csak feltételezések jelentek meg.",
     "importance_score": 25.0,
+    "top_rank": 116,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_597ae8849c",
+    "tags": [
+      "semmelweis-egyetem",
+      "merkely-bela",
+      "munkajogi-vizsgalat",
+      "felsooktatas"
+    ],
+    "fingerprint": "1aeae87552af352092fdeffa3e622b19",
+    "synth_links": [
+      "https://hvg.hu/itthon/20261208_merkely-semmelweis-fenntarto-munkajogi-kotelezettsegszeges",
+      "https://telex.hu/belfold/2026/12/08/felfuggesztette-merkely-belat-a-semmelweis-egyetem-fenntartoja-munkajogi-vizsgalat-indul-a-rektor-ellen"
+    ],
+    "category": "Általános",
+    "image": "https://assets.telex.hu/images/20261207/1796672985-temp-d9s747ik07pladclime_cimlap-normal.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "HVG - Itthon",
+        "title": "Merkely Béla ügyében munkajogi kötelezettségszegéseket vizsgál a Semmelweis Egyetem kuratóriuma",
+        "link": "https://hvg.hu/itthon/20261208_merkely-semmelweis-fenntarto-munkajogi-kotelezettsegszeges"
+      },
+      {
+        "source": "Telex - Belföld",
+        "title": "Felfüggesztette Merkely Bélát a Semmelweis Egyetem fenntartója, munkajogi vizsgálat indul a rektor ellen",
+        "link": "https://telex.hu/belfold/2026/12/08/felfuggesztette-merkely-belat-a-semmelweis-egyetem-fenntartoja-munkajogi-vizsgalat-indul-a-rektor-ellen"
+      }
+    ],
+    "published_at": 1796743267,
+    "title_hu": "Vizsgálat indul Merkely Béla ügyében, a rektori feladatokat más veszi át",
+    "lead_hu": "A Semmelweis Egyetemet fenntartó alapítvány kuratóriuma munkajogi vizsgálatot indított Merkely Béla rektorral kapcsolatban. Az eljárás idejére mentesítették a rektori vezetői feladatok ellátása alól.",
+    "content_hu": "• **Vizsgálat indul** A Nemzeti Egészségügyi és Orvosképzésért Alapítvány kuratóriuma keddi rendkívüli ülésén döntött a feltételezett munkajogi kötelezettségszegések kivizsgálásáról.\n\n• **Feladatmentesítés** Merkely Bélának a vizsgálat lezárásáig nem kell ellátnia a rektori vezetői feladatokhoz kapcsolódó rendelkezésre állási és munkavégzési kötelezettségeit.\n\n• **Helyettesítés** A rektori teendőket az eljárás idején Bánhidy Ferenc általános rektorhelyettes látja el.\n\n• **Klinikai vezetői poszt** Magyar Péter miniszterelnök közlése szerint kezdeményezik Merkely Városmajori Klinikán betöltött igazgatói tisztségének megszüntetését is.\n\n• **Korábbi lemondás** Merkely november 5-én bejelentette, hogy 2027. január 1-jével távozik a rektori posztról.",
+    "importance_score": 23.0,
     "top_rank": 117,
     "is_top_hero": false,
     "is_top_list": true
@@ -31708,81 +31713,6 @@
     "title_hu": "Most már tudni, hogy december 14-én fog tetőzni az év egyik leglátványosabb csillaghullása, közeleg a Geminidák meteorraj",
     "lead_hu": "Az év leglátványosabb meteorraja közeleg. A Svábhegyi Csillagvizsgáló tanácsai szerint így érdemes megfigyelnünk a Geminidákat.",
     "content_hu": "Az év leglátványosabb meteorraja közeleg. A Svábhegyi Csillagvizsgáló tanácsai szerint így érdemes megfigyelnünk a Geminidákat.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_c09ecad296",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "image": "https://cdn.portfolio.hu/articles/images-xl/g/e/t/gettyimages-2240367464-tozsde-technikai-elemzes-arfolyam-grafikon-reszvenypiac-eses-zuhanas-v-872932.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Portfolio - Befektetés",
-        "title": "Meglepő üzenetet küldött a jegybankok jegybankja a tőzsdei zuhanás közepette",
-        "link": "https://www.portfolio.hu/befektetes/20261207/meglepo-uzenetet-kuldott-a-jegybankok-jegybankja-a-tozsdei-zuhanas-kozepette-882012"
-      }
-    ],
-    "published_at": 1796678280,
-    "title_hu": "Meglepő üzenetet küldött a jegybankok jegybankja a tőzsdei zuhanás közepette",
-    "lead_hu": "Egészséges folyamatnak tartja a mesterséges intelligenciához kapcsolódó részvények elmúlt hetekben látott, több ezermilliárd dolláros értékvesztését a jegybankok jegybankjaként is emlegetett Nemzetköz…",
-    "content_hu": "Egészséges folyamatnak tartja a mesterséges intelligenciához kapcsolódó részvények elmúlt hetekben látott, több ezermilliárd dolláros értékvesztését a jegybankok jegybankjaként is emlegetett Nemzetközi Fizetések Bankja (BIS) – írja a Reuters.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_6af8bd478a",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://assets.telex.hu/images/20261207/1796677661-temp-b2ek9jot68fd8ndieok_cimlap-normal.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Telex - Belföld",
-        "title": "Kétmilliárd eurós oktatási csomagot jelentettek be Franciaországban",
-        "link": "https://telex.hu/kulfold/2026/12/07/franciaorszag-miniszterelnok-sebastien-lecornu-diaktuntetesek-intezkedes-oktatas"
-      }
-    ],
-    "published_at": 1796678224,
-    "title_hu": "Kétmilliárd eurós oktatási csomagot jelentettek be Franciaországban",
-    "lead_hu": "A diákszervezeteket megosztja az intézkedés.",
-    "content_hu": "A diákszervezeteket megosztja az intézkedés.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_97366a0b52",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://s.24.hu/app/uploads/2026/12/kezivalogatott-orom-1024x576.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "Golovin: Nyolc góllal kellett nyernünk, ezt a feladatot végrehajtottuk",
-        "link": "https://24.hu/sport/2026/12/07/kezilabda-magyarorszag-izland-golovin-vlagyimir-nyilatkozatok/"
-      }
-    ],
-    "published_at": 1796678188,
-    "title_hu": "Golovin: Nyolc góllal kellett nyernünk, ezt a feladatot végrehajtottuk",
-    "lead_hu": "A kézikapitány szerint, amikor megnyugodtak, akkor a fókusz kicsit szétcsúszott, de amikor kellett, ismét jó döntéseket tudtak hozni. The post Golovin: Nyolc góllal kellett nyernünk, ezt a feladatot v…",
-    "content_hu": "A kézikapitány szerint, amikor megnyugodtak, akkor a fókusz kicsit szétcsúszott, de amikor kellett, ismét jó döntéseket tudtak hozni. The post Golovin: Nyolc góllal kellett nyernünk, ezt a feladatot végrehajtottuk first appeared on 24.hu.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
