@@ -1504,17 +1504,17 @@
   },
   "group_3520d28f4a": {
    "d": "2026-12-07",
-   "s": "sarkvideki-levego-hozhat-eros-lehulest-a-het-masodik-feleben-2026-12-07-06-55-00",
-   "t": 1796626500,
-   "h": "Sarkvidéki levegő hozhat erős lehűlést a hét második felében",
+   "s": "kedden-is-borult-marad-az-ido-hajnalban-kod-es-ho-is-lehet-2026-12-08-04-00-49",
+   "t": 1796702449,
+   "h": "Kedden is borult marad az idő, hajnalban köd és hó is lehet",
    "c": "Általános",
    "g": [
     "idojaras",
-    "havazas",
-    "onoseso",
-    "hidegfront"
+    "hideg",
+    "kod",
+    "havazas"
    ],
-   "n": 10
+   "n": 13
   },
   "group_de02161baa": {
    "d": "2026-12-07",
@@ -2376,9 +2376,9 @@
   },
   "group_329d091664": {
    "d": "2026-12-07",
-   "s": "azbeszt-miatt-visszahivja-a-jysk-a-larvikit-karacsonyi-manot-2026-12-07-18-13-00",
-   "t": 1796667180,
-   "h": "Azbeszt miatt visszahívja a JYSK a LARVIKIT karácsonyi manót",
+   "s": "azbesztet-talaltak-a-jysk-egyik-karacsonyi-manojaban-2026-12-08-04-05-00",
+   "t": 1796702700,
+   "h": "Azbesztet találtak a JYSK egyik karácsonyi manójában",
    "c": "Általános",
    "g": [
     "jysk",
@@ -2386,7 +2386,7 @@
     "azbeszt",
     "karacsonyi-dekoracio"
    ],
-   "n": 5
+   "n": 6
   },
   "group_1b57a074ce": {
    "d": "2026-12-07",
@@ -2809,7 +2809,7 @@
     "nyugdijasok",
     "jogosultsag"
    ],
-   "n": 2
+   "n": 3
   },
   "group_6424a1801c": {
    "d": "2026-12-07",
@@ -3134,6 +3134,21 @@
     "lgbtq-jogok"
    ],
    "n": 2
+  },
+  "group_160c2ac229": {
+   "d": "2026-12-08",
+   "s": "trumpek-europai-csapatkivonassal-es-az-ukrajnanak-szant-tamogatasok-leallitasaval-fenyegetnek-2026-12-08-04-51-43",
+   "t": 1796705503,
+   "h": "Trumpék európai csapatkivonással és az Ukrajnának szánt támogatások leállításával fenyegetnek",
+   "c": "Politika",
+   "g": [
+    "donald-trump",
+    "pete-hegseth",
+    "ukrajna",
+    "amerikai-csapatok",
+    "kormanyzati-leallas"
+   ],
+   "n": 2
   }
  },
  "slugs": {
@@ -3450,6 +3465,9 @@
   "sulyos-munkajogi-panaszokrol-szamolt-be-a-szakszervezet-a-byd-szegedi-epitkezesen-2026-12-07-21-42-00": "group_3f587d2450",
   "a-szocialistak-nem-tamogatjak-a-magyar-jogallamisagi-eljaras-lezarasat-2026-12-07-18-41-15": "group_3868115883",
   "holland-elismerest-kapott-karacsony-gergely-a-budapest-pride-megszervezeseert-2026-12-08-03-20-00": "group_25f22b25b1",
-  "a-szocialistak-nem-tamogatjak-a-magyar-hetedik-cikkes-eljaras-lezarasat-2026-12-07-18-41-15": "group_3868115883"
+  "a-szocialistak-nem-tamogatjak-a-magyar-hetedik-cikkes-eljaras-lezarasat-2026-12-07-18-41-15": "group_3868115883",
+  "kedden-is-borult-marad-az-ido-hajnalban-kod-es-ho-is-lehet-2026-12-08-04-00-49": "group_3520d28f4a",
+  "azbesztet-talaltak-a-jysk-egyik-karacsonyi-manojaban-2026-12-08-04-05-00": "group_329d091664",
+  "trumpek-europai-csapatkivonassal-es-az-ukrajnanak-szant-tamogatasok-leallitasaval-fenyegetnek-2026-12-08-04-51-43": "group_160c2ac229"
  }
 }
