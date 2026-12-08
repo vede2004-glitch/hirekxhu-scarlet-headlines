@@ -1344,7 +1344,7 @@
     "fidesz",
     "koltsegvetes"
    ],
-   "n": 50
+   "n": 51
   },
   "group_32d886a961": {
    "d": "2026-12-07",
@@ -1514,7 +1514,7 @@
     "bekes",
     "jeges-utak"
    ],
-   "n": 21
+   "n": 22
   },
   "group_de02161baa": {
    "d": "2026-12-07",
@@ -2291,17 +2291,17 @@
   },
   "group_836a7bdd8f": {
    "d": "2026-12-07",
-   "s": "eletfogytig-tarto-fegyhazbuntetest-kapott-az-encsencsi-gyilkossagok-vadlottja-2026-12-07-15-25-54",
-   "t": 1796657154,
-   "h": "Életfogytig tartó fegyházbüntetést kapott az encsencsi gyilkosságok vádlottja",
+   "s": "eletfogytiglani-buntetest-kapott-az-encsencsi-kettos-gyilkossag-vadlottja-2026-12-08-08-39-00",
+   "t": 1796719140,
+   "h": "Életfogytiglani büntetést kapott az encsencsi kettős gyilkosság vádlottja",
    "c": "Általános",
    "g": [
     "encsencs",
-    "gyilkossag",
     "eletfogytiglan",
-    "nyiregyhazi-torvenyszek"
+    "gyilkossag",
+    "birosagi-itelet"
    ],
-   "n": 4
+   "n": 2
   },
   "group_5b53e8e96d": {
    "d": "2026-12-07",
@@ -4161,7 +4161,7 @@
     "rendori-intezkedes",
     "elfogas"
    ],
-   "n": 4
+   "n": 5
   },
   "group_a339f7c993": {
    "d": "2026-12-08",
@@ -4175,7 +4175,7 @@
     "onkormanyzatok",
     "inflacio"
    ],
-   "n": 2
+   "n": 3
   },
   "group_14a1e1f1a1": {
    "d": "2026-12-08",
@@ -4231,7 +4231,7 @@
     "frieslandcampina",
     "tejipar"
    ],
-   "n": 2
+   "n": 3
   },
   "group_db9c3af483": {
    "d": "2026-12-08",
@@ -4273,7 +4273,7 @@
     "szasz-an-halt",
     "nemet-politika"
    ],
-   "n": 3
+   "n": 4
   },
   "group_61079afe82": {
    "d": "2026-12-08",
@@ -4329,6 +4329,146 @@
     "inflacio",
     "lidl",
     "kereskedelem"
+   ],
+   "n": 2
+  },
+  "group_6d872a44d6": {
+   "d": "2026-12-08",
+   "s": "visszavonta-debreceni-gyartervet-a-kinai-zhenyu-technology-2026-12-08-15-08-36",
+   "t": 1796742516,
+   "h": "Visszavonta debreceni gyártervét a kínai Zhenyu Technology",
+   "c": "Gazdaság",
+   "g": [
+    "debrecen",
+    "zhenyu-technology",
+    "catl",
+    "akkumulatoripar"
+   ],
+   "n": 6
+  },
+  "group_f7fffd5946": {
+   "d": "2026-12-08",
+   "s": "fagyos-reggel-utan-havazas-erkezhet-az-orszag-eszakkeleti-reszere-2026-12-08-15-33-08",
+   "t": 1796743988,
+   "h": "Fagyos reggel után havazás érkezhet az ország északkeleti részére",
+   "c": "Általános",
+   "g": [
+    "idojaras",
+    "havazas",
+    "hungaromet",
+    "fagy"
+   ],
+   "n": 3
+  },
+  "group_410e2bc6a0": {
+   "d": "2026-12-08",
+   "s": "egy-evre-felfuggesztette-az-epp-vucic-partjanak-tagsagat-2026-12-08-15-16-59",
+   "t": 1796743019,
+   "h": "Egy évre felfüggesztette az EPP Vučić pártjának tagságát",
+   "c": "Politika",
+   "g": [
+    "szerbia",
+    "epp",
+    "szerb-halado-part",
+    "aleksandar-vucic"
+   ],
+   "n": 2
+  },
+  "group_c640d31074": {
+   "d": "2026-12-08",
+   "s": "megszunt-az-arreskorlatozas-ismet-a-boltok-alakithatjak-az-arakat-2026-12-08-15-52-42",
+   "t": 1796745162,
+   "h": "Megszűnt az árréskorlátozás, ismét a boltok alakíthatják az árakat",
+   "c": "Gazdaság",
+   "g": [
+    "arresstop",
+    "bolti-arak",
+    "inflacio",
+    "kereskedelem"
+   ],
+   "n": 2
+  },
+  "group_98e1538d26": {
+   "d": "2026-12-08",
+   "s": "szarka-gabor-lett-a-kuria-biztonsagi-igazgatoja-2026-12-08-15-43-03",
+   "t": 1796744583,
+   "h": "Szarka Gábor lett a Kúria biztonsági igazgatója",
+   "c": "Politika",
+   "g": [
+    "szarka-gabor",
+    "kuria",
+    "szfe",
+    "biztonsagi-igazgato"
+   ],
+   "n": 2
+  },
+  "group_e255258d58": {
+   "d": "2026-12-08",
+   "s": "unnepi-online-vasarlas-tobbfele-trukkel-probaljak-megszerezni-a-bankkartyaadatokat-2026-12-08-15-40-09",
+   "t": 1796744409,
+   "h": "Ünnepi online vásárlás: többféle trükkel próbálják megszerezni a bankkártyaadatokat",
+   "c": "Általános",
+   "g": [
+    "bankkartya-csalas",
+    "online-vasarlas",
+    "qr-kod",
+    "karacsonyi-vasarlas"
+   ],
+   "n": 2
+  },
+  "group_2b3ea86d01": {
+   "d": "2026-12-08",
+   "s": "elokeszitik-a-dravaszabolcsi-drava-hid-felujitasat-2026-12-08-15-37-20",
+   "t": 1796744240,
+   "h": "Előkészítik a drávaszabolcsi Dráva-híd felújítását",
+   "c": "Gazdaság",
+   "g": [
+    "dravaszabolcs",
+    "dravahid",
+    "hidfelujitas",
+    "magyar-horvat-kapcsolatok"
+   ],
+   "n": 2
+  },
+  "group_be24f3703e": {
+   "d": "2026-12-08",
+   "s": "azonnali-intezkedes-merkely-bela-rektori-feladatkore-ugyeben-2026-12-08-15-37-00",
+   "t": 1796744220,
+   "h": "Azonnali intézkedés Merkely Béla rektori feladatköre ügyében",
+   "c": "Általános",
+   "g": [
+    "merkely-bela",
+    "semmelweis-egyetem",
+    "felsooktatas",
+    "kuratorium"
+   ],
+   "n": 2
+  },
+  "group_7bd35b3d31": {
+   "d": "2026-12-08",
+   "s": "tobb-mint-660-millio-forintos-butorbeszerzest-nyert-a-gyulai-fafem-konzorciuma-2026-12-08-15-31-00",
+   "t": 1796743860,
+   "h": "Több mint 660 millió forintos bútorbeszerzést nyert a Gyulai Fafém konzorciuma",
+   "c": "Gazdaság",
+   "g": [
+    "kozbeszerzes",
+    "honvedelmi-miniszterium",
+    "mnb",
+    "gyulai-fafem"
+   ],
+   "n": 2
+  },
+  "group_597ae8849c": {
+   "d": "2026-12-08",
+   "s": "munkajogi-vizsgalat-indul-merkely-bela-ugyeben-2026-12-08-15-21-07",
+   "t": 1796743267,
+   "h": "Munkajogi vizsgálat indul Merkely Béla ügyében",
+   "c": "Általános",
+   "g": [
+    "merkely-bela",
+    "semmelweis-egyetem",
+    "munkajogi-vizsgalat",
+    "felsooktatas"
    ],
    "n": 2
   }
@@ -4810,6 +4950,17 @@
   "alexandria-ocasio-cortez-a-2028-as-szenatusi-valasztason-indul-2026-12-08-14-44-29": "group_61079afe82",
   "rutte-moszkva-nem-mutat-keszseget-a-beketargyalasokra-2026-12-08-14-47-55": "group_7f000ae76d",
   "nadai-anikoek-kesobbre-halasztjak-az-eskuvot-2026-12-08-14-31-33": "group_53bbaa59fd",
-  "megszunt-az-arresstop-tobb-uzletlanc-arakat-tartana-2026-12-08-14-15-10": "group_c21c3a8f58"
+  "megszunt-az-arresstop-tobb-uzletlanc-arakat-tartana-2026-12-08-14-15-10": "group_c21c3a8f58",
+  "visszavonta-debreceni-gyartervet-a-kinai-zhenyu-technology-2026-12-08-15-08-36": "group_6d872a44d6",
+  "fagyos-reggel-utan-havazas-erkezhet-az-orszag-eszakkeleti-reszere-2026-12-08-15-33-08": "group_f7fffd5946",
+  "egy-evre-felfuggesztette-az-epp-vucic-partjanak-tagsagat-2026-12-08-15-16-59": "group_410e2bc6a0",
+  "megszunt-az-arreskorlatozas-ismet-a-boltok-alakithatjak-az-arakat-2026-12-08-15-52-42": "group_c640d31074",
+  "szarka-gabor-lett-a-kuria-biztonsagi-igazgatoja-2026-12-08-15-43-03": "group_98e1538d26",
+  "unnepi-online-vasarlas-tobbfele-trukkel-probaljak-megszerezni-a-bankkartyaadatokat-2026-12-08-15-40-09": "group_e255258d58",
+  "elokeszitik-a-dravaszabolcsi-drava-hid-felujitasat-2026-12-08-15-37-20": "group_2b3ea86d01",
+  "azonnali-intezkedes-merkely-bela-rektori-feladatkore-ugyeben-2026-12-08-15-37-00": "group_be24f3703e",
+  "tobb-mint-660-millio-forintos-butorbeszerzest-nyert-a-gyulai-fafem-konzorciuma-2026-12-08-15-31-00": "group_7bd35b3d31",
+  "munkajogi-vizsgalat-indul-merkely-bela-ugyeben-2026-12-08-15-21-07": "group_597ae8849c",
+  "eletfogytiglani-buntetest-kapott-az-encsencsi-kettos-gyilkossag-vadlottja-2026-12-08-08-39-00": "group_836a7bdd8f"
  }
 }
