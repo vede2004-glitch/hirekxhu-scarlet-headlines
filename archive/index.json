@@ -3223,15 +3223,15 @@
   },
   "group_0e4defa221": {
    "d": "2026-12-08",
-   "s": "szerdan-tobbfele-havazhat-a-hegyekben-vastagabb-horeteg-alakulhat-ki-2026-12-08-21-18-00",
+   "s": "szerdan-tobbfele-havazhat-eszakkeleten-5-centinel-tobb-ho-is-eshet-2026-12-08-21-18-00",
    "t": 1796764680,
-   "h": "Szerdán többfelé havazhat, a hegyekben vastagabb hóréteg alakulhat ki",
+   "h": "Szerdán többfelé havazhat, északkeleten 5 centinél több hó is eshet",
    "c": "Általános",
    "g": [
     "havazas",
     "idojaras",
-    "elorejelzes",
-    "ho"
+    "ho",
+    "magyarorszag"
    ],
    "n": 4
   },
@@ -4851,6 +4851,20 @@
     "belgyogyaszat"
    ],
    "n": 3
+  },
+  "group_75b6c7dda1": {
+   "d": "2026-12-08",
+   "s": "a-barcelona-legyozte-a-manchester-cityt-a-slavia-ot-golt-lott-a-bayernnek-2026-12-08-22-23-43",
+   "t": 1796768623,
+   "h": "A Barcelona legyőzte a Manchester Cityt, a Slavia öt gólt lőtt a Bayernnek",
+   "c": "Sport",
+   "g": [
+    "bajnokok-ligaja",
+    "barcelona",
+    "bayern-munchen",
+    "slavia-praha"
+   ],
+   "n": 4
   }
  },
  "slugs": {
@@ -5456,6 +5470,8 @@
   "a-james-webb-archiv-felvetelei-segithetnek-egy-ritka-szupernova-eredetenek-feltarasaban-2026-12-08-21-03-34": "group_3a6f7dd14b",
   "eszt-vedelmi-miniszter-europa-egy-hetig-sem-birna-az-intenziv-orosz-legitamadasokat-2026-12-08-20-28-01": "group_a539cde6a8",
   "fertozeshullam-miatt-korlatoztak-a-betegfelvetelt-a-kecskemeti-korhaz-egyik-osztalyan-2026-12-08-20-04-38": "group_66fdb71d26",
-  "szerdan-tobbfele-havazhat-a-hegyekben-vastagabb-horeteg-alakulhat-ki-2026-12-08-21-18-00": "group_0e4defa221"
+  "szerdan-tobbfele-havazhat-a-hegyekben-vastagabb-horeteg-alakulhat-ki-2026-12-08-21-18-00": "group_0e4defa221",
+  "a-barcelona-legyozte-a-manchester-cityt-a-slavia-ot-golt-lott-a-bayernnek-2026-12-08-22-23-43": "group_75b6c7dda1",
+  "szerdan-tobbfele-havazhat-eszakkeleten-5-centinel-tobb-ho-is-eshet-2026-12-08-21-18-00": "group_0e4defa221"
  }
 }

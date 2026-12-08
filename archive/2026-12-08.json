@@ -1,11 +1,50 @@
 [
  {
+  "group_id": "group_75b6c7dda1",
+  "tags": [
+   "bajnokok-ligaja",
+   "barcelona",
+   "bayern-munchen",
+   "slavia-praha"
+  ],
+  "category": "Sport",
+  "image": "https://kep.index.hu/1/0/7287/72879/728796/72879665_5368417_ede7fc229c93e36586225ade200f796d_wm.jpg",
+  "is_synthesized": true,
+  "sources_count": 4,
+  "sources": [
+   {
+    "source": "24.hu - Legfrissebb",
+    "title": "Hazai pályán kapott egy ötöst a Bayern, Vitálisék Sallai csapatával játszottak, a Barca lenyomta a Cityt",
+    "link": "https://24.hu/sport/foci/2026/12/08/bajnokok-ligaja-bayern-slavia-barca-manchester-city-aek-athen-galatasaray/"
+   },
+   {
+    "source": "Telex - Belföld",
+    "title": "Ötöt kapott a Bayern a Slaviától, rangadót nyert a Barcelona a BL-ben",
+    "link": "https://telex.hu/sport/2026/12/08/bajnokok-ligaja-bayern-barcelona-city-villa-psg"
+   },
+   {
+    "source": "Magyar Nemzet",
+    "title": "Tömegverekedés Sallai Rolandék meccsén, döbbenetes BL-vereséget szenvedett a Bayern München",
+    "link": "https://magyarnemzet.hu/sport/2026/12/bajnokok-ligaja-keddi-merkozesek?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "Index - Címlap",
+    "title": "Elbírta sztárjai hiányát a Barcelona a BL-ben, a Bayern csúnyán megégett a Slavia ellen",
+    "link": "https://index.hu/bajnokokligaja/2026/12/08/bajnokok-ligaja-ligaszakasz-6.-fordulo-kedd-barcelona-manchester-city-aek-athen-galatasaray/"
+   }
+  ],
+  "published_at": 1796768623,
+  "title_hu": "A Barcelona legyőzte a Manchester Cityt, a Slavia öt gólt lőtt a Bayernnek",
+  "lead_hu": "A Bajnokok Ligája alapszakaszának hatodik fordulójában a Barcelona 2–1-re nyert a Manchester City ellen. A játéknap meglepetését a Slavia Praha szolgáltatta, amely 5–3-ra verte a Bayern Münchent.",
+  "content_hu": "• **Barcelona–Manchester City 2–1** A katalánok Fermín López és Raphinha találatával szerezték meg a győzelmet, a vendégek gólját Erling Haaland lőtte.\n\n• **A Slavia Praha 5–3-ra felülmúlta a Bayern Münchent.** A cseh csapat az első félidőben három gólt szerzett, és megszerezte első sikerét az alapszakaszban.\n\n• **Az AEK Athén és a Galatasaray 3–3-as döntetlent játszott.** Vitális Milán az AEK, Sallai Roland a Galatasaray kezdőcsapatában szerepelt.\n\n• **A Manchester United és az RB Leipzig 1–1-re végzett.** Mason Mount szerezte az angol csapat gólját, a németek részéről Bote Baku egyenlített.\n\n• **További eredmények:** az Aston Villa–PSG mérkőzés 1–1, az AS Roma–Sporting találkozó 0–0 lett, a Napoli pedig 2–1-re győzte le a Club Brugge-t."
+ },
+ {
   "group_id": "group_0e4defa221",
   "tags": [
    "havazas",
    "idojaras",
-   "elorejelzes",
-   "ho"
+   "ho",
+   "magyarorszag"
   ],
   "category": "Általános",
   "image": "https://pcdn.hu/articles/images-xl/z/o/l/zold-vilag-idojaras-kozlekedes-havazas-hohelyzet-utinform-magyar-kozut-ho-borsod-abauj-873604.jpg",
@@ -34,9 +73,9 @@
    }
   ],
   "published_at": 1796764680,
-  "title_hu": "Szerdán többfelé havazhat, a hegyekben vastagabb hóréteg alakulhat ki",
-  "lead_hu": "Szerdán nyugat felől egyre többfelé beborulhat az ég, estére pedig sok helyen csapadék érkezhet. Északkeleten 1–5 centiméter, a hegyvidéki területeken helyenként ennél több hó hullhat, péntekre viszont a síkvidéki hótakaró nagyrészt elolvadhat.",
-  "content_hu": "• **Szerdai csapadék** Nyugat felől növekszik a felhőzet, miközben keleten a borulás előtt még több órán át süthet a nap. Estére sokfelé várható csapadék.\n\n• **Havazás és hóvastagság** Szerda késő délutántól az ország északkeleti részén éjfélig többnyire 1–5 centiméter tapadó hó hullhat, helyenként ennél is több. Egy előrejelzési modell szerda estére az Északi-középhegységben, a Dunakanyarban és az északi, illetve keleti síkvidékeken 1–4 centiméteres hótakarót jelez; a hegyvidékeken 4–7 centiméter is összegyűlhet.\n\n• **Változó halmazállapot** Az ország más részein főként eső valószínű, de a csapadék formája annak intenzitásával változhat. Szerda késő este a nyugati határ mentén és a Bakonyban ónos eső is kialakulhat.\n\n• **Hőmérséklet és olvadás** A szerdai maximumok 0 és 5 fok között lehetnek. A hét második felében enyhébb levegő érkezik, és péntek estére a síkvidékek többségén már nem marad összefüggő hótakaró; 2–5 centiméteres hó főként az Északi-középhegység magasabb részein és az Alpokalja legmagasabb pontjain maradhat."
+  "title_hu": "Szerdán többfelé havazhat, északkeleten 5 centinél több hó is eshet",
+  "lead_hu": "Szerdán nyugat felől beborulhat az ég, miközben keleten még több órán át napos idő lehet. Estére sokfelé érkezhet csapadék: északkeleten akár 5 centiméternél több hó is hullhat, péntekre pedig a síkvidéki hótakaró nagy része elolvadhat.",
+  "content_hu": "• **Északkeleten várható a legtöbb hó** Szerda késő délutántól az ország északkeleti részén havazás kezdődhet. Éjfélig általában 1–5 centiméteres hóréteg alakulhat ki, helyenként ennél több tapadó hó is eshet.\n\n• **Másutt főként eső érkezhet** Estére országosabbá válhat a csapadék. A havazásra kevésbé hajlamos területeken többnyire eső valószínű, de a csapadék típusa az intenzitás változásával módosulhat.\n\n• **A hegyvidéken vastagabb hótakaró képződhet** Egy előrejelzési modell szerda estére az Északi-középhegységben, a Dunakanyarban és az Észak-Alföld, illetve a Tiszántúl egyes részein 1–4 centiméteres havat jelez; a magasabban fekvő területeken 4–7 centiméter is összegyűlhet. Budapest környékén, a Duna–Tisza közén és a Dunántúl nagy részén vékonyabb, 0,5–2 centiméteres hóréteg alakulhat ki, miközben a Dél-Dunántúl és a Kisalföld egyes részei hó nélkül maradhatnak.\n\n• **Nyugaton ónos eső is előfordulhat** Szerda késő estétől a nyugati határvidéken és a Bakonyban növekedhet az ónos eső esélye. A nappali maximumok 0 és 5 fok között alakulhatnak.\n\n• **Péntekre jelentős olvadás várható** A hét második felében enyhébb levegő érkezhet, így a síkvidékek többségén péntek estére megszűnhet az összefüggő hótakaró. Mérhető hó főként az Északi-középhegység magasabb részein és az Alpokalja kiemelkedő pontjain maradhat meg."
  },
  {
   "group_id": "group_3a6f7dd14b",
