@@ -73,7 +73,7 @@
   "category": "Politika",
   "image": "https://cdn.magyarnemzet.hu/2026/07/lzMKTUykUiosnwzD01i6w-ulnvDBi2JCCRqJ1BPqbUg/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMDcvMjMvYTkwOGRhNTExYjM0NGUyNDRlZTFiZWE3YjdjM2M5Nzg4ZGEyYTMwZjNlNzE5MTY4ZTk5YmQ1MTBhODI4YTU5MA.jpg",
   "is_synthesized": true,
-  "sources_count": 29,
+  "sources_count": 30,
   "sources": [
    {
     "source": "Telex - Belföld",
@@ -219,6 +219,11 @@
     "source": "Portfolio - Gazdaság",
     "title": "Felfüggesztették Pócs János mentelmi jogát",
     "link": "https://www.portfolio.hu/gazdasag/20261207/felfuggesztettek-pocs-janos-mentelmi-jogat-882014"
+   },
+   {
+    "source": "NLC (Nők Lapja Café)",
+    "title": "Kitiltották Pócs Jánost a Parlamentből, sőt a mentelmi jogát is felfüggesztették",
+    "link": "https://nlc.hu/ezvan/20261208/pocs-janos-kitiltas-parlament/kv05yqm"
    }
   ],
   "published_at": 1796678640,
@@ -808,6 +813,35 @@
   "title_hu": "Az árrésstop megszűnik: a margarin ára is emelkedhet",
   "lead_hu": "December 8-án véget ér az árrésstop, amelyet 2025 márciusában vezettek be az élelmiszerárak fékezésére. A Bankmonitor számítása szerint egy 200–250 grammos margarin ára a korábbi árrés alkalmazásával 571 forint lehetne, de ez csak feltételezés, nem előrejelzés.",
   "content_hu": "• **December 8-án megszűnik az árrésstop**: a szabályozást 2025 márciusában vezették be, és a nagyobb forgalmú üzletláncoknál 30 alapvető élelmiszercsoport árrését legfeljebb 10 százalékban korlátozták.\n\n• **A margarin ára a számítás szerint 571 forintra emelkedhetne**: a termék átlagára 2025 februárjában 612, októberében 380 forint volt. A Bankmonitor kalkulációja a régi árréssel számol, ezért nem tekinthető konkrét árelőrejelzésnek.\n\n• **Az intézkedés megszüntetését november 24-én szavazta meg az Országgyűlés**: a kormány azzal indokolta a kivezetést, hogy októberben az infláció 2 százalék, az élelmiszerek éves árváltozása pedig mínusz 1,1 százalék volt.\n\n• **A bolti vállalások többsége december 31-ig érvényes**: a januári árakról és arról, hogy a kereskedők meddig tartják fenn az ígéreteiket, a források nem közölnek biztos információt."
+ },
+ {
+  "group_id": "group_3868115883",
+  "tags": [
+   "eu",
+   "jogallamisag",
+   "hetes-cikk",
+   "europai-parlament"
+  ],
+  "category": "Politika",
+  "image": "https://assets.telex.hu/images/20261207/1796660897-temp-4vp2vnb3g4lq0ifmcln_cimlap-normal.jpg",
+  "is_synthesized": true,
+  "sources_count": 2,
+  "sources": [
+   {
+    "source": "Vadhajtások",
+    "title": "Euronews: A szocialisták vonakodnak, hogy támogassák a magyar jogállamisági eljárás befejezését",
+    "link": "https://www.vadhajtasok.hu/2026/12/07/euronews-a-szocialistak-vonakodnak-hogy-tamogassak-a-magyar-jogallamisagi-eljaras-befejezeset"
+   },
+   {
+    "source": "Telex - Belföld",
+    "title": "Euronews: A szocialisták \"„jelenleg nem támogatják\" a magyar jogállamisági eljárás befejezését",
+    "link": "https://telex.hu/belfold/2026/12/07/eu-europai-parlament-hetedik-cikk-szocialistak"
+   }
+  ],
+  "published_at": 1796668875,
+  "title_hu": "A szocialisták nem támogatják a magyar jogállamisági eljárás lezárását",
+  "lead_hu": "Az Európai Parlamentben a szocialista képviselők szerint a magyarországi reformok egyelőre nem elegendők a 7. cikk szerinti eljárás befejezéséhez. Az EP december 15-én szavazhat a magyar jogállamisági helyzetről szóló határozatról.",
+  "content_hu": "• **A szocialisták álláspontja** A frakció jelenleg nem támogatja a Magyarországgal szemben 2018-ban elindított 7. cikk szerinti eljárás lezárását; szerintük további jogállamisági és alapjogi változtatásokra van szükség.\n\n• **Várható parlamenti szavazás** Az Európai Parlament december 15-én szavazhat a magyar helyzetről szóló határozatról, amely kezdeményezheti az eljárás befejezését.\n\n• **Uniós egyeztetések** A néppártiak és a középpártok közös szövegen dolgoztak, miközben a szocialisták több elemet hiányoltak az októberi EP-misszióról szóló jelentésből. Magyar kormányzati delegáció is járt az Európai Parlamentben, hogy képviselőket győzzön meg."
  },
  {
   "group_id": "group_5679680bc7",
@@ -1587,35 +1621,6 @@
   "title_hu": "Három családtag ellen indult eljárás egy nógrádi nő kizsákmányolása miatt",
   "lead_hu": "Emberkereskedelem és kényszermunka miatt emeltek vádat egy nógrádi család három tagja ellen. A vád szerint éveken át prostitúcióra kényszerítettek egy fiatal nőt, elvették a bevételeit, és külföldre is vitték.",
   "content_hu": "• **Három vádlott** Egy nógrádi család három tagjával szemben emberkereskedelem és kényszermunka miatt emeltek vádat.\n\n• **A vád szerint** A fiatal nőt éveken át prostitúcióra kényszerítették, a keresetét pedig elvették.\n\n• **Külföldre is vitték** A vádirat szerint a nő külföldön is a családtagjai kizsákmányolásának volt kitéve, és nehezen tudott megszökni tőlük."
- },
- {
-  "group_id": "group_3868115883",
-  "tags": [
-   "eu",
-   "jogallamisag",
-   "europai-parlament",
-   "hetedik-cikk"
-  ],
-  "category": "Politika",
-  "image": "https://assets.telex.hu/images/20261207/1796660897-temp-4vp2vnb3g4lq0ifmcln_cimlap-normal.jpg",
-  "is_synthesized": true,
-  "sources_count": 2,
-  "sources": [
-   {
-    "source": "Telex - Belföld",
-    "title": "Euronews: A szocialisták \"„jelenleg nem támogatják\" a magyar jogállamisági eljárás befejezését",
-    "link": "https://telex.hu/belfold/2026/12/07/eu-europai-parlament-hetedik-cikk-szocialistak"
-   },
-   {
-    "source": "Vadhajtások",
-    "title": "Euronews: A szocialisták vonakodnak, hogy támogassák a magyar jogállamisági eljárás befejezését",
-    "link": "https://www.vadhajtasok.hu/2026/12/07/euronews-a-szocialistak-vonakodnak-hogy-tamogassak-a-magyar-jogallamisagi-eljaras-befejezeset"
-   }
-  ],
-  "published_at": 1796661370,
-  "title_hu": "A szocialisták egyelőre nem támogatják a magyar hetes cikkes eljárás lezárását",
-  "lead_hu": "Az Euronews értesülése szerint az Európai Parlament szocialista frakciója jelenleg nem áll a Magyarország elleni, 7. cikk szerinti eljárás megszüntetése mellé. A képviselők szerint további jogállamisági és alapjogi reformokra van szükség.",
-  "content_hu": "• **A szocialisták álláspontja** Az EP szocialista frakciója egyelőre nem támogatja a Magyarországgal szemben folyó 7. cikkes eljárás lezárását; a frakció szerint a már bejelentett reformok nem elegendők.\n\n• **Az eljárás háttere** Az Európai Parlament 2018-ban kezdeményezte az eljárást. Lehetséges következményei közé tartozhat bizonyos uniós tagsági jogok, például a szavazati jog felfüggesztése, ehhez azonban a tagállamok egyhangú döntése szükséges.\n\n• **Várható parlamenti szavazás** Az EP tervezett napirendje szerint december 15-én szavazhat a magyar jogállamisági helyzetről szóló határozatról, amely javaslatot tehet az eljárás befejezésére.\n\n• **További aggályok** Birgit Sippel szocialista képviselő szerint javult a magyarországi helyzet, de továbbra is vannak komoly aggodalmak. A szocialisták emellett hiányoltak fontos szempontokat az októberi EP-küldöttség jelentéséből."
  },
  {
   "group_id": "group_570fc801fc",
