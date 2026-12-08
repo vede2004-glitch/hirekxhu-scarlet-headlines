@@ -1387,7 +1387,7 @@
     "titkosszolgalat",
     "megfigyeles"
    ],
-   "n": 24
+   "n": 25
   },
   "group_a6a1188b9d": {
    "d": "2026-12-06",
@@ -1504,15 +1504,15 @@
   },
   "group_3520d28f4a": {
    "d": "2026-12-07",
-   "s": "tobbfele-csapadek-es-erosodo-szel-varhato-a-heten-2026-12-08-09-57-14",
+   "s": "havazas-onos-csapadek-es-erosodo-szel-is-johet-a-heten-2026-12-08-09-57-14",
    "t": 1796723834,
-   "h": "Többféle csapadék és erősödő szél várható a héten",
+   "h": "Havazás, ónos csapadék és erősödő szél is jöhet a héten",
    "c": "Általános",
    "g": [
     "idojaras",
     "havazas",
-    "elorejelzes",
-    "hajdu-bihar"
+    "hajdu-bihar",
+    "szel"
    ],
    "n": 19
   },
@@ -2376,9 +2376,9 @@
   },
   "group_329d091664": {
    "d": "2026-12-07",
-   "s": "azbesztet-talaltak-egy-jysk-mano-tolteteben-visszaveszik-a-diszt-2026-12-08-10-01-45",
+   "s": "azbeszttartalmu-karacsonyi-manot-hivott-vissza-a-jysk-2026-12-08-10-01-45",
    "t": 1796724105,
-   "h": "Azbesztet találtak egy JYSK-manó töltetében, visszaveszik a díszt",
+   "h": "Azbeszttartalmú karácsonyi manót hívott vissza a JYSK",
    "c": "Általános",
    "g": [
     "jysk",
@@ -2390,17 +2390,17 @@
   },
   "group_1b57a074ce": {
    "d": "2026-12-07",
-   "s": "balog-zoltan-nem-tud-reszt-venni-a-kegyelmi-ugy-bizottsagi-meghallgatasan-2026-12-07-20-03-23",
-   "t": 1796673803,
-   "h": "Balog Zoltán nem tud részt venni a kegyelmi ügy bizottsági meghallgatásán",
+   "s": "december-18-an-hallgatja-meg-balog-zoltant-a-kegyelmi-ugy-bizottsaga-2026-12-08-11-32-01",
+   "t": 1796729521,
+   "h": "December 18-án hallgatja meg Balog Zoltánt a kegyelmi ügy bizottsága",
    "c": "Politika",
    "g": [
     "balog-zoltan",
     "kegyelmi-ugy",
-    "parlamenti-bizottsag",
-    "reformatus-egyhaz"
+    "vizsgalobizottsag",
+    "parlament"
    ],
-   "n": 7
+   "n": 8
   },
   "group_7d99d40578": {
    "d": "2026-12-07",
@@ -2533,29 +2533,30 @@
   },
   "group_5871a48e68": {
    "d": "2026-12-07",
-   "s": "lanya-ruhajaban-jutott-ki-a-bortonbol-egy-belga-elitelt-2026-12-07-18-00-58",
-   "t": 1796666458,
-   "h": "Lánya ruhájában jutott ki a börtönből egy belga elítélt",
+   "s": "a-fobejaraton-keresztul-jutott-ki-a-bortonbol-jessica-lancini-2026-12-08-10-50-43",
+   "t": 1796727043,
+   "h": "A főbejáraton keresztül jutott ki a börtönből Jessica Lancini",
    "c": "Általános",
    "g": [
     "belgium",
     "bortonszokes",
     "jessica-lancini",
-    "haren"
+    "gyilkossag"
    ],
-   "n": 4
+   "n": 5
   },
   "group_496e5c6b08": {
    "d": "2026-12-07",
-   "s": "engedely-nelkul-mukodott-a-csongradi-akkumulator-osszeszerelo-uzem-2026-12-08-10-30-05",
+   "s": "engedely-nelkuli-csongradi-uzemet-zartak-be-az-akkumulatoripari-ellenorzes-utan-2026-12-08-10-30-05",
    "t": 1796725805,
-   "h": "Engedély nélkül működött a csongrádi akkumulátor-összeszerelő üzem",
+   "h": "Engedély nélküli csongrádi üzemet zártak be az akkumulátoripari ellenőrzés után",
    "c": "Politika",
    "g": [
-    "akkumulatoripar",
+    "akkugyar",
     "kornyezetvedelem",
     "csongrad",
-    "gajdos-laszlo"
+    "gajdos-laszlo",
+    "hatosagi-ellenorzes"
    ],
    "n": 10
   },
@@ -3006,7 +3007,7 @@
     "koltsegvetesi-csalas",
     "egyetemi-felujitas"
    ],
-   "n": 4
+   "n": 5
   },
   "group_221ab0388b": {
    "d": "2026-12-07",
@@ -3176,7 +3177,7 @@
     "titkositas",
     "nyomozas"
    ],
-   "n": 4
+   "n": 5
   },
   "group_b95dd49cfc": {
    "d": "2026-12-08",
@@ -3364,9 +3365,9 @@
   },
   "group_8c892d378a": {
    "d": "2026-12-07",
-   "s": "het-felvetelt-mutatott-be-a-nasa-a-roman-urtavcsotol-2026-12-08-09-12-50",
+   "s": "het-felvetellel-mutatkozott-be-a-nasa-roman-urtavcsove-2026-12-08-09-12-50",
    "t": 1796721170,
-   "h": "Hét felvételt mutatott be a NASA a Roman űrtávcsőtől",
+   "h": "Hét felvétellel mutatkozott be a NASA Roman űrtávcsöve",
    "c": "Általános",
    "g": [
     "nasa",
@@ -3378,17 +3379,17 @@
   },
   "group_ee3e035f3b": {
    "d": "2026-12-08",
-   "s": "novak-katalin-ellenezte-az-egyedulallok-orokbefogadasanak-szigoritasat-2026-12-08-10-54-53",
-   "t": 1796727293,
+   "s": "novak-katalin-ellenezte-az-egyedulallok-orokbefogadasanak-szigoritasat-2026-12-08-11-37-50",
+   "t": 1796729870,
    "h": "Novák Katalin ellenezte az egyedülállók örökbefogadásának szigorítását",
    "c": "Politika",
    "g": [
     "novak-katalin",
-    "orokbefogadas",
+    "orban-viktor",
     "gyermekvedelem",
-    "orban-viktor"
+    "orokbefogadas"
    ],
-   "n": 35
+   "n": 36
   },
   "group_cdea4c6e59": {
    "d": "2026-12-08",
@@ -3444,7 +3445,7 @@
     "onkormanyzatok",
     "adoindexalas"
    ],
-   "n": 2
+   "n": 3
   },
   "group_578fa166d8": {
    "d": "2026-12-08",
@@ -3532,17 +3533,17 @@
   },
   "group_d7581b6cdb": {
    "d": "2026-12-08",
-   "s": "novemberben-gyorsult-az-inflacio-a-szolgaltatasok-dragulasa-tovabbra-is-eros-2026-12-08-08-36-00",
-   "t": 1796718960,
-   "h": "Novemberben gyorsult az infláció, a szolgáltatások drágulása továbbra is erős",
+   "s": "2-2-szazalekra-nott-az-inflacio-az-elelmiszerek-ara-eves-szinten-csokkent-2026-12-08-11-27-36",
+   "t": 1796729256,
+   "h": "2,2 százalékra nőtt az infláció, az élelmiszerek ára éves szinten csökkent",
    "c": "Gazdaság",
    "g": [
     "inflacio",
-    "ksh",
+    "fogyasztoi-arak",
     "elelmiszerarak",
-    "jegybanki-kamat"
+    "ksh"
    ],
-   "n": 3
+   "n": 5
   },
   "group_2c24f7baaf": {
    "d": "2026-12-08",
@@ -3574,23 +3575,23 @@
   },
   "group_bed2e4b3d6": {
    "d": "2026-12-08",
-   "s": "megszunt-az-arresstop-az-elelmiszer-es-drogeriatermekeknel-2026-12-08-08-19-28",
-   "t": 1796717968,
+   "s": "megszunt-az-arresstop-az-elelmiszer-es-drogeriatermekeknel-2026-12-08-11-57-58",
+   "t": 1796731078,
    "h": "Megszűnt az árrésstop az élelmiszer- és drogériatermékeknél",
    "c": "Politika",
    "g": [
     "arresstop",
     "elelmiszerarak",
     "inflacio",
-    "kereskedelem"
+    "kiskereskedelem"
    ],
-   "n": 3
+   "n": 4
   },
   "group_7e3e929a28": {
    "d": "2026-12-08",
-   "s": "elhunyt-csotonyi-sandor-a-magyar-okolvivas-meghatarozo-sportvezetoje-2026-12-08-09-48-30",
-   "t": 1796723310,
-   "h": "Elhunyt Csötönyi Sándor, a magyar ökölvívás meghatározó sportvezetője",
+   "s": "elhunyt-csotonyi-sandor-a-magyar-okolvivas-meghatarozo-alakja-2026-12-08-11-48-48",
+   "t": 1796730528,
+   "h": "Elhunyt Csötönyi Sándor, a magyar ökölvívás meghatározó alakja",
    "c": "Sport",
    "g": [
     "csotonyi-sandor",
@@ -3601,41 +3602,42 @@
   },
   "group_52a88d5c0e": {
    "d": "2026-12-08",
-   "s": "a-one-engedelyt-kapott-a-starlink-mobile-tesztelesere-2026-12-08-10-58-30",
+   "s": "engedelyt-kapott-a-one-a-starlink-mobile-tesztelesere-2026-12-08-10-58-30",
    "t": 1796727510,
-   "h": "A One engedélyt kapott a Starlink Mobile tesztelésére",
+   "h": "Engedélyt kapott a One a Starlink Mobile tesztelésére",
    "c": "Általános",
    "g": [
     "one-magyarorszag",
     "starlink-mobile",
     "4ig",
-    "nmhh"
+    "nmhh",
+    "mu-holdas-mobilkapcsolat"
    ],
    "n": 4
   },
   "group_f11730e5b1": {
    "d": "2026-12-08",
-   "s": "aramutesveszely-miatt-hivtak-vissza-egy-karacsonyi-fenyfuzert-2026-12-08-10-45-51",
-   "t": 1796726751,
-   "h": "Áramütésveszély miatt hívtak vissza egy karácsonyi fényfüzért",
+   "s": "aramutesveszely-miatt-visszahivnak-egy-karacsonyi-fenyfuzert-2026-12-08-12-00-00",
+   "t": 1796731200,
+   "h": "Áramütésveszély miatt visszahívnak egy karácsonyi fényfüzért",
    "c": "Általános",
    "g": [
     "karacsonyi-fenyfuzer",
-    "fogyasztovedelem",
     "termekvisszahivas",
-    "aramuteszely"
+    "fogyasztovedelem",
+    "aramutesveszely"
    ],
-   "n": 3
+   "n": 6
   },
   "group_c0611de9c2": {
    "d": "2026-12-08",
-   "s": "engedelyt-kapott-a-brit-partoknal-epulo-uszo-szeleromupark-2026-12-08-10-35-33",
+   "s": "engedelyt-kapott-a-skot-partoknal-tervezett-uszo-szelfarm-2026-12-08-10-35-33",
    "t": 1796726133,
-   "h": "Engedélyt kapott a brit partoknál épülő úszó szélerőműpark",
+   "h": "Engedélyt kapott a skót partoknál tervezett úszó szélfarm",
    "c": "Gazdaság",
    "g": [
     "ossian-projekt",
-    "tengeri-szelfarm",
+    "szeleromu",
     "skocia",
     "megulo-energia"
    ],
@@ -3652,23 +3654,23 @@
     "magyar-peter",
     "retvari-bence",
     "kdnp",
-    "ensz-viz-konferencia"
+    "ensz-vizkonferencia"
    ],
    "n": 2
   },
   "group_c305a29ede": {
    "d": "2026-12-08",
-   "s": "het-utvonallal-es-uj-repulogeppel-boviti-budapesti-mukodeset-a-wizz-air-2026-12-08-10-47-05",
-   "t": 1796726825,
-   "h": "Hét útvonallal és új repülőgéppel bővíti budapesti működését a Wizz Air",
+   "s": "het-uj-utvonallal-es-egy-repulogeppel-boviti-budapesti-bazisat-a-wizz-air-2026-12-08-11-07-00",
+   "t": 1796728020,
+   "h": "Hét új útvonallal és egy repülőgéppel bővíti budapesti bázisát a Wizz Air",
    "c": "Gazdaság",
    "g": [
     "wizz-air",
-    "budapest-airport",
-    "uj-jaratok",
+    "budapest",
+    "jaratbovites",
     "legikozlekedes"
    ],
-   "n": 3
+   "n": 5
   },
   "group_ab439d541c": {
    "d": "2026-12-08",
@@ -3686,98 +3688,99 @@
   },
   "group_eacd16f123": {
    "d": "2026-12-08",
-   "s": "negy-dolgozo-tavozott-a-bajcsy-zsilinszky-korhaz-belgyogyaszatarol-2026-12-08-09-03-57",
+   "s": "negyen-tavoztak-a-bajcsy-zsilinszky-korhaz-belgyogyaszati-osztalyarol-2026-12-08-09-03-57",
    "t": 1796720637,
-   "h": "Négy dolgozó távozott a Bajcsy-Zsilinszky Kórház belgyógyászatáról",
+   "h": "Négyen távoztak a Bajcsy-Zsilinszky Kórház belgyógyászati osztályáról",
    "c": "Általános",
    "g": [
-    "bajcsy-korhaz",
-    "orvoshi-any",
+    "bajcsy-zsilinszky-korhaz",
+    "orvoshiany",
     "apolohiany",
-    "belgyogyaszat"
+    "betegellatas"
    ],
    "n": 2
   },
   "group_3def413c40": {
    "d": "2026-12-08",
-   "s": "kilenceves-fegyhazbuntetes-utan-a-kuria-ele-kerul-a-volt-rendor-ugye-2026-12-08-10-07-00",
+   "s": "a-kuria-ele-kerul-a-tobb-bankrablassal-vadolt-volt-rendor-ugye-2026-12-08-10-07-00",
    "t": 1796724420,
-   "h": "Kilencéves fegyházbüntetés után a Kúria elé kerül a volt rendőr ügye",
+   "h": "A Kúria elé kerül a több bankrablással vádolt volt rendőr ügye",
    "c": "Általános",
    "g": [
     "bankrablas",
     "volt-rendor",
     "kuria",
-    "birosagi-ugy"
+    "szerencsejatek"
    ],
    "n": 2
   },
   "group_224456265e": {
    "d": "2026-12-08",
-   "s": "ket-horgasz-kerult-a-jeges-balatonba-balatonaliga-kozeleben-2026-12-08-10-08-00",
+   "s": "ket-horgaszt-mentettek-ki-a-jeges-balatonbol-2026-12-08-10-08-00",
    "t": 1796724480,
-   "h": "Két horgász került a jeges Balatonba Balatonaliga közelében",
+   "h": "Két horgászt mentettek ki a jeges Balatonból",
    "c": "Általános",
    "g": [
     "balaton",
-    "balatonaliga",
     "horgaszbaleset",
-    "vizirendorseg"
+    "vizirendorseg",
+    "teli-horgaszat"
    ],
    "n": 6
   },
   "group_5711bdeada": {
    "d": "2026-12-08",
-   "s": "szuloi-panaszok-utan-napirendre-kerult-a-koszegi-gyermekorvos-munkaviszonyanak-megszuntetese-2026-12-08-10-34-04",
-   "t": 1796726044,
-   "h": "Szülői panaszok után napirendre került a kőszegi gyermekorvos munkaviszonyának megszüntetése",
+   "s": "ismet-allando-gyermekorvos-nelkul-maradhat-koszeg-2026-12-08-11-44-56",
+   "t": 1796730296,
+   "h": "Ismét állandó gyermekorvos nélkül maradhat Kőszeg",
    "c": "Általános",
    "g": [
     "koszeg",
     "gyermekorvos",
-    "gyermekegeszsegugy"
+    "egeszsegugy",
+    "praxis"
    ],
-   "n": 2
+   "n": 3
   },
   "group_fec45305b6": {
    "d": "2026-12-08",
-   "s": "toman-szabina-ma-mar-nem-fogadna-el-novak-katalin-felkereset-2026-12-08-10-05-02",
-   "t": 1796724302,
+   "s": "toman-szabina-ma-mar-nem-fogadna-el-novak-katalin-felkereset-2026-12-08-11-03-41",
+   "t": 1796727821,
    "h": "Tomán Szabina ma már nem fogadná el Novák Katalin felkérését",
    "c": "Politika",
    "g": [
     "toman-szabina",
     "novak-katalin",
-    "tanacsadoi-szerep",
-    "nok-kozeleti-szerepvallalasa"
+    "kozeleti-szerepvallalas",
+    "nok-a-kozeletben"
    ],
-   "n": 2
+   "n": 3
   },
   "group_cba8d945dd": {
    "d": "2026-12-08",
-   "s": "uj-kozbeszerzessel-alakitja-at-a-mav-a-takaritasi-rendszert-2026-12-08-10-48-31",
-   "t": 1796726911,
+   "s": "uj-kozbeszerzessel-alakitja-at-a-mav-a-takaritasi-rendszert-2026-12-08-11-35-39",
+   "t": 1796729739,
    "h": "Új közbeszerzéssel alakítja át a MÁV a takarítási rendszert",
    "c": "Politika",
    "g": [
     "mav",
-    "takaritas",
     "kozbeszerzes",
+    "vasuti-takaritas",
     "vitezy-david"
    ],
-   "n": 2
+   "n": 3
   },
   "group_7ab845e549": {
    "d": "2026-12-08",
-   "s": "csokkent-az-olaj-ara-elteroen-valtoztak-a-hazai-uzemanyagarak-2026-12-08-10-21-37",
+   "s": "elteroen-valtozott-a-benzin-es-a-gazolaj-ara-mikozben-esett-az-olajar-2026-12-08-10-21-37",
    "t": 1796725297,
-   "h": "Csökkent az olaj ára, eltérően változtak a hazai üzemanyagárak",
+   "h": "Eltérően változott a benzin és a gázolaj ára, miközben esett az olajár",
    "c": "Gazdaság",
    "g": [
     "uzemanyagarak",
     "benzin",
     "gazolaj",
-    "olajar"
+    "olajpiac"
    ],
    "n": 2
   },
@@ -3788,8 +3791,8 @@
    "h": "Ezek a keresztnevek a leggyakoribbak a Randivonal felhasználói között",
    "c": "Általános",
    "g": [
-    "randivonal",
     "keresztnevek",
+    "randivonal",
     "tarskereses",
     "nevstatisztika"
    ],
@@ -3797,45 +3800,45 @@
   },
   "group_cbc83fbafc": {
    "d": "2026-12-08",
-   "s": "het-uj-utvonalat-indit-budapestrol-a-wizz-air-2026-12-08-10-14-36",
+   "s": "het-uj-budapesti-utvonalat-indit-a-wizz-air-2026-12-08-10-14-36",
    "t": 1796724876,
-   "h": "Hét új útvonalat indít Budapestről a Wizz Air",
+   "h": "Hét új budapesti útvonalat indít a Wizz Air",
    "c": "Gazdaság",
    "g": [
     "wizz-air",
     "budapest",
     "legikozlekedes",
-    "jaratbovites"
+    "uj-jaratok"
    ],
    "n": 2
   },
   "group_657412919d": {
    "d": "2026-12-08",
-   "s": "cindy-crawford-fia-halala-utan-a-gyaszarol-irt-2026-12-08-10-08-04",
+   "s": "cindy-crawford-fia-elveszteserol-irt-kozossegi-oldalan-2026-12-08-10-08-04",
    "t": 1796724484,
-   "h": "Cindy Crawford fia halála után a gyászáról írt",
+   "h": "Cindy Crawford fia elvesztéséről írt közösségi oldalán",
    "c": "Bulvár",
    "g": [
     "cindy-crawford",
     "presley-gerber",
     "gyasz",
-    "celebritas"
+    "instagram"
    ],
    "n": 2
   },
   "group_99ac59be71": {
    "d": "2026-12-08",
-   "s": "mintegy-otszazan-demonstraltak-varga-bajusz-veronika-mellett-2026-12-08-10-06-48",
-   "t": 1796724408,
-   "h": "Mintegy ötszázan demonstráltak Varga-Bajusz Veronika mellett",
+   "s": "tuntetest-tartottak-varga-bajusz-veronika-mellett-az-ugyeszsegnel-2026-12-08-11-52-10",
+   "t": 1796730730,
+   "h": "Tüntetést tartottak Varga-Bajusz Veronika mellett az ügyészségnél",
    "c": "Politika",
    "g": [
     "varga-bajusz-veronika",
     "tuntetes",
     "legfobb-ugyeszseg",
-    "budapest"
+    "nemzeti-kulturalis-alap"
    ],
-   "n": 2
+   "n": 3
   },
   "group_a438df0411": {
    "d": "2026-12-08",
@@ -3849,6 +3852,175 @@
     "nyugdijemeles",
     "beremeles",
     "inflacio"
+   ],
+   "n": 2
+  },
+  "group_1460b19e07": {
+   "d": "2026-12-08",
+   "s": "tuntetest-tartottak-varga-bajusz-veronika-mellett-budapesten-2026-12-08-11-11-08",
+   "t": 1796728268,
+   "h": "Tüntetést tartottak Varga-Bajusz Veronika mellett Budapesten",
+   "c": "Politika",
+   "g": [
+    "varga-bajusz-veronika",
+    "demonstracio",
+    "legfobb-ugyeszseg",
+    "nka-ugy"
+   ],
+   "n": 6
+  },
+  "group_8acc67bad2": {
+   "d": "2026-12-08",
+   "s": "magyar-peter-bocsanatkerest-kovetel-kadar-l-gellert-ugyeben-2026-12-08-11-33-41",
+   "t": 1796729621,
+   "h": "Magyar Péter bocsánatkérést követel Kádár L. Gellért ügyében",
+   "c": "Politika",
+   "g": [
+    "magyar-peter",
+    "kadar-l-gellert",
+    "orban-viktor",
+    "fidesz",
+    "hunyadi-sorozat"
+   ],
+   "n": 4
+  },
+  "group_efcf41f206": {
+   "d": "2026-12-08",
+   "s": "az-asz-a-kampanyellenorzes-reszekent-kert-adatokat-a-tavaszi-szel-alkotoitol-2026-12-08-11-53-14",
+   "t": 1796730794,
+   "h": "Az ÁSZ a kampányellenőrzés részeként kért adatokat a Tavaszi szél alkotóitól",
+   "c": "Politika",
+   "g": [
+    "asz",
+    "kampanyfinanszirozas",
+    "tavaszi-szel",
+    "tisza-part"
+   ],
+   "n": 3
+  },
+  "group_b4be499931": {
+   "d": "2026-12-08",
+   "s": "reszvenyesi-per-indult-az-nvidia-es-vezetese-ellen-jensen-huang-visszaterese-miatt-2026-12-08-11-27-31",
+   "t": 1796729251,
+   "h": "Részvényesi per indult az Nvidia és vezetése ellen Jensen Huang visszatérése miatt",
+   "c": "Általános",
+   "g": [
+    "nvidia",
+    "jensen-huang",
+    "reszvenyesi-per",
+    "delaware"
+   ],
+   "n": 2
+  },
+  "group_ce44423ba4": {
+   "d": "2026-12-08",
+   "s": "a-kvantumszamitogepek-veszelye-is-nyomas-ala-helyezte-a-bitcoint-2026-12-08-11-07-00",
+   "t": 1796728020,
+   "h": "A kvantumszámítógépek veszélye is nyomás alá helyezte a bitcoint",
+   "c": "Gazdaság",
+   "g": [
+    "bitcoin",
+    "kriptovaluta",
+    "kvantumszamitastechnika",
+    "mesterseges-intelligencia"
+   ],
+   "n": 2
+  },
+  "group_7001ddf59b": {
+   "d": "2026-12-08",
+   "s": "eva-es-laszlo-a-randivonal-szinglilistajanak-elen-2026-12-08-12-00-58",
+   "t": 1796731258,
+   "h": "Éva és László a Randivonal szinglilistájának élén",
+   "c": "Általános",
+   "g": [
+    "randivonal",
+    "tarskereses",
+    "keresztnevek",
+    "szinglik"
+   ],
+   "n": 2
+  },
+  "group_b7b7e21b60": {
+   "d": "2026-12-08",
+   "s": "uj-kozbeszerzessel-alakitana-at-a-mav-a-takaritasi-rendszert-2026-12-08-11-59-00",
+   "t": 1796731140,
+   "h": "Új közbeszerzéssel alakítaná át a MÁV a takarítási rendszert",
+   "c": "Politika",
+   "g": [
+    "mav",
+    "kozbeszerzes",
+    "b-n",
+    "vasuti-takaritas"
+   ],
+   "n": 2
+  },
+  "group_c9fb9eded2": {
+   "d": "2026-12-08",
+   "s": "varga-bajusz-veronika-szabadon-engedeset-koveteltek-a-legfobb-ugyeszseg-elott-2026-12-08-11-55-10",
+   "t": 1796730910,
+   "h": "Varga-Bajusz Veronika szabadon engedését követelték a Legfőbb Ügyészség előtt",
+   "c": "Politika",
+   "g": [
+    "varga-bajusz-veronika",
+    "nka-ugy",
+    "fidesz",
+    "tuntetes"
+   ],
+   "n": 2
+  },
+  "group_b14a6f8e16": {
+   "d": "2026-12-08",
+   "s": "eltunt-egy-magyar-turista-st-kitts-szigeten-2026-12-08-11-48-00",
+   "t": 1796730480,
+   "h": "Eltűnt egy magyar turista St. Kitts szigetén",
+   "c": "Általános",
+   "g": [
+    "eltunt-szemely",
+    "karib-terseg",
+    "st-kitts",
+    "magyar-turista"
+   ],
+   "n": 2
+  },
+  "group_ee2db9b808": {
+   "d": "2026-12-08",
+   "s": "karacsonyfaarak-2026-a-nordmann-a-legnepszerubb-es-a-legdragabbak-koze-tartozik-2026-12-08-11-42-14",
+   "t": 1796730134,
+   "h": "Karácsonyfaárak 2026: a nordmann a legnépszerűbb, és a legdrágábbak közé tartozik",
+   "c": "Gazdaság",
+   "g": [
+    "karacsonyfa",
+    "fenyoarak",
+    "nordmann-fenyo",
+    "karacsony"
+   ],
+   "n": 2
+  },
+  "group_c5d9d7ab55": {
+   "d": "2026-12-08",
+   "s": "elfogtak-ket-fiatalt-a-nyul-utcai-fenyegetes-ugyeben-2026-12-08-11-10-22",
+   "t": 1796728222,
+   "h": "Elfogtak két fiatalt a Nyúl utcai fenyegetés ügyében",
+   "c": "Általános",
+   "g": [
+    "budapest",
+    "varosmajor",
+    "rendorseg",
+    "fiatalkoruak"
+   ],
+   "n": 2
+  },
+  "group_8b656c44ff": {
+   "d": "2026-12-08",
+   "s": "december-13-tol-tobb-tersegben-is-modosul-a-helykozi-buszok-menetrendje-2026-12-08-11-00-00",
+   "t": 1796727600,
+   "h": "December 13-tól több térségben is módosul a helyközi buszok menetrendje",
+   "c": "Általános",
+   "g": [
+    "buszmenetrend",
+    "mav-csoport",
+    "jaszkunsag",
+    "fejer-varmegye"
    ],
    "n": 2
   }
@@ -4263,6 +4435,42 @@
   "kilenceves-fegyhazbuntetes-utan-a-kuria-ele-kerul-a-volt-rendor-ugye-2026-12-08-10-07-00": "group_3def413c40",
   "mintegy-otszazan-demonstraltak-varga-bajusz-veronika-mellett-2026-12-08-10-06-48": "group_99ac59be71",
   "kelemen-hunor-inflaciokoveto-nyugdij-es-beremelest-surget-2026-12-08-10-05-28": "group_a438df0411",
-  "negy-dolgozo-tavozott-a-bajcsy-zsilinszky-korhaz-belgyogyaszatarol-2026-12-08-09-03-57": "group_eacd16f123"
+  "negy-dolgozo-tavozott-a-bajcsy-zsilinszky-korhaz-belgyogyaszatarol-2026-12-08-09-03-57": "group_eacd16f123",
+  "novak-katalin-ellenezte-az-egyedulallok-orokbefogadasanak-szigoritasat-2026-12-08-11-37-50": "group_ee3e035f3b",
+  "havazas-onos-csapadek-es-erosodo-szel-is-johet-a-heten-2026-12-08-09-57-14": "group_3520d28f4a",
+  "azbeszttartalmu-karacsonyi-manot-hivott-vissza-a-jysk-2026-12-08-10-01-45": "group_329d091664",
+  "engedely-nelkuli-csongradi-uzemet-zartak-be-az-akkumulatoripari-ellenorzes-utan-2026-12-08-10-30-05": "group_496e5c6b08",
+  "december-18-an-hallgatja-meg-balog-zoltant-a-kegyelmi-ugy-bizottsaga-2026-12-08-11-32-01": "group_1b57a074ce",
+  "aramutesveszely-miatt-visszahivnak-egy-karacsonyi-fenyfuzert-2026-12-08-12-00-00": "group_f11730e5b1",
+  "tuntetest-tartottak-varga-bajusz-veronika-mellett-budapesten-2026-12-08-11-11-08": "group_1460b19e07",
+  "ket-horgaszt-mentettek-ki-a-jeges-balatonbol-2026-12-08-10-08-00": "group_224456265e",
+  "2-2-szazalekra-nott-az-inflacio-az-elelmiszerek-ara-eves-szinten-csokkent-2026-12-08-11-27-36": "group_d7581b6cdb",
+  "het-uj-utvonallal-es-egy-repulogeppel-boviti-budapesti-bazisat-a-wizz-air-2026-12-08-11-07-00": "group_c305a29ede",
+  "a-fobejaraton-keresztul-jutott-ki-a-bortonbol-jessica-lancini-2026-12-08-10-50-43": "group_5871a48e68",
+  "het-felvetellel-mutatkozott-be-a-nasa-roman-urtavcsove-2026-12-08-09-12-50": "group_8c892d378a",
+  "megszunt-az-arresstop-az-elelmiszer-es-drogeriatermekeknel-2026-12-08-11-57-58": "group_bed2e4b3d6",
+  "magyar-peter-bocsanatkerest-kovetel-kadar-l-gellert-ugyeben-2026-12-08-11-33-41": "group_8acc67bad2",
+  "engedelyt-kapott-a-one-a-starlink-mobile-tesztelesere-2026-12-08-10-58-30": "group_52a88d5c0e",
+  "ismet-allando-gyermekorvos-nelkul-maradhat-koszeg-2026-12-08-11-44-56": "group_5711bdeada",
+  "az-asz-a-kampanyellenorzes-reszekent-kert-adatokat-a-tavaszi-szel-alkotoitol-2026-12-08-11-53-14": "group_efcf41f206",
+  "tuntetest-tartottak-varga-bajusz-veronika-mellett-az-ugyeszsegnel-2026-12-08-11-52-10": "group_99ac59be71",
+  "uj-kozbeszerzessel-alakitja-at-a-mav-a-takaritasi-rendszert-2026-12-08-11-35-39": "group_cba8d945dd",
+  "toman-szabina-ma-mar-nem-fogadna-el-novak-katalin-felkereset-2026-12-08-11-03-41": "group_fec45305b6",
+  "reszvenyesi-per-indult-az-nvidia-es-vezetese-ellen-jensen-huang-visszaterese-miatt-2026-12-08-11-27-31": "group_b4be499931",
+  "a-kvantumszamitogepek-veszelye-is-nyomas-ala-helyezte-a-bitcoint-2026-12-08-11-07-00": "group_ce44423ba4",
+  "engedelyt-kapott-a-skot-partoknal-tervezett-uszo-szelfarm-2026-12-08-10-35-33": "group_c0611de9c2",
+  "eva-es-laszlo-a-randivonal-szinglilistajanak-elen-2026-12-08-12-00-58": "group_7001ddf59b",
+  "uj-kozbeszerzessel-alakitana-at-a-mav-a-takaritasi-rendszert-2026-12-08-11-59-00": "group_b7b7e21b60",
+  "varga-bajusz-veronika-szabadon-engedeset-koveteltek-a-legfobb-ugyeszseg-elott-2026-12-08-11-55-10": "group_c9fb9eded2",
+  "eltunt-egy-magyar-turista-st-kitts-szigeten-2026-12-08-11-48-00": "group_b14a6f8e16",
+  "karacsonyfaarak-2026-a-nordmann-a-legnepszerubb-es-a-legdragabbak-koze-tartozik-2026-12-08-11-42-14": "group_ee2db9b808",
+  "elfogtak-ket-fiatalt-a-nyul-utcai-fenyegetes-ugyeben-2026-12-08-11-10-22": "group_c5d9d7ab55",
+  "december-13-tol-tobb-tersegben-is-modosul-a-helykozi-buszok-menetrendje-2026-12-08-11-00-00": "group_8b656c44ff",
+  "elteroen-valtozott-a-benzin-es-a-gazolaj-ara-mikozben-esett-az-olajar-2026-12-08-10-21-37": "group_7ab845e549",
+  "het-uj-budapesti-utvonalat-indit-a-wizz-air-2026-12-08-10-14-36": "group_cbc83fbafc",
+  "cindy-crawford-fia-elveszteserol-irt-kozossegi-oldalan-2026-12-08-10-08-04": "group_657412919d",
+  "a-kuria-ele-kerul-a-tobb-bankrablassal-vadolt-volt-rendor-ugye-2026-12-08-10-07-00": "group_3def413c40",
+  "negyen-tavoztak-a-bajcsy-zsilinszky-korhaz-belgyogyaszati-osztalyarol-2026-12-08-09-03-57": "group_eacd16f123",
+  "elhunyt-csotonyi-sandor-a-magyar-okolvivas-meghatarozo-alakja-2026-12-08-11-48-48": "group_7e3e929a28"
  }
 }
