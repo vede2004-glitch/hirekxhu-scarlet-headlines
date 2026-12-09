@@ -2405,83 +2405,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_8398f97a4d",
-    "tags": [
-      "korhaz",
-      "belgyogyaszat",
-      "betegellatas",
-      "budapest"
-    ],
-    "fingerprint": "8cbf5a24c6c06619767005e0462537dd",
-    "synth_links": [
-      "https://hvg.hu/itthon/20261208_korhaz-belgyogyaszat-budapest-vac-betegek-szallitas",
-      "https://index.hu/belfold/2026/12/08/egeszsegugy-korhaz-betegellatas-budapest-fovaros-vac/",
-      "https://nlc.hu/ezvan/20261209/belgyogyaszat-megtelt-korhazak-budapest/nbnd4p5",
-      "https://www.portfolio.hu/gazdasag/20261208/reg-nem-latott-nyomas-alatt-a-hazai-egeszsegugy-megteltek-egyes-korhazi-osztalyok-882392",
-      "https://www.vadhajtasok.hu/2026/12/08/beteltek-a-fovarosi-korhazak-vacra-kellett-vinni-a-betegeket"
-    ],
-    "category": "Általános",
-    "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/63aa8337-fe56-4ea2-b019-da19e83f708e.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 9,
-    "sources": [
-      {
-        "source": "Vadhajtások",
-        "title": "Beteltek a fővárosi kórházak, Vácra kellett vinni a betegeket",
-        "link": "https://www.vadhajtasok.hu/2026/12/08/beteltek-a-fovarosi-korhazak-vacra-kellett-vinni-a-betegeket"
-      },
-      {
-        "source": "Index - Címlap",
-        "title": "Vácra kellett vinni a budapesti betegeket, miután beteltek a fővárosi kórházak",
-        "link": "https://index.hu/belfold/2026/12/08/egeszsegugy-korhaz-betegellatas-budapest-fovaros-vac/"
-      },
-      {
-        "source": "HVG - Itthon",
-        "title": "Megtelt két kórház belgyógyászata a fővárosban, Vácra is vittek át betegeket",
-        "link": "https://hvg.hu/itthon/20261208_korhaz-belgyogyaszat-budapest-vac-betegek-szallitas"
-      },
-      {
-        "source": "Portfolio - Gazdaság",
-        "title": "Rég nem látott nyomás alatt a hazai egészségügy: megteltek egyes kórházi osztályok",
-        "link": "https://www.portfolio.hu/gazdasag/20261208/reg-nem-latott-nyomas-alatt-a-hazai-egeszsegugy-megteltek-egyes-korhazi-osztalyok-882392"
-      },
-      {
-        "source": "NLC (Nők Lapja Café)",
-        "title": "Megteltek a belgyógyászatok Budapesten, vidéki kórházakba viszik át a betegeket",
-        "link": "https://nlc.hu/ezvan/20261209/belgyogyaszat-megtelt-korhazak-budapest/nbnd4p5"
-      },
-      {
-        "source": "FEOL (Fejér)",
-        "title": "Megdöbbentő adatot közölt az OMSZ – ezért kell vidéki kórházakba szállítani a budapesti betegeket (videó)",
-        "link": "https://www.feol.hu/helyi-kek-hirek/2026/12/mento-omsz-budapest-video?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "Index - Címlap",
-        "title": "Kritikus a helyzet a budapesti belgyógyászati osztályokon, a mentők hordágyain torlódnak fel a betegek",
-        "link": "https://index.hu/belfold/2026/12/09/orszagos-mentoszolgalat-surgossegi-osztaly-agyhiany-belgyogyaszati-ellatas/"
-      },
-      {
-        "source": "Világgazdaság",
-        "title": "Az összeomlás szélén a budapesti belgyógyászati ellátás: az OMSZ szóvivője fontos felhívást tett közzé – elismerte, hogy később érkezhet ki a mentő",
-        "link": "https://www.vg.hu/kozelet/2026/12/mento-omsz-budapest-korhazak-tulterheles-segelyhivas?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "Vadhajtások",
-        "title": "Kritikus a helyzet a budapesti belgyógyászati osztályokon, a hordágyakon torlódnak fel a betegek",
-        "link": "https://www.vadhajtasok.hu/2026/12/09/kritikus-a-helyzet-a-budapesti-belgyogyaszati-osztalyokon-a-hordagyakon-torlodnak-fel-a-betegek"
-      }
-    ],
-    "published_at": 1796792580,
-    "title_hu": "Telítődött két budapesti kórház belgyógyászati osztálya",
-    "lead_hu": "December 7-én estére elfogytak a Bajcsy-Zsilinszky Kórház és a Dél-pesti Centrumkórház aktív belgyógyászati férőhelyei, ezért másnap délelőttig szünetelt az akut betegek felvétele. A Bajcsyból több beteget más intézményekbe vittek, miközben három környező vármegye kórházai tartalék kapacitást ajánlottak fel.",
-    "content_hu": "• **Átmenetileg szünetelt az akut felvétel** December 7-én késő estére mindkét intézmény aktív belgyógyászati kapacitása megtelt, ezért kedd délelőttig nem fogadtak új akut belgyógyászati betegeket. A korlátozás kizárólag erre az ellátásra vonatkozott, nem a kórházak teljes működésére.\n\n• **Betegeket szállítottak át a Bajcsyból** Az Országos Mentőszolgálat közreműködésével az Uzsoki Utcai Kórházba, a Szent István Kórházba és a Váci Jávorszky Ödön Kórházba vittek betegeket.\n\n• **Tartósan magas a kihasználtság** A közép-magyarországi régió belgyógyászati osztályain október közepe óta 90 százalék feletti a kapacitások kihasználtsága. A téli időszakban az ellátás iránti igény további emelkedésére számítanak.\n\n• **Három vármegye tartalék férőhelyeket tart fenn** Nógrád, Komárom-Esztergom és Fejér vármegye kórházai jelezték, hogy szabad kapacitásaikat a térség tehermentesítésére fenntartják. Ezekbe az intézményekbe eddig nem kellett betegeket átszállítani.",
-    "importance_score": 90.0,
-    "top_rank": 18,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_024af9f55e",
     "tags": [
       "ukrajna",
@@ -2551,7 +2474,7 @@
     "lead_hu": "Volodimir Zelenszkij a Politicónak arról beszélt, hogy Washington támogatása visszaesett, és egyes amerikai intézkedések nehezítették Ukrajna védekezését. Az ukrán elnök szerint a segítség elmaradásának emberéletekre gyakorolt következményeiért a partnereknek is felelősséget kell vállalniuk, bár szándékos károkozással nem vádolja az Egyesült Államokat.",
     "content_hu": "• **Zelenszkij bírálata** Az ukrán elnök úgy értékelte, hogy Donald Trump kormánya nem tesz eleget Ukrajna háborús győzelméért, mert tart attól, hogy az orosz vereség eszkalációt váltana ki. Szerinte Washington tévesen bízik Vlagyimir Putyinban, akit hazugnak nevezett.\n\n• **Elmaradó támogatás** Zelenszkij szerint Trump hivatalba lépése óta az Egyesült Államok nem hagyott jóvá jelentős új, közvetlen pénzügyi támogatást Ukrajnának, a fegyverszállítások pedig lelassultak. A Patriot rakéták késése különösen az ukrán városok légvédelmét nehezíti; az elnök elmondása szerint volt olyan két-három hónapos időszak is, amikor nem érkeztek amerikai rakéták.\n\n• **A védekezést hátráltató intézkedések** Az amerikai hírszerzési adatok megosztásának átmeneti szüneteltetése nehezítette az orosz légitámadások előrejelzését, a műholdas internetszolgáltatás korlátozása pedig az ukrán drónműveletekre hatott kedvezőtlenül. Zelenszkij igennel felelt arra, hogy amerikai döntések hozzájárulhattak-e ukrán emberéletek elvesztéséhez; hozzátette, hogy nem feltételez szándékos károkozást, de a támogatás hiányáért a partnerek felelősségét is felveti.\n\n• **Katonai jelenlét és szankciók** Finnországi látogatásán Zelenszkij arra kérte Washingtont, hogy tartsa fenn az amerikai katonai jelenlétet Európában, mert az szerinte elrettentheti Oroszországot. Szigorúbb oroszországi szankciókat sürget, és úgy véli, ezek nem vezetnének a háború eszkalációjához.\n\n• **Tárgyalások és washingtoni várakozások** Zelenszkij közölte, hogy Trump hivatalba lépése előtt egy olyan tervet adott át neki, amely szerinte ultimátummal valódi béketárgyalásokra kényszeríthette volna Putyint. Az amerikai közvetítőkről, Jared Kushnerről és Steve Witkoffról azt mondta, megpróbálnak hinni az orosz elnöknek. Az ukrán vezető továbbra is szövetségesnek tekinti az Egyesült Államokat, úgy látja, az amerikaiak többsége Ukrajna győzelmét támogatja, és reméli, hogy a januárban hivatalba lépő demokrata többségű kongresszus változást hoz Washington hozzáállásában.",
     "importance_score": 88.0,
-    "top_rank": 19,
+    "top_rank": 18,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2601,7 +2524,7 @@
     "lead_hu": "A miniszterelnök bejelentette, hogy az ügyészség megszüntette az ellene indított eljárást, így nem kerül sor vádemelésre a telefonos ügyben....",
     "content_hu": "A miniszterelnök bejelentette, hogy az ügyészség megszüntette az ellene indított eljárást, így nem kerül sor vádemelésre a telefonos ügyben.",
     "importance_score": 80.0,
-    "top_rank": 20,
+    "top_rank": 19,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2675,7 +2598,7 @@
     "lead_hu": "December 9-én hajnalban -9 és 1 fok közötti hőmérséklet várható, és sokfelé fagyhat. Napközben 0–5 fokig emelkedhet a hőmérséklet, több helyen eső, elszórtan havazás is előfordulhat.",
     "content_hu": "• **Fagyos hajnal** A hőmérséklet -9 és 1 fok között alakulhat, sokfelé fagypont alá süllyedhet. A korábbi előrejelzés szerint a derült, szélcsendes helyeken ennél is hidegebb lehet.\n\n• **Változó felhőzet és enyhe nappal** A felhőzet napközben változó lehet, a legmagasabb hőmérséklet 0–5 fok között várható.\n\n• **Eső és helyenként havazás** Több térségben eshet, elszórtan hó is hullhat. Az északkeleti országrészben havazás, máshol főként eső, néhol havas eső vagy ónos eső fordulhat elő; síkvidéken helyenként vékony, vizes hóréteg képződhet.\n\n• **Élénk nyugati szél** Nyugati, délnyugati irányból fújhat a szél, amely egyes helyeken erős is lehet.\n\n• **Csúszós utak veszélye** A fagypont körüli hőmérséklet és a csapadék miatt egyes útszakaszok síkossá válhatnak, ezért érdemes körültekintően közlekedni.\n\n• **Helyi előrejelzések** Heves megyében estére havazás valószínű, Szolnok környékén késő este hózápor is előfordulhat. Szegeden reggel körülbelül -2, délután 4 fokot, Kecskeméten pedig hasonló reggeli érték után nagyjából 3 fokot jeleztek.",
     "importance_score": 80.0,
-    "top_rank": 21,
+    "top_rank": 20,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2748,6 +2671,78 @@
     "title_hu": "Új részletek Frank Miller pályájáról és utolsó munkáiról",
     "lead_hu": "Frank Miller amerikai képregényíró és -rajzoló 69 évesen, december 8-án halt meg egy New York-i kórházban; halálát érelmeszesedés okozta. A róla érkezett új információk szerint nem sokkal halála előtt is egy Sin City-történeten dolgozott, 2026-ban pedig megjelent önéletrajzi kötete.",
     "content_hu": "• **Képregényes pálya** Miller korai munkái a Pókember-sorozatban jelentek meg, később a Fenegyereken dolgozott, és ő alkotta meg Elektra karakterét. Fontos művei közé tartozik az 1986-os Daredevil: Born Again, a Sin City, a 300, valamint a Batman: A sötét lovag visszatér és a Batman: Első év.\n\n• **Filmes munkák** Miller társszerzőként jegyezte a Robotzsaru 2 és a Robotzsaru 3 forgatókönyvét. Robert Rodriguezzel együtt rendezte a két Sin City-filmet, A szellemet pedig írta és rendezte; a 300 elkészítésében producerként vett részt.\n\n• **Utolsó alkotói időszak** Halálakor egy új Sin City-képregényen dolgozott. Push the Wall: My Life, Writing, Drawing, and the Art of Storytelling című önéletrajzi és alkotói könyve 2026 júliusában jelent meg.\n\n• **Elismerés** Millert 2026 októberében beiktatták a Harvey Awards Hírességek Csarnokába.",
+    "importance_score": 80.0,
+    "top_rank": 21,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_8398f97a4d",
+    "tags": [
+      "korhaz",
+      "belgyogyaszat",
+      "betegellatas",
+      "budapest"
+    ],
+    "fingerprint": "8cbf5a24c6c06619767005e0462537dd",
+    "synth_links": [
+      "https://hvg.hu/itthon/20261208_korhaz-belgyogyaszat-budapest-vac-betegek-szallitas",
+      "https://index.hu/belfold/2026/12/08/egeszsegugy-korhaz-betegellatas-budapest-fovaros-vac/",
+      "https://nlc.hu/ezvan/20261209/belgyogyaszat-megtelt-korhazak-budapest/nbnd4p5",
+      "https://www.portfolio.hu/gazdasag/20261208/reg-nem-latott-nyomas-alatt-a-hazai-egeszsegugy-megteltek-egyes-korhazi-osztalyok-882392",
+      "https://www.vadhajtasok.hu/2026/12/08/beteltek-a-fovarosi-korhazak-vacra-kellett-vinni-a-betegeket"
+    ],
+    "category": "Általános",
+    "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/63aa8337-fe56-4ea2-b019-da19e83f708e.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 8,
+    "sources": [
+      {
+        "source": "Vadhajtások",
+        "title": "Beteltek a fővárosi kórházak, Vácra kellett vinni a betegeket",
+        "link": "https://www.vadhajtasok.hu/2026/12/08/beteltek-a-fovarosi-korhazak-vacra-kellett-vinni-a-betegeket"
+      },
+      {
+        "source": "Index - Címlap",
+        "title": "Vácra kellett vinni a budapesti betegeket, miután beteltek a fővárosi kórházak",
+        "link": "https://index.hu/belfold/2026/12/08/egeszsegugy-korhaz-betegellatas-budapest-fovaros-vac/"
+      },
+      {
+        "source": "HVG - Itthon",
+        "title": "Megtelt két kórház belgyógyászata a fővárosban, Vácra is vittek át betegeket",
+        "link": "https://hvg.hu/itthon/20261208_korhaz-belgyogyaszat-budapest-vac-betegek-szallitas"
+      },
+      {
+        "source": "Portfolio - Gazdaság",
+        "title": "Rég nem látott nyomás alatt a hazai egészségügy: megteltek egyes kórházi osztályok",
+        "link": "https://www.portfolio.hu/gazdasag/20261208/reg-nem-latott-nyomas-alatt-a-hazai-egeszsegugy-megteltek-egyes-korhazi-osztalyok-882392"
+      },
+      {
+        "source": "NLC (Nők Lapja Café)",
+        "title": "Megteltek a belgyógyászatok Budapesten, vidéki kórházakba viszik át a betegeket",
+        "link": "https://nlc.hu/ezvan/20261209/belgyogyaszat-megtelt-korhazak-budapest/nbnd4p5"
+      },
+      {
+        "source": "FEOL (Fejér)",
+        "title": "Megdöbbentő adatot közölt az OMSZ – ezért kell vidéki kórházakba szállítani a budapesti betegeket (videó)",
+        "link": "https://www.feol.hu/helyi-kek-hirek/2026/12/mento-omsz-budapest-video?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "Index - Címlap",
+        "title": "Kritikus a helyzet a budapesti belgyógyászati osztályokon, a mentők hordágyain torlódnak fel a betegek",
+        "link": "https://index.hu/belfold/2026/12/09/orszagos-mentoszolgalat-surgossegi-osztaly-agyhiany-belgyogyaszati-ellatas/"
+      },
+      {
+        "source": "Világgazdaság",
+        "title": "Az összeomlás szélén a budapesti belgyógyászati ellátás: az OMSZ szóvivője fontos felhívást tett közzé – elismerte, hogy később érkezhet ki a mentő",
+        "link": "https://www.vg.hu/kozelet/2026/12/mento-omsz-budapest-korhazak-tulterheles-segelyhivas?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1796792580,
+    "title_hu": "Telítődött két budapesti kórház belgyógyászati osztálya",
+    "lead_hu": "December 7-én estére elfogytak a Bajcsy-Zsilinszky Kórház és a Dél-pesti Centrumkórház aktív belgyógyászati férőhelyei, ezért másnap délelőttig szünetelt az akut betegek felvétele. A Bajcsyból több beteget más intézményekbe vittek, miközben három környező vármegye kórházai tartalék kapacitást ajánlottak fel.",
+    "content_hu": "• **Átmenetileg szünetelt az akut felvétel** December 7-én késő estére mindkét intézmény aktív belgyógyászati kapacitása megtelt, ezért kedd délelőttig nem fogadtak új akut belgyógyászati betegeket. A korlátozás kizárólag erre az ellátásra vonatkozott, nem a kórházak teljes működésére.\n\n• **Betegeket szállítottak át a Bajcsyból** Az Országos Mentőszolgálat közreműködésével az Uzsoki Utcai Kórházba, a Szent István Kórházba és a Váci Jávorszky Ödön Kórházba vittek betegeket.\n\n• **Tartósan magas a kihasználtság** A közép-magyarországi régió belgyógyászati osztályain október közepe óta 90 százalék feletti a kapacitások kihasználtsága. A téli időszakban az ellátás iránti igény további emelkedésére számítanak.\n\n• **Három vármegye tartalék férőhelyeket tart fenn** Nógrád, Komárom-Esztergom és Fejér vármegye kórházai jelezték, hogy szabad kapacitásaikat a térség tehermentesítésére fenntartják. Ezekbe az intézményekbe eddig nem kellett betegeket átszállítani.",
     "importance_score": 80.0,
     "top_rank": 22,
     "is_top_hero": false,
@@ -3386,6 +3381,46 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_584ae04924",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.magyarnemzet.hu/2026/12/XFdiGISZLaSzM8LYhiP4N0WwPVcNw1Lx_9sZariZQwY/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTIvMDkvOWFmNTEyNmU1Nzc2ZTAwNDE5YmJmNDcxMDlmOTNiY2IyYzY2MTU2ZDhmZWE5NGM2NDU4MDFlODc1ODUyZDZjYw.jpg",
+    "is_synthesized": false,
+    "sources_count": 4,
+    "sources": [
+      {
+        "source": "Magyar Nemzet",
+        "title": "Megszólalt Tállai András: Hazugság, amivel vádolnak + videó",
+        "link": "https://magyarnemzet.hu/belfold/2026/12/tallai-andras-megszolalt-hirtv?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "Vadhajtások",
+        "title": "\"Abszolút hazugsággal vádolnak\" - megszólalt Tállai András, miután kihallgatta az NVVH",
+        "link": "https://www.vadhajtasok.hu/2026/12/09/abszolut-hazugsaggal-vadolnak-megszolalt-tallai-andras-miutan-kihallgatta-az-nvvh"
+      },
+      {
+        "source": "Magyar Hang",
+        "title": "Tállai András: Hazugság, amivel vádolnak!",
+        "link": "https://hang.hu/belfold/tallai-andras-hazugsag-amivel-vadolnak-194525"
+      },
+      {
+        "source": "HVG - Itthon",
+        "title": "Hazugság, amivel vádolnak! – állítja Tállai András",
+        "link": "https://hvg.hu/itthon/20261209_tallai-andras-vagyonvvisszaszerzesi-es-vagyonvedelmi-hivatal-kihallgatas"
+      }
+    ],
+    "published_at": 1796840558,
+    "title_hu": "Megszólalt Tállai András: Hazugság, amivel vádolnak + videó",
+    "lead_hu": "A HírTV-nek nyilatkozott a volt államtitkár, akit meggyanúsítottak a Seszták-ügyben....",
+    "content_hu": "A HírTV-nek nyilatkozott a volt államtitkár, akit meggyanúsítottak a Seszták-ügyben.",
+    "importance_score": 55.0,
+    "top_rank": 34,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_d6e8b31dda",
     "tags": [
       "mvm",
@@ -3432,7 +3467,7 @@
     "lead_hu": "Az MVM december 10-én 15 órától várhatóan december 14-én 8 óráig átállást végez az áramügyfeleket kiszolgáló informatikai rendszerén. Több online szolgáltatás nem lesz elérhető, de a mérőóraállás telefonos automatán keresztüli diktálása, valamint a papírszámlák többféle befizetési módja megmarad.",
     "content_hu": "• **Az átállás időtartama** A munkálatok december 10-én 15 órakor kezdődnek, és várhatóan december 14-én 8 órakor fejeződnek be. Az egyenlegközlés december 16-án 8 óráig szünetel.\n\n• **Online ügyintézés és diktálás** Az MVM online ügyfélszolgálatának áramügyintézési felülete és az MVM Next alkalmazás érintett funkciói nem lesznek használhatók; a telefonos és személyes ügyintézés korlátozott lesz. Online mérőóraállást december 10-én 15 óráig, majd december 14-én 8 órától lehet rögzíteni, a telefonos automata viszont az átállás alatt is fogadja a diktálást.\n\n• **Leolvasás és műszaki ügyek** Az éves fényképes leolvasás és a távmérési adatok megtekintése sem lesz elérhető. Az MVM Émász és az MVM Démász területén az alkalmazásban a fényképfeltöltés szünetel az átállás idején. Műszaki ügyintézésre, szerződéskötésre és -módosításra az átállás alatt nem lesz lehetőség.\n\n• **Számlafizetés** Az online bankkártyás fizetés és a számlák online felületen történő megtekintése szünetel. Az elektronikus számlákat egyedi banki átutalással lehet befizetni a fizetési határidőig; a korábban kiküldött e-számlák a számlaértesítő PDF-mellékletében továbbra is megnyithatók. A papírszámlák átutalással, csekken és az iCsekk alkalmazással is rendezhetők.\n\n• **Előre fizetős mérők** Az átállás idején a mérők feltöltése online, az alkalmazásban, valamint a Lapker és a Posta hálózatában is szünetel. Az MVM azt javasolja az ügyfeleknek, hogy előre gondoskodjanak a megfelelő egyenlegről.\n\n• **December 11-i korlátozások** Ezen a napon a személyes ügyfélszolgálatok pénztárainál nem lehet bankkártyával fizetni, és egyedi csekket sem adnak ki. Egyedi csekk igénylésére, szerződéses ügyek intézésére és műszaki munkák megrendelésére sem lesz lehetőség.",
     "importance_score": 55.0,
-    "top_rank": 34,
+    "top_rank": 35,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3482,7 +3517,7 @@
     "lead_hu": "A 151-szeres dán válogatott Christian Eriksen bejelentette, hogy visszavonul a profi labdarúgástól. A döntését azután hozta meg, hogy pályafutása során kétszer is összeesett válogatott mérkőzésen.",
     "content_hu": "• **Visszavonulás** Eriksen közösségi médiában közzétett videóban jelentette be, hogy befejezi profi labdarúgó-karrierjét.\n\n• **Egészségügyi előzmények** A dán játékos 2021-ben, a Finnország elleni Európa-bajnoki mérkőzésen esett össze, majd újraélesztették és beültetett defibrillátort kapott. Később, egy Ukrajna elleni barátságos találkozón ismét rosszul lett, ekkor a beültetett eszköz lépett működésbe.\n\n• **Saját elhatározás** Eriksen elmondása szerint sem orvos, sem más nem kérte a visszavonulásra; a második rosszullét után jutott arra, hogy mentálisan készen áll a pályafutása lezárására.\n\n• **Klub- és válogatottkarrier** A 151 válogatottságig jutó középpályás az Ajaxban, a Tottenham Hotspurben, a Brentfordban, a Manchester Unitedben, az Internazionaléban és a Wolfsburgban is játszott. Utolsó klubjával, a Wolfsburggal szeptemberben váltak el útjaik.",
     "importance_score": 53.0,
-    "top_rank": 35,
+    "top_rank": 36,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3539,7 +3574,7 @@
     "lead_hu": "A fővárosi és Pest megyei belgyógyászati osztályok kihasználtsága október közepe óta meghaladja a 90 százalékot, két kórházban pedig átmenetileg leállították az akut felvételeket. Kunetz Zsombor szerint a túlterheltség mögött munkaerőhiány és a szociális ellátás problémái is állnak, és a sürgősségi ellátás is veszélybe kerülhet.",
     "content_hu": "• **Tartósan magas terhelés:** A főváros és Pest megye belgyógyászati osztályain október közepe óta 90 százalék feletti a kihasználtság; a téli időszakban országszerte további terhelésre számítanak.\n\n• **Két intézményben szünetelt az akut felvétel:** Hétfő késő estére megteltek a Bajcsy-Zsilinszky Kórház és a Dél-pesti Centrumkórház aktív belgyógyászati részlegei, ezért kedd délelőttig nem fogadtak akut betegeket.\n\n• **Más kórházakba vittek betegeket:** A mentőszolgálat közreműködésével a Bajcsy-Zsilinszky Kórház sürgősségi osztályáról az Uzsoki Utcai Kórházba, a Szent István Kórházba és a váci Jávorszky Ödön Kórházba szállítottak betegeket.\n\n• **Három megye fenntartja szabad férőhelyeit:** Nógrád, Komárom-Esztergom és Fejér megye kórházai jelezték, hogy szükség esetén részt tudnak venni a közép-magyarországi régió tehermentesítésében. Ezekbe az intézményekbe a közlés idején még nem helyeztek át betegeket.\n\n• **Munkaerőhiány is terheli az osztályokat:** Kunetz Zsombor egészségügyi szakértő szerint a rendelkezésre álló ágyak egy része azért nem működtethető, mert nincs elegendő dolgozó.\n\n• **A szociális ellátás hiányosságai is növelik a kórházi terhelést:** A szakértő szerint olyan betegek is aktív belgyógyászati osztályokon maradnak, akiknek szociális, ápolási vagy rehabilitációs ellátásra lenne szükségük. Kunetz úgy látja, a budapesti belgyógyászati ellátás már összeomlott, és a sürgősségi ellátás működése is veszélybe kerülhet.",
     "importance_score": 53.0,
-    "top_rank": 36,
+    "top_rank": 37,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3595,7 +3630,7 @@
     "lead_hu": "A rendőrség azonosította azt a férfit, aki a gyanú szerint félmeztelenül megütött egy utast a budapesti 4–6-os villamoson. A hatóság elfogatóparancsot adott ki ellene, és tanúk jelentkezését kéri.",
     "content_hu": "• **Azonosították a gyanúsítottat:** A BRFK VII. Kerületi Rendőrkapitánysága garázdaság gyanúja miatt nyomoz az Erzsébet körúti villamosmegállónál történt ügyben. A férfi ellen elfogatóparancs van érvényben.\n\n• **Videó is készült az esetről:** A felvételen az látható, hogy a félmeztelen férfi megüt egy utast, akinek egy másik utas a segítségére sietett. A történtekről készült videót december 4-én este tették közzé egy közösségi oldalon.\n\n• **A rendőrség tanúkat keres:** Várják a bántalmazott utas, az eset szemtanúi és a felvételt készítők jelentkezését. Információ a 06-80-555-111-es Telefontanú-számon vagy a 112-es segélyhívón adható le.",
     "importance_score": 53.0,
-    "top_rank": 37,
+    "top_rank": 38,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3651,7 +3686,7 @@
     "lead_hu": "A Magyar Államkincstár kifizetési naptára szerint 2027. január 5-én utalják a családi pótlékot. A decemberre járó ellátást már az emelt, kétszeres összegben kapják meg a jogosultak.",
     "content_hu": "• **Január 5-i utalás** A bankszámlára érkező családi pótlék várható időpontja 2027. január 5., kedd.\n\n• **A decemberi ellátás is emelt összegű** A 2026. decemberre járó támogatást már a megduplázott összegben folyósítják, így a jogosultak januárban kapják meg először a magasabb összeget.\n\n• **Postai kézbesítés** A postai kifizetést választóknak az utalás napja után további 2–4 munkanapot kell várniuk.\n\n• **Az összeg a család helyzetétől függ** A támogatás mértékét többek között a gyermekek száma, valamint az befolyásolja, hogy a szülő egyedül neveli-e gyermekét. Három gyermek esetén a közölt adatok szerint összesen havi 96 ezer forint járhat.",
     "importance_score": 53.0,
-    "top_rank": 38,
+    "top_rank": 39,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3707,7 +3742,7 @@
     "lead_hu": "Az Európai Parlament megbízásából készült őszi Eurobarometer szerint a magyar válaszadók többsége kedvezően ítéli meg az EU-t és Magyarország uniós tagságát. A jövővel kapcsolatban a magyarok bizakodóbbak az európai átlagnál, bár a derűlátók aránya tavasszal óta csökkent.",
     "content_hu": "• **A magyarok 52 százaléka kedvezően vélekedik az EU-ról:** 34 százalékuk semleges álláspontot képvisel, 14 százalékuk pedig negatívan ítéli meg az uniót. Az arányok alig változtak a fél évvel korábbi felméréshez képest.\n\n• **A megkérdezettek 61 százaléka jónak tartja Magyarország uniós tagságát:** ez hat százalékponttal több a 2025. novemberi adatnál. A tagságot 32 százalék semlegesnek, hét százalék pedig kedvezőtlennek értékeli.\n\n• **A magyarok többsége derűlátó a jövőt illetően:** 76 százalék bizakodó saját és családja kilátásaiban, 67 százalék Magyarország, 64 százalék az EU, 49 százalék pedig a világ jövőjéről nyilatkozott optimistán. A tavaszi felmérés óta csökkent a bizakodók aránya, de a magyar mutatók az uniós átlagnál kedvezőbbek.\n\n• **Az uniós intézkedéseket a magyar érintettek 56 százaléka kedvezően értékeli:** ez az arány 11 százalékponttal nőtt az előző májusi adathoz viszonyítva. Az EU egészében 53 százalékos ez a mutató.\n\n• **A magyar válaszadók 89 százaléka fontosnak tartja az EU függetlenebbé válását:** az energia, a védelem és a technológia területét említették. Az energiaellátás önállóságát 57, az élelmezésbiztonságét és a mezőgazdaságét 49, az iparét és a gyártásét 32 százalék tartaná különösen hasznosnak.\n\n• **Az inflációt és a megélhetési költségeket a magyarok fele sorolná az Európai Parlament fő feladatai közé:** a gazdaság és a munkahelyteremtés 48 százalék szerint szintén kiemelt figyelmet érdemel. Európai szinten 51 százalék nevezte meg az árak és a megélhetés kérdését.\n\n• **A válaszadók 91 százaléka támogatja a tagállamok összehangoltabb fellépését a globális kihívásokkal szemben:** 72 százalék az EU-t a bizonytalan világ stabilitást nyújtó tényezőjének tartja.",
     "importance_score": 53.0,
-    "top_rank": 39,
+    "top_rank": 40,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3752,7 +3787,7 @@
     "lead_hu": "A Kúria kisebb módosítással érvényben hagyta a Pesti Srácok kiadójával szemben hozott jogerős döntést. Hlatky-Schlichter Hubert és férje, dr. Szegedi László 12 millió forint sérelemdíjat és annak járulékait kapják.",
     "content_hu": "• **A Kúria döntése** A legfelsőbb bírói fórum kisebb módosítást végzett a korábbi jogerős ítéleten, de a házaspárnak megítélt 12 millió forintos sérelemdíjat és annak járulékait fenntartotta.\n\n• **A felperesek** Az ügyet Hlatky-Schlichter Hubert gasztrovállalkozó és férje, dr. Szegedi László idegsebész indította a Pesti Srácok korábbi portáljának kiadója ellen.\n\n• **Az előzmények** A pár 2023 szeptemberében közös kislányukkal szerepelt a magyar ELLE címlapján. Ezt követően több, béranyasággal foglalkozó cikk jelent meg róluk a kormányhoz közel álló médiumokban; a házaspár szerint ezek megsértették a személyiségi jogaikat.\n\n• **A további per** A házaspár 2024-ben a Mediaworks ellen is pert indított. Abban az ügyben első fokon kamatokkal együtt 112 millió forintot ítéltek meg nekik, a kiadó azonban fellebbezett.",
     "importance_score": 50.0,
-    "top_rank": 40,
+    "top_rank": 41,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3797,7 +3832,7 @@
     "lead_hu": "Kamagra Nyírmeggyes határában? Kőkemény fotó tartja izgalomban a szabolcsiakat!...",
     "content_hu": "Kamagra Nyírmeggyes határában? Kőkemény fotó tartja izgalomban a szabolcsiakat!",
     "importance_score": 50.0,
-    "top_rank": 41,
+    "top_rank": 42,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3853,7 +3888,7 @@
     "lead_hu": "A Bajnokok Ligája alapszakaszának hatodik fordulójában a Barcelona 2–1-re nyert a Manchester City ellen. A játéknap meglepetését a Slavia Praha szolgáltatta, amely 5–3-ra verte a Bayern Münchent.",
     "content_hu": "• **Barcelona–Manchester City 2–1** A katalánok Fermín López és Raphinha találatával szerezték meg a győzelmet, a vendégek gólját Erling Haaland lőtte.\n\n• **A Slavia Praha 5–3-ra felülmúlta a Bayern Münchent.** A cseh csapat az első félidőben három gólt szerzett, és megszerezte első sikerét az alapszakaszban.\n\n• **Az AEK Athén és a Galatasaray 3–3-as döntetlent játszott.** Vitális Milán az AEK, Sallai Roland a Galatasaray kezdőcsapatában szerepelt.\n\n• **A Manchester United és az RB Leipzig 1–1-re végzett.** Mason Mount szerezte az angol csapat gólját, a németek részéről Bote Baku egyenlített.\n\n• **További eredmények:** az Aston Villa–PSG mérkőzés 1–1, az AS Roma–Sporting találkozó 0–0 lett, a Napoli pedig 2–1-re győzte le a Club Brugge-t.",
     "importance_score": 50.0,
-    "top_rank": 42,
+    "top_rank": 43,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3904,7 +3939,7 @@
     "lead_hu": "A Paksi Atomerőmű 4-es blokkjának teljesítménye december 8-án este egy gépészeti berendezés hibája miatt 160 megawattal csökkent, majd december 9-én reggel ismét elérte a névleges szintet. Az eset nem járt nukleáris biztonsági kockázattal vagy környezeti hatással; az erőmű másik három blokkjából kettő nem névleges teljesítményen üzemelt.",
     "content_hu": "• **Teljesítménycsökkenés:** A 4-es blokk 2026. december 8-án 18:49-kor automatikus védelmi működés nyomán 160 megawattal visszavette a teljesítményét.\n\n• **A hiba körülményei:** A visszaterhelés hátterében egy gépészeti berendezés meghibásodása állt; a hiba kivizsgálását az üzemeltető megkezdte. Az esemény nem veszélyeztette a nukleáris biztonságot, és nem volt környezeti hatása.\n\n• **A 4-es blokk helyreállása:** Az egység december 9-én reggel, 05:58-tól ismét névleges teljesítményen működött.\n\n• **A többi blokk állapota:** A december 9-i adatok szerint az 1-es blokk szintén névleges teljesítményen üzemelt. A 2-es blokk főjavítás miatt állt, a 3-as pedig egy terven felüli karbantartás részeként végzett kondenzátortisztítás idején névleges teljesítményének felén termelt.",
     "importance_score": 48.0,
-    "top_rank": 43,
+    "top_rank": 44,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3955,7 +3990,7 @@
     "lead_hu": "December 8-tól Bánhidy Ferenc, a Semmelweis Egyetem általános rektorhelyettese irányítja a rektori feladatokat. Merkely Bélát a fenntartó alapítvány kuratóriuma a feltételezett munkajogi kötelezettségszegések vizsgálatának idejére mentesítette e feladatok alól.",
     "content_hu": "• **Bánhidy Ferenc veszi át a rektori teendőket**: Az egyetem szülész-nőgyógyász professzora és általános rektorhelyettese 2015 óta tölti be jelenlegi tisztségét.\n\n• **Merkely Béla feladatainak átadásáról a kuratórium döntött**: A Nemzeti Egészségügyi és Orvosképzésért Alapítvány testülete december 8-án, egy vizsgálat időtartamára mentesítette őt a rektori vezetői teendők alól.\n\n• **Munkajogi kötelezettségszegés gyanúját vizsgálják**: Az intézmény közlése szerint a fenntartó kuratóriuma rendelte el az eljárást; a vizsgálat lezárultáig Merkelyt a rektori feladatokhoz kapcsolódó munkavégzés alól is felmentették.\n\n• **Az egyetem működése a tájékoztatás szerint folyamatos marad**: A betegellátás, az oktatás, a vizsgák és a kutatómunka a tervek szerint folytatódik.\n\n• **Merkely korábban 2027. január 1-jével tervezte távozását**: A mostani intézkedés előtt már bejelentette, hogy lemond rektori megbízatásáról.",
     "importance_score": 48.0,
-    "top_rank": 44,
+    "top_rank": 45,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4005,41 +4040,6 @@
     "lead_hu": "A Nébih 2026. december 9-én visszahívást rendelt el egy Gelato Italiano márkájú, gyorsfagyasztott gesztenyemasszára. A hivatal szerint a termék íze penészes, ezért arra kéri a vásárlókat, hogy ne fogyasszák el.",
     "content_hu": "• **A visszahívás oka** A terméknél kellemetlen, penészes idegen ízt tapasztaltak; a problémát a gyártó jelezte a Nébihnek.\n\n• **Az érintett termék** A visszahívás a 100% Natúr gyorsfagyasztott gesztenyemasszára vonatkozik, amely 250 grammos kiszerelésben kapható.\n\n• **Gyártó és forgalmazó** A terméket a Gelato Italiano Kft. gyártja, a forgalmazója a Tesco-Global Zrt.\n\n• **Teendő a vásárlóknak** A Nébih azt kéri, hogy az érintett terméket ne fogyasszák el.",
     "importance_score": 48.0,
-    "top_rank": 45,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_584ae04924",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.magyarnemzet.hu/2026/12/XFdiGISZLaSzM8LYhiP4N0WwPVcNw1Lx_9sZariZQwY/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTIvMDkvOWFmNTEyNmU1Nzc2ZTAwNDE5YmJmNDcxMDlmOTNiY2IyYzY2MTU2ZDhmZWE5NGM2NDU4MDFlODc1ODUyZDZjYw.jpg",
-    "is_synthesized": false,
-    "sources_count": 3,
-    "sources": [
-      {
-        "source": "Magyar Nemzet",
-        "title": "Megszólalt Tállai András: Hazugság, amivel vádolnak + videó",
-        "link": "https://magyarnemzet.hu/belfold/2026/12/tallai-andras-megszolalt-hirtv?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "Vadhajtások",
-        "title": "\"Abszolút hazugsággal vádolnak\" - megszólalt Tállai András, miután kihallgatta az NVVH",
-        "link": "https://www.vadhajtasok.hu/2026/12/09/abszolut-hazugsaggal-vadolnak-megszolalt-tallai-andras-miutan-kihallgatta-az-nvvh"
-      },
-      {
-        "source": "Magyar Hang",
-        "title": "Tállai András: Hazugság, amivel vádolnak!",
-        "link": "https://hang.hu/belfold/tallai-andras-hazugsag-amivel-vadolnak-194525"
-      }
-    ],
-    "published_at": 1796840558,
-    "title_hu": "Megszólalt Tállai András: Hazugság, amivel vádolnak + videó",
-    "lead_hu": "A HírTV-nek nyilatkozott a volt államtitkár, akit meggyanúsítottak a Seszták-ügyben....",
-    "content_hu": "A HírTV-nek nyilatkozott a volt államtitkár, akit meggyanúsítottak a Seszták-ügyben.",
-    "importance_score": 45.0,
     "top_rank": 46,
     "is_top_hero": false,
     "is_top_list": true
@@ -4821,51 +4821,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_8255af5227",
-    "tags": [
-      "hamasz",
-      "starlink",
-      "elon-musk",
-      "errol-musk"
-    ],
-    "fingerprint": "0c88895a85724062ba22ffba7363e72d",
-    "synth_links": [
-      "https://24.hu/kulfold/2026/12/09/elon-musk-apja-podcat-hamasz-starlink/",
-      "https://telex.hu/techtud/2026/12/09/hamasz-elon-musk-starling-errol-musk-hozzaferes",
-      "https://transtelex.ro/techtud/2026/12/09/hamasz-elon-musk-starling-errol-musk-hozzaferes"
-    ],
-    "category": "Politika",
-    "image": "https://s.24.hu/app/uploads/2026/12/afp__20220602__32b779e__v1__highres__safricausinternettwittermusk_50-e1796823066772-1024x577.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 3,
-    "sources": [
-      {
-        "source": "Telex - Belföld",
-        "title": "A Hamász is hozzáfér a Starlinkhez Elon Musk apja szerint",
-        "link": "https://telex.hu/techtud/2026/12/09/hamasz-elon-musk-starling-errol-musk-hozzaferes"
-      },
-      {
-        "source": "Transtelex",
-        "title": "A Hamász is hozzáfér a Starlinkhez Elon Musk apja szerint",
-        "link": "https://transtelex.ro/techtud/2026/12/09/hamasz-elon-musk-starling-errol-musk-hozzaferes"
-      },
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "Elon Musk apja egy podcastban arról beszélt, hogy a fia hozzáférést biztosított a Hamásznak a Starlinkhez",
-        "link": "https://24.hu/kulfold/2026/12/09/elon-musk-apja-podcat-hamasz-starlink/"
-      }
-    ],
-    "published_at": 1796824982,
-    "title_hu": "Errol Musk szerint fia humanitárius feltételekkel engedélyezte a Starlink használatát a Hamásznak",
-    "lead_hu": "Errol Musk egy olasz podcastban arról beszélt, hogy a Hamász képviselői rajta keresztül kérték a Starlink elérését, fia pedig állítása szerint humanitárius célokhoz kötötte a hozzáférést. A beszámolók a podcastból közzétett részleten alapulnak; az állítást nem erősítették meg függetlenül.",
-    "content_hu": "• **Errol Musk közvetítőként lépett fel** – A 80 éves férfi a Gurulandia podcastban azt mondta, Egyiptomból keresték meg azzal a kéréssel, hogy segítsen elérni Elon Musknál a Starlink használatának lehetőségét.\n\n• **A hozzáférés állítólag humanitárius feltételhez kötődött** – Errol Musk szerint továbbította a kérést, fia pedig beleegyezett a szolgáltatás biztosításába, de csak humanitárius célokra.\n\n• **A teljes adást később teszik közzé** – A Corriere della Sera egyelőre részleteket közölt a beszélgetésből, a podcast teljes epizódját a következő keddre ígérték. Elon Musk korábban arról is beszélt, hogy Starlink-kapcsolat segíti egy gázai kórházban a betegek távdiagnózisát.",
-    "importance_score": 38.0,
-    "top_rank": 64,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_c44ffa6c8a",
     "tags": [
       "dohanykoncesszio",
@@ -4906,7 +4861,7 @@
     "lead_hu": "Vitézy Dávid bejelentése szerint az Országgyűlés ezen a héten tárgyalja a trafikok ellátásához kapcsolódó dohánykoncessziós rendszer megszüntetését célzó javaslatot. A változás januártól léphetne életbe.",
     "content_hu": "• **Parlamenti szavazás** Az Országgyűlés ezen a héten szavaz arról a javaslatról, amely januártól megszüntetné a dohánykoncessziós rendszert.\n\n• **Vitézy Dávid feladatköre** A közlekedési és beruházási miniszter közölte, hogy a trafikok ügye elődjétől, Lázár Jánostól került hozzá.\n\n• **A cég nyeresége** Vitézy szerint a dohánytermékeket a gyártóktól a boltokhoz eljuttató vállalat 2025-ben 11 milliárd forint nyereséget ért el.",
     "importance_score": 38.0,
-    "top_rank": 65,
+    "top_rank": 64,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4951,7 +4906,7 @@
     "lead_hu": "Tseber Roland azt javasolta, hogy Magyarország támogassa Ukrajna légvédelmét, és felvetette magyar Gripenek részvételét is Kárpátalja légterének védelmében. A felvetést Magyar Péterhez, illetve a magyar kormányhoz intézte.",
     "content_hu": "• **Tseber Roland javaslata** A MedSpot Alapítvány képviselőjeként bemutatott Tseber Roland Ukrajna légvédelmének támogatását szorgalmazta Kárpátalja biztonsága érdekében.\n\n• **Gripenek bevonása** Tseber szerint a magyar Gripenek részvétele is segítséget jelenthetne a régió légterének védelmében.\n\n• **További lehetőségek** A javaslat légvédelmi rendszerek biztosítását vagy egy, a kárpátaljai légtér védelmét szolgáló közös megoldás kidolgozását is említette.",
     "importance_score": 38.0,
-    "top_rank": 66,
+    "top_rank": 65,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4981,7 +4936,7 @@
     "lead_hu": "Már vádemelésre is készülnek, de a saját honlapjuk domainnevéért még küzdenek – az NVVH elnöke a Transparency International eseményén beszélt a hivatal első három hónapjáról....",
     "content_hu": "Már vádemelésre is készülnek, de a saját honlapjuk domainnevéért még küzdenek – az NVVH elnöke a Transparency International eseményén beszélt a hivatal első három hónapjáról.",
     "importance_score": 35.0,
-    "top_rank": 67,
+    "top_rank": 66,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5011,7 +4966,7 @@
     "lead_hu": "A világon elsőként....",
     "content_hu": "A világon elsőként.",
     "importance_score": 35.0,
-    "top_rank": 68,
+    "top_rank": 67,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5041,7 +4996,7 @@
     "lead_hu": "A Nemzeti Közszolgálati Egyetemen váratlanul elfogytak az indulók a rektorkategóriában. The post Előre kavar? – kérdezte Magyar Péter a NER-es egyetem rektorválasztása miatt aggódó Hadházytól first ap…",
     "content_hu": "A Nemzeti Közszolgálati Egyetemen váratlanul elfogytak az indulók a rektorkategóriában. The post Előre kavar? – kérdezte Magyar Péter a NER-es egyetem rektorválasztása miatt aggódó Hadházytól first appeared on 24.hu.",
     "importance_score": 35.0,
-    "top_rank": 69,
+    "top_rank": 68,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5080,7 +5035,7 @@
     "lead_hu": "Bochkor Gábor több alkalommal is meghívta régi barátját, Friderikusz Sándort, hogy töltse velük a karácsonyt, de a tévés mindig visszautasította a lehetőséget. Egy 2015-ös műsorban arról beszélt, hogy számára az ünnep a család szűk köréhez kötődik.",
     "content_hu": "• **Többszöri meghívás** Bochkor Gábor rádiós műsorvezető az évek során több otthonába is invitálta Friderikusz Sándort karácsonyozni, a tévés azonban egyszer sem fogadta el a meghívást.\n\n• **Friderikusz indoka** A 2015-ös Összezárva Friderikusszal című műsorban azt mondta, hogy a karácsonyt alapvetően családi eseménynek tekinti, ezért kényelmetlenül érezte volna magát a vendég szerepében.\n\n• **Bochkor álláspontja** A rádiós szerint egy őszinte meghívás esetén az ünnepi szeretet másokkal is megosztható.",
     "importance_score": 35.0,
-    "top_rank": 70,
+    "top_rank": 69,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5110,7 +5065,7 @@
     "lead_hu": "Szeméremsértés gyanúja miatt indult nyomozás ellene.",
     "content_hu": "Szeméremsértés gyanúja miatt indult nyomozás ellene.",
     "importance_score": 35.0,
-    "top_rank": 71,
+    "top_rank": 70,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5154,7 +5109,7 @@
     "lead_hu": "Gajdos László élő környezetért felelős miniszter kedden azt közölte, hogy bezáratták a csongrádi Wingain üzemét, és 31,7 millió forintos bírságot szabtak ki a vállalatra. A cég vezérigazgatója a Világgazdaságnak azt mondta, hogy a telephely továbbra is működik, és vitatják a hatósági döntést.",
     "content_hu": "• **A miniszteri bejelentés** Gajdos László szerint a Wingain Európa Kft. engedély nélkül kezdte meg tevékenységét, ezért 31,7 millió forintos bírságot kapott, és bezárták az üzemet.\n\n• **A cégvezető állítása** Wolf Csaba vezérigazgató azt közölte a Világgazdasággal, hogy a telephely továbbra is működik. Elmondása szerint a vállalat kész akkumulátorokat épít energiatároló szekrényekbe, és ehhez nem használ vizet vagy vegyi anyagokat.\n\n• **A hatósági döntés** A Vadhajtások által ismertetett információ szerint a határozat már októberben megszületett, a vállalat pedig megtámadta azt.\n\n• **A vitás körülmények** A miniszter és a vezérigazgató közlései eltérnek az üzem működéséről és tevékenységéről; a források ezekben a kérdésekben nem ismertetnek közös álláspontot.",
     "importance_score": 35.0,
-    "top_rank": 72,
+    "top_rank": 71,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5184,7 +5139,7 @@
     "lead_hu": "Ki volt Magyar Péter próbaverziója és mi lett a sorsa? Meddig marad velünk az Orbán-rendszer? Hová tűnt Orbán Viktor, és lehet-e belőle még Gyurcsány Ferenc?",
     "content_hu": "Ki volt Magyar Péter próbaverziója és mi lett a sorsa? Meddig marad velünk az Orbán-rendszer? Hová tűnt Orbán Viktor, és lehet-e belőle még Gyurcsány Ferenc?",
     "importance_score": 33.0,
-    "top_rank": 73,
+    "top_rank": 72,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5223,7 +5178,7 @@
     "lead_hu": "Szerda reggel egy autó letért az útról, majd fának ütközött az 5301-es úton, Izsák és Ágasegyháza között. A jármű egyedül utazó vezetője a helyszínen életét vesztette.",
     "content_hu": "• **A baleset helyszíne:** Az autó az 5301-es út 17-es kilométerénél, Izsák és Ágasegyháza között szenvedett balesetet. A jármű letért az útról, árokba hajtott, majd fának ütközött.\n\n• **A sofőr halála:** A kocsiban csak a vezető tartózkodott. Egy arra haladó, szolgálaton kívüli tűzoltó segített kiemelni a roncsból; a mentők újraélesztették, de a férfi a helyszínen meghalt.\n\n• **Helyszíni intézkedések:** A baleset miatt teljes útzárat rendeltek el, a munkálatok idején a forgalmat később korlátozottan engedték tovább. A körülményeket a rendőrség vizsgálja.",
     "importance_score": 33.0,
-    "top_rank": 74,
+    "top_rank": 73,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5262,7 +5217,7 @@
     "lead_hu": "A Magyar Írószövetség és a Magyar Napló Kiadó nyílt levélben kérte Tarr Zoltánt, hogy vizsgálja felül az NKA-támogatásaik elutasítását. A szervezetek szerint a korábban jóváhagyott összegek rendelkezésre állnak, a döntés pedig több irodalmi programot és 16 tervezett könyv kiadását érintheti.",
     "content_hu": "• **A támogatási kérelmek** A Magyar Írószövetség 2026 márciusában 20 millió forintot kért éves rendezvényeire, a Magyar Napló Kiadó pedig 7 millió forintot igényelt kiadói programjához.\n\n• **A jóváhagyás menete** Az Anyanyelvi Kultúra Kollégiuma összeférhetetlenség miatt nem tudott határozatképesen dönteni. A kurátorok javaslatait az NKA Bizottsága augusztus 27-én, majd szeptember 29-én is támogatta.\n\n• **Az elutasítás** A két szervezet december 7-én értesült arról, hogy Tarr Zoltán, az NKA elnöke elvetette a testületek támogatási javaslatait. Indoklásában az NKA támogatáspolitikai prioritásaira és a források kiegyensúlyozott felhasználására hivatkozott.\n\n• **A levél érvei** A szerzők szerint a korábban megítélt összegek továbbra is az NKA rendelkezésére állnak, ezért álláspontjuk szerint nem a pénzhiány vezetett az elutasításhoz. A döntés felülvizsgálatát kérték Tarr Zoltántól.\n\n• **Az érintett tervek** A támogatásból rendhagyó irodalomórákat, a magyar széppróza napjához kapcsolódó rendezvényeket és Ady Endre születésének 150. évfordulójára szervezett programokat tartottak volna. A Magyar Napló Kiadó 16 kötet megjelentetését tervezte.",
     "importance_score": 33.0,
-    "top_rank": 75,
+    "top_rank": 74,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5300,6 +5255,51 @@
     "title_hu": "Bíróságon támadják Vučić utolsó hivatali napján adott kegyelmeit",
     "lead_hu": "A szerb legfőbb ügyészség a közigazgatási bíróságtól kéri Aleksandar Vučić 49 kegyelmi határozatának megsemmisítését és végrehajtásuk felfüggesztését. Az ügyészség szerint a döntések előtt nem kérték ki az illetékes szervek véleményét, és az erre kijelölt bizottság sem ülésezett.",
     "content_hu": "• **A bírósághoz fordult az ügyészség**: A szerb legfőbb ügyészség szerint a kegyelmi határozatok közérdeksérelmet okoznak, és eljárási szabálytalanságokkal születtek. A döntések végrehajtásának ideiglenes leállítását is kezdeményezte.\n\n• **Negyvenkilenc kegyelem szeptember 27-én**: Aleksandar Vučić államfői megbízatásának utolsó napján ennyi embernek adott kegyelmet. A kedvezményezettek között a volt elnökhöz és a Szerb Haladó Párthoz közel állók, valamint egyetemisták elleni támadások ügyében eljárás alá vont személyek is szerepelnek.\n\n• **Korábban is kezdeményeztek felülvizsgálatot**: Ügyvédek egy része a legfőbb ügyészségnél, mások az alkotmánybíróságnál kérték egyes határozatok eltörlését. A szerb igazságügyi minisztérium azzal érvelt, hogy az elnök kegyelmi jogkörét az alkotmány rögzíti.\n\n• **Rendhagyó jogi eljárás**: Szerbiában korábban nem próbálták bíróságon megtámadni az államfő kegyelmi döntéseit, ezért a bíróságoknak arról is állást kell foglalniuk, hogy felülvizsgálhatják-e ezeket.",
+    "importance_score": 33.0,
+    "top_rank": 75,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_8255af5227",
+    "tags": [
+      "hamasz",
+      "starlink",
+      "elon-musk",
+      "errol-musk"
+    ],
+    "fingerprint": "0c88895a85724062ba22ffba7363e72d",
+    "synth_links": [
+      "https://24.hu/kulfold/2026/12/09/elon-musk-apja-podcat-hamasz-starlink/",
+      "https://telex.hu/techtud/2026/12/09/hamasz-elon-musk-starling-errol-musk-hozzaferes",
+      "https://transtelex.ro/techtud/2026/12/09/hamasz-elon-musk-starling-errol-musk-hozzaferes"
+    ],
+    "category": "Politika",
+    "image": "https://s.24.hu/app/uploads/2026/12/afp__20220602__32b779e__v1__highres__safricausinternettwittermusk_50-e1796823066772-1024x577.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 3,
+    "sources": [
+      {
+        "source": "Telex - Belföld",
+        "title": "A Hamász is hozzáfér a Starlinkhez Elon Musk apja szerint",
+        "link": "https://telex.hu/techtud/2026/12/09/hamasz-elon-musk-starling-errol-musk-hozzaferes"
+      },
+      {
+        "source": "Transtelex",
+        "title": "A Hamász is hozzáfér a Starlinkhez Elon Musk apja szerint",
+        "link": "https://transtelex.ro/techtud/2026/12/09/hamasz-elon-musk-starling-errol-musk-hozzaferes"
+      },
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Elon Musk apja egy podcastban arról beszélt, hogy a fia hozzáférést biztosított a Hamásznak a Starlinkhez",
+        "link": "https://24.hu/kulfold/2026/12/09/elon-musk-apja-podcat-hamasz-starlink/"
+      }
+    ],
+    "published_at": 1796824982,
+    "title_hu": "Errol Musk szerint fia humanitárius feltételekkel engedélyezte a Starlink használatát a Hamásznak",
+    "lead_hu": "Errol Musk egy olasz podcastban arról beszélt, hogy a Hamász képviselői rajta keresztül kérték a Starlink elérését, fia pedig állítása szerint humanitárius célokhoz kötötte a hozzáférést. A beszámolók a podcastból közzétett részleten alapulnak; az állítást nem erősítették meg függetlenül.",
+    "content_hu": "• **Errol Musk közvetítőként lépett fel** – A 80 éves férfi a Gurulandia podcastban azt mondta, Egyiptomból keresték meg azzal a kéréssel, hogy segítsen elérni Elon Musknál a Starlink használatának lehetőségét.\n\n• **A hozzáférés állítólag humanitárius feltételhez kötődött** – Errol Musk szerint továbbította a kérést, fia pedig beleegyezett a szolgáltatás biztosításába, de csak humanitárius célokra.\n\n• **A teljes adást később teszik közzé** – A Corriere della Sera egyelőre részleteket közölt a beszélgetésből, a podcast teljes epizódját a következő keddre ígérték. Elon Musk korábban arról is beszélt, hogy Starlink-kapcsolat segíti egy gázai kórházban a betegek távdiagnózisát.",
     "importance_score": 33.0,
     "top_rank": 76,
     "is_top_hero": false,
@@ -7348,6 +7348,31 @@
     "top_rank": 131,
     "is_top_hero": false,
     "is_top_list": true
+  },
+  {
+    "group_id": "group_80f3c938e5",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://assets.telex.hu/images/20261209/1796845849-temp-vk915taulir77nnmmhe_cimlap-normal.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Telex - Belföld",
+        "title": "Másfél méteres árhullám jöhet a Dunán",
+        "link": "https://telex.hu/belfold/2026/12/09/masfel-meteres-arhullam-johet-a-dunan"
+      }
+    ],
+    "published_at": 1796846533,
+    "title_hu": "Másfél méteres árhullám jöhet a Dunán",
+    "lead_hu": "Sok csapadék zúdulhat a Duna vízgyűjtő területére....",
+    "content_hu": "Sok csapadék zúdulhat a Duna vízgyűjtő területére.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_6e3eacac34",
@@ -31944,31 +31969,6 @@
     "title_hu": "Forgács István rámutatott, mi a különbség az ó- és az újkommunizmus között",
     "lead_hu": "A romaügyi szakértő szerint, \"ha lett volna Facebook, akkor a kitelepítések is 100 000 like-ot kaptak volna\".",
     "content_hu": "A romaügyi szakértő szerint, \"ha lett volna Facebook, akkor a kitelepítések is 100 000 like-ot kaptak volna\".",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_3aaf64ddf4",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://assets.telex.hu/images/20261202/1796219407-temp-ob93841qnprs9lpkcbh_cimlap-normal.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Telex - Belföld",
-        "title": "A faültetés nem oldja meg a klímaválságot, de lenne még pár trükk, amit elleshetnénk a természettől",
-        "link": "https://telex.hu/techtud/2026/12/08/termeszetalapu-megoldasok-okologia"
-      }
-    ],
-    "published_at": 1796760188,
-    "title_hu": "A faültetés nem oldja meg a klímaválságot, de lenne még pár trükk, amit elleshetnénk a természettől",
-    "lead_hu": "A természetalapú megoldások kézzelfogható eszközöket kínálnak az egyre mindennaposabb klímakárok enyhítésére, de nemcsak konkrét környezeti és társadalmi kihívások leküzdésében lehetnek hasznosak, han…",
-    "content_hu": "A természetalapú megoldások kézzelfogható eszközöket kínálnak az egyre mindennaposabb klímakárok enyhítésére, de nemcsak konkrét környezeti és társadalmi kihívások leküzdésében lehetnek hasznosak, hanem alapvetően megváltoztathatják a természethez fűződő viszonyunkat.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
