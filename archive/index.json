@@ -1376,18 +1376,18 @@
   },
   "group_e8caf8ea0e": {
    "d": "2026-12-07",
-   "s": "titkosszolgalati-es-migracios-vita-valamint-kezilabda-eb-uj-fejlemenyek-2026-12-08-18-31-00",
-   "t": 1796754660,
-   "h": "Titkosszolgálati és migrációs vita, valamint kézilabda-Eb: új fejlemények",
+   "s": "titkosszolgalati-es-migracios-vita-kezilabda-eb-es-novellairo-palyazat-2026-12-09-05-08-00",
+   "t": 1796792880,
+   "h": "Titkosszolgálati és migrációs vita, kézilabda-Eb és novellaíró pályázat",
    "c": "Politika",
    "g": [
     "titkosszolgalat",
-    "tisza-part",
-    "migracios-paktum",
-    "gyermekvedelem",
-    "kezilabda-eb"
+    "migracio",
+    "kezilabda-eb",
+    "novellapalyazat",
+    "latasserultek"
    ],
-   "n": 31
+   "n": 33
   },
   "group_a6a1188b9d": {
    "d": "2026-12-06",
@@ -1514,7 +1514,7 @@
     "fagy",
     "elorejelzes"
    ],
-   "n": 23
+   "n": 24
   },
   "group_de02161baa": {
    "d": "2026-12-07",
@@ -4629,17 +4629,17 @@
   },
   "group_8398f97a4d": {
    "d": "2026-12-08",
-   "s": "ket-budapesti-korhaz-belgyogyaszata-megtelt-betegeket-szallitottak-at-2026-12-08-18-12-11",
-   "t": 1796753531,
-   "h": "Két budapesti kórház belgyógyászata megtelt, betegeket szállítottak át",
+   "s": "telitodott-ket-budapesti-korhaz-belgyogyaszati-osztalya-2026-12-09-05-03-00",
+   "t": 1796792580,
+   "h": "Telítődött két budapesti kórház belgyógyászati osztálya",
    "c": "Általános",
    "g": [
-    "korhazak",
+    "korhaz",
+    "belgyogyaszat",
     "betegellatas",
-    "budapest",
-    "vac"
+    "budapest"
    ],
-   "n": 4
+   "n": 5
   },
   "group_0d6b173022": {
    "d": "2026-12-08",
@@ -4876,6 +4876,90 @@
     "tuzijatek",
     "szilveszter",
     "birsag"
+   ],
+   "n": 2
+  },
+  "group_bc00567c9d": {
+   "d": "2026-12-09",
+   "s": "uj-atm-szabalyok-624-automatat-kell-mukodtetnie-a-revolutnak-2026-12-09-05-11-00",
+   "t": 1796793060,
+   "h": "Új ATM-szabályok: 624 automatát kell működtetnie a Revolutnak",
+   "c": "Gazdaság",
+   "g": [
+    "mnb",
+    "revolut",
+    "bankautomata",
+    "atm-szabaly"
+   ],
+   "n": 2
+  },
+  "group_2dbb4629e8": {
+   "d": "2026-12-09",
+   "s": "2027-tol-uj-szabalyok-vonatkoznak-az-elektromos-rollerekre-2026-12-09-05-00-45",
+   "t": 1796792445,
+   "h": "2027-től új szabályok vonatkoznak az elektromos rollerekre",
+   "c": "Általános",
+   "g": [
+    "elektromos-roller",
+    "kresz",
+    "kozlekedesi-szabalyok",
+    "kozlekedesbiztonsag"
+   ],
+   "n": 2
+  },
+  "group_44e7613575": {
+   "d": "2026-12-09",
+   "s": "erosodik-a-birosagokon-beluli-biralat-varga-zs-andrassal-szemben-2026-12-09-04-54-20",
+   "t": 1796792060,
+   "h": "Erősödik a bíróságokon belüli bírálat Varga Zs. Andrással szemben",
+   "c": "Politika",
+   "g": [
+    "kuria",
+    "varga-zs-andras",
+    "birosagok",
+    "biroi-fuggetlenseg"
+   ],
+   "n": 2
+  },
+  "group_f78e07d866": {
+   "d": "2026-12-09",
+   "s": "tamadas-erte-a-rijadi-kingdom-towert-13-ember-megserult-2026-12-09-04-53-19",
+   "t": 1796791999,
+   "h": "Támadás érte a rijádi Kingdom Towert, 13 ember megsérült",
+   "c": "Politika",
+   "g": [
+    "rijad",
+    "szaud-arabia",
+    "jemeni-huszik",
+    "kingdom-tower"
+   ],
+   "n": 2
+  },
+  "group_337169d70e": {
+   "d": "2026-12-09",
+   "s": "kelemen-hunor-szerint-elhamarkodott-a-kozigazgatasi-reform-terve-2026-12-09-04-49-58",
+   "t": 1796791798,
+   "h": "Kelemen Hunor szerint elhamarkodott a közigazgatási reform terve",
+   "c": "Politika",
+   "g": [
+    "kelemen-hunor",
+    "rmdsz",
+    "kozigazgatasi-reform",
+    "romania"
+   ],
+   "n": 2
+  },
+  "group_1b098e8589": {
+   "d": "2026-12-09",
+   "s": "virusfertozes-miatt-maradt-el-az-edda-december-4-i-koncertje-2026-12-09-04-03-00",
+   "t": 1796788980,
+   "h": "Vírusfertőzés miatt maradt el az EDDA december 4-i koncertje",
+   "c": "Kultúra",
+   "g": [
+    "pataky-attila",
+    "edda-muvek",
+    "koncert",
+    "betegseg"
    ],
    "n": 2
   }
@@ -5488,6 +5572,14 @@
   "szerdan-tobbfele-havazhat-eszakkeleten-5-centinel-tobb-ho-is-eshet-2026-12-08-21-18-00": "group_0e4defa221",
   "veszelyes-karacsonyi-fenyfuzert-hivtak-vissza-2026-12-09-03-04-00": "group_f11730e5b1",
   "merz-fordulopontnak-nevezte-siegmund-megvalasztasat-2026-12-09-03-29-00": "group_ec8db2eb3f",
-  "szigorubb-szabalyok-vonatkoznak-a-budapesti-szilveszteri-tuzijatekozasra-2026-12-09-03-03-00": "group_97e5ceecbf"
+  "szigorubb-szabalyok-vonatkoznak-a-budapesti-szilveszteri-tuzijatekozasra-2026-12-09-03-03-00": "group_97e5ceecbf",
+  "titkosszolgalati-es-migracios-vita-kezilabda-eb-es-novellairo-palyazat-2026-12-09-05-08-00": "group_e8caf8ea0e",
+  "telitodott-ket-budapesti-korhaz-belgyogyaszati-osztalya-2026-12-09-05-03-00": "group_8398f97a4d",
+  "uj-atm-szabalyok-624-automatat-kell-mukodtetnie-a-revolutnak-2026-12-09-05-11-00": "group_bc00567c9d",
+  "2027-tol-uj-szabalyok-vonatkoznak-az-elektromos-rollerekre-2026-12-09-05-00-45": "group_2dbb4629e8",
+  "erosodik-a-birosagokon-beluli-biralat-varga-zs-andrassal-szemben-2026-12-09-04-54-20": "group_44e7613575",
+  "tamadas-erte-a-rijadi-kingdom-towert-13-ember-megserult-2026-12-09-04-53-19": "group_f78e07d866",
+  "kelemen-hunor-szerint-elhamarkodott-a-kozigazgatasi-reform-terve-2026-12-09-04-49-58": "group_337169d70e",
+  "virusfertozes-miatt-maradt-el-az-edda-december-4-i-koncertje-2026-12-09-04-03-00": "group_1b098e8589"
  }
 }
