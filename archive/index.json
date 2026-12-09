@@ -1504,17 +1504,17 @@
   },
   "group_3520d28f4a": {
    "d": "2026-12-07",
-   "s": "fagyos-szerda-hajnal-utan-ho-es-onos-eso-is-erkezhet-2026-12-08-16-28-05",
-   "t": 1796747285,
-   "h": "Fagyos szerda hajnal után hó és ónos eső is érkezhet",
+   "s": "fagyos-hajnalok-utan-ho-es-onos-eso-is-erkezhet-2026-12-09-06-00-00",
+   "t": 1796796000,
+   "h": "Fagyos hajnalok után hó és ónos eső is érkezhet",
    "c": "Általános",
    "g": [
     "idojaras",
     "havazas",
-    "fagy",
-    "elorejelzes"
+    "onos-eso",
+    "fagy"
    ],
-   "n": 24
+   "n": 25
   },
   "group_de02161baa": {
    "d": "2026-12-07",
@@ -4348,17 +4348,17 @@
   },
   "group_f7fffd5946": {
    "d": "2026-12-08",
-   "s": "fagyos-reggel-utan-valtozatos-csapadek-erkezhet-szerdan-2026-12-08-17-48-32",
-   "t": 1796752112,
-   "h": "Fagyos reggel után változatos csapadék érkezhet szerdán",
+   "s": "havazas-es-elenk-szel-is-erkezhet-szerdan-2026-12-09-05-35-52",
+   "t": 1796794552,
+   "h": "Havazás és élénk szél is érkezhet szerdán",
    "c": "Általános",
    "g": [
     "idojaras",
     "havazas",
-    "fagy",
-    "kozlekedes"
+    "csapadek",
+    "szel"
    ],
-   "n": 4
+   "n": 6
   },
   "group_410e2bc6a0": {
    "d": "2026-12-08",
@@ -4586,18 +4586,17 @@
   },
   "group_65734b7311": {
    "d": "2026-12-08",
-   "s": "meghalt-frank-miller-kepregenyalkoto-2026-12-08-18-49-00",
-   "t": 1796755740,
-   "h": "Meghalt Frank Miller képregényalkotó",
+   "s": "frank-miller-69-evesen-hunyt-el-2026-12-09-05-33-00",
+   "t": 1796794380,
+   "h": "Frank Miller 69 évesen hunyt el",
    "c": "Kultúra",
    "g": [
     "frank-miller",
     "kepregeny",
     "batman",
-    "sin-city",
-    "300"
+    "sin-city"
    ],
-   "n": 6
+   "n": 7
   },
   "group_b22866e70e": {
    "d": "2026-12-08",
@@ -4765,7 +4764,7 @@
     "saint-kitts-es-nevis",
     "konzuli-szolgalat"
    ],
-   "n": 2
+   "n": 3
   },
   "group_03f3f19bd3": {
    "d": "2026-12-08",
@@ -4933,7 +4932,7 @@
     "jemeni-huszik",
     "kingdom-tower"
    ],
-   "n": 2
+   "n": 3
   },
   "group_337169d70e": {
    "d": "2026-12-09",
@@ -4960,6 +4959,63 @@
     "edda-muvek",
     "koncert",
     "betegseg"
+   ],
+   "n": 2
+  },
+  "group_edebde9e85": {
+   "d": "2026-12-09",
+   "s": "tuzoltok-vittek-el-a-mikulast-a-miskolci-gyermekkorhazba-2026-12-09-05-30-53",
+   "t": 1796794253,
+   "h": "Tűzoltók vitték el a Mikulást a miskolci gyermekkórházba",
+   "c": "Általános",
+   "g": [
+    "miskolc",
+    "mikulas",
+    "tuzoltok",
+    "jotekonysag",
+    "gyermekkorhaz"
+   ],
+   "n": 2
+  },
+  "group_4d1f6698af": {
+   "d": "2026-12-09",
+   "s": "felmilliard-euronyi-bevetelhez-juthatott-moszkva-az-unios-tilalom-utan-is-2026-12-09-05-58-29",
+   "t": 1796795909,
+   "h": "Félmilliárd eurónyi bevételhez juthatott Moszkva az uniós tilalom után is",
+   "c": "Gazdaság",
+   "g": [
+    "orosz-olaj",
+    "eu-szankciok",
+    "olajimport",
+    "oroszorszag"
+   ],
+   "n": 2
+  },
+  "group_9b637c65f8": {
+   "d": "2026-12-09",
+   "s": "negynapos-rendszeratallas-korlatozza-az-mvm-aramugyintezeset-2026-12-09-05-54-33",
+   "t": 1796795673,
+   "h": "Négynapos rendszerátállás korlátozza az MVM áramügyintézését",
+   "c": "Általános",
+   "g": [
+    "mvm",
+    "aramellatas",
+    "ugyfelszolgalat",
+    "rendszeratallas"
+   ],
+   "n": 2
+  },
+  "group_d189860342": {
+   "d": "2026-12-09",
+   "s": "tovabbi-epitoipari-aremelesekre-szamitanak-a-kivitelezok-2026-12-09-05-21-10",
+   "t": 1796793670,
+   "h": "További építőipari áremelésekre számítanak a kivitelezők",
+   "c": "Gazdaság",
+   "g": [
+    "epitoipar",
+    "ar-emelkedes",
+    "felujitas",
+    "kivitelezes"
    ],
    "n": 2
   }
@@ -5580,6 +5636,13 @@
   "erosodik-a-birosagokon-beluli-biralat-varga-zs-andrassal-szemben-2026-12-09-04-54-20": "group_44e7613575",
   "tamadas-erte-a-rijadi-kingdom-towert-13-ember-megserult-2026-12-09-04-53-19": "group_f78e07d866",
   "kelemen-hunor-szerint-elhamarkodott-a-kozigazgatasi-reform-terve-2026-12-09-04-49-58": "group_337169d70e",
-  "virusfertozes-miatt-maradt-el-az-edda-december-4-i-koncertje-2026-12-09-04-03-00": "group_1b098e8589"
+  "virusfertozes-miatt-maradt-el-az-edda-december-4-i-koncertje-2026-12-09-04-03-00": "group_1b098e8589",
+  "fagyos-hajnalok-utan-ho-es-onos-eso-is-erkezhet-2026-12-09-06-00-00": "group_3520d28f4a",
+  "frank-miller-69-evesen-hunyt-el-2026-12-09-05-33-00": "group_65734b7311",
+  "havazas-es-elenk-szel-is-erkezhet-szerdan-2026-12-09-05-35-52": "group_f7fffd5946",
+  "tuzoltok-vittek-el-a-mikulast-a-miskolci-gyermekkorhazba-2026-12-09-05-30-53": "group_edebde9e85",
+  "felmilliard-euronyi-bevetelhez-juthatott-moszkva-az-unios-tilalom-utan-is-2026-12-09-05-58-29": "group_4d1f6698af",
+  "negynapos-rendszeratallas-korlatozza-az-mvm-aramugyintezeset-2026-12-09-05-54-33": "group_9b637c65f8",
+  "tovabbi-epitoipari-aremelesekre-szamitanak-a-kivitelezok-2026-12-09-05-21-10": "group_d189860342"
  }
 }
