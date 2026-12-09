@@ -3616,17 +3616,16 @@
   },
   "group_f11730e5b1": {
    "d": "2026-12-08",
-   "s": "azonositokat-kozolt-a-hatosag-az-aramutesveszelyes-fenyfuzerrol-2026-12-08-12-30-00",
-   "t": 1796733000,
-   "h": "Azonosítókat közölt a hatóság az áramütésveszélyes fényfüzérről",
+   "s": "veszelyes-karacsonyi-fenyfuzert-hivtak-vissza-2026-12-09-03-04-00",
+   "t": 1796785440,
+   "h": "Veszélyes karácsonyi fényfüzért hívtak vissza",
    "c": "Általános",
    "g": [
+    "karacsonyi-fenyfuzer",
     "termekvisszahivas",
-    "fogyasztovedelem",
-    "karacsony",
     "aramutesveszely"
    ],
-   "n": 12
+   "n": 13
   },
   "group_c0611de9c2": {
    "d": "2026-12-08",
@@ -4263,17 +4262,17 @@
   },
   "group_ec8db2eb3f": {
    "d": "2026-12-08",
-   "s": "merz-fordulopontnak-nevezte-az-afd-szasz-anhalti-kormanyra-keruleset-2026-12-08-14-28-00",
-   "t": 1796740080,
-   "h": "Merz fordulópontnak nevezte az AfD szász-anhalti kormányra kerülését",
+   "s": "merz-fordulopontnak-nevezte-siegmund-megvalasztasat-2026-12-09-03-29-00",
+   "t": 1796786940,
+   "h": "Merz fordulópontnak nevezte Siegmund megválasztását",
    "c": "Politika",
    "g": [
-    "friedrich-merz",
     "afd",
-    "szasz-an-halt",
-    "nemet-politika"
+    "friedrich-merz",
+    "szasz-anhalte",
+    "ulrich-siegmund"
    ],
-   "n": 4
+   "n": 5
   },
   "group_61079afe82": {
    "d": "2026-12-08",
@@ -4865,6 +4864,20 @@
     "slavia-praha"
    ],
    "n": 4
+  },
+  "group_97e5ceecbf": {
+   "d": "2026-12-09",
+   "s": "szigorubb-szabalyok-vonatkoznak-a-budapesti-szilveszteri-tuzijatekozasra-2026-12-09-03-03-00",
+   "t": 1796785380,
+   "h": "Szigorúbb szabályok vonatkoznak a budapesti szilveszteri tűzijátékozásra",
+   "c": "Általános",
+   "g": [
+    "budapest",
+    "tuzijatek",
+    "szilveszter",
+    "birsag"
+   ],
+   "n": 2
   }
  },
  "slugs": {
@@ -5472,6 +5485,9 @@
   "fertozeshullam-miatt-korlatoztak-a-betegfelvetelt-a-kecskemeti-korhaz-egyik-osztalyan-2026-12-08-20-04-38": "group_66fdb71d26",
   "szerdan-tobbfele-havazhat-a-hegyekben-vastagabb-horeteg-alakulhat-ki-2026-12-08-21-18-00": "group_0e4defa221",
   "a-barcelona-legyozte-a-manchester-cityt-a-slavia-ot-golt-lott-a-bayernnek-2026-12-08-22-23-43": "group_75b6c7dda1",
-  "szerdan-tobbfele-havazhat-eszakkeleten-5-centinel-tobb-ho-is-eshet-2026-12-08-21-18-00": "group_0e4defa221"
+  "szerdan-tobbfele-havazhat-eszakkeleten-5-centinel-tobb-ho-is-eshet-2026-12-08-21-18-00": "group_0e4defa221",
+  "veszelyes-karacsonyi-fenyfuzert-hivtak-vissza-2026-12-09-03-04-00": "group_f11730e5b1",
+  "merz-fordulopontnak-nevezte-siegmund-megvalasztasat-2026-12-09-03-29-00": "group_ec8db2eb3f",
+  "szigorubb-szabalyok-vonatkoznak-a-budapesti-szilveszteri-tuzijatekozasra-2026-12-09-03-03-00": "group_97e5ceecbf"
  }
 }
