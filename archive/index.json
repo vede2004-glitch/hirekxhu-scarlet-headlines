@@ -1376,17 +1376,18 @@
   },
   "group_e8caf8ea0e": {
    "d": "2026-12-07",
-   "s": "lezarult-magyar-peter-telefonos-ugye-politikai-biralatok-kovettek-a-dontest-2026-12-09-20-45-22",
-   "t": 1796849122,
-   "h": "Lezárult Magyar Péter telefonos ügye, politikai bírálatok követték a döntést",
+   "s": "ujabb-politikai-vitakat-hozott-magyar-peter-telefonugyenek-lezarasa-2026-12-10-07-32-05",
+   "t": 1796887925,
+   "h": "Újabb politikai vitákat hozott Magyar Péter telefonügyének lezárása",
    "c": "Politika",
    "g": [
     "magyar-peter",
     "fidesz",
     "ugyeszseg",
-    "csad"
+    "telefonugy",
+    "pocs-janos"
    ],
-   "n": 47
+   "n": 48
   },
   "group_a6a1188b9d": {
    "d": "2026-12-06",
@@ -1503,16 +1504,15 @@
   },
   "group_3520d28f4a": {
    "d": "2026-12-07",
-   "s": "ho-boritotta-be-borsodot-tobb-helyen-figyelmeztetest-adtak-ki-2026-12-10-06-31-42",
+   "s": "borsodban-is-megmaradt-a-ho-tobb-tersegre-figyelmeztetest-adtak-ki-2026-12-10-06-31-42",
    "t": 1796884302,
-   "h": "Hó borította be Borsodot, több helyen figyelmeztetést adtak ki",
+   "h": "Borsodban is megmaradt a hó, több térségre figyelmeztetést adtak ki",
    "c": "Általános",
    "g": [
     "havazas",
-    "idojaras",
     "borsod",
-    "matraszentistvan",
-    "sieles"
+    "idojaras",
+    "idojarasi-figyelmeztetes"
    ],
    "n": 40
   },
@@ -4628,15 +4628,16 @@
   },
   "group_8398f97a4d": {
    "d": "2026-12-08",
-   "s": "a-korhazi-telitettseg-mellett-a-kardiologiai-ellatas-is-nehezsegekkel-kuzd-2026-12-10-06-03-00",
+   "s": "korhazi-tulterheltseg-es-kardiologushiany-neheziti-a-budapesti-ellatast-2026-12-10-06-03-00",
    "t": 1796882580,
-   "h": "A kórházi telítettség mellett a kardiológiai ellátás is nehézségekkel küzd",
+   "h": "Kórházi túlterheltség és kardiológushiány nehezíti a budapesti ellátást",
    "c": "Általános",
    "g": [
-    "korhaz",
-    "mentok",
+    "budapesti-korhazak",
     "betegellatas",
-    "kardiologia"
+    "mentoszolgalat",
+    "kardiologia",
+    "orvoshiany"
    ],
    "n": 10
   },
@@ -5206,17 +5207,17 @@
   },
   "group_024af9f55e": {
    "d": "2026-12-09",
-   "s": "zelenszkij-szerint-amerikai-dontesek-is-ukran-civilek-eletebe-kerultek-2026-12-09-10-43-00",
-   "t": 1796812980,
-   "h": "Zelenszkij szerint amerikai döntések is ukrán civilek életébe kerültek",
+   "s": "rubio-halatlansaggal-vadolta-zelenszkijt-trump-biralata-utan-2026-12-10-07-07-32",
+   "t": 1796886452,
+   "h": "Rubio hálátlansággal vádolta Zelenszkijt Trump bírálata után",
    "c": "Politika",
    "g": [
-    "ukrajna",
     "zelenszkij",
     "donald-trump",
-    "amerikai-tamogatas"
+    "amerikai-ukran-kapcsolatok",
+    "orosz-ukran-haboru"
    ],
-   "n": 8
+   "n": 9
   },
   "group_38ac220a4d": {
    "d": "2026-12-09",
@@ -5459,15 +5460,15 @@
   },
   "group_64c58f16e6": {
    "d": "2026-12-09",
-   "s": "januarban-erkezik-a-megduplazott-csaladi-potlek-2026-12-10-06-40-09",
+   "s": "januarban-erkezik-az-elso-megduplazott-csaladi-potlek-2026-12-10-06-40-09",
    "t": 1796884809,
-   "h": "Januárban érkezik a megduplázott családi pótlék",
-   "c": "Általános",
+   "h": "Januárban érkezik az első megduplázott családi pótlék",
+   "c": "Politika",
    "g": [
     "csaladi-potlek",
-    "allami-tamogatas",
-    "kifizetesi-naptar",
-    "csaladok"
+    "magyar-allamkincstar",
+    "tamogatas",
+    "csaladpolitika"
    ],
    "n": 24
   },
@@ -5783,15 +5784,16 @@
   },
   "group_4eda5cc6c6": {
    "d": "2026-12-09",
-   "s": "moszkvaban-elfogtak-a-34-eves-stofa-gyorgyot-2026-12-10-06-25-00",
-   "t": 1796883900,
-   "h": "Moszkvában elfogták a 34 éves Stofa Györgyöt",
+   "s": "moszkvaban-elfogtak-stofa-gyorgyot-tallait-is-kihallgattak-2026-12-10-07-56-00",
+   "t": 1796889360,
+   "h": "Moszkvában elfogták Stofa Györgyöt, Tállait is kihallgatták",
    "c": "Politika",
    "g": [
     "stofa-gyorgy",
     "mnb",
     "matolcsy-adam",
-    "kiadatas"
+    "tallai-andras",
+    "gazdasagi-buncselekmeny"
    ],
    "n": 36
   },
@@ -6187,7 +6189,7 @@
     "sztrajk",
     "jutalek"
    ],
-   "n": 2
+   "n": 3
   },
   "group_4de5ebec08": {
    "d": "2026-12-09",
@@ -6219,17 +6221,17 @@
   },
   "group_7d8de4e265": {
    "d": "2026-12-09",
-   "s": "ochratoxin-a-miatt-visszahivjak-a-bialetti-mogyoroizu-kavejat-2026-12-10-05-36-00",
-   "t": 1796880960,
-   "h": "Ochratoxin A miatt visszahívják a Bialetti mogyoróízű kávéját",
+   "s": "visszahivjak-a-bialetti-mogyoroizu-orolt-kavejat-2026-12-10-07-10-06",
+   "t": 1796886606,
+   "h": "Visszahívják a Bialetti mogyoróízű őrölt kávéját",
    "c": "Általános",
    "g": [
-    "bialetti",
-    "kave-visszahivas",
+    "kave",
+    "termekvisszahivas",
     "nebih",
-    "ochratoxin-a"
+    "elelmiszerbiztonsag"
    ],
-   "n": 5
+   "n": 6
   },
   "group_df77cec31e": {
    "d": "2026-12-09",
@@ -6403,15 +6405,15 @@
   },
   "group_584ae04924": {
    "d": "2026-12-09",
-   "s": "tallai-a-volan-sesztak-ugy-egyik-gyanusitottjanak-vallomasarol-beszelt-2026-12-10-06-48-58",
+   "s": "tallai-egy-11-evvel-korabbi-beruhazassal-kapcsolatos-vallomasrol-beszelt-2026-12-10-06-48-58",
    "t": 1796885338,
-   "h": "Tállai a Volán–Seszták-ügy egyik gyanúsítottjának vallomásáról beszélt",
+   "h": "Tállai egy 11 évvel korábbi beruházással kapcsolatos vallomásról beszélt",
    "c": "Politika",
    "g": [
     "tallai-andras",
     "sesztak-ugy",
-    "volanbusz",
-    "vesztegetesi-gyanu"
+    "nvvh",
+    "vesztegetes"
    ],
    "n": 9
   },
@@ -6529,27 +6531,28 @@
   },
   "group_413f58bf62": {
    "d": "2026-12-09",
-   "s": "sipos-imre-tavozik-szikora-agnes-veszi-at-a-koznevelesi-terulet-iranyitasat-2026-12-10-06-12-05",
-   "t": 1796883125,
-   "h": "Sipos Imre távozik, Szikora Ágnes veszi át a köznevelési terület irányítását",
+   "s": "szikora-agnes-valtja-sipos-imret-a-koznevelesert-felelos-helyettes-allamtitkari-poszton-2026-12-10-07-19-00",
+   "t": 1796887140,
+   "h": "Szikora Ágnes váltja Sipos Imrét a köznevelésért felelős helyettes államtitkári poszton",
    "c": "Politika",
    "g": [
     "oktatas",
-    "helyettes-allamtitkar",
-    "magyar-kozlony",
-    "szikora-agnes"
+    "oktatasugy",
+    "sipos-imre",
+    "szikora-agnes",
+    "kozoktatas"
    ],
-   "n": 5
+   "n": 6
   },
   "group_7e8a0cdeb6": {
    "d": "2026-12-10",
-   "s": "havi-65-ezer-forint-tamogatas-is-kerheto-a-bolcsodei-ellatashoz-2026-12-10-04-35-00",
+   "s": "havi-65-ezer-forintos-bolcsodei-tamogatas-is-igenyelheto-2026-12-10-04-35-00",
    "t": 1796877300,
-   "h": "Havi 65 ezer forint támogatás is kérhető a bölcsődei ellátáshoz",
-   "c": "Általános",
+   "h": "Havi 65 ezer forintos bölcsődei támogatás is igényelhető",
+   "c": "Gazdaság",
    "g": [
     "bolcsodei-tamogatas",
-    "kisgyermekes-csaladok",
+    "csaladtamogatas",
     "munkaba-visszateres",
     "magyar-allamkincstar"
    ],
@@ -6557,13 +6560,13 @@
   },
   "group_4fadefa86a": {
    "d": "2026-12-10",
-   "s": "onos-eso-es-havazas-nehezitheti-a-kozlekedest-2026-12-10-05-25-00",
+   "s": "onos-eso-es-havazas-teheti-csuszossa-az-utakat-2026-12-10-05-25-00",
    "t": 1796880300,
-   "h": "Ónos eső és havazás nehezítheti a közlekedést",
+   "h": "Ónos eső és havazás teheti csúszóssá az utakat",
    "c": "Általános",
    "g": [
     "idojaras",
-    "onoseso",
+    "onos-eso",
     "havazas",
     "kozlekedes"
    ],
@@ -6571,51 +6574,52 @@
   },
   "group_7626635ffb": {
    "d": "2026-12-10",
-   "s": "kismertekben-emelkedett-az-atlagos-elelmiszerkosar-ara-az-arresstop-megszunese-utan-2026-12-10-05-18-31",
+   "s": "enyhen-nott-az-atlagos-elelmiszerkosar-ara-az-arresstop-kivezetese-utan-2026-12-10-05-18-31",
    "t": 1796879911,
-   "h": "Kismértékben emelkedett az átlagos élelmiszerkosár ára az árrésstop megszűnése után",
+   "h": "Enyhén nőtt az átlagos élelmiszerkosár ára az árrésstop kivezetése után",
    "c": "Gazdaság",
    "g": [
     "arresstop",
     "elelmiszerarak",
-    "arvaltozas",
+    "arak",
     "arfigyelo"
    ],
-   "n": 6
+   "n": 2
   },
   "group_ac67737bb9": {
    "d": "2026-12-10",
-   "s": "moszkvaban-targyalt-az-fbi-igazgatoja-orosz-tisztviselokkel-2026-12-10-06-04-30",
-   "t": 1796882670,
-   "h": "Moszkvában tárgyalt az FBI igazgatója orosz tisztviselőkkel",
+   "s": "moszkvaban-egyeztetett-orosz-tisztviselokkel-az-fbi-vezetoje-2026-12-10-07-58-15",
+   "t": 1796889495,
+   "h": "Moszkvában egyeztetett orosz tisztviselőkkel az FBI vezetője",
    "c": "Politika",
    "g": [
     "kash-patel",
     "fbi",
+    "moszkva",
     "oroszorszag",
     "amerikai-orosz-kapcsolatok"
    ],
-   "n": 5
+   "n": 6
   },
   "group_05793af015": {
    "d": "2026-12-10",
-   "s": "egy-dollarra-mersekelte-jensen-huang-alapfizeteset-az-nvidia-2026-12-10-05-34-30",
+   "s": "egy-dollarra-csokkentette-jensen-huang-alapfizeteset-az-nvidia-2026-12-10-05-34-30",
    "t": 1796880870,
-   "h": "Egy dollárra mérsékelte Jensen Huang alapfizetését az Nvidia",
+   "h": "Egy dollárra csökkentette Jensen Huang alapfizetését az Nvidia",
    "c": "Gazdaság",
    "g": [
     "nvidia",
     "jensen-huang",
-    "exportkorlatozas",
-    "chipgyartas"
+    "vezetoi-fizetes",
+    "exportkorlatozas"
    ],
-   "n": 2
+   "n": 3
   },
   "group_55a9f7adf7": {
    "d": "2026-12-10",
-   "s": "tavozassal-fenyegetoznek-a-bajcsy-kardiologusai-2026-12-10-06-56-07",
-   "t": 1796885767,
-   "h": "Távozással fenyegetőznek a Bajcsy kardiológusai",
+   "s": "felmondassal-fenyegetnek-a-bajcsy-zsilinszky-korhaz-kardiologusai-2026-12-10-07-03-17",
+   "t": 1796886197,
+   "h": "Felmondással fenyegetnek a Bajcsy-Zsilinszky Kórház kardiológusai",
    "c": "Általános",
    "g": [
     "bajcsy-zsilinszky-korhaz",
@@ -6623,41 +6627,41 @@
     "orvoshiany",
     "betegellatas"
    ],
-   "n": 4
+   "n": 5
   },
   "group_3bb53cf0d1": {
    "d": "2026-12-10",
-   "s": "savos-kiegeszitest-kapnak-egyes-ozvegyi-nyugdijak-januartol-2026-12-10-05-00-36",
+   "s": "kiegeszito-emeles-johet-egyes-ozvegyi-nyugdijaknal-2027-januarjatol-2026-12-10-05-00-36",
    "t": 1796878836,
-   "h": "Sávos kiegészítést kapnak egyes özvegyi nyugdíjak januártól",
-   "c": "Gazdaság",
+   "h": "Kiegészítő emelés jöhet egyes özvegyi nyugdíjaknál 2027 januárjától",
+   "c": "Általános",
    "g": [
     "nyugdijemeles",
     "ozvegyi-nyugdij",
-    "nyugdij",
-    "magyar-allamkincstar"
+    "nyugdijasok",
+    "kormanyrendelet"
    ],
    "n": 2
   },
   "group_d4aab48e5d": {
    "d": "2026-12-10",
-   "s": "megujult-a-fidesz-honlapja-orban-viktor-kerult-az-impresszumba-2026-12-10-06-20-43",
+   "s": "megujult-a-fidesz-honlapja-orban-viktor-felel-az-impresszum-szerint-2026-12-10-06-20-43",
    "t": 1796883643,
-   "h": "Megújult a Fidesz honlapja, Orbán Viktor került az impresszumba",
+   "h": "Megújult a Fidesz honlapja, Orbán Viktor felel az impresszum szerint",
    "c": "Politika",
    "g": [
     "fidesz",
     "orban-viktor",
     "avh-figyelo",
-    "unger-anna-roza"
+    "magyar-politika"
    ],
    "n": 2
   },
   "group_da3c51cd4d": {
    "d": "2026-12-10",
-   "s": "dronnal-tamadtak-a-kolumbiai-elnok-helikopterere-2026-12-10-06-38-37",
+   "s": "dronnal-tamadhattak-meg-a-kolumbiai-elnok-helikopteret-2026-12-10-06-38-37",
    "t": 1796884717,
-   "h": "Drónnal támadtak a kolumbiai elnök helikopterére",
+   "h": "Drónnal támadhatták meg a kolumbiai elnök helikopterét",
    "c": "Politika",
    "g": [
     "kolumbia",
@@ -6669,31 +6673,31 @@
   },
   "group_8285d3c6e3": {
    "d": "2026-12-10",
-   "s": "kilenc-ev-alatt-megfelezodott-a-magyar-bankfiokok-szama-2026-12-10-06-28-21",
+   "s": "kilenc-ev-alatt-kozel-felere-csokkent-a-bankfiokok-szama-2026-12-10-06-28-21",
    "t": 1796884101,
-   "h": "Kilenc év alatt megfeleződött a magyar bankfiókok száma",
+   "h": "Kilenc év alatt közel felére csökkent a bankfiókok száma",
    "c": "Gazdaság",
    "g": [
     "bankfiokok",
     "bankrendszer",
     "digitalizacio",
-    "magyarorszag"
+    "atm"
    ],
    "n": 2
   },
   "group_97728c3d96": {
    "d": "2026-12-10",
-   "s": "elozetes-unios-megallapodas-szuletett-a-digitalis-euro-szabalyairol-2026-12-10-06-24-13",
-   "t": 1796883853,
-   "h": "Előzetes uniós megállapodás született a digitális euró szabályairól",
+   "s": "unios-elorelepes-tortent-a-digitalis-euro-szabalyozasaban-2026-12-10-07-44-00",
+   "t": 1796888640,
+   "h": "Uniós előrelépés történt a digitális euró szabályozásában",
    "c": "Gazdaság",
    "g": [
     "digitalis-euro",
-    "europai-unio",
-    "europai-kozponti-bank",
-    "digitalis-fizetes"
+    "eu",
+    "ekb",
+    "elektronikus-fizetes"
    ],
-   "n": 2
+   "n": 3
   },
   "group_80f3c938e5": {
    "d": "2026-12-10",
@@ -6704,22 +6708,134 @@
    "g": [
     "duna",
     "arhullam",
-    "vizallas",
-    "idojaras"
+    "idokep",
+    "vizallas"
    ],
    "n": 2
   },
   "group_fa32d93516": {
    "d": "2026-12-10",
-   "s": "etikai-eljaras-indult-varju-laszlo-es-bakai-nagy-zita-ellen-2026-12-10-06-19-01",
-   "t": 1796883541,
-   "h": "Etikai eljárás indult Varju László és Bakai-Nagy Zita ellen",
+   "s": "etikai-vizsgalat-indult-a-dk-vezetoi-ellen-2026-12-10-07-58-00",
+   "t": 1796889480,
+   "h": "Etikai vizsgálat indult a DK vezetői ellen",
    "c": "Politika",
    "g": [
-    "dk",
+    "demokratikus-koalicio",
     "varju-laszlo",
     "etikai-eljaras",
     "bakai-nagy-zita"
+   ],
+   "n": 3
+  },
+  "group_8c5350ea64": {
+   "d": "2026-12-10",
+   "s": "hazkutatast-tartanak-pocs-janos-hozzatartozoinal-2026-12-10-07-55-00",
+   "t": 1796889300,
+   "h": "Házkutatást tartanak Pócs János hozzátartozóinál",
+   "c": "Politika",
+   "g": [
+    "pocs-janos",
+    "hazkutatas",
+    "fidesz",
+    "magyar-peter"
+   ],
+   "n": 6
+  },
+  "group_2f7499bc5b": {
+   "d": "2026-12-10",
+   "s": "harom-honappal-meghosszabbitanak-orban-aron-letartoztatasat-2026-12-10-07-48-19",
+   "t": 1796888899,
+   "h": "Három hónappal meghosszabbítanák Orbán Áron letartóztatását",
+   "c": "Politika",
+   "g": [
+    "orban-aron",
+    "letartoztatas",
+    "embercsempeszet",
+    "ugyeszseg"
+   ],
+   "n": 4
+  },
+  "group_2d4d2734ef": {
+   "d": "2026-12-10",
+   "s": "kozzetette-a-chatgpt-lekerdezesek-energia-es-vizigenyet-az-openai-2026-12-10-07-38-00",
+   "t": 1796888280,
+   "h": "Közzétette a ChatGPT-lekérdezések energia- és vízigényét az OpenAI",
+   "c": "Gazdaság",
+   "g": [
+    "openai",
+    "chatgpt",
+    "adatkozpont",
+    "energiafogyasztas"
+   ],
+   "n": 3
+  },
+  "group_e4cc6ab415": {
+   "d": "2026-12-10",
+   "s": "pattinson-csak-husz-perccel-a-nyilvanos-hir-elott-ertesult-bond-szereperol-2026-12-10-07-54-41",
+   "t": 1796889281,
+   "h": "Pattinson csak húsz perccel a nyilvános hír előtt értesült Bond-szerepéről",
+   "c": "Kultúra",
+   "g": [
+    "robert-pattinson",
+    "james-bond",
+    "dune-3",
+    "batman"
+   ],
+   "n": 2
+  },
+  "group_b49d634384": {
+   "d": "2026-12-10",
+   "s": "negyeves-koltsegvetesi-tervet-kuldott-magyarorszag-az-europai-bizottsagnak-2026-12-10-07-35-41",
+   "t": 1796888141,
+   "h": "Négyéves költségvetési tervet küldött Magyarország az Európai Bizottságnak",
+   "c": "Politika",
+   "g": [
+    "koltsegvetes",
+    "europai-bizottsag",
+    "tulzottdeficit-eljaras",
+    "unios-forrasok"
+   ],
+   "n": 2
+  },
+  "group_ea9bf403a9": {
+   "d": "2026-12-10",
+   "s": "kozel-30-milliard-forintnyi-szolgaltatasi-dijat-konyvelt-el-a-budapesti-eromu-2026-12-10-07-55-15",
+   "t": 1796889315,
+   "h": "Közel 30 milliárd forintnyi szolgáltatási díjat könyvelt el a Budapesti Erőmű",
+   "c": "Gazdaság",
+   "g": [
+    "budapesti-eromu",
+    "habony-arpad",
+    "chp-energia",
+    "veolia"
+   ],
+   "n": 2
+  },
+  "group_ddeb2371de": {
+   "d": "2026-12-10",
+   "s": "elteroen-valtozott-a-benzin-es-a-dizel-ara-a-het-kozepen-2026-12-10-07-40-38",
+   "t": 1796888438,
+   "h": "Eltérően változott a benzin és a dízel ára a hét közepén",
+   "c": "Gazdaság",
+   "g": [
+    "uzemanyagarak",
+    "benzin",
+    "gazolaj",
+    "holtankoljak"
+   ],
+   "n": 2
+  },
+  "group_1ec2555422": {
+   "d": "2026-12-10",
+   "s": "meghiusult-a-reszesedeseladas-a-granit-bankban-2026-12-10-07-33-56",
+   "t": 1796888036,
+   "h": "Meghiúsult a részesedéseladás a Gránit Bankban",
+   "c": "Gazdaság",
+   "g": [
+    "granita-bank",
+    "bdpst-group",
+    "tiborcz-istvan",
+    "fafner-capital"
    ],
    "n": 2
   }
@@ -7628,6 +7744,35 @@
   "etikai-eljaras-indult-varju-laszlo-es-bakai-nagy-zita-ellen-2026-12-10-06-19-01": "group_fa32d93516",
   "egy-dollarra-mersekelte-jensen-huang-alapfizeteset-az-nvidia-2026-12-10-05-34-30": "group_05793af015",
   "savos-kiegeszitest-kapnak-egyes-ozvegyi-nyugdijak-januartol-2026-12-10-05-00-36": "group_3bb53cf0d1",
-  "havi-65-ezer-forint-tamogatas-is-kerheto-a-bolcsodei-ellatashoz-2026-12-10-04-35-00": "group_7e8a0cdeb6"
+  "havi-65-ezer-forint-tamogatas-is-kerheto-a-bolcsodei-ellatashoz-2026-12-10-04-35-00": "group_7e8a0cdeb6",
+  "ujabb-politikai-vitakat-hozott-magyar-peter-telefonugyenek-lezarasa-2026-12-10-07-32-05": "group_e8caf8ea0e",
+  "borsodban-is-megmaradt-a-ho-tobb-tersegre-figyelmeztetest-adtak-ki-2026-12-10-06-31-42": "group_3520d28f4a",
+  "moszkvaban-elfogtak-stofa-gyorgyot-tallait-is-kihallgattak-2026-12-10-07-56-00": "group_4eda5cc6c6",
+  "januarban-erkezik-az-elso-megduplazott-csaladi-potlek-2026-12-10-06-40-09": "group_64c58f16e6",
+  "korhazi-tulterheltseg-es-kardiologushiany-neheziti-a-budapesti-ellatast-2026-12-10-06-03-00": "group_8398f97a4d",
+  "rubio-halatlansaggal-vadolta-zelenszkijt-trump-biralata-utan-2026-12-10-07-07-32": "group_024af9f55e",
+  "tallai-egy-11-evvel-korabbi-beruhazassal-kapcsolatos-vallomasrol-beszelt-2026-12-10-06-48-58": "group_584ae04924",
+  "moszkvaban-egyeztetett-orosz-tisztviselokkel-az-fbi-vezetoje-2026-12-10-07-58-15": "group_ac67737bb9",
+  "hazkutatast-tartanak-pocs-janos-hozzatartozoinal-2026-12-10-07-55-00": "group_8c5350ea64",
+  "szikora-agnes-valtja-sipos-imret-a-koznevelesert-felelos-helyettes-allamtitkari-poszton-2026-12-10-07-19-00": "group_413f58bf62",
+  "visszahivjak-a-bialetti-mogyoroizu-orolt-kavejat-2026-12-10-07-10-06": "group_7d8de4e265",
+  "felmondassal-fenyegetnek-a-bajcsy-zsilinszky-korhaz-kardiologusai-2026-12-10-07-03-17": "group_55a9f7adf7",
+  "harom-honappal-meghosszabbitanak-orban-aron-letartoztatasat-2026-12-10-07-48-19": "group_2f7499bc5b",
+  "etikai-vizsgalat-indult-a-dk-vezetoi-ellen-2026-12-10-07-58-00": "group_fa32d93516",
+  "unios-elorelepes-tortent-a-digitalis-euro-szabalyozasaban-2026-12-10-07-44-00": "group_97728c3d96",
+  "kozzetette-a-chatgpt-lekerdezesek-energia-es-vizigenyet-az-openai-2026-12-10-07-38-00": "group_2d4d2734ef",
+  "egy-dollarra-csokkentette-jensen-huang-alapfizeteset-az-nvidia-2026-12-10-05-34-30": "group_05793af015",
+  "onos-eso-es-havazas-teheti-csuszossa-az-utakat-2026-12-10-05-25-00": "group_4fadefa86a",
+  "pattinson-csak-husz-perccel-a-nyilvanos-hir-elott-ertesult-bond-szereperol-2026-12-10-07-54-41": "group_e4cc6ab415",
+  "negyeves-koltsegvetesi-tervet-kuldott-magyarorszag-az-europai-bizottsagnak-2026-12-10-07-35-41": "group_b49d634384",
+  "kilenc-ev-alatt-kozel-felere-csokkent-a-bankfiokok-szama-2026-12-10-06-28-21": "group_8285d3c6e3",
+  "megujult-a-fidesz-honlapja-orban-viktor-felel-az-impresszum-szerint-2026-12-10-06-20-43": "group_d4aab48e5d",
+  "kozel-30-milliard-forintnyi-szolgaltatasi-dijat-konyvelt-el-a-budapesti-eromu-2026-12-10-07-55-15": "group_ea9bf403a9",
+  "elteroen-valtozott-a-benzin-es-a-dizel-ara-a-het-kozepen-2026-12-10-07-40-38": "group_ddeb2371de",
+  "meghiusult-a-reszesedeseladas-a-granit-bankban-2026-12-10-07-33-56": "group_1ec2555422",
+  "dronnal-tamadhattak-meg-a-kolumbiai-elnok-helikopteret-2026-12-10-06-38-37": "group_da3c51cd4d",
+  "enyhen-nott-az-atlagos-elelmiszerkosar-ara-az-arresstop-kivezetese-utan-2026-12-10-05-18-31": "group_7626635ffb",
+  "kiegeszito-emeles-johet-egyes-ozvegyi-nyugdijaknal-2027-januarjatol-2026-12-10-05-00-36": "group_3bb53cf0d1",
+  "havi-65-ezer-forintos-bolcsodei-tamogatas-is-igenyelheto-2026-12-10-04-35-00": "group_7e8a0cdeb6"
  }
 }
