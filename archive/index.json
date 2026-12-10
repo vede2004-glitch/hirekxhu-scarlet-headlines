@@ -1376,16 +1376,15 @@
   },
   "group_e8caf8ea0e": {
    "d": "2026-12-07",
-   "s": "uj-reszletek-a-megfigyelesi-ugyrol-es-vita-a-csadi-misszio-iratairol-2026-12-10-21-07-17",
+   "s": "uj-reszletek-a-megfigyelesi-ugyrol-es-a-csadi-missziorol-2026-12-10-21-07-17",
    "t": 1796936837,
-   "h": "Új részletek a megfigyelési ügyről és vita a csádi misszió iratairól",
+   "h": "Új részletek a megfigyelési ügyről és a csádi misszióról",
    "c": "Politika",
    "g": [
     "magyar-peter",
     "nemzetbiztonsag",
     "csadi-misszio",
-    "fidesz",
-    "mentok"
+    "fidesz"
    ],
    "n": 62
   },
@@ -8110,14 +8109,57 @@
   },
   "group_8005240657": {
    "d": "2026-12-10",
-   "s": "von-der-leyen-2029-utan-nem-palyazik-ujabb-bizottsagi-elnoki-ciklusra-2026-12-10-21-24-38",
+   "s": "von-der-leyen-2029-utan-nem-vallal-ujabb-bizottsagi-ciklust-2026-12-10-21-24-38",
    "t": 1796937878,
-   "h": "Von der Leyen 2029 után nem pályázik újabb bizottsági elnöki ciklusra",
+   "h": "Von der Leyen 2029 után nem vállal újabb bizottsági ciklust",
    "c": "Politika",
    "g": [
     "ursula-von-der-leyen",
     "europai-bizottsag",
-    "eu"
+    "eu-politika",
+    "brusszel"
+   ],
+   "n": 4
+  },
+  "group_07ad4c4855": {
+   "d": "2026-12-10",
+   "s": "112-milliard-forinttal-segitik-a-korhazak-adossagrendezeset-2026-12-10-22-23-47",
+   "t": 1796941427,
+   "h": "112 milliárd forinttal segítik a kórházak adósságrendezését",
+   "c": "Gazdaság",
+   "g": [
+    "korhazadossag",
+    "egeszsegugy",
+    "allami-tamogatas",
+    "gyogyszertamogatas"
+   ],
+   "n": 2
+  },
+  "group_aa7a24999d": {
+   "d": "2026-12-10",
+   "s": "sok-idot-es-penzt-emeszt-fel-a-vallalkozasok-adminisztracioja-2026-12-10-22-59-00",
+   "t": 1796943540,
+   "h": "Sok időt és pénzt emészt fel a vállalkozások adminisztrációja",
+   "c": "Gazdaság",
+   "g": [
+    "kkv",
+    "vallalkozas",
+    "adminisztracio",
+    "digitalizacio"
+   ],
+   "n": 2
+  },
+  "group_7f2f08423a": {
+   "d": "2026-12-10",
+   "s": "megszakadt-a-ferencvaros-veretlensege-poznanban-2026-12-10-22-03-13",
+   "t": 1796940193,
+   "h": "Megszakadt a Ferencváros veretlensége Poznanban",
+   "c": "Sport",
+   "g": [
+    "ferencvaros",
+    "lech-poznan",
+    "europa-liga",
+    "labdarugas"
    ],
    "n": 2
   }
@@ -9291,6 +9333,11 @@
   "gadi-eisenkot-vezeti-izrael-uj-kisebbsegi-kormanyat-2026-12-10-20-29-56": "group_e17ad8509a",
   "a-lottoertekesitok-sztrajkkal-tiltakoznak-a-jutalekok-miatt-2026-12-10-19-58-33": "group_44f876f8ca",
   "uj-reszletek-a-megfigyelesi-ugyrol-es-vita-a-csadi-misszio-iratairol-2026-12-10-21-07-17": "group_e8caf8ea0e",
-  "von-der-leyen-2029-utan-nem-palyazik-ujabb-bizottsagi-elnoki-ciklusra-2026-12-10-21-24-38": "group_8005240657"
+  "von-der-leyen-2029-utan-nem-palyazik-ujabb-bizottsagi-elnoki-ciklusra-2026-12-10-21-24-38": "group_8005240657",
+  "uj-reszletek-a-megfigyelesi-ugyrol-es-a-csadi-missziorol-2026-12-10-21-07-17": "group_e8caf8ea0e",
+  "von-der-leyen-2029-utan-nem-vallal-ujabb-bizottsagi-ciklust-2026-12-10-21-24-38": "group_8005240657",
+  "112-milliard-forinttal-segitik-a-korhazak-adossagrendezeset-2026-12-10-22-23-47": "group_07ad4c4855",
+  "sok-idot-es-penzt-emeszt-fel-a-vallalkozasok-adminisztracioja-2026-12-10-22-59-00": "group_aa7a24999d",
+  "megszakadt-a-ferencvaros-veretlensege-poznanban-2026-12-10-22-03-13": "group_7f2f08423a"
  }
 }
