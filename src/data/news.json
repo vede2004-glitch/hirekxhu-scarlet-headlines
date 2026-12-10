@@ -3601,7 +3601,7 @@
     "title_hu": "Lemondott Sipos Imre köznevelési helyettes államtitkár",
     "lead_hu": "Sipos Imre csütörtöki hatállyal távozik az Oktatási és Gyermekügyi Minisztérium köznevelésért felelős helyettes államtitkári posztjáról. A Magyar Közlöny szerint utódja Szikora Ágnes lesz, aki jelenleg az Oktatási Hivatal egyik főosztályát vezeti.",
     "content_hu": "• **Távozás csütörtöktől** Sipos Imre lemondásával megszűnik a köznevelésért felelős helyettes államtitkári megbízatása az Oktatási és Gyermekügyi Minisztériumban.\n\n• **Új vezető** A tisztséget Szikora Ágnes veszi át; jelenleg az Oktatási Hivatal Tanügyigazgatási és Köznevelési Hatósági Főosztályának vezetője.\n\n• **Korábbi pályafutás** Sipos 2013-ban került először a köznevelésért felelős helyettes államtitkári posztra. A minisztériumi struktúra átalakulásai után 2025-ben ismét azonos feladatkörben dolgozott.",
-    "importance_score": 63.0,
+    "importance_score": 60.0,
     "top_rank": 31,
     "is_top_hero": false,
     "is_top_list": true
@@ -6536,45 +6536,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_1df5db69dd",
-    "tags": [
-      "mti",
-      "kozmedia",
-      "vezeto-kinevezes",
-      "sajtoszabadsag"
-    ],
-    "fingerprint": "7100cd0b3c95d12254b7a6a403b9b499",
-    "synth_links": [
-      "https://24.hu/belfold/2026/12/09/mar-szerdan-eldolhet-mti-vezeto/",
-      "https://magyarnemzet.hu/belfold/2026/12/hat-jelolt-verseng-az-mti-vezerigazgatoi-posztjaert-ma-hallgatja-meg-oket-a-fuggetlen-kozmedia-testulet?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-    ],
-    "category": "Politika",
-    "image": "https://s.24.hu/app/uploads/2026/12/mtva-e1796798038448-1024x577.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Magyar Nemzet",
-        "title": "Hat jelölt verseng az MTI vezérigazgatói posztjáért, ma hallgatja meg őket a Független Közmédia Testület",
-        "link": "https://magyarnemzet.hu/belfold/2026/12/hat-jelolt-verseng-az-mti-vezerigazgatoi-posztjaert-ma-hallgatja-meg-oket-a-fuggetlen-kozmedia-testulet?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "Már szerdán eldőlhet, ki vezeti az MTI-t",
-        "link": "https://24.hu/belfold/2026/12/09/mar-szerdan-eldolhet-mti-vezeto/"
-      }
-    ],
-    "published_at": 1796809683,
-    "title_hu": "Hat jelöltet hallgat meg az FKT az MTI vezetői posztjáról",
-    "lead_hu": "A Független Közmédia Testület meghallgatja a Magyar Távirati Iroda vezérigazgatói tisztségére pályázó hat jelöltet. A döntés akár már a meghallgatás napján megszülethet, de egy újabb, csütörtöki körre is sor kerülhet.",
-    "content_hu": "• **Hat érvényes pályázat** A Független Közmédia Testület a Magyar Távirati Iroda vezérigazgatói posztjára jelentkezők közül hat pályázót hallgat meg.\n\n• **Lehetséges döntési időpont** A testület már a meghallgatás napján kiválaszthatja az új vezetőt; ha nem jut döntésre, csütörtökön újabb meghallgatás következhet.\n\n• **A vezető feladata** A pályázati célok között az MTI újjászervezése, szakmai tekintélyének erősítése és a hírszolgáltatásba vetett bizalom helyreállítása szerepel.",
-    "importance_score": 25.0,
-    "top_rank": 101,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_6287f843a8",
     "tags": [
       "altalanos"
@@ -6600,7 +6561,7 @@
     "lead_hu": "José Mourinho csapata az egyetlen hibátlan a mezőnyben, a londoni sikerével a tabella élén áll. A Porto fordított Liverpoolban.",
     "content_hu": "José Mourinho csapata az egyetlen hibátlan a mezőnyben, a londoni sikerével a tabella élén áll. A Porto fordított Liverpoolban.",
     "importance_score": 23.0,
-    "top_rank": 102,
+    "top_rank": 101,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6629,6 +6590,36 @@
     "title_hu": "Megérkezett a Mikulás, ünnepi díszbe öltözött Újkígyós",
     "lead_hu": "Személyesen fogadta a gyermekeket a Mikulás....",
     "content_hu": "Személyesen fogadta a gyermekeket a Mikulás.",
+    "importance_score": 20.0,
+    "top_rank": 102,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_bde8baa53a",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://assets.telex.hu/images/20261209/1796848441-temp-hrfare04bli53bnlpih_cimlap-normal.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Telex - Belföld",
+        "title": "Lord Helmet valahogy visszatért: itt az új Űrgolyhók első előzetese",
+        "link": "https://telex.hu/after/2026/12/09/lord-helmet-valahogy-visszatert-itt-az-urgolyhok-folytatasanak-elozetese"
+      },
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Lord Helmet visszatér: itt az Űrgolyhók 2 előzetese",
+        "link": "https://24.hu/elet-stilus/2026/12/10/urgolyhok-2-elozetes-mel-brooks/"
+      }
+    ],
+    "published_at": 1796848717,
+    "title_hu": "Lord Helmet valahogy visszatért: itt az új Űrgolyhók első előzetese",
+    "lead_hu": "A 100 éves Mel Brooks is visszatér, többek között Joghurt szerepében.",
+    "content_hu": "A 100 éves Mel Brooks is visszatér, többek között Joghurt szerepében.",
     "importance_score": 20.0,
     "top_rank": 103,
     "is_top_hero": false,
@@ -7678,6 +7669,36 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_3a90c4744b",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://maszol.ro/resized/2026_December/09/cikk_baleset-isu.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Maszol",
+        "title": "Ittas sofőr gázolt halálra egy kerékpárost (VIDEÓ)",
+        "link": "https://maszol.ro/belfold/Ittas-sofor-gazolt-halalra-egy-kerekparost-VIDEO"
+      },
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Kisgyerekkel a kocsiban gázolt halálra egy biciklist a 125-tel száguldó győri ámokfutó, majd a picit felkapva menekültek el",
+        "link": "https://24.hu/belfold/2026/12/10/gyor-halalos-baleset-gyerek/"
+      }
+    ],
+    "published_at": 1796812140,
+    "title_hu": "Ittas sofőr gázolt halálra egy kerékpárost (VIDEÓ)",
+    "lead_hu": "Meghalt a kórházban az a 36 éves kerékpáros, akit egy személyautó ütött el hétfőn Krassó-Szörény megyében.",
+    "content_hu": "Meghalt a kórházban az a 36 éves kerékpáros, akit egy személyautó ütött el hétfőn Krassó-Szörény megyében.",
+    "importance_score": 20.0,
+    "top_rank": 133,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_ddeb2371de",
     "tags": [
       "gazdasag"
@@ -7703,7 +7724,7 @@
     "lead_hu": "Ennyiért tankolhatunk szerdán.",
     "content_hu": "Ennyiért tankolhatunk szerdán.",
     "importance_score": 20.0,
-    "top_rank": 133,
+    "top_rank": 134,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7733,7 +7754,7 @@
     "lead_hu": "Az Enter Shikari június 6-án ad koncertet a Budapest Parkban.",
     "content_hu": "Az Enter Shikari június 6-án ad koncertet a Budapest Parkban.",
     "importance_score": 20.0,
-    "top_rank": 134,
+    "top_rank": 135,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7763,9 +7784,184 @@
     "lead_hu": "Herend közelében végeznek műszaki mentést a tűzoltók.",
     "content_hu": "Herend közelében végeznek műszaki mentést a tűzoltók.",
     "importance_score": 20.0,
-    "top_rank": 135,
+    "top_rank": 136,
     "is_top_hero": false,
     "is_top_list": true
+  },
+  {
+    "group_id": "group_e40f4178b9",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.magyarnemzet.hu/2026/11/xXoFbLdXWsQgb9vRFN4jWhL7eLfc_BTtDa9p8PhrU6w/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTEvMDUvOWExMjUxZDM2MjNhODNhM2EwNzI4Zjk5MGY0YjliZmFhZWQwMWI3OGI4MGQ4NzQyMjcyMWQ5YjFkMTVkYWE3MQ.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Magyar Nemzet",
+        "title": "Kínos levelezés: egyik minisztérium sem vállalja a felelősséget a tűzifaprogramért",
+        "link": "https://magyarnemzet.hu/belfold/2026/12/kinos-levelezes-egyik-miniszterium-sem-vallalja-a-felelosseget-a-tuzifaprogramert?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1796896199,
+    "title_hu": "Kínos levelezés: egyik minisztérium sem vállalja a felelősséget a tűzifaprogramért",
+    "lead_hu": "Egymásra mutogatnak a minisztériumok, továbbra sincsenek válaszok a szociális tűzifaprogram ügyében....",
+    "content_hu": "Egymásra mutogatnak a minisztériumok, továbbra sincsenek válaszok a szociális tűzifaprogram ügyében.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_e872b93382",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://maszol.ro/resized/2026_December/10/cikk_pexels-solenfeyissa-20870805.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Maszol",
+        "title": "Egyre több romániai használja a mesterséges intelligenciát, de egyre kevésbé bíznak benne",
+        "link": "https://maszol.ro/eletmod/Egyre-tobb-romaniai-hasznalja-a-mesterseges-intelligenciat-de-egyre-kevesbe-biznak-benne"
+      }
+    ],
+    "published_at": 1796896167,
+    "title_hu": "Egyre több romániai használja a mesterséges intelligenciát, de egyre kevésbé bíznak benne",
+    "lead_hu": "Tízből hét romániai válaszadó elvárná, hogy a sajtó jelezze a mesterséges intelligencia használatát....",
+    "content_hu": "Tízből hét romániai válaszadó elvárná, hogy a sajtó jelezze a mesterséges intelligencia használatát.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_5a878b27d9",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Portfolio - Gazdaság",
+        "title": "Új járásokban lesz gyors internet",
+        "link": "https://www.portfolio.hu/gazdasag/20261210/uj-jarasokban-lesz-gyors-internet-882746"
+      }
+    ],
+    "published_at": 1796896080,
+    "title_hu": "Új járásokban lesz gyors internet",
+    "lead_hu": "Összesen 7,95 milliárd forint értékben kezdődhet meg a korszerű, gigabites sebességre képes széles sávú hálózat kiépítése újabb 21 járásban a Gigabit Magyarország Program harmadik pályázati szakaszába...",
+    "content_hu": "Összesen 7,95 milliárd forint értékben kezdődhet meg a korszerű, gigabites sebességre képes széles sávú hálózat kiépítése újabb 21 járásban a Gigabit Magyarország Program harmadik pályázati szakaszában – közölte Facebook-bejegyzésében Tanács Zoltán tudományos és technológiai miniszter.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_34202b2b08",
+    "tags": [
+      "kultura"
+    ],
+    "category": "Kultúra",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "HWSW",
+        "title": "A szalagos tárolás után a mikrofilm is reneszánszát élheti",
+        "link": "https://www.hwsw.hu/hirek/71303/kodak-mikrofilm-archiv-archivalas-tarolas-fizikai.html"
+      }
+    ],
+    "published_at": 1796896047,
+    "title_hu": "A szalagos tárolás után a mikrofilm is reneszánszát élheti",
+    "lead_hu": "A Kodak egyszer már kiszállt az üzletből, de a jelen kori archiválási kihívások átírták a döntést....",
+    "content_hu": "A Kodak egyszer már kiszállt az üzletből, de a jelen kori archiválási kihívások átírták a döntést.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_1b1566ffc4",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://s.24.hu/app/uploads/2026/12/baji-balazs-dlape20260206011-1024x576.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Változás a magyar sportban: átalakul az NSMI",
+        "link": "https://24.hu/sport/2026/12/10/nsmi-sportallamtitkarsag-baji-balazs-kalnoki-kiss-attila/"
+      }
+    ],
+    "published_at": 1796895932,
+    "title_hu": "Változás a magyar sportban: átalakul az NSMI",
+    "lead_hu": "Az új vezetőket nyílt pályázaton keersztül választják ki. The post Változás a magyar sportban: átalakul az NSMI first appeared on 24.hu....",
+    "content_hu": "Az új vezetőket nyílt pályázaton keersztül választják ki. The post Változás a magyar sportban: átalakul az NSMI first appeared on 24.hu.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_8d54185b36",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://kep.index.hu/1/0/6705/67057/670570/67057091_4951107_7dbf822f859c5d812774e28a6c0503d9_wm.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Index - Címlap",
+        "title": "Molnár Áron Pócs Jánosnak üzent: Necces időszak jön, utoljára ilyet Hankó Balázsnak mondtam",
+        "link": "https://index.hu/belfold/2026/12/10/pocs-janos-hazkutatas-molnar-aron-nka-botrany/"
+      }
+    ],
+    "published_at": 1796895840,
+    "title_hu": "Molnár Áron Pócs Jánosnak üzent: Necces időszak jön, utoljára ilyet Hankó Balázsnak mondtam",
+    "lead_hu": "A fideszes politikus hozzátartozóinál csütörtök hajnal óta tartanak házkutatás....",
+    "content_hu": "A fideszes politikus hozzátartozóinál csütörtök hajnal óta tartanak házkutatás.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_1d079a513a",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://s.24.hu/app/uploads/2026/12/kotcse_5-e1796895636675.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Tragédia Szóládnál: a háta mögött kötötte be az övet, szörnyethalt a 28 éves sofőr",
+        "link": "https://24.hu/belfold/2026/12/10/kotcse-halalos-baleset/"
+      }
+    ],
+    "published_at": 1796895804,
+    "title_hu": "Tragédia Szóládnál: a háta mögött kötötte be az övet, szörnyethalt a 28 éves sofőr",
+    "lead_hu": "Fának csapódott a kocsijával. The post Tragédia Szóládnál: a háta mögött kötötte be az övet, szörnyethalt a 28 éves sofőr first appeared on 24.hu....",
+    "content_hu": "Fának csapódott a kocsijával. The post Tragédia Szóládnál: a háta mögött kötötte be az övet, szörnyethalt a 28 éves sofőr first appeared on 24.hu.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_21359ad85a",
@@ -7812,6 +8008,31 @@
     "title_hu": "Kiakadtak a politikusok Magyar Péter megrovásán: így reagált Toroczkai, Bóka és Rétvári",
     "lead_hu": "Keményen bírálta az ellenzék és a kormánypárt is, hogy vádemelés nélkül zárult le Magyar Péter telefonos ügye....",
     "content_hu": "Keményen bírálta az ellenzék és a kormánypárt is, hogy vádemelés nélkül zárult le Magyar Péter telefonos ügye.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_2369cf524b",
+    "tags": [
+      "bulvar"
+    ],
+    "category": "Bulvár",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "NLC (Nők Lapja Café)",
+        "title": "Ezt soha ne vidd magaddal a karácsonyi vacsorára! - Azt hiszed, kedves gesztus, pedig óriási illetlenség",
+        "link": "https://nlc.hu/advent_unnepi_menu/20261210/advent-karacsony-vendegseg-etikett/h228dys"
+      }
+    ],
+    "published_at": 1796895600,
+    "title_hu": "Ezt soha ne vidd magaddal a karácsonyi vacsorára! - Azt hiszed, kedves gesztus, pedig óriási illetlenség",
+    "lead_hu": "A karácsonyi vendégségbe illik vinni valamit, ám még a legjobb szándékú gesztussal is kellemetlen helyzetbe hozhatjuk a házigazdát. Etikettszakértők szerint van egy gyakori hiba, amelyet jobb elkerüln...",
+    "content_hu": "A karácsonyi vendégségbe illik vinni valamit, ám még a legjobb szándékú gesztussal is kellemetlen helyzetbe hozhatjuk a házigazdát. Etikettszakértők szerint van egy gyakori hiba, amelyet jobb elkerülni, ha meghívást kaptunk az ünnepi vacsorára. The post Ezt soha ne vidd magaddal a karácsonyi vacsorára! - Azt hiszed, kedves gesztus, pedig óriási illetlenség first appeared on nlc.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -8068,6 +8289,31 @@
     "is_top_list": false
   },
   {
+    "group_id": "group_9c7b6dd728",
+    "tags": [
+      "bulvar"
+    ],
+    "category": "Bulvár",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "NLC (Nők Lapja Café)",
+        "title": "Életfogytiglani börtönt is kaphatnak a 16 év alattiakhoz szexuálisan közeledő felnőttek Angliában",
+        "link": "https://nlc.hu/ezvan/20261210/szexualis-bantalmazas-gyermekek-vedelme/ky6d0ex"
+      }
+    ],
+    "published_at": 1796895180,
+    "title_hu": "Életfogytiglani börtönt is kaphatnak a 16 év alattiakhoz szexuálisan közeledő felnőttek Angliában",
+    "lead_hu": "Jelentősen szigorítják a gyermekek szexuális védelmét Angliában és Walesben: 2027 márciusától a 16 éven aluliakkal létesített, behatolással járó szexuális kapcsolat miatt akkor is nemi erőszakért vagy...",
+    "content_hu": "Jelentősen szigorítják a gyermekek szexuális védelmét Angliában és Walesben: 2027 márciusától a 16 éven aluliakkal létesített, behatolással járó szexuális kapcsolat miatt akkor is nemi erőszakért vagy hasonlóan súlyos bűncselekményért vonhatják felelősségre a felnőtteket, ha a gyermek látszólag beleegyezett. A büntetés akár életfogytiglani szabadságvesztés is lehet. A változás egy súlyos gyermekbántalmazási eseteket feltáró vizsgálat ajánlásait követi, és azt az alapelvet erősíti meg, hogy a gyermekek kiszolgáltatottságával nem lehet visszaélni. De hogyan szabályozza ugyanezt a kérdést a magyar jog? The post Életfogytiglani börtönt is kaphatnak a 16 év alattiakhoz szexuálisan közeledő felnőttek Angliában first appeared on nlc.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_5c20ae2ea0",
     "tags": [
       "politika"
@@ -8162,6 +8408,31 @@
     "title_hu": "Havi 24 ezer lej az átlagfizetés, de még mindig papíron adminisztrálják a milliárdos állami beruházásokat",
     "lead_hu": "Százmilliós nyereséget termel az Országos Beruházási Vállalat, miközben a Számvevőszék szerint még a rábízott beruházások megfelelő ellenőrzését sem tudja biztosítani....",
     "content_hu": "Százmilliós nyereséget termel az Országos Beruházási Vállalat, miközben a Számvevőszék szerint még a rábízott beruházások megfelelő ellenőrzését sem tudja biztosítani.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_3e24d58495",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.delmagyar.hu/2026/12/HS6vS9jyHuGWzjDklNCv9r96hIl8FigOGIGxmB8odcw/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1kZWxtYWd5YXIvaW1hZ2VzLzIwMjYvMTIvMTAvOTdjNzIyNmE3ZWEzMGZmMWRjYWE1Mzk3ZGMzOWM1NmUyODY0ZjUxY2NiM2QyZjRhMjg3ZTNlNzNmNjJhY2VjZA.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Délmagyar (Csongrád)",
+        "title": "Mednyánszky mandulafája 37 kortárs alkotásban virágzik tovább + fotók",
+        "link": "https://www.delmagyar.hu/helyi-kozelet/2026/12/viragzo-mandulafa-reok-szeged-mednyanszky-laszlo?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1796895000,
+    "title_hu": "Mednyánszky mandulafája 37 kortárs alkotásban virágzik tovább + fotók",
+    "lead_hu": "Festményeken, grafikákon és installációkon jelenik meg a természet örök körforgása....",
+    "content_hu": "Festményeken, grafikákon és installációkon jelenik meg a természet örök körforgása.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -8393,6 +8664,31 @@
     "is_top_list": false
   },
   {
+    "group_id": "group_b85281d7d0",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.heol.hu/2026/12/KqOl7DCpdeYCo7U1O3MP-RvNaFOldr12zbzTTKWPF-I/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1oZW9sL2ltYWdlcy8yMDI2LzEyLzA4L2VjNGFlODAxYjEyODk5MTI2N2Y4NzI4MjM3NWQyYjQ1YmJhMDk0MjNlYTA4ZGZmMzI2Njg3ZDlmZTIzYWE2NTk.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "HEOL (Heves)",
+        "title": "Gyilkosság Gyöngyösön: halálra késelte élettársát a fiatal nő, majd döbbenetes dolgot tett (18+)",
+        "link": "https://www.heol.hu/helyi-kek-hirek/2026/12/gyilkos-no-halalra-szurta-elettars-gyongyos?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1796894365,
+    "title_hu": "Gyilkosság Gyöngyösön: halálra késelte élettársát a fiatal nő, majd döbbenetes dolgot tett (18+)",
+    "lead_hu": "Halálos késelés történt Gyöngyösön: a gyilkos nő csak később kért segítséget....",
+    "content_hu": "Halálos késelés történt Gyöngyösön: a gyilkos nő csak később kért segítséget.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_d815c67ff1",
     "tags": [
       "politika"
@@ -8512,6 +8808,31 @@
     "title_hu": "Megvan a bírósági döntés: milliárdos tételt szerzett vissza Magyarország Brüsszeltől – nem felhőtlen az öröm, ötmilliárdnál is többet elbuktunk",
     "lead_hu": "Az uniós bíróság közel hárommillió eurónyi magyar agrárkiadást érintő korrekciót semmisített meg. Az ügy az aktív mezőgazdasági termelők minősítéséről szólt....",
     "content_hu": "Az uniós bíróság közel hárommillió eurónyi magyar agrárkiadást érintő korrekciót semmisített meg. Az ügy az aktív mezőgazdasági termelők minősítéséről szólt.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_5a0bddfa8c",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.zaol.hu/2026/12/NnluaUGqmBlI1YC4iS5PgTuDSlPJw7cHXiZX-WD0bkA/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC16YW9sL2ltYWdlcy8yMDI2LzEyLzA5LzQ0ODJmYTMyNGNlMDQ1YWU0YjgxZGM4NDg3NzQ4ZGQxYTY4ZWM3ZmVkNjk0ODI5NmVjMjZkOWY5YjRiYWZkZGM.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "ZAOL (Zala)",
+        "title": "Brutális baleset Zala határában: a helyiek emelték ki a sofőrt a lángoló roncsból",
+        "link": "https://www.zaol.hu/helyi-kek-hirek/2026/12/baleset-serules-intenziv-osztaly-karambol-horvatorszag?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1796894140,
+    "title_hu": "Brutális baleset Zala határában: a helyiek emelték ki a sofőrt a lángoló roncsból",
+    "lead_hu": "Perceken múlhatott az élete, lángoló autóból mentettek ki egy férfit Zala közelében....",
+    "content_hu": "Perceken múlhatott az élete, lángoló autóból mentettek ki egy férfit Zala közelében.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -16312,31 +16633,6 @@
     "title_hu": "Kigyulladt egy ház Harka és Sopron között",
     "lead_hu": "A tűzoltók az utómunkálatokat kezdik meg.",
     "content_hu": "A tűzoltók az utómunkálatokat kezdik meg.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_bde8baa53a",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://assets.telex.hu/images/20261209/1796848441-temp-hrfare04bli53bnlpih_cimlap-normal.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Telex - Belföld",
-        "title": "Lord Helmet valahogy visszatért: itt az új Űrgolyhók első előzetese",
-        "link": "https://telex.hu/after/2026/12/09/lord-helmet-valahogy-visszatert-itt-az-urgolyhok-folytatasanak-elozetese"
-      }
-    ],
-    "published_at": 1796848717,
-    "title_hu": "Lord Helmet valahogy visszatért: itt az új Űrgolyhók első előzetese",
-    "lead_hu": "A 100 éves Mel Brooks is visszatér, többek között Joghurt szerepében.",
-    "content_hu": "A 100 éves Mel Brooks is visszatér, többek között Joghurt szerepében.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -31143,31 +31439,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_3a90c4744b",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://maszol.ro/resized/2026_December/09/cikk_baleset-isu.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Maszol",
-        "title": "Ittas sofőr gázolt halálra egy kerékpárost (VIDEÓ)",
-        "link": "https://maszol.ro/belfold/Ittas-sofor-gazolt-halalra-egy-kerekparost-VIDEO"
-      }
-    ],
-    "published_at": 1796812140,
-    "title_hu": "Ittas sofőr gázolt halálra egy kerékpárost (VIDEÓ)",
-    "lead_hu": "Meghalt a kórházban az a 36 éves kerékpáros, akit egy személyautó ütött el hétfőn Krassó-Szörény megyében.",
-    "content_hu": "Meghalt a kórházban az a 36 éves kerékpáros, akit egy személyautó ütött el hétfőn Krassó-Szörény megyében.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_b89e1a0df0",
     "tags": [
       "politika"
@@ -32668,206 +32939,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_7a2e6a19ef",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://kep.index.hu/1/0/7286/72863/728637/72863705_5367335_6ca945e879ff552e24f7bcc7ac4c012e_wm.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Index - Címlap",
-        "title": "Hamarosan a közlekedési eszközök negyede önvezető lehet ebben a városban",
-        "link": "https://index.hu/techtud/2026/12/09/egyesult-arab-emirsegek-abu-dzabi-yas-sziget-kozlekedes-megoldas/"
-      }
-    ],
-    "published_at": 1796809800,
-    "title_hu": "Hamarosan a közlekedési eszközök negyede önvezető lehet ebben a városban",
-    "lead_hu": "Az önvezető autók mellett autonóm hajók és repülők is segíthetik az A-ból B-be jutást.",
-    "content_hu": "Az önvezető autók mellett autonóm hajók és repülők is segíthetik az A-ból B-be jutást.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_c183d35f7e",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "image": "https://cdn.vg.hu/2026/11/H1ev4zKTpAaVYg_zCq6GQoPsSwJF5V9xfEHAXIWPiyw/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC12aWxhZ2dhemRhc2FnL2ltYWdlcy8yMDI2LzExLzEwLzY4Yzg0ZjBmYWMwMjM5ZGUyY2RiYzAxMzBlMTRlYzZhNDViMGZjMmMwZTQyNzI4MDI1NTc2MjQ3MmJlYzQzNWQ.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Világgazdaság",
-        "title": "Fordulat Magyarország egyik legnagyobb építőipari vállalatának ügyében: visszadobták a Bayer Construct ajánlatát a hitelezők – kiderült, hogy mi lesz a folytatásban",
-        "link": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/bayer-construct-csod-hitelezo-ajanlat-zuglo-iroda?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1796809754,
-    "title_hu": "Fordulat Magyarország egyik legnagyobb építőipari vállalatának ügyében: visszadobták a Bayer Construct ajánlatát a hitelezők – kiderült, hogy mi lesz a folytatásban",
-    "lead_hu": "Szoros határidőt kapott a Bayer Construct.",
-    "content_hu": "Szoros határidőt kapott a Bayer Construct.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_272d9b1ae3",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://kep.index.hu/1/0/7287/72876/728767/72876721_5368239_150cd1bf5cfbb27a77c22a9cd2dfcc16_wm.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Index - Címlap",
-        "title": "Olyan szállóigét tulajdonítunk Kádár Jánosnak, amit nem is úgy mondott",
-        "link": "https://index.hu/kultur/degusztator/2026/12/09/geri-adam-gasztroregesz-a-gulyaskommunizmus-konyhaja-konyv/"
-      }
-    ],
-    "published_at": 1796809680,
-    "title_hu": "Olyan szállóigét tulajdonítunk Kádár Jánosnak, amit nem is úgy mondott",
-    "lead_hu": "Milyen volt a szocializmus kicsiben?",
-    "content_hu": "Milyen volt a szocializmus kicsiben?",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_9b59b386d5",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.zaol.hu/2026/12/ISyiHDn7IM_jOYfCWvTiR1wJyEImMiTCjSir-RJXPVs/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC16YW9sL2ltYWdlcy8yMDI2LzEyLzA5LzBkOTg2ZGJjZDQ4NzJjYmVkYzY1YWZiZmI4ZmQ0ZWEwZDI5ZDRhNDU4NzMwOWI2NTg2ZDI3NGJiZTk5ZDZkMjc.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "ZAOL (Zala)",
-        "title": "Titokzatos alakok bukkantak fel két zalai településen, a polgármesterek azonnal riadóztattak",
-        "link": "https://www.zaol.hu/helyi-kek-hirek/2026/12/ismeretlen-szemelyek-zala-nagyrecse-nagybakonak?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1796809609,
-    "title_hu": "Titokzatos alakok bukkantak fel két zalai településen, a polgármesterek azonnal riadóztattak",
-    "lead_hu": "Ismeretlen személyek köröznek két zalai faluban, figyelmeztetnek a polgármesterek. Részletek itt!",
-    "content_hu": "Ismeretlen személyek köröznek két zalai faluban, figyelmeztetnek a polgármesterek. Részletek itt!",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_7d7bcafc06",
-    "tags": [
-      "politika"
-    ],
-    "category": "Politika",
-    "image": "https://cdn.magyarnemzet.hu/2026/11/leAOMlwkQnU7PGUkQfIA7PB3VRv1h41lUs57ATOuScs/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTEvMjUvYmMwNjhmZjEzMDc5MWMyMjkyOTBmZWU3ZmQ4NjMxM2FmZDU1ODhjODU1YTM2MTQ4MzUyY2RjYTVhZjIzODI2Yg.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Magyar Nemzet",
-        "title": "Donald Trump embere elárulta, milyen vezetőt akarnak az ENSZ élére",
-        "link": "https://magyarnemzet.hu/belfold/2026/12/donald-trump-embere-elarulta-milyen-vezetot-akarnak-az-ensz-elere?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1796809548,
-    "title_hu": "Donald Trump embere elárulta, milyen vezetőt akarnak az ENSZ élére",
-    "lead_hu": "Olyan főtitkárra van szükség, aki képes tárgyalóasztalhoz ülni Donald Trump amerikai, Hszi Csin-ping kínai és Vlagyimir Putyin orosz elnökkel is.",
-    "content_hu": "Olyan főtitkárra van szükség, aki képes tárgyalóasztalhoz ülni Donald Trump amerikai, Hszi Csin-ping kínai és Vlagyimir Putyin orosz elnökkel is.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_9bc09bc3a2",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://kep.index.hu/1/0/7288/72881/728818/72881865_5368593_7c53e250987a028e21053f13dbd9d1fa_wm.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Index - Címlap",
-        "title": "Nem elég a januári bérrendezés, gyökeresen megújítják a rendvédelmi toborzást",
-        "link": "https://index.hu/belfold/2026/12/09/posfai-gabor-rendvedelmi-szervek-egyeztetes-kozbiztonsag/"
-      }
-    ],
-    "published_at": 1796809500,
-    "title_hu": "Nem elég a januári bérrendezés, gyökeresen megújítják a rendvédelmi toborzást",
-    "lead_hu": "Pósfai Gábor egyeztetett a vezetőkkel.",
-    "content_hu": "Pósfai Gábor egyeztetett a vezetőkkel.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_9a0493f55f",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://kep.index.hu/1/0/7288/72882/728823/72882337_5368629_17b90f1d8d911dd148e34ae906ad95a8_wm.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Index - Címlap",
-        "title": "A rendőrök vágták ki a Chelsea két sztárját a hotelből, ahová 12 nővel próbáltak bejutni",
-        "link": "https://index.hu/sport/futball/2026/12/09/premier-league-chelsea-cole-palmer-morgan-rogers-hotel-botrany-rendorok/"
-      }
-    ],
-    "published_at": 1796809440,
-    "title_hu": "A rendőrök vágták ki a Chelsea két sztárját a hotelből, ahová 12 nővel próbáltak bejutni",
-    "lead_hu": "Az angol válogatott kiválóságai hajnali ötkor próbáltak még egy kicsit szórakozni.",
-    "content_hu": "Az angol válogatott kiválóságai hajnali ötkor próbáltak még egy kicsit szórakozni.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_42adc5ed7d",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://maszol.ro/resized/2026_December/09/cikk_Radio_Giurgiu_AI_kepernyomentes.png",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Maszol",
-        "title": "Teljes mértékben mesterséges intelligencia működtet egy romániai rádióállomást",
-        "link": "https://maszol.ro/belfold/Teljes-mertekben-mesterseges-intelligencia-mukodtet-egy-romaniai-radioallomast"
-      }
-    ],
-    "published_at": 1796809440,
-    "title_hu": "Teljes mértékben mesterséges intelligencia működtet egy romániai rádióállomást",
-    "lead_hu": "A Radio Giurgiu teljes műsorfolyamát mesterséges intelligencia állítja össze: híreket szerkeszt, zenét válogat, műsorokat vezet és a hanganyagok előállításáról is gondoskodik.",
-    "content_hu": "A Radio Giurgiu teljes műsorfolyamát mesterséges intelligencia állítja össze: híreket szerkeszt, zenét válogat, műsorokat vezet és a hanganyagok előállításáról is gondoskodik.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_792cae92d2",
     "tags": [
       "politika"
@@ -32893,7 +32964,7 @@
     "lead_hu": "Az oldalon részletesen böngészhető az „ÁVH-figyelő”....",
     "content_hu": "Az oldalon részletesen böngészhető az „ÁVH-figyelő”.",
     "importance_score": 35.0,
-    "top_rank": 136,
+    "top_rank": 137,
     "is_top_hero": false,
     "is_top_list": true
   },
