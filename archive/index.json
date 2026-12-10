@@ -1386,7 +1386,7 @@
     "ugyeszseg",
     "csad"
    ],
-   "n": 46
+   "n": 47
   },
   "group_a6a1188b9d": {
    "d": "2026-12-06",
@@ -1503,17 +1503,18 @@
   },
   "group_3520d28f4a": {
    "d": "2026-12-07",
-   "s": "csutortok-reggel-tobb-helyen-havazhat-hevesben-olvado-horeteg-is-kialakulhat-2026-12-10-04-55-19",
-   "t": 1796878519,
-   "h": "Csütörtök reggel több helyen havazhat, Hevesben olvadó hóréteg is kialakulhat",
+   "s": "ho-havas-eso-es-onos-csapadek-is-erkezhet-figyelmeztetest-adtak-ki-2026-12-10-05-04-00",
+   "t": 1796879040,
+   "h": "Hó, havas eső és ónos csapadék is érkezhet, figyelmeztetést adtak ki",
    "c": "Általános",
    "g": [
-    "idojaras",
     "havazas",
-    "heves-varmegye",
+    "idojaras",
+    "heves-megye",
+    "hajdu-bihar",
     "matraszentistvan"
    ],
-   "n": 38
+   "n": 39
   },
   "group_de02161baa": {
    "d": "2026-12-07",
@@ -5990,7 +5991,7 @@
     "havazas",
     "hungaromet"
    ],
-   "n": 2
+   "n": 3
   },
   "group_2b82198aee": {
    "d": "2026-12-09",
@@ -6102,7 +6103,7 @@
     "fiatalkoru",
     "egeszsegugy"
    ],
-   "n": 2
+   "n": 3
   },
   "group_f81babddf6": {
    "d": "2026-12-09",
@@ -6219,17 +6220,17 @@
   },
   "group_7d8de4e265": {
    "d": "2026-12-09",
-   "s": "visszahivjak-a-bialetti-egyik-mogyoroizu-orolt-kavejat-2026-12-09-17-28-00",
-   "t": 1796837280,
-   "h": "Visszahívják a Bialetti egyik mogyoróízű őrölt kávéját",
+   "s": "ochratoxin-a-miatt-visszahivjak-a-bialetti-mogyoroizu-kavejat-2026-12-10-05-36-00",
+   "t": 1796880960,
+   "h": "Ochratoxin A miatt visszahívják a Bialetti mogyoróízű kávéját",
    "c": "Általános",
    "g": [
-    "nebih",
     "bialetti",
     "kave-visszahivas",
+    "nebih",
     "elelmiszerbiztonsag"
    ],
-   "n": 3
+   "n": 5
   },
   "group_df77cec31e": {
    "d": "2026-12-09",
@@ -6285,7 +6286,7 @@
     "letszamcsokkentes",
     "munkahelyek"
    ],
-   "n": 5
+   "n": 6
   },
   "group_31c61ed51c": {
    "d": "2026-12-09",
@@ -6403,9 +6404,9 @@
   },
   "group_584ae04924": {
    "d": "2026-12-09",
-   "s": "tallai-szerint-egy-11-evvel-ezelotti-beruhazas-ugyeben-vallottak-ellene-2026-12-09-20-57-28",
-   "t": 1796849848,
-   "h": "Tállai szerint egy 11 évvel ezelőtti beruházás ügyében vallottak ellene",
+   "s": "tallai-a-volan-sesztak-ugyben-tett-vallomasrol-beszelt-2026-12-10-05-56-00",
+   "t": 1796882160,
+   "h": "Tállai a Volán–Seszták-ügyben tett vallomásról beszélt",
    "c": "Politika",
    "g": [
     "tallai-andras",
@@ -6413,7 +6414,7 @@
     "nvvh",
     "korrupcio"
    ],
-   "n": 6
+   "n": 8
   },
   "group_7c36da98cc": {
    "d": "2026-12-09",
@@ -6539,33 +6540,103 @@
     "szikora-agnes",
     "kormanyzati-kinevezes"
    ],
-   "n": 2
+   "n": 3
   },
   "group_7e8a0cdeb6": {
    "d": "2026-12-10",
-   "s": "havonta-akar-65-ezer-forinttal-segithetik-a-bolcsodei-ellatast-2026-12-10-04-35-00",
+   "s": "havi-65-ezer-forintig-kerheto-bolcsodei-tamogatas-2026-12-10-04-35-00",
    "t": 1796877300,
-   "h": "Havonta akár 65 ezer forinttal segíthetik a bölcsődei ellátást",
-   "c": "Gazdaság",
+   "h": "Havi 65 ezer forintig kérhető bölcsődei támogatás",
+   "c": "Általános",
    "g": [
     "bolcsodei-tamogatas",
     "csaladtamogatas",
-    "gyermekellatas",
+    "gyermekfelugyelet",
     "munkaba-visszateres"
    ],
    "n": 2
   },
   "group_4fadefa86a": {
    "d": "2026-12-10",
-   "s": "onos-eso-es-havazas-miatt-figyelmeztetnek-tobb-tersegben-2026-12-10-04-05-00",
-   "t": 1796875500,
-   "h": "Ónos eső és havazás miatt figyelmeztetnek több térségben",
+   "s": "havazas-es-onos-eso-teheti-csuszossa-az-utakat-2026-12-10-05-25-00",
+   "t": 1796880300,
+   "h": "Havazás és ónos eső teheti csúszóssá az utakat",
    "c": "Általános",
    "g": [
     "idojaras",
-    "onos-eso",
+    "onoseso",
     "havazas",
-    "vas-varmegye"
+    "kozlekedes"
+   ],
+   "n": 3
+  },
+  "group_7626635ffb": {
+   "d": "2026-12-10",
+   "s": "kis-mertekben-nott-az-atlagos-elelmiszerar-az-arreskorlatozas-megszunese-utan-2026-12-10-05-18-31",
+   "t": 1796879911,
+   "h": "Kis mértékben nőtt az átlagos élelmiszerár az árréskorlátozás megszűnése után",
+   "c": "Gazdaság",
+   "g": [
+    "arresstop",
+    "elelmiszerarak",
+    "arvaltozas",
+    "arfigyelo"
+   ],
+   "n": 6
+  },
+  "group_ac67737bb9": {
+   "d": "2026-12-10",
+   "s": "moszkvaban-targyalt-kash-patel-az-fbi-igazgatoja-2026-12-10-05-33-40",
+   "t": 1796880820,
+   "h": "Moszkvában tárgyalt Kash Patel, az FBI igazgatója",
+   "c": "Politika",
+   "g": [
+    "kash-patel",
+    "fbi",
+    "moszkva",
+    "oroszorszag"
+   ],
+   "n": 4
+  },
+  "group_05793af015": {
+   "d": "2026-12-10",
+   "s": "jelkepes-osszegre-mersekli-jensen-huang-alapfizeteset-az-nvidia-2026-12-10-05-34-30",
+   "t": 1796880870,
+   "h": "Jelképes összegre mérsékli Jensen Huang alapfizetését az Nvidia",
+   "c": "Gazdaság",
+   "g": [
+    "nvidia",
+    "jensen-huang",
+    "chipgyartas",
+    "exportkorlatozas"
+   ],
+   "n": 2
+  },
+  "group_55a9f7adf7": {
+   "d": "2026-12-10",
+   "s": "felmondassal-fenyegetnek-a-bajcsy-zsilinszky-korhaz-kardiologusai-2026-12-10-05-33-33",
+   "t": 1796880813,
+   "h": "Felmondással fenyegetnek a Bajcsy-Zsilinszky Kórház kardiológusai",
+   "c": "Általános",
+   "g": [
+    "bajcsy-korhaz",
+    "kardiologia",
+    "orvoshiany",
+    "betegbiztonsag"
+   ],
+   "n": 2
+  },
+  "group_3bb53cf0d1": {
+   "d": "2026-12-10",
+   "s": "savos-kiegeszitest-kapnak-egyes-ozvegyi-nyugdijak-2027-januarjatol-2026-12-10-05-00-36",
+   "t": 1796878836,
+   "h": "Sávos kiegészítést kapnak egyes özvegyi nyugdíjak 2027 januárjától",
+   "c": "Gazdaság",
+   "g": [
+    "nyugdij",
+    "ozvegyi-nyugdij",
+    "nyugdijemeles",
+    "hozzatartozoi-ellatas"
    ],
    "n": 2
   }
@@ -7445,6 +7516,16 @@
   "lemondott-sipos-imre-koznevelesi-helyettes-allamtitkar-2026-12-09-21-43-40": "group_413f58bf62",
   "csutortok-reggel-tobb-helyen-havazhat-hevesben-olvado-horeteg-is-kialakulhat-2026-12-10-04-55-19": "group_3520d28f4a",
   "havonta-akar-65-ezer-forinttal-segithetik-a-bolcsodei-ellatast-2026-12-10-04-35-00": "group_7e8a0cdeb6",
-  "onos-eso-es-havazas-miatt-figyelmeztetnek-tobb-tersegben-2026-12-10-04-05-00": "group_4fadefa86a"
+  "onos-eso-es-havazas-miatt-figyelmeztetnek-tobb-tersegben-2026-12-10-04-05-00": "group_4fadefa86a",
+  "ho-havas-eso-es-onos-csapadek-is-erkezhet-figyelmeztetest-adtak-ki-2026-12-10-05-04-00": "group_3520d28f4a",
+  "tallai-a-volan-sesztak-ugyben-tett-vallomasrol-beszelt-2026-12-10-05-56-00": "group_584ae04924",
+  "kis-mertekben-nott-az-atlagos-elelmiszerar-az-arreskorlatozas-megszunese-utan-2026-12-10-05-18-31": "group_7626635ffb",
+  "ochratoxin-a-miatt-visszahivjak-a-bialetti-mogyoroizu-kavejat-2026-12-10-05-36-00": "group_7d8de4e265",
+  "moszkvaban-targyalt-kash-patel-az-fbi-igazgatoja-2026-12-10-05-33-40": "group_ac67737bb9",
+  "havazas-es-onos-eso-teheti-csuszossa-az-utakat-2026-12-10-05-25-00": "group_4fadefa86a",
+  "jelkepes-osszegre-mersekli-jensen-huang-alapfizeteset-az-nvidia-2026-12-10-05-34-30": "group_05793af015",
+  "felmondassal-fenyegetnek-a-bajcsy-zsilinszky-korhaz-kardiologusai-2026-12-10-05-33-33": "group_55a9f7adf7",
+  "savos-kiegeszitest-kapnak-egyes-ozvegyi-nyugdijak-2027-januarjatol-2026-12-10-05-00-36": "group_3bb53cf0d1",
+  "havi-65-ezer-forintig-kerheto-bolcsodei-tamogatas-2026-12-10-04-35-00": "group_7e8a0cdeb6"
  }
 }
