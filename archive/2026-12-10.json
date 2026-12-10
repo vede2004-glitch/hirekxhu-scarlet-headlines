@@ -1,5 +1,494 @@
 [
  {
+  "group_id": "group_8c5350ea64",
+  "tags": [
+   "pocs-janos",
+   "nav",
+   "jaszsag",
+   "tamogatasok",
+   "koltsegvetesi-csalas"
+  ],
+  "category": "Politika",
+  "image": "https://kep.index.hu/1/0/7167/71672/716721/71672197_5284063_bac99f8763845e24dc05a4a9a66bb931_wm.jpg",
+  "is_synthesized": true,
+  "sources_count": 37,
+  "sources": [
+   {
+    "source": "Portfolio - Gazdaság",
+    "title": "Megszólalt Pócs János a családjánál tartott házkutatásról: készült már erre a fideszes országgyűlési képviselő",
+    "link": "https://www.portfolio.hu/gazdasag/20261210/megszolalt-pocs-janos-a-csaladjanal-tartott-hazkutatasrol-keszult-mar-erre-a-fideszes-orszaggyulesi-kepviselo-882730"
+   },
+   {
+    "source": "Magyar Hang",
+    "title": "Pócs János: Hajnal óta házkutatást tartanak a hozzátartozóimnál",
+    "link": "https://hang.hu/belfold/pocs-janos-hazkutatast-tartanak-a-hozzatartozoimnal-194533"
+   },
+   {
+    "source": "Hír TV",
+    "title": "Házkutatást tartanak Pócs János hozzátartozóinál",
+    "link": "https://hirtv.origo.hu/ahirtvhirei/2026/12/pocs-janos-hazkutatas-magyar-peter"
+   },
+   {
+    "source": "Index - Címlap",
+    "title": "Hajnal óta házkutatást tartanak Pócs János családjánál",
+    "link": "https://index.hu/belfold/2026/12/10/pocs-janos-fidesz-hazkutatas-hozzatartozok-magyar-peter/"
+   },
+   {
+    "source": "HVG - Itthon",
+    "title": "Pócs János: Hajnal óta házkutatást tartanak a hozzátartozóimnál",
+    "link": "https://hvg.hu/itthon/20261210_pocs-janos-hajnal-ota-hazkutatast-tartanak-a-hozzatartozoimnal"
+   },
+   {
+    "source": "Magyar Nemzet",
+    "title": "Házkutatást tartanak Pócs János hozzátartozóinál",
+    "link": "https://magyarnemzet.hu/belfold/2026/12/hazkutatast-tartanak-pocs-janos-hozzatartozoinal?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "ATV",
+    "title": "Ő a következő? Hajnal óta házkutatást tartanak Pócs János hozzátartozóinál – Magyar Péternek is üzent",
+    "link": "https://www.atv.hu/belfold/20261210/pocs-janos-hazkutatas/"
+   },
+   {
+    "source": "24.hu - Legfrissebb",
+    "title": "Pócs János: Hajnal óta házkutatást tartanak a hozzátartozóimnál",
+    "link": "https://24.hu/belfold/2026/12/10/pocs-janos-hazkutatas-rokonok/"
+   },
+   {
+    "source": "Vadhajtások",
+    "title": "Hajnal óta házkutatást tartanak Pócs János hozzátartozóinál",
+    "link": "https://www.vadhajtasok.hu/2026/12/10/hajnal-ota-hazkutatast-tartanak-pocs-janos-hozzatartozoinal"
+   },
+   {
+    "source": "Portfolio - Gazdaság",
+    "title": "Házkutatás Pócs János családjánál – A fideszes politikus készen áll",
+    "link": "https://www.portfolio.hu/gazdasag/20261210/hazkutatas-pocs-janos-csaladjanal-a-fideszes-politikus-keszen-all-882704"
+   },
+   {
+    "source": "444.hu",
+    "title": "Pócs János: Hajnal óta házkutatást tartanak a hozzátartozóimnál, „Magyar Péter, ne a gyerekeimmel próbálj meg leszámolni”",
+    "link": "https://444.hu/2026/12/10/pocs-janos-hajnal-ota-hazkutatast-tartanak-a-hozzatartozoimnal-magyar-peter-ne-a-gyerekeimmel-probalj-meg-leszamolni?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+   },
+   {
+    "source": "ATV",
+    "title": "„A gyerekeimmel kezdik” – Megszólalt Pócs János, aki a házában várja, elviszi-e a NAV, miután hajnalban lecsaptak a lányára",
+    "link": "https://www.atv.hu/belfold/20261210/pocs-janos-nav-interju/"
+   },
+   {
+    "source": "Telex - Belföld",
+    "title": "Házkutatást tartottak Pócs János lányánál",
+    "link": "https://telex.hu/belfold/2026/12/10/hazkutatas-pocs-janos-csalad"
+   },
+   {
+    "source": "SZOLJON (Szolnok)",
+    "title": "Házkutatás Pócs János családjánál, a képviselő Magyar Péternek üzent",
+    "link": "https://www.szoljon.hu/orszag-vilag/2026/12/hazkutatas-pocs-janos-csaladjanal-a-kepviselo-magyar-peternek-uzent?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "DUOL (Dunaújváros)",
+    "title": "Házkutatás Pócs János családjánál, a képviselő Magyar Péternek üzent",
+    "link": "https://www.duol.hu/orszag-vilag/2026/12/hazkutatas-pocs-janos-csaladjanal-a-kepviselo-magyar-peternek-uzent?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "24.hu - Legfrissebb",
+    "title": "„A gyerekeimmel kezdik” – Megszólalt Pócs János a lányánal zajló házkutatásról",
+    "link": "https://24.hu/belfold/2026/12/10/pocs-janos-hazkutatas-nka/"
+   },
+   {
+    "source": "ZAOL (Zala)",
+    "title": "Házkutatás Pócs János családjánál, a képviselő Magyar Péternek üzent",
+    "link": "https://www.zaol.hu/orszag-vilag/2026/12/hazkutatas-pocs-janos-csaladjanal-a-kepviselo-magyar-peternek-uzent?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "HAON (Hajdú-Bihar)",
+    "title": "Házkutatás Pócs János családjánál, a képviselő Magyar Péternek üzent",
+    "link": "https://www.haon.hu/orszag-vilag/2026/12/hazkutatas-pocs-janos-csaladjanal-a-kepviselo-magyar-peternek-uzent?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "Kisalföld (Győr)",
+    "title": "Házkutatás Pócs János családjánál, a képviselő Magyar Péternek üzent",
+    "link": "https://www.kisalfold.hu/orszag-vilag/2026/12/hazkutatas-pocs-janos-csaladjanal-a-kepviselo-magyar-peternek-uzent?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "Délmagyar (Csongrád)",
+    "title": "Házkutatás Pócs János családjánál, a képviselő Magyar Péternek üzent",
+    "link": "https://www.delmagyar.hu/orszag-vilag/2026/12/hazkutatas-pocs-janos-csaladjanal-a-kepviselo-magyar-peternek-uzent?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "HEOL (Heves)",
+    "title": "Házkutatás Pócs János családjánál, a képviselő Magyar Péternek üzent",
+    "link": "https://www.heol.hu/orszag-vilag/2026/12/hazkutatas-pocs-janos-csaladjanal-a-kepviselo-magyar-peternek-uzent?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "SZON (Szabolcs)",
+    "title": "Házkutatás Pócs János családjánál, a képviselő Magyar Péternek üzent",
+    "link": "https://www.szon.hu/orszag-vilag/2026/12/hazkutatas-pocs-janos-csaladjanal-a-kepviselo-magyar-peternek-uzent?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "VAOL (Vas)",
+    "title": "Házkutatás Pócs János családjánál, a képviselő Magyar Péternek üzent",
+    "link": "https://www.vaol.hu/orszag-vilag/2026/12/hazkutatas-pocs-janos-csaladjanal-a-kepviselo-magyar-peternek-uzent?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "BAMA (Baranya)",
+    "title": "Házkutatás Pócs János családjánál, a képviselő Magyar Péternek üzent",
+    "link": "https://www.bama.hu/orszag-vilag/2026/12/hazkutatas-pocs-janos-csaladjanal-a-kepviselo-magyar-peternek-uzent?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "BOON (Borsod)",
+    "title": "Házkutatás Pócs János családjánál, a képviselő Magyar Péternek üzent",
+    "link": "https://www.boon.hu/orszag-vilag/2026/12/hazkutatas-pocs-janos-csaladjanal-a-kepviselo-magyar-peternek-uzent?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "BEOL (Békés)",
+    "title": "Házkutatás Pócs János családjánál, a képviselő Magyar Péternek üzent",
+    "link": "https://www.beol.hu/orszag-vilag/2026/12/hazkutatas-pocs-janos-csaladjanal-a-kepviselo-magyar-peternek-uzent?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "FEOL (Fejér)",
+    "title": "Házkutatás Pócs János családjánál, a képviselő Magyar Péternek üzent",
+    "link": "https://www.feol.hu/orszag-vilag/2026/12/hazkutatas-pocs-janos-csaladjanal-a-kepviselo-magyar-peternek-uzent?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "KEMMA (Komárom)",
+    "title": "Házkutatás Pócs János családjánál, a képviselő Magyar Péternek üzent",
+    "link": "https://www.kemma.hu/orszag-vilag/2026/12/hazkutatas-pocs-janos-csaladjanal-a-kepviselo-magyar-peternek-uzent?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "NOOL (Nógrád)",
+    "title": "Házkutatás Pócs János családjánál, a képviselő Magyar Péternek üzent",
+    "link": "https://www.nool.hu/orszag-vilag/2026/12/hazkutatas-pocs-janos-csaladjanal-a-kepviselo-magyar-peternek-uzent?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "SONLINE (Somogy)",
+    "title": "Házkutatás Pócs János családjánál, a képviselő Magyar Péternek üzent",
+    "link": "https://www.sonline.hu/orszag-vilag/2026/12/hazkutatas-pocs-janos-csaladjanal-a-kepviselo-magyar-peternek-uzent?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "TEOL (Tolna)",
+    "title": "Házkutatás Pócs János családjánál, a képviselő Magyar Péternek üzent",
+    "link": "https://www.teol.hu/orszag-vilag/2026/12/hazkutatas-pocs-janos-csaladjanal-a-kepviselo-magyar-peternek-uzent?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "VEOL (Veszprém)",
+    "title": "Házkutatás Pócs János családjánál, a képviselő Magyar Péternek üzent",
+    "link": "https://www.veol.hu/orszag-vilag/2026/12/hazkutatas-pocs-janos-csaladjanal-a-kepviselo-magyar-peternek-uzent?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "BAON (Bács-Kiskun)",
+    "title": "Házkutatás Pócs János családjánál, a képviselő Magyar Péternek üzent",
+    "link": "https://www.baon.hu/orszag-vilag/2026/12/hazkutatas-pocs-janos-csaladjanal-a-kepviselo-magyar-peternek-uzent?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "Világgazdaság",
+    "title": "Megszólalt a házkutatások kapcsán Pócs János: számos részletet elárult az ellene folyó vizsgálatról –„A gyerekeimmel kezdik”",
+    "link": "https://www.vg.hu/kozelet/2026/12/pocs-janos-megszolalt-hazkutatas-vizsgalat-nka-nav?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "Hír TV",
+    "title": "Pócs János a hajnali házkutatásról: „Engem vitess el, ha férfi vagy!”",
+    "link": "https://hirtv.origo.hu/ahirtvhirei/2026/12/pocs-janos-hazkutatas-csalad-magyar-peter"
+   },
+   {
+    "source": "444.hu",
+    "title": "Ezért tarthattak házkutatást Pócs János lányánál",
+    "link": "https://444.hu/2026/12/10/ezert-tarthattak-hazkutatast-pocs-janos-lanyanal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+   },
+   {
+    "source": "Hír TV",
+    "title": "Pócs János: „Ne a gyerekeimmel!” – házkutatás és újabb fordulatok",
+    "link": "https://hirtv.origo.hu/ahirtvhirei/2026/12/pocs-janos-hazkutatas-bango-bocsanat-korhazak"
+   }
+  ],
+  "published_at": 1796936405,
+  "title_hu": "Költségvetési csalás gyanújával nyomoz a NAV Pócs János környezetében",
+  "lead_hu": "A NAV közlése szerint költségvetési csalás gyanúja miatt nyomoz, és december 10-én több helyszínen tartott eljárási cselekményeket Jász-Nagykun-Szolnok vármegyében. Pócs János lányánál és két munkatársánál házkutatást tartottak, de a hatóság nem nevezte meg az érintett lányt, és az ügy részleteiről sem adott tájékoztatást.",
+  "content_hu": "• **A NAV nyomozása és a házkutatások** A hatóság költségvetési csalás gyanúját közölte, és 2026. december 10-én több helyszínen végzett nyomozati cselekményeket Jász-Nagykun-Szolnok vármegyében. Pócs János beszámolója szerint hajnalban a lányánál és két munkatársánál tartottak házkutatást; a képviselő otthonát nem érintette az akció. A NAV a nyomozás érdekeire hivatkozva nem közölt további részleteket.\n\n• **Nem ismert, melyik lány érintett** A 444.hu szerint Pócs három gyermeke közül kettő lány, de a NAV nem árulta el, kit érint az eljárás. A lap Tari-Pócs Mónika egyéni vállalkozót tartja lehetséges érintettnek az aratónappal kapcsolatos korábbi sajtófigyelem miatt, de Katalin érintettségét sem zárta ki; egyik lehetőséget sem erősítette meg a hatóság.\n\n• **Pócs szerint az ügy az aratónaphoz kötődhet** A képviselő a Jász Nemzet Egyesületet, az NKA-támogatásokat és egy rendezvényen nyújtott szolgáltatást említette lehetséges kapcsolódási pontként. Azt állította, hogy gyermeke számlát adott a munkájáról, a szerződéseket pedig jogászok megfelelőnek találták.\n\n• **A támogatások elszámolásáról szóló állítások** Molnár Áron korábbi állítása szerint a 2024-es jászsági aratónaphoz kapcsolódóan két, Pócs köréhez kötött szervezet kapott támogatást a Bethlen Gábor Alapkezelőtől. Beszámolója alapján a Jászapáti Gazdakör tízmillió forintjából ötmilliót Pócs lányának fizettek étkeztetésért, aki 1500 adag birkapörköltet számlázott ki, adagonként 3200 forintért. Molnár azt is állította, hogy a Jász Nemzet Egyesület 1,6 millió forintért vásárolt húst ugyanarra az eseményre, és főzőversenyhez kapcsolódó költségként számolt el vele.\n\n• **A Jász Nemzet Egyesület elszámolásait is bírálta a 444.hu** A lap szerint az egyesület NKA-forrásokhoz jutott, és olyan koncertelszámolásokat talált, amelyekben feltüntetett fellépők állítólag nem tudtak az eseményről. A cikk azt is állította, hogy a közpénzek jelentős része Pócs által szervezett rendezvényekre került. Ezek a beszámolóban szereplő állítások nem a NAV által nyilvánosságra hozott megállapítások.\n\n• **Pócs politikai indítékot feltételez, erre nincs nyilvános bizonyíték** A képviselő politikai nyomásgyakorlásként értelmezte a hatósági intézkedést, és korábbi parlamenti kijelentésekkel hozta összefüggésbe. A rendelkezésre álló nyilvános információk nem támasztják alá, hogy a NAV politikai utasításra járt volna el."
+ },
+ {
+  "group_id": "group_9781fd50c3",
+  "tags": [
+   "izrael",
+   "gadi-eisenkot",
+   "benjamin-netanjahu",
+   "kneszet"
+  ],
+  "category": "Politika",
+  "image": "https://cdn.magyarnemzet.hu/2026/12/3nYTFDsGyZk7HNh2rHeh1Aeewm-p4TADsXtunukSMk0/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTIvMTAvZDYxYmEyZWVmMTkzMGY4MDNhY2JlNDc5M2VhMmNkOGIxMTg5MmE4ZDJkZTg1NTNhODZiZmM2ZWE2YTNlNGY3Yw.jpg",
+  "is_synthesized": true,
+  "sources_count": 4,
+  "sources": [
+   {
+    "source": "Index - Címlap",
+    "title": "Véget ért Benjámin Netanjahu kormányzása, szoros szavazással új miniszterelnöke lett Izraelnek",
+    "link": "https://index.hu/kulfold/2026/12/10/gadi-ejzenkot-izrael-parlament-miniszerelnok-kormany-szavazas/"
+   },
+   {
+    "source": "HVG - Világ",
+    "title": "Gadi Eisenkotot megválasztották Izrael miniszterelnökének, véget ért a Netanjahu-korszak",
+    "link": "https://hvg.hu/vilag/20261210_izrael-miniszterelnok-gadi-ejzenkot-benjamin-netanjahu-kneszet"
+   },
+   {
+    "source": "Magyar Nemzet",
+    "title": "Elszabadultak az indulatok az izraeli parlamentben: megszavazták Eizenkot kormányát, Netanjahu távozik",
+    "link": "https://magyarnemzet.hu/kulfold/2026/12/izraeli-miniszterelnok-kormany-parlament-balhe-netanjahu-eizenkot?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "Telex - Belföld",
+    "title": "Megválasztották az új izraeli kormányt, Netanjahu távozik a hatalomból",
+    "link": "https://telex.hu/kulfold/2026/12/10/izrael-kormanyalakitas-knesszet-szavazas-gadi-ejzenkot-benjamin-netanjahu"
+   }
+  ],
+  "published_at": 1796936100,
+  "title_hu": "Gadi Eisenkot lett Izrael új miniszterelnöke",
+  "lead_hu": "Az izraeli parlament 58 szavazattal támogatta Gadi Eisenkot kormányát, míg 50 képviselő ellene voksolt. A döntéssel véget ért Benjamin Netanjahu kormányzása; az országot kisebbségi kormány vezeti majd.",
+  "content_hu": "• **A kneszet döntése** A parlament csütörtöki szavazásán 58 képviselő támogatta Gadi Eisenkot kormányát, 50-en ellene szavaztak, 11-en tartózkodtak.\n\n• **Kormányváltás** Eisenkot megválasztásával lezárult Benjamin Netanjahu miniszterelnöki időszaka.\n\n• **Kisebbségi kormány** Az új kabinet parlamenti támogatása nem éri el a 61 fős többséget; az Egyesült Arab Lista igennel szavazott, de nem tagja a koalíciónak.\n\n• **Feszült ülés** A szavazást bekiabálások és képviselők közötti szóváltások kísérték, az ülést egy időre fel is függesztették."
+ },
+ {
+  "group_id": "group_2ee63a93b5",
+  "tags": [
+   "kulugy",
+   "kulpolitika",
+   "kul-kepviseletek",
+   "csad"
+  ],
+  "category": "Politika",
+  "image": "https://assets.telex.hu/images/20261210/1796930591-temp-j5unq58qu4rf4pmgimf_cimlap-normal.jpg",
+  "is_synthesized": true,
+  "sources_count": 6,
+  "sources": [
+   {
+    "source": "444.hu",
+    "title": "Bezárja a Külügyminisztérium a csádi nagykövetséget",
+    "link": "https://444.hu/2026/12/10/bezarja-a-kulugyminiszterium-a-csadi-nagykovetseget?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+   },
+   {
+    "source": "Telex - Belföld",
+    "title": "Spórol a kormány, bezárják a csádi nagykövetséget és több más külképviseletet",
+    "link": "https://telex.hu/belfold/2026/12/10/kulugyminiszterium-nagykovetseg-kepviselet-megszuntetes-csad"
+   },
+   {
+    "source": "Portfolio - Gazdaság",
+    "title": "Több mint egy tucat külképviseletet zár be a Külügyminisztérium, köztük a csádi nagykövetséget",
+    "link": "https://www.portfolio.hu/gazdasag/20261210/tobb-mint-egy-tucat-kulkepviseletet-zar-be-a-kulugyminiszterium-koztuk-a-csadi-nagykovetseget-882936"
+   },
+   {
+    "source": "24.hu - Legfrissebb",
+    "title": "Bezárják a csádi magyar nagykövetséget",
+    "link": "https://24.hu/belfold/2026/12/10/bezarjak-a-csadi-magyar-nagykovetseget/"
+   },
+   {
+    "source": "Index - Címlap",
+    "title": "Tizenöt külképviselet bezárásáról döntött a kormány",
+    "link": "https://index.hu/belfold/2026/12/10/kulkepviselet-bezaras-kormany-megujitas-csad/"
+   },
+   {
+    "source": "HVG - Gazdaság",
+    "title": "Bezárják Csádban a magyar nagykövetséget",
+    "link": "https://hvg.hu/gazdasag/20261210_bezarjak-csadban-a-magyar-nagykovetseget"
+   }
+  ],
+  "published_at": 1796935895,
+  "title_hu": "2027 augusztusáig zárják be a 15 magyar külképviseletet",
+  "lead_hu": "A kormány 15 külképviselet megszüntetéséről döntött: egy nagykövetség, egy konzulátus és 13 nem önálló képviselet érintett. A bezárások végrehajtásának határideje 2027. augusztus 31.",
+  "content_hu": "• **A bezárások ütemezése** A külügyminiszternek 2027. január 31-ig kell elkészítenie a végrehajtás tervét és bemutatnia annak várható költségvetési hatásait; az intézkedéseket augusztus 31-ig kell lezárni.\n\n• **Az érintett helyszínek** A bezárandó önálló képviselet a csádi nagykövetség, illetve az oszakai konzulátus. A további 13 iroda Lusakában, Dar es Salaamban, Kinshasában, Kampalában, Dakarban, Abidjanban, Montevideóban, Dakkában, Phnompenben, Thesszalonikiben, Besztercebányán, Wrocławban és Hsziamenben található.\n\n• **A felszabaduló források felhasználása** A megszűnő álláshelyek és a hozzájuk rendelt költségvetési keret más külképviseletek megerősítésére fordítható.\n\n• **A külképviseletek felülvizsgálata** A tárca a 2014 és 2026 közötti hálózatbővülés után kezdte meg a működés áttekintését; jelenleg 93 nagykövetség, 37 konzulátus és 34 egyéb képviselet működik. Egyes kijelölt irodák nem kezdték meg működésüket, vagy hosszabb ideje szünetelnek.\n\n• **A diplomáciai és konzuli feladatok folytatása** A külügy szerint az érintett országokban a bezárás után is biztosítják a szükséges feladatellátást, és az intézkedés nem jelenti a kétoldalú kapcsolatok leértékelését.\n\n• **A csádi képviselet előzménye** Szijjártó Péter 2024 szeptemberében jelentette be, hogy a n’djamenai képviseletet nagykövetséggé fejlesztik; a tervet védelmi, gazdasági és oktatási együttműködéssel indokolták."
+ },
+ {
+  "group_id": "group_845ec09a6c",
+  "tags": [
+   "mnb",
+   "mnb-alapitvanyok",
+   "allami-szamvevoszek",
+   "balog-adam",
+   "parlamenti-bizottsag"
+  ],
+  "category": "Politika",
+  "image": "https://assets.telex.hu/images/20261210/1796905939-temp-amls5hnmu9hh4bnpphj_cimlap-normal.jpg",
+  "is_synthesized": true,
+  "sources_count": 4,
+  "sources": [
+   {
+    "source": "Magyar Nemzet",
+    "title": "Windisch László: Több téves információ is napvilágot látott az ÁSZ vizsgálatait illetően",
+    "link": "https://magyarnemzet.hu/belfold/2026/12/windisch-laszlo-allami-szamvevoszek-mnb-parlament-vizsgalobizottsag?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "Telex - Belföld",
+    "title": "„Piszlicsáré részletnek tűnt az alapítványokról szóló passzus” – Két volt alelnököt és a jegybanktörvény íróját hallgatja meg az MNB-ügyet vizsgáló bizottság",
+    "link": "https://telex.hu/gazdasag/2026/12/10/windisch-laszlo-parlament-vizsgalobizottsag-meghallgatas-mnb-ugy-alapitvanyok"
+   },
+   {
+    "source": "444.hu",
+    "title": "Balog Ádám ex-MNB-alelnök az alapítványokról: Látja az ember, mi történt később, keresi magában a hibát, de én akkor ebben őszintén hittem",
+    "link": "https://444.hu/2026/12/10/balog-adam-ex-mnb-alelnok-az-alapitvanyokrol-latja-az-ember-mi-tortent-kesobb-keresi-magaban-a-hibat-de-en-akkor-ebben-oszinten-hittem?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+   },
+   {
+    "source": "HVG - Gazdaság",
+    "title": "„A leghatározottabban visszautasítom” – Windisch Lászlót az MNB-botrányról kérdeztük",
+    "link": "https://hvg.hu/gazdasag/20261210_windisch-laszlo-allami-szamvevoszek-mnb-botrany-meghallgatas"
+   }
+  ],
+  "published_at": 1796935232,
+  "title_hu": "Balog Ádám is beszélt az MNB-alapítványokról a bizottság előtt",
+  "lead_hu": "Az MNB működését vizsgáló parlamenti bizottság Windisch Lászlót és Balog Ádámot is meghallgatta. Windisch az alapítványok létrehozásakor a jegybank alelnöke volt, Balog pedig 2013 és 2015 között töltött be alelnöki tisztséget; utóbbi azt mondta, akkoriban hitt az alapítványi konstrukcióban.",
+  "content_hu": "• **A vizsgálóbizottság meghallgatásai** A parlamenti testület az MNB működésével kapcsolatos visszaéléseket és az alapítványi ügyeket vizsgálja. Windisch László, az Állami Számvevőszék elnöke és Balog Ádám volt jegybanki alelnök is válaszolt a bizottság kérdéseire.\n\n• **Windisch kapcsolata az alapítványokkal** Windisch az MNB alelnökeként dolgozott az alapítványok létrehozásának idején, később pedig az általa vezetett ÁSZ ellenőrizte a vagyon kezelését. A vizsgálat eredetileg a jegybank 2022-es működésére irányult, majd további időszakokra és területekre is kiterjedt.\n\n• **Az ÁSZ-jelentés közzététele** Windisch korábbi ismertetése szerint a jogszabályok miatt 2025 előtt nem hozhatták nyilvánosságra a jelentést. A dokumentum elkészítéséhez szakértőket vontak be, és az MNB előző vezetése is véleményezhette.\n\n• **Balog Ádám korábbi szerepe** Balog 2013 és 2015 között a monetáris politikáért, a pénzügyi stabilitásért és a hitelezés ösztönzéséért felelős alelnök volt. Egy 2014-es nyilatkozatában az alapítványok 200 milliárd forintos keretét a közgazdasági képzések támogatásával indokolta; később arról beszélt, hogy akkor őszintén hitt a kezdeményezésben.\n\n• **Az alapítványi vagyonról szóló beszámoló** A 444 cikke szerint az alapítványokhoz eredetileg juttatott 266 milliárd forint, valamint a Neumann János Egyetem alapítványának további 127,5 milliárdja egy összetett vagyonkezelői céghálózaton keresztül veszett el. Balog 2015 nyarán az MKB Bank elnök-vezérigazgatója lett.\n\n• **A bizottság vizsgálati témái** A testület az alapítványok ügye mellett a 2013-as jegybanktörvény kialakítását is vizsgálja, és korábbi jegybanki, illetve minisztériumi vezetőket is meghallgatott."
+ },
+ {
+  "group_id": "group_336cc56efd",
+  "tags": [
+   "magyar-peter",
+   "titkosszolgalat",
+   "alkotmanyvedelmi-hivatal",
+   "megfigyeles"
+  ],
+  "category": "Politika",
+  "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/928a51bf-637e-4638-be55-3c80a14bf7f5.jpg",
+  "is_synthesized": true,
+  "sources_count": 4,
+  "sources": [
+   {
+    "source": "444.hu",
+    "title": "Magyar Péter: Orbán Viktorék 1990 óta nem látott bűncselekmény-sorozatot követtek el",
+    "link": "https://444.hu/2026/12/10/magyar-peter-orban-viktorek-1990-ota-nem-latott-buncselekmeny-sorozatot-kovettek-el?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+   },
+   {
+    "source": "HVG - Itthon",
+    "title": "Magyar Péter: Orbán Viktornak és bűntársainak az állam és honfitársaink elleni bűntettekért is vállalniuk kell a felelősséget",
+    "link": "https://hvg.hu/itthon/20261210_magyar-peter-orban-viktor-buntars-allam-honfitars-buntett-felelosseg"
+   },
+   {
+    "source": "Portfolio - Gazdaság",
+    "title": "Magyar Péter a titkosszolgálati botrányról: ez csak a jéghegy csúcsa",
+    "link": "https://www.portfolio.hu/gazdasag/20261210/magyar-peter-a-titkosszolgalati-botranyrol-ez-csak-a-jeghegy-csucsa-882938"
+   },
+   {
+    "source": "Telex - Belföld",
+    "title": "Magyar Péter: Ha a jelentésben foglaltaknak csak a fele igaz, az érintetteknek örökre el kell tűnniük a közéletből",
+    "link": "https://telex.hu/belfold/2026/12/10/magyar-peter-titkosszolgalati-jelentesek-allamvedelmi-hivatal"
+   }
+  ],
+  "published_at": 1796934660,
+  "title_hu": "Magyar Péter a titkosszolgálati jelentés után átvilágítást és felelősségre vonást sürget",
+  "lead_hu": "Magyar Péter a 444-nek adott interjújában az Alkotmányvédelmi Hivatal 2022 és 2026 közötti műveleteiről szóló jelentésre reagált. A politikus jogellenes, politikai célú megfigyelésekről beszélt, a titkos megfigyelések szabályainak módosítását és a nemzetbiztonsági szolgálatok átvilágítását szorgalmazta.",
+  "content_hu": "• **A jelentés és a megfigyelések** Az Országgyűlés nemzetbiztonsági bizottsága nyilvánosságra hozta az Alkotmányvédelmi Hivatal 2022 és 2026 közötti műveleteiről készült előzetes jelentés kivonatát. Magyar Péter állítása szerint politikai utasításra, törvényes alap nélkül figyelhettek meg gazdasági szereplőket, újságírókat, bírákat és ellenzéki politikusokat; a dokumentumot a lehetséges visszaélések teljes képének csak egy részét bemutató anyagként jellemezte.\n\n• **Magyar Péter és családtagjai** A politikus azt állította, hogy őt, a Tiszát és családtagjait is lehallgatták, és a kampány idején a Fidesz köreiből figyelmeztették erre. A titkosított jelentésrészekre hivatkozva nem ismertetett további részleteket.\n\n• **A felelősség tisztázása** Magyar szerint a róla és a környezetéről szóló napi jelentések 2024 márciusától készültek, az erről szóló feladatot pedig államtitkári szinten adták ki. Megnevezte az akkori nemzetbiztonságért felelős államtitkárt, Farkas Örsöt, valamint Orbán Viktor nemzetbiztonsági főtanácsadóját, Bíró Marcellt, de nem mutatott be közvetlen bizonyítékot arra, hogy személyesen Orbán Viktor adott volna utasítást. A megrendelők és a jelentéseket elolvasók kilétét szerinte a nyomozóknak kell tisztázniuk.\n\n• **Szabálymódosítás és átvilágítás** Magyar Péter a titkos megfigyelések engedélyezési szabályainak átalakítását, valamint az összes nemzetbiztonsági szolgálat hasonló átvilágítását sürgette. Azt mondta, ha a jelentés állításainak akár csak a fele igaz, az érintetteknek végleg távozniuk kell a közéletből."
+ },
+ {
+  "group_id": "group_5c76e02664",
+  "tags": [
+   "magyar-peter",
+   "alkotmanyvedelmi-hivatal",
+   "titkosszolgalat",
+   "megfigyeles"
+  ],
+  "category": "Politika",
+  "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/5951edda-7879-46f3-9aff-11b59e857798.jpg",
+  "is_synthesized": true,
+  "sources_count": 4,
+  "sources": [
+   {
+    "source": "444.hu",
+    "title": "Magyar Péter élő interjút ad a 444-nek a titkosszolgálati jelentésről",
+    "link": "https://444.hu/2026/12/10/magyar-peter-elo-interjut-ad-a-444-nek-a-titkosszolgalati-jelentesrol?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+   },
+   {
+    "source": "HVG - Itthon",
+    "title": "Magyar Pétert kormányzati utasításra már 2024 márciusától megfigyelték, napi jelentéseket írtak róla",
+    "link": "https://hvg.hu/itthon/20261210_magyar-petert-kormanyzati-utasitasra-mar-2024-marciusatol-megfigyeltek-napi-jelenteseket-irtak-rola"
+   },
+   {
+    "source": "24.hu - Legfrissebb",
+    "title": "Magyar Péter: egykori fideszes miniszter a volt felesége lovasedzőjét figyeltette meg titkosszolgálatokkal",
+    "link": "https://24.hu/belfold/2026/12/10/magyar-peter-interju-titkosszolgalati-jelentes/"
+   },
+   {
+    "source": "444.hu",
+    "title": "Magyar Péter a 444-nek a titkosszolgálati visszaélésekről: Ehhez képest a Watergate-botrány semmi",
+    "link": "https://444.hu/2026/12/10/magyar-peter-a-444-nek-a-titkosszolgalati-visszaelesekrol-ehhez-kepest-a-watergate-botrany-semmi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+   }
+  ],
+  "published_at": 1796934626,
+  "title_hu": "Újabb részleteket közölt Magyar Péter a titkosszolgálati megfigyelésekről",
+  "lead_hu": "Az Alkotmányvédelmi Hivatal 2022 és 2026 közötti működését vizsgáló, nyilvánosságra hozott összefoglaló jogellenes megfigyelésekre és bűncselekmények gyanújára utal. Magyar Péter egy interjúban további érintetti csoportokról és egy magáncélú megfigyelésről beszélt; a részletes vizsgálati anyag nem nyilvános.",
+  "content_hu": "• **A belső vizsgálat megállapításai** Az AH 2022 és 2026 közötti működésének áttekintése jogosulatlan titkos információgyűjtésre, hivatali visszaélésre és minősített adatokkal kapcsolatos visszaélésre utaló eseteket jelzett.\n\n• **Magyar Péter megfigyelése** A közzétett összefoglaló szerint 2024 márciusától iktatás nélkül napi és heti jelentések készültek Magyar Péterről, felsővezetői vagy államtitkári utasítás nyomán.\n\n• **A megfigyelések további érintettjei** Magyar Péter az interjúban azt állította, hogy ellenzéki politikusok és hozzátartozóik mellett civileket, művészeket, influenszereket, bírákat, újságírókat és gazdasági szereplőket is megfigyelhettek. Beszámolója szerint a KATA-val kapcsolatos, tanári és gyermekvédelmi demonstrációk résztvevőit az erőszakos csoportok felderítésére hivatkozva figyelték, továbbá védett személyek is érintettek voltak a tudtuk és beleegyezésük nélkül.\n\n• **Magáncélú megfigyelésről szóló állítás** Magyar Péter egy volt fideszes miniszter esetét említette: állítása szerint a politikus titkosszolgálatokkal figyeltette meg volt felesége lovasedzőjét. Magyar szerint a hivatalosan megjelölt indokokat nem támasztották alá, a megfigyelés valódi célja pedig magánjellegű volt.\n\n• **Politikai utasításokra vonatkozó állítások** Magyar Péter úgy nyilatkozott, hogy a megfigyeléseket politikai utasításra, az érintettek nyomás alá helyezésére, illetve zsarolásra is felhasználták. Ezek az állítások az interjúban hangzottak el.\n\n• **A jelentés nyilvánosságának korlátai** Tóth Péter nemzetbiztonsági főtanácsadó feloldotta a közzétett összefoglaló minősítését, a részletes vizsgálati anyag azonban nem hozzáférhető. Magyar Péter szerint a nyilvános dokumentum előzetes, önbevalláson alapuló áttekintés, és más szolgálatok, köztük a KNBSZ vizsgálata még nem történt meg."
+ },
+ {
+  "group_id": "group_e17ad8509a",
+  "tags": [
+   "izrael",
+   "gadi-eisenkot",
+   "benjamin-netanjahu",
+   "kozel-kelet"
+  ],
+  "category": "Politika",
+  "image": "https://kep.index.hu/1/0/7287/72875/728750/72875013_5368131_9fca2897256e0258c0a1467a5c0f3acc_wm.jpg",
+  "is_synthesized": true,
+  "sources_count": 2,
+  "sources": [
+   {
+    "source": "444.hu",
+    "title": "Megválasztották a kisebbségi kormányt Izraelben, Gadi Eisenkot az új miniszterelnök",
+    "link": "https://444.hu/2026/12/10/megvalasztottak-a-kisebbsegi-kormanyt-izraelben-gadi-eisenkot-az-uj-miniszterelnok?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+   },
+   {
+    "source": "Index - Címlap",
+    "title": "Netanjahu után jöhet a hidegzuhany a telepeseknek, így rajzolná át a Közel-Keletet az új izraeli vezetés",
+    "link": "https://index.hu/kulfold/2026/12/10/gadi-ejzenkot-miniszterelnok-benjamin-netanjahu-izrael-kulpolitika-fordulat/"
+   }
+  ],
+  "published_at": 1796934596,
+  "title_hu": "Gadi Eisenkot vezeti Izrael új kisebbségi kormányát",
+  "lead_hu": "Az izraeli parlament 58 igen szavazattal bizalmat szavazott Gadi Eisenkot kisebbségi kormányának, Benjamin Netanjahu pedig közel négy év után távozik a miniszterelnöki posztról. Az új vezetés a biztonságpolitika mellett a palesztin területek és a gázai háború kérdésében is eltérő megközelítést helyezett kilátásba.",
+  "content_hu": "• **Bizalmi szavazás:** A Kneszet csütörtök este 58 igen és 50 nem szavazattal, 11 tartózkodás mellett támogatta Gadi Eisenkot kabinetjét.\n\n• **Új vizsgálat:** Eisenkot állami bizottságot ígért annak feltárására, milyen biztonsági hiányosságok előzték meg a Hamász 2023. október 7-i támadását.\n\n• **Katonai terhek:** Az új miniszterelnök szerint a hadseregnek több katonára van szüksége, ugyanakkor a tartós, többfrontos katonai készültség megterheli a tartalékosokat.\n\n• **Gáza és a palesztin területek:** A források szerint Eisenkot a Hamász hatalmának felszámolását politikai rendezéssel és a humanitárius segítség növelésével is elérné, és ellenzi a palesztin lakosság tartós izraeli irányítását.\n\n• **Netanjahu távozása:** A korábbi miniszterelnök bírálta az új kabinetet, miután közel négy év után elveszítette a kormányfői tisztséget."
+ },
+ {
+  "group_id": "group_79bcc32a53",
+  "tags": [
+   "hatoslotto",
+   "sorsolas",
+   "nyeremenyek",
+   "szerencsejatek"
+  ],
+  "category": "Általános",
+  "image": "https://cdn.zaol.hu/2026/12/PTv6shbxlZfO9FOayXKxT8z77F4_S9RgbazS152Cvcc/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1rcGkvaW1hZ2VzLzIwMjYvMTIvMTAvZWNhYWM4YTk3ZTcwNTBjNmI1ZTE3MDQ3NjA1NWEzODllNWEyODI3MmI0NTU5ZmI4ZGFhMDY1NDY0NjBhNzM4Ng.jpg",
+  "is_synthesized": true,
+  "sources_count": 6,
+  "sources": [
+   {
+    "source": "ZAOL (Zala)",
+    "title": "Hatoslottó: ezek a számok értek milliókat az 50. heti csütörtöki sorsoláson",
+    "link": "https://www.zaol.hu/hazai-bulvar-celeb/2026/12/hatoslotto-50-het-csutortoki-sorsolas-nyeroszamok?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "HAON (Hajdú-Bihar)",
+    "title": "Hatoslottó: ezek a számok értek milliókat az 50. heti csütörtöki sorsoláson",
+    "link": "https://www.haon.hu/hazai-bulvar-celeb/2026/12/hatoslotto-50-het-csutortoki-sorsolas-nyeroszamok?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "Délmagyar (Csongrád)",
+    "title": "Hatoslottó: ezek a számok értek milliókat az 50. heti csütörtöki sorsoláson",
+    "link": "https://www.delmagyar.hu/hazai-bulvar-celeb/2026/12/hatoslotto-50-het-csutortoki-sorsolas-nyeroszamok?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "Kisalföld (Győr)",
+    "title": "Hatoslottó: ezek a számok értek milliókat az 50. heti csütörtöki sorsoláson",
+    "link": "https://www.kisalfold.hu/hazai-bulvar-celeb/2026/12/hatoslotto-50-het-csutortoki-sorsolas-nyeroszamok?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "SZON (Szabolcs)",
+    "title": "Hatoslottó: ezek a számok értek milliókat az 50. heti csütörtöki sorsoláson",
+    "link": "https://www.szon.hu/hazai-bulvar-celeb/2026/12/hatoslotto-50-het-csutortoki-sorsolas-nyeroszamok?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "VAOL (Vas)",
+    "title": "Hatoslottó: ezek a számok értek milliókat az 50. heti csütörtöki sorsoláson",
+    "link": "https://www.vaol.hu/hazai-bulvar-celeb/2026/12/hatoslotto-50-het-csutortoki-sorsolas-nyeroszamok?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   }
+  ],
+  "published_at": 1796933467,
+  "title_hu": "Nem volt telitalálat az 50. heti Hatoslottó-sorsoláson",
+  "lead_hu": "A csütörtöki Hatoslottó-sorsoláson nem talált gazdára a 60 millió forintos főnyeremény. A kisebb nyerőosztályokban több mint 13 ezer szelvény ért el nyereményt.",
+  "content_hu": "• **Nem született telitalálat:** Az 50. heti csütörtöki húzáson egyetlen szelvényen sem szerepelt mind a hat nyerőszám.\n\n• **Öttalálatosok:** 12 szelvény tulajdonosa egyenként 840 535 forintot nyert.\n\n• **Négy- és háromtalálatosok:** 743 játékos 13 575 forintot, míg 12 465 szelvény 3740 forintot ért.\n\n• **Következő sorsolás:** A december 13-i húzáson 130 millió forint lesz a főnyeremény."
+ },
+ {
   "group_id": "group_cd687674dc",
   "tags": [
    "mnb",
@@ -259,35 +748,6 @@
   "title_hu": "Bizonytalan, kiadják-e Stofa Györgyöt Oroszországból",
   "lead_hu": "Stofa Györgyöt Moszkvában vették őrizetbe, de egyelőre nem ismert, hogy milyen jogalapon történt az intézkedés. A kiadatás lehetősége többek között az állampolgárságától és a magyar–orosz diplomáciai kapcsolatoktól is függhet.",
   "content_hu": "• **Őrizetbe vétel Moszkvában** Stofa Györgyöt az orosz fővárosban fogták el; a letartóztatás pontos jogalapja nem ismert.\n\n• **Felmerült a kétoldalú egyeztetés lehetősége** Székely Árpád volt moszkvai nagykövet szerint az elfogás hátterében magyar–orosz politikai egyeztetés is állhat, ezt azonban nem támasztotta alá nyilvánosan ismert bizonyíték.\n\n• **A kiadatás nem biztos** Az orosz hatóságok megvizsgálhatják, hogy a Stofa terhére rótt cselekmény Oroszországban is bűncselekménynek minősül-e; ennek hiányában megtagadhatják az átadást.\n\n• **Az állampolgárság is meghatározó lehet** A Telex beszámolója szerint orosz állampolgárság esetén Stofa Oroszországban maradhat, kizárólag magyar állampolgárként pedig a diplomáciai folyamat is befolyásolhatja a sorsát."
- },
- {
-  "group_id": "group_2ee63a93b5",
-  "tags": [
-   "kulugy",
-   "csad",
-   "kulkepviseletek",
-   "diplomacia"
-  ],
-  "category": "Politika",
-  "image": "https://assets.telex.hu/images/20261210/1796930591-temp-j5unq58qu4rf4pmgimf_cimlap-normal.jpg",
-  "is_synthesized": true,
-  "sources_count": 2,
-  "sources": [
-   {
-    "source": "444.hu",
-    "title": "Bezárja a Külügyminisztérium a csádi nagykövetséget",
-    "link": "https://444.hu/2026/12/10/bezarja-a-kulugyminiszterium-a-csadi-nagykovetseget?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-   },
-   {
-    "source": "Telex - Belföld",
-    "title": "Spórol a kormány, bezárják a csádi nagykövetséget és több más külképviseletet",
-    "link": "https://telex.hu/belfold/2026/12/10/kulugyminiszterium-nagykovetseg-kepviselet-megszuntetes-csad"
-   }
-  ],
-  "published_at": 1796931417,
-  "title_hu": "Tizenöt magyar külképviseletet szüntetnek meg",
-  "lead_hu": "A kormány felülvizsgálat után tizenöt külképviselet bezárásáról határozott. Az érintett helyszínek között van a csádi nagykövetség és az oszakai konzulátus is.",
-  "content_hu": "• **Tizenöt képviselet bezárása** A döntés egy nagykövetséget, egy konzulátust és tizenhárom nem önálló külképviseletet érint.\n\n• **Csádi nagykövetség** A n’djamenai képviselet megszüntetése mellett az oszakai konzulátus is bezár; a többi érintett iroda között több afrikai helyszín, valamint Thesszaloniki, Besztercebánya, Wrocław, Hsziamen, Dakka és Phnompen szerepel.\n\n• **A felülvizsgálat indoka** A Külügyminisztérium közlése szerint a lépés az államigazgatás átalakításához, illetve a külképviseleti hálózat erőforrásainak hatékonyabb felhasználásához kapcsolódik.\n\n• **Működésüket el sem kezdő irodák** A bezárásra kijelölt helyek között olyan képviseletek is vannak, amelyek működése még nem indult el.\n\n• **A hálózat mérete** A minisztériumi adatok szerint jelenleg 93 nagykövetség, 37 konzulátus és 34 egyéb képviselet működik, a hálózat pedig 2014 óta bővült jelentősen."
  },
  {
   "group_id": "group_7c2c45d4c4",
@@ -725,40 +1185,6 @@
   "content_hu": "• **Az AH belső vizsgálata** a 2022 és 2026 közötti működésről szóló összefoglaló szerint többek között tanártüntetésekkel és más civil demonstrációkkal kapcsolatos információgyűjtési ügyeket vizsgált.\n\n• **A rögzített beszélgetések** között a mozgalom közlése szerint közterületi tüntetéseken elhangzott szervezési és magánjellegű beszélgetések is szerepeltek; az engedélykérelmek egy része feltételezéseken alapult.\n\n• **A feljelentés célja** annak tisztázása, hogy megfigyelték-e a tanártüntetések szervezőit és támogatóit, milyen jogalapon történt az adatgyűjtés, és ki viseli a felelősséget. A Tanítanék jogosulatlan titkos információgyűjtés és hivatali visszaélés gyanúja miatt fordult a hatóságokhoz."
  },
  {
-  "group_id": "group_5c76e02664",
-  "tags": [
-   "magyar-peter",
-   "alkotmanyvedelmi-hivatal",
-   "megfigyeles",
-   "titkosszolgalat"
-  ],
-  "category": "Politika",
-  "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/5951edda-7879-46f3-9aff-11b59e857798.jpg",
-  "is_synthesized": true,
-  "sources_count": 3,
-  "sources": [
-   {
-    "source": "444.hu",
-    "title": "Magyar Péter élő interjút ad a 444-nek a titkosszolgálati jelentésről",
-    "link": "https://444.hu/2026/12/10/magyar-peter-elo-interjut-ad-a-444-nek-a-titkosszolgalati-jelentesrol?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-   },
-   {
-    "source": "HVG - Itthon",
-    "title": "Magyar Pétert kormányzati utasításra már 2024 márciusától megfigyelték, napi jelentéseket írtak róla",
-    "link": "https://hvg.hu/itthon/20261210_magyar-petert-kormanyzati-utasitasra-mar-2024-marciusatol-megfigyeltek-napi-jelenteseket-irtak-rola"
-   },
-   {
-    "source": "24.hu - Legfrissebb",
-    "title": "Magyar Péter: egykori fideszes miniszter a volt felesége lovasedzőjét figyeltette meg titkosszolgálatokkal",
-    "link": "https://24.hu/belfold/2026/12/10/magyar-peter-interju-titkosszolgalati-jelentes/"
-   }
-  ],
-  "published_at": 1796927770,
-  "title_hu": "Jogsértéseket tárt fel az AH belső vizsgálata Magyar Péter megfigyelési ügyében",
-  "lead_hu": "Az Alkotmányvédelmi Hivatal 2022 és 2026 közötti működését vizsgáló jelentés jogellenes megfigyelésekről és többféle bűncselekmény gyanújára utaló esetekről számol be. A nyilvánosságra hozott összefoglaló szerint Magyar Péterről 2024 márciusától rendszeresen készültek jelentések.",
-  "content_hu": "• **A vizsgálat megállapításai** Az AH belső vizsgálata a 2022–2026 közötti időszakban jogosulatlan titkos információgyűjtésre, hivatali visszaélésre és minősített adattal kapcsolatos visszaélésre utaló eseteket azonosított.\n\n• **Magyar Péter megfigyelése** A jelentés szerint 2024 márciusától iktatás nélkül napi és heti beszámolókat készítettek róla, felsővezetői, illetve államtitkári utasításra.\n\n• **Más érintettek** A dokumentum szerint ellenzékieket és influenszereket, valamint tanár- és KATA-tüntetések szervezőit is megfigyelhették.\n\n• **A jelentés nyilvánossága** Tóth Péter nemzetbiztonsági főtanácsadó feloldotta a közzétett összefoglaló minősítését. A konkrét eseteket és szereplőket részletező vizsgálati anyag továbbra sem nyilvános."
- },
- {
   "group_id": "group_fde5d355ad",
   "tags": [
    "nobel-dij",
@@ -769,7 +1195,7 @@
   "category": "Általános",
   "image": "https://maszol.ro/resized/2026_December/10/cikk_kepernyomentes.jpg",
   "is_synthesized": true,
-  "sources_count": 2,
+  "sources_count": 3,
   "sources": [
    {
     "source": "Magyar Hang",
@@ -780,6 +1206,11 @@
     "source": "Maszol",
     "title": "Százhuszonöt éves hagyomány: átadták a Nobel-díjakat Stockholmban",
     "link": "https://maszol.ro/kulfold/Szazhuszonot-eves-hagyomany-atadtak-a-Nobel-dijakat-Stockholmban"
+   },
+   {
+    "source": "ATV",
+    "title": "Átadták a Nobel-díjakat, közölték a névsort",
+    "link": "https://www.atv.hu/kulfold/20261210/nobel-dij-atadas-nevsor/"
    }
   ],
   "published_at": 1796927100,
@@ -906,35 +1337,6 @@
   "content_hu": "• **A bemutató** Oroszország a kínai Airshow China 2026 kiállításon tárta a nemzetközi közönség elé a Garpija-A1(E) drónt, amelyet az Almaz-Antej fejlesztett.\n\n• **A műszaki adatok** Az exportváltozat 3,4 méter hosszú, szárnyainak fesztávolsága 3 méter, felszállótömege pedig 250 kilogramm. Hatótávolságát körülbelül ezer kilométerre teszik, és legfeljebb hat órán át képes repülni.\n\n• **Az ukrajnai alkalmazás** A Garpija egy másik változatát Oroszország 2024 óta használja Ukrajnában; ennek tömege 300 kilogramm, becsült hatótávolsága pedig elérheti az 1500 kilométert.\n\n• **Az export terve** Szergej Csemezov, a Rostec vezetője a beszámolók szerint arról beszélt, hogy Oroszország az Ukrajnában kipróbált fegyverrendszereket is külföldön értékesítené.\n\n• **A kínai alkatrészek** Sajtóértesülések szerint az exportra szánt drón kínai alkatrészeket tartalmazhat; az Egyesült Államok szankciókat vetett ki a gyártási hálózat egyes vállalataira. A robbanófej méretét és az eszköz árát nem közölték."
  },
  {
-  "group_id": "group_336cc56efd",
-  "tags": [
-   "magyar-peter",
-   "orban-viktor",
-   "titkosszolgalat",
-   "megfigyeles"
-  ],
-  "category": "Politika",
-  "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/928a51bf-637e-4638-be55-3c80a14bf7f5.jpg",
-  "is_synthesized": true,
-  "sources_count": 2,
-  "sources": [
-   {
-    "source": "444.hu",
-    "title": "Magyar Péter: Orbán Viktorék 1990 óta nem látott bűncselekmény-sorozatot követtek el",
-    "link": "https://444.hu/2026/12/10/magyar-peter-orban-viktorek-1990-ota-nem-latott-buncselekmeny-sorozatot-kovettek-el?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-   },
-   {
-    "source": "HVG - Itthon",
-    "title": "Magyar Péter: Orbán Viktornak és bűntársainak az állam és honfitársaink elleni bűntettekért is vállalniuk kell a felelősséget",
-    "link": "https://hvg.hu/itthon/20261210_magyar-peter-orban-viktor-buntars-allam-honfitars-buntett-felelosseg"
-   }
-  ],
-  "published_at": 1796924534,
-  "title_hu": "Magyar Péter felelősségre vonást sürget a titkosszolgálati jelentés nyomán",
-  "lead_hu": "Magyar Péter egy nyilvánosságra hozott nemzetbiztonsági jelentésre reagálva azt állította, hogy az Alkotmányvédelmi Hivatalt 2022 és 2026 között jogellenesen, politikai célokra használták. A politikus szerint a dokumentum ellenzékiek és más közéleti szereplők megfigyeléséről is beszámol, és felelősségre vonást sürgetett.",
-  "content_hu": "• **A jelentés megállapításai** A nyilvánosságra került dokumentum az Alkotmányvédelmi Hivatal elmúlt négy évben végzett tevékenységét vizsgálja. A beszámolók szerint politikusokat, ellenzéki demonstrálókat és influenszereket is megfigyelhettek, köztük Magyar Pétert és támogatóit.\n\n• **Magyar Péter állítása** A politikus úgy véli, a jelentés arra utal, hogy az Orbán-kormány idején, 2022 és 2026 között jogellenesen, politikai célokra vették igénybe a nemzetbiztonsági szolgálatokat. Azt is állította, hogy a szolgálatokat gazdasági és médiával kapcsolatos célokra is felhasználhatták.\n\n• **Felelősségre vonás** Magyar Péter szerint a dokumentum súlyos visszaéléseket tár fel, és úgy fogalmazott, hogy Orbán Viktornak, valamint az ügyben érintetteknek vállalniuk kell a felelősséget."
- },
- {
   "group_id": "group_74b8b377ed",
   "tags": [
    "alkotmanyvedelmi-hivatal",
@@ -945,7 +1347,7 @@
   "category": "Politika",
   "image": "",
   "is_synthesized": true,
-  "sources_count": 2,
+  "sources_count": 3,
   "sources": [
    {
     "source": "444.hu",
@@ -956,6 +1358,11 @@
     "source": "Magyar Hang",
     "title": "Apáti István: súlyos jogsértések történhettek az Alkotmányvédelmi Hivatalnál az elmúlt években",
     "link": "https://hang.hu/belfold/apati-istvan-sulyos-jogsertesek-tortenhettek-az-alkotmanyvedelmi-hivatalnal-az-elmult-evekben-194555"
+   },
+   {
+    "source": "Index - Címlap",
+    "title": "Apáti István: Súlyos jogsértések történhettek az Alkotmányvédelmi Hivatalnál az elmúlt években",
+    "link": "https://index.hu/belfold/2026/12/10/apati-istvan-mi-hazank-alkotmanyvedelmi-hivatal-parlamenti-nemzetbiztonsagi-bizottsag/"
    }
   ],
   "published_at": 1796923857,
@@ -1637,7 +2044,7 @@
   "category": "Általános",
   "image": "https://assets.telex.hu/images/20261210/1796885173-temp-1ef43uioc176fbfablj_cimlap-normal.jpg",
   "is_synthesized": true,
-  "sources_count": 7,
+  "sources_count": 8,
   "sources": [
    {
     "source": "Portfolio - Gazdaság",
@@ -1673,6 +2080,11 @@
     "source": "HVG - Tudomány & Tech",
     "title": "Tiszta vizet öntött a pohárba az OpenAI: ennyi vizet és áramot kér a ChatGPT",
     "link": "https://hvg.hu/tudomany/20261210_openai-chatgpt-viz-aramigeny-jelentes-mesterseges-intelligencia"
+   },
+   {
+    "source": "Rakéta.hu",
+    "title": "Közzétették a hivatalos számokat arról, hogy valójában mennyi áramot és vizet fogyaszt egyetlen ChatGPT-lekérdezés",
+    "link": "https://raketa.hu/openai-hivatalos-jelentes-chatgpt-codex-lekerdezes-fogyasztas/"
    }
   ],
   "published_at": 1796918580,
@@ -2004,40 +2416,6 @@
   "content_hu": "• **A vizsgálati javaslat** Apáti István a bizottság csütörtöki, zárt ülésén indítványozta, hogy ténymegállapító vizsgálat tárja fel az Alkotmányvédelmi Hivatal esetleges visszaéléseit.\n\n• **A szavazás** A javaslatot a tiszás bizottsági tagok többsége nem támogatta; Tóthmajor Balázs elmondása szerint tartózkodtak, mert a tagok csak az ülésen ismerték meg a jelentést, és előbb mérlegelni kívánták annak tartalmát.\n\n• **A folytatás** A bizottság a következő héten ismét napirendre veheti, milyen formában vizsgálja ki az ügyet. Apáti szerint a jelentés titkosítás alól feloldott részeit közzétehetik a testület honlapján.\n\n• **Az ügy háttere** Magyar Péter korábban azt állította, hogy az AH átvilágítása mintegy negyven olyan ügyet tárt fel, amelyben bűncselekmény gyanúja merülhet fel; szerinte a titkos információgyűjtés több esetben politikai utasításra és törvénysértő módon történt."
  },
  {
-  "group_id": "group_845ec09a6c",
-  "tags": [
-   "mnb",
-   "allami-szamvevoszek",
-   "jegybanki-alapitvanyok",
-   "vizsgalobizottsag"
-  ],
-  "category": "Politika",
-  "image": "https://assets.telex.hu/images/20261210/1796905939-temp-amls5hnmu9hh4bnpphj_cimlap-normal.jpg",
-  "is_synthesized": true,
-  "sources_count": 3,
-  "sources": [
-   {
-    "source": "Magyar Nemzet",
-    "title": "Windisch László: Több téves információ is napvilágot látott az ÁSZ vizsgálatait illetően",
-    "link": "https://magyarnemzet.hu/belfold/2026/12/windisch-laszlo-allami-szamvevoszek-mnb-parlament-vizsgalobizottsag?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-   },
-   {
-    "source": "Telex - Belföld",
-    "title": "„Piszlicsáré részletnek tűnt az alapítványokról szóló passzus” – Két volt alelnököt és a jegybanktörvény íróját hallgatja meg az MNB-ügyet vizsgáló bizottság",
-    "link": "https://telex.hu/gazdasag/2026/12/10/windisch-laszlo-parlament-vizsgalobizottsag-meghallgatas-mnb-ugy-alapitvanyok"
-   },
-   {
-    "source": "444.hu",
-    "title": "Balog Ádám ex-MNB-alelnök az alapítványokról: Látja az ember, mi történt később, keresi magában a hibát, de én akkor ebben őszintén hittem",
-    "link": "https://444.hu/2026/12/10/balog-adam-ex-mnb-alelnok-az-alapitvanyokrol-latja-az-ember-mi-tortent-kesobb-keresi-magaban-a-hibat-de-en-akkor-ebben-oszinten-hittem?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-   }
-  ],
-  "published_at": 1796914462,
-  "title_hu": "Windisch László az MNB-alapítványok ügyéről beszélt",
-  "lead_hu": "A jegybanki alapítványok ügyét vizsgáló parlamenti bizottság meghallgatásain Windisch László, az Állami Számvevőszék elnöke az MNB ellenőrzésének körülményeiről is beszélt. Elmondása szerint a vizsgálat eredetileg a 2022-es évre irányult, majd menet közben kibővült.",
-  "content_hu": "• **A vizsgálat kiterjesztése** Windisch szerint az ÁSZ kezdetben a Magyar Nemzeti Bank 2022-es működését tervezte ellenőrizni, később azonban további időszakokra és területekre is kiterjesztette a vizsgálatot.\n\n• **A jelentés nyilvánosságra hozatala** Windisch úgy fogalmazott, hogy a jogszabályi előírások miatt 2025 előtt nem tehették közzé a jelentést. A dokumentumot szakértők bevonásával készítették, és az MNB korábbi vezetése is véleményezhette.\n\n• **A bizottsági meghallgatások témája** A parlamenti testület az MNB-alapítványok ügyét és a 2013-ban elfogadott jegybanktörvény kialakítását vizsgálja; Windisch mellett más korábbi jegybanki és minisztériumi vezetőket is meghallgatott."
- },
- {
   "group_id": "group_10957c8a4e",
   "tags": [
    "budapest",
@@ -2208,205 +2586,6 @@
   "content_hu": "• **Hat sokoldalú alapanyag** Az alma, a körte, a káposzta, a cékla, a sütőtök és a dió egyaránt alkalmas hagyományos ételek, saláták, édességek vagy vendégváró falatok készítésére.\n\n• **Új ízpárosítások** Az almát sajttal és dióval, a körtét rozmaringgal, a céklát pedig mézzel és kakukkfűvel javasolják társítani.\n\n• **Köretek másként** A burgonyapüré egy részét főtt zellergumó válthatja ki, a sült sütőtökből pedig szósz készíthető. A sült, narancssárga húsú édesburgonya szintén illik a téli fogásokhoz.\n\n• **Tudatos tervezés** Az Európai Friss Akció szakértői szerint a szezonális alapanyagok átgondolt felhasználásával változatosabbá tehető az ünnepi kínálat, és elkerülhető a szükségtelen bevásárlás.\n\n• **Közös konyhai készülődés** Nagy Bori, a szervezet táplálkozási szakértője a családi sütés-főzést is kiemelte, amely során a gyerekek új alapanyagokkal ismerkedhetnek meg."
  },
  {
-  "group_id": "group_8c5350ea64",
-  "tags": [
-   "pocs-janos",
-   "nav",
-   "nka",
-   "jaszsag"
-  ],
-  "category": "Politika",
-  "image": "https://kep.index.hu/1/0/7167/71672/716721/71672197_5284063_bac99f8763845e24dc05a4a9a66bb931_wm.jpg",
-  "is_synthesized": true,
-  "sources_count": 36,
-  "sources": [
-   {
-    "source": "Portfolio - Gazdaság",
-    "title": "Megszólalt Pócs János a családjánál tartott házkutatásról: készült már erre a fideszes országgyűlési képviselő",
-    "link": "https://www.portfolio.hu/gazdasag/20261210/megszolalt-pocs-janos-a-csaladjanal-tartott-hazkutatasrol-keszult-mar-erre-a-fideszes-orszaggyulesi-kepviselo-882730"
-   },
-   {
-    "source": "Magyar Hang",
-    "title": "Pócs János: Hajnal óta házkutatást tartanak a hozzátartozóimnál",
-    "link": "https://hang.hu/belfold/pocs-janos-hazkutatast-tartanak-a-hozzatartozoimnal-194533"
-   },
-   {
-    "source": "Hír TV",
-    "title": "Házkutatást tartanak Pócs János hozzátartozóinál",
-    "link": "https://hirtv.origo.hu/ahirtvhirei/2026/12/pocs-janos-hazkutatas-magyar-peter"
-   },
-   {
-    "source": "Index - Címlap",
-    "title": "Hajnal óta házkutatást tartanak Pócs János családjánál",
-    "link": "https://index.hu/belfold/2026/12/10/pocs-janos-fidesz-hazkutatas-hozzatartozok-magyar-peter/"
-   },
-   {
-    "source": "HVG - Itthon",
-    "title": "Pócs János: Hajnal óta házkutatást tartanak a hozzátartozóimnál",
-    "link": "https://hvg.hu/itthon/20261210_pocs-janos-hajnal-ota-hazkutatast-tartanak-a-hozzatartozoimnal"
-   },
-   {
-    "source": "Magyar Nemzet",
-    "title": "Házkutatást tartanak Pócs János hozzátartozóinál",
-    "link": "https://magyarnemzet.hu/belfold/2026/12/hazkutatast-tartanak-pocs-janos-hozzatartozoinal?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-   },
-   {
-    "source": "ATV",
-    "title": "Ő a következő? Hajnal óta házkutatást tartanak Pócs János hozzátartozóinál – Magyar Péternek is üzent",
-    "link": "https://www.atv.hu/belfold/20261210/pocs-janos-hazkutatas/"
-   },
-   {
-    "source": "24.hu - Legfrissebb",
-    "title": "Pócs János: Hajnal óta házkutatást tartanak a hozzátartozóimnál",
-    "link": "https://24.hu/belfold/2026/12/10/pocs-janos-hazkutatas-rokonok/"
-   },
-   {
-    "source": "Vadhajtások",
-    "title": "Hajnal óta házkutatást tartanak Pócs János hozzátartozóinál",
-    "link": "https://www.vadhajtasok.hu/2026/12/10/hajnal-ota-hazkutatast-tartanak-pocs-janos-hozzatartozoinal"
-   },
-   {
-    "source": "Portfolio - Gazdaság",
-    "title": "Házkutatás Pócs János családjánál – A fideszes politikus készen áll",
-    "link": "https://www.portfolio.hu/gazdasag/20261210/hazkutatas-pocs-janos-csaladjanal-a-fideszes-politikus-keszen-all-882704"
-   },
-   {
-    "source": "444.hu",
-    "title": "Pócs János: Hajnal óta házkutatást tartanak a hozzátartozóimnál, „Magyar Péter, ne a gyerekeimmel próbálj meg leszámolni”",
-    "link": "https://444.hu/2026/12/10/pocs-janos-hajnal-ota-hazkutatast-tartanak-a-hozzatartozoimnal-magyar-peter-ne-a-gyerekeimmel-probalj-meg-leszamolni?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-   },
-   {
-    "source": "ATV",
-    "title": "„A gyerekeimmel kezdik” – Megszólalt Pócs János, aki a házában várja, elviszi-e a NAV, miután hajnalban lecsaptak a lányára",
-    "link": "https://www.atv.hu/belfold/20261210/pocs-janos-nav-interju/"
-   },
-   {
-    "source": "Telex - Belföld",
-    "title": "Házkutatást tartottak Pócs János lányánál",
-    "link": "https://telex.hu/belfold/2026/12/10/hazkutatas-pocs-janos-csalad"
-   },
-   {
-    "source": "SZOLJON (Szolnok)",
-    "title": "Házkutatás Pócs János családjánál, a képviselő Magyar Péternek üzent",
-    "link": "https://www.szoljon.hu/orszag-vilag/2026/12/hazkutatas-pocs-janos-csaladjanal-a-kepviselo-magyar-peternek-uzent?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-   },
-   {
-    "source": "DUOL (Dunaújváros)",
-    "title": "Házkutatás Pócs János családjánál, a képviselő Magyar Péternek üzent",
-    "link": "https://www.duol.hu/orszag-vilag/2026/12/hazkutatas-pocs-janos-csaladjanal-a-kepviselo-magyar-peternek-uzent?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-   },
-   {
-    "source": "24.hu - Legfrissebb",
-    "title": "„A gyerekeimmel kezdik” – Megszólalt Pócs János a lányánal zajló házkutatásról",
-    "link": "https://24.hu/belfold/2026/12/10/pocs-janos-hazkutatas-nka/"
-   },
-   {
-    "source": "ZAOL (Zala)",
-    "title": "Házkutatás Pócs János családjánál, a képviselő Magyar Péternek üzent",
-    "link": "https://www.zaol.hu/orszag-vilag/2026/12/hazkutatas-pocs-janos-csaladjanal-a-kepviselo-magyar-peternek-uzent?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-   },
-   {
-    "source": "HAON (Hajdú-Bihar)",
-    "title": "Házkutatás Pócs János családjánál, a képviselő Magyar Péternek üzent",
-    "link": "https://www.haon.hu/orszag-vilag/2026/12/hazkutatas-pocs-janos-csaladjanal-a-kepviselo-magyar-peternek-uzent?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-   },
-   {
-    "source": "Kisalföld (Győr)",
-    "title": "Házkutatás Pócs János családjánál, a képviselő Magyar Péternek üzent",
-    "link": "https://www.kisalfold.hu/orszag-vilag/2026/12/hazkutatas-pocs-janos-csaladjanal-a-kepviselo-magyar-peternek-uzent?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-   },
-   {
-    "source": "Délmagyar (Csongrád)",
-    "title": "Házkutatás Pócs János családjánál, a képviselő Magyar Péternek üzent",
-    "link": "https://www.delmagyar.hu/orszag-vilag/2026/12/hazkutatas-pocs-janos-csaladjanal-a-kepviselo-magyar-peternek-uzent?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-   },
-   {
-    "source": "HEOL (Heves)",
-    "title": "Házkutatás Pócs János családjánál, a képviselő Magyar Péternek üzent",
-    "link": "https://www.heol.hu/orszag-vilag/2026/12/hazkutatas-pocs-janos-csaladjanal-a-kepviselo-magyar-peternek-uzent?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-   },
-   {
-    "source": "SZON (Szabolcs)",
-    "title": "Házkutatás Pócs János családjánál, a képviselő Magyar Péternek üzent",
-    "link": "https://www.szon.hu/orszag-vilag/2026/12/hazkutatas-pocs-janos-csaladjanal-a-kepviselo-magyar-peternek-uzent?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-   },
-   {
-    "source": "VAOL (Vas)",
-    "title": "Házkutatás Pócs János családjánál, a képviselő Magyar Péternek üzent",
-    "link": "https://www.vaol.hu/orszag-vilag/2026/12/hazkutatas-pocs-janos-csaladjanal-a-kepviselo-magyar-peternek-uzent?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-   },
-   {
-    "source": "BAMA (Baranya)",
-    "title": "Házkutatás Pócs János családjánál, a képviselő Magyar Péternek üzent",
-    "link": "https://www.bama.hu/orszag-vilag/2026/12/hazkutatas-pocs-janos-csaladjanal-a-kepviselo-magyar-peternek-uzent?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-   },
-   {
-    "source": "BOON (Borsod)",
-    "title": "Házkutatás Pócs János családjánál, a képviselő Magyar Péternek üzent",
-    "link": "https://www.boon.hu/orszag-vilag/2026/12/hazkutatas-pocs-janos-csaladjanal-a-kepviselo-magyar-peternek-uzent?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-   },
-   {
-    "source": "BEOL (Békés)",
-    "title": "Házkutatás Pócs János családjánál, a képviselő Magyar Péternek üzent",
-    "link": "https://www.beol.hu/orszag-vilag/2026/12/hazkutatas-pocs-janos-csaladjanal-a-kepviselo-magyar-peternek-uzent?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-   },
-   {
-    "source": "FEOL (Fejér)",
-    "title": "Házkutatás Pócs János családjánál, a képviselő Magyar Péternek üzent",
-    "link": "https://www.feol.hu/orszag-vilag/2026/12/hazkutatas-pocs-janos-csaladjanal-a-kepviselo-magyar-peternek-uzent?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-   },
-   {
-    "source": "KEMMA (Komárom)",
-    "title": "Házkutatás Pócs János családjánál, a képviselő Magyar Péternek üzent",
-    "link": "https://www.kemma.hu/orszag-vilag/2026/12/hazkutatas-pocs-janos-csaladjanal-a-kepviselo-magyar-peternek-uzent?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-   },
-   {
-    "source": "NOOL (Nógrád)",
-    "title": "Házkutatás Pócs János családjánál, a képviselő Magyar Péternek üzent",
-    "link": "https://www.nool.hu/orszag-vilag/2026/12/hazkutatas-pocs-janos-csaladjanal-a-kepviselo-magyar-peternek-uzent?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-   },
-   {
-    "source": "SONLINE (Somogy)",
-    "title": "Házkutatás Pócs János családjánál, a képviselő Magyar Péternek üzent",
-    "link": "https://www.sonline.hu/orszag-vilag/2026/12/hazkutatas-pocs-janos-csaladjanal-a-kepviselo-magyar-peternek-uzent?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-   },
-   {
-    "source": "TEOL (Tolna)",
-    "title": "Házkutatás Pócs János családjánál, a képviselő Magyar Péternek üzent",
-    "link": "https://www.teol.hu/orszag-vilag/2026/12/hazkutatas-pocs-janos-csaladjanal-a-kepviselo-magyar-peternek-uzent?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-   },
-   {
-    "source": "VEOL (Veszprém)",
-    "title": "Házkutatás Pócs János családjánál, a képviselő Magyar Péternek üzent",
-    "link": "https://www.veol.hu/orszag-vilag/2026/12/hazkutatas-pocs-janos-csaladjanal-a-kepviselo-magyar-peternek-uzent?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-   },
-   {
-    "source": "BAON (Bács-Kiskun)",
-    "title": "Házkutatás Pócs János családjánál, a képviselő Magyar Péternek üzent",
-    "link": "https://www.baon.hu/orszag-vilag/2026/12/hazkutatas-pocs-janos-csaladjanal-a-kepviselo-magyar-peternek-uzent?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-   },
-   {
-    "source": "Világgazdaság",
-    "title": "Megszólalt a házkutatások kapcsán Pócs János: számos részletet elárult az ellene folyó vizsgálatról –„A gyerekeimmel kezdik”",
-    "link": "https://www.vg.hu/kozelet/2026/12/pocs-janos-megszolalt-hazkutatas-vizsgalat-nka-nav?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-   },
-   {
-    "source": "Hír TV",
-    "title": "Pócs János a hajnali házkutatásról: „Engem vitess el, ha férfi vagy!”",
-    "link": "https://hirtv.origo.hu/ahirtvhirei/2026/12/pocs-janos-hazkutatas-csalad-magyar-peter"
-   },
-   {
-    "source": "444.hu",
-    "title": "Ezért tarthattak házkutatást Pócs János lányánál",
-    "link": "https://444.hu/2026/12/10/ezert-tarthattak-hazkutatast-pocs-janos-lanyanal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-   }
-  ],
-  "published_at": 1796912568,
-  "title_hu": "NAV-házkutatás Pócs János lányánál és munkatársainál",
-  "lead_hu": "Csütörtök reggel a NAV nyomozói házkutatást tartottak Pócs János lányánál és két munkatársánál, a képviselő otthonában akkor nem jártak. Pócs az akciót egy támogatott rendezvényhez kapcsolódó vizsgálattal hozta összefüggésbe, és politikai nyomásgyakorlást emlegetett.",
-  "content_hu": "• **A házkutatások időpontja és helyszíne** A NAV munkatársai csütörtökön reggel hat óra körül jelentek meg Pócs János lányánál és két munkatársánál. A képviselő szerint vele párhuzamosan tanúkat is meghallgattak; az ingatlanokból iratokat, telefonokat és számítógépeket vittek el. Pócs otthonában akkor nem tartottak házkutatást.\n\n• **A vizsgálat feltételezett kapcsolata** Pócs úgy véli, az eljárás a Jász Nemzet Egyesülethez, az NKA-támogatásokhoz és egy rendezvényen végzett szolgáltatáshoz kötődhet. Állítása szerint egyik gyermeke a munkájáról számlát állított ki, a szerződéseket pedig jogászok megfelelőnek találták.\n\n• **A támogatásokról szóló állítások** Molnár Áron korábban azt állította, hogy a 2024-es jászsági aratónaphoz kapcsolódóan két, Pócs köréhez kötött szervezet kapott pénzt a Bethlen Gábor Alapkezelőtől. A Jászapáti Gazdakörnek juttatott tízmillió forintból szerinte ötmillió került Pócs lányához étkeztetésért; az állítás szerint 1500 adag birkapörköltet számlázott ki, adagonként 3200 forintért.\n\n• **Az elszámolás vitatott részletei** Molnár beszámolója szerint a Jász Nemzet Egyesület ugyanarra az eseményre 1,6 millió forintért vásárolt húst, elszámolásában pedig főzőversenyt jelölt meg, amelyhez az alapanyagokat a szervezet biztosította. Ezek az adatok a forrásokban ismertetett állítások, nem a házkutatás eredményeként megállapított tények.\n\n• **Pócs politikai értelmezése** A képviselő azt mondta, Magyar Péter korábbi parlamenti kijelentései után számított a hatósági lépésre, és az ügyet politikai nyomásgyakorlásként értékelte. A Hír TV beszámolója szerint arra nincs nyilvános bizonyíték, hogy a NAV politikai utasításra járt volna el."
- },
- {
   "group_id": "group_ea9bf403a9",
   "tags": [
    "budapesti-eromu",
@@ -2515,7 +2694,7 @@
   "category": "Politika",
   "image": "https://kep.index.hu/1/0/7289/72897/728976/72897685_5369713_bb10d2aaa8db9d35574417f72b6dda4a_wm.jpg",
   "is_synthesized": true,
-  "sources_count": 2,
+  "sources_count": 3,
   "sources": [
    {
     "source": "Index - Címlap",
@@ -2526,6 +2705,11 @@
     "source": "444.hu",
     "title": "Több mint öt év börtönbüntetésre ítélték Oleg Roldugin újságírót Oroszországban",
     "link": "https://444.hu/2026/12/10/tobb-mint-ot-ev-bortonbuntetesre-iteltek-oleg-roldugin-ujsagirot-oroszorszagban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+   },
+   {
+    "source": "Telex - Belföld",
+    "title": "Közel hat év börtönbüntetésre ítélték Oleg Roldugin oknyomozó újságírót Oroszországban",
+    "link": "https://telex.hu/kulfold/2026/12/10/oleg-roldugin-6-ev-bortonbuntetes-oroszorszag-oknyomozo-ujsagiro"
    }
   ],
   "published_at": 1796910420,
@@ -4494,7 +4678,7 @@
   "category": "Politika",
   "image": "https://kep.index.hu/1/0/7289/72891/728911/72891199_5369259_fe8d61be002660471035a11c2e277cc5_wm.jpg",
   "is_synthesized": true,
-  "sources_count": 2,
+  "sources_count": 3,
   "sources": [
    {
     "source": "24.hu - Legfrissebb",
@@ -4505,6 +4689,11 @@
     "source": "Index - Címlap",
     "title": "Merényletet kíséreltek meg a kolumbiai elnök ellen, drónnal támadtak a helikopterére",
     "link": "https://index.hu/kulfold/2026/12/10/kolumbia-elnok-merenylet-meghiusitas-drontamadas/"
+   },
+   {
+    "source": "HVG - Világ",
+    "title": "Drónnal támadták meg a drogellenes harcot hirdető kolumbiai elnök helikopterét, egy ember meghalt",
+    "link": "https://hvg.hu/vilag/20261210_kolumbia-helikopter-abelardo-de-la-espriella-drontamadas-halal"
    }
   ],
   "published_at": 1796884717,
