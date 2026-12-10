@@ -1503,18 +1503,17 @@
   },
   "group_3520d28f4a": {
    "d": "2026-12-07",
-   "s": "tobb-varmegyeben-is-havazhat-a-matraban-megnyilik-a-sipark-2026-12-09-17-00-00",
-   "t": 1796835600,
-   "h": "Több vármegyében is havazhat, a Mátrában megnyílik a sípark",
+   "s": "csutortok-reggel-tobb-helyen-havazhat-hevesben-olvado-horeteg-is-kialakulhat-2026-12-10-04-55-19",
+   "t": 1796878519,
+   "h": "Csütörtök reggel több helyen havazhat, Hevesben olvadó hóréteg is kialakulhat",
    "c": "Általános",
    "g": [
-    "havazas",
     "idojaras",
-    "szabolcs-szatmar-bereg",
-    "nograd",
-    "bekes"
+    "havazas",
+    "heves-varmegye",
+    "matraszentistvan"
    ],
-   "n": 34
+   "n": 38
   },
   "group_de02161baa": {
    "d": "2026-12-07",
@@ -6314,7 +6313,7 @@
     "orban-gaspar",
     "magyar-peter"
    ],
-   "n": 24
+   "n": 25
   },
   "group_12e1008403": {
    "d": "2026-12-09",
@@ -6539,6 +6538,34 @@
     "sipos-imre",
     "szikora-agnes",
     "kormanyzati-kinevezes"
+   ],
+   "n": 2
+  },
+  "group_7e8a0cdeb6": {
+   "d": "2026-12-10",
+   "s": "havonta-akar-65-ezer-forinttal-segithetik-a-bolcsodei-ellatast-2026-12-10-04-35-00",
+   "t": 1796877300,
+   "h": "Havonta akár 65 ezer forinttal segíthetik a bölcsődei ellátást",
+   "c": "Gazdaság",
+   "g": [
+    "bolcsodei-tamogatas",
+    "csaladtamogatas",
+    "gyermekellatas",
+    "munkaba-visszateres"
+   ],
+   "n": 2
+  },
+  "group_4fadefa86a": {
+   "d": "2026-12-10",
+   "s": "onos-eso-es-havazas-miatt-figyelmeztetnek-tobb-tersegben-2026-12-10-04-05-00",
+   "t": 1796875500,
+   "h": "Ónos eső és havazás miatt figyelmeztetnek több térségben",
+   "c": "Általános",
+   "g": [
+    "idojaras",
+    "onos-eso",
+    "havazas",
+    "vas-varmegye"
    ],
    "n": 2
   }
@@ -7415,6 +7442,9 @@
   "rekordaron-kelt-el-lady-diana-hires-fekete-ruhaja-2026-12-09-20-41-27": "group_74c72ca358",
   "uj-uzemeltetokhoz-kerul-az-aleli-es-a-bibo-budapest-2026-12-09-20-31-44": "group_1388312379",
   "masfel-metert-emelkedhet-a-duna-budapesten-2026-12-09-20-27-33": "group_ea7e4d3c8b",
-  "lemondott-sipos-imre-koznevelesi-helyettes-allamtitkar-2026-12-09-21-43-40": "group_413f58bf62"
+  "lemondott-sipos-imre-koznevelesi-helyettes-allamtitkar-2026-12-09-21-43-40": "group_413f58bf62",
+  "csutortok-reggel-tobb-helyen-havazhat-hevesben-olvado-horeteg-is-kialakulhat-2026-12-10-04-55-19": "group_3520d28f4a",
+  "havonta-akar-65-ezer-forinttal-segithetik-a-bolcsodei-ellatast-2026-12-10-04-35-00": "group_7e8a0cdeb6",
+  "onos-eso-es-havazas-miatt-figyelmeztetnek-tobb-tersegben-2026-12-10-04-05-00": "group_4fadefa86a"
  }
 }
