@@ -1387,7 +1387,7 @@
     "ugyeszseg",
     "mentok"
    ],
-   "n": 60
+   "n": 61
   },
   "group_a6a1188b9d": {
    "d": "2026-12-06",
@@ -6599,17 +6599,17 @@
   },
   "group_05793af015": {
    "d": "2026-12-10",
-   "s": "egy-dollarra-csokkentette-jensen-huang-alapberet-az-nvidia-2026-12-10-05-34-30",
-   "t": 1796880870,
-   "h": "Egy dollárra csökkentette Jensen Huang alapbérét az Nvidia",
-   "c": "Gazdaság",
+   "s": "egy-dollarra-csokkent-az-nvidia-vezerigazgatojanak-alapbere-2026-12-10-19-06-00",
+   "t": 1796929560,
+   "h": "Egy dollárra csökkent az Nvidia vezérigazgatójának alapbére",
+   "c": "Politika",
    "g": [
     "nvidia",
     "jensen-huang",
-    "chipgyartas",
-    "exportkorlatozas"
+    "chipexport",
+    "mestersseges-intelligencia"
    ],
-   "n": 4
+   "n": 5
   },
   "group_55a9f7adf7": {
    "d": "2026-12-10",
@@ -6641,17 +6641,17 @@
   },
   "group_d4aab48e5d": {
    "d": "2026-12-10",
-   "s": "orban-viktor-kiallt-a-fidesz-tisztviseloket-felsorolo-oldala-mellett-2026-12-10-17-19-00",
-   "t": 1796923140,
-   "h": "Orbán Viktor kiállt a Fidesz tisztviselőket felsoroló oldala mellett",
+   "s": "ujabb-reszletek-derultek-ki-a-fidesz-nevsorairol-es-a-nyomozasrol-2026-12-10-19-18-00",
+   "t": 1796930280,
+   "h": "Újabb részletek derültek ki a Fidesz névsorairól és a nyomozásról",
    "c": "Politika",
    "g": [
     "fidesz",
     "orban-viktor",
     "magyar-peter",
-    "igazsagszolgaltatas"
+    "avh-figyelo"
    ],
-   "n": 33
+   "n": 35
   },
   "group_da3c51cd4d": {
    "d": "2026-12-10",
@@ -6852,17 +6852,17 @@
   },
   "group_792cae92d2": {
    "d": "2026-12-10",
-   "s": "nyomozas-indult-a-fidesz-listazasa-ugyeben-magyar-peter-is-reagalt-2026-12-10-17-08-00",
-   "t": 1796922480,
-   "h": "Nyomozás indult a Fidesz listázása ügyében, Magyar Péter is reagált",
+   "s": "ujabb-jogi-lepesek-es-politikai-vita-a-fidesz-nevsorai-miatt-2026-12-10-19-46-11",
+   "t": 1796931971,
+   "h": "Újabb jogi lépések és politikai vita a Fidesz névsorai miatt",
    "c": "Politika",
    "g": [
     "fidesz",
-    "listazas",
-    "ugyeszseg",
-    "adatvedelem"
+    "magyar-peter",
+    "adatvedelem",
+    "ugyeszseg"
    ],
-   "n": 17
+   "n": 23
   },
   "group_521b8f311e": {
    "d": "2026-12-10",
@@ -7219,17 +7219,18 @@
   },
   "group_7c2c45d4c4": {
    "d": "2026-12-10",
-   "s": "dijemeleseket-tervez-budapest-a-lakbereknel-es-a-kozszolgaltatasoknal-2026-12-10-11-08-00",
-   "t": 1796900880,
-   "h": "Díjemeléseket tervez Budapest a lakbéreknél és a közszolgáltatásoknál",
+   "s": "kozlekedesi-atalakitasokkal-es-dijemelesekkel-sporolna-budapest-2026-12-10-19-28-33",
+   "t": 1796930913,
+   "h": "Közlekedési átalakításokkal és díjemelésekkel spórolna Budapest",
    "c": "Politika",
    "g": [
     "budapest",
-    "lakber",
-    "kozkeztetes",
-    "idosotthon"
+    "bkk",
+    "bkv",
+    "megtakaritas",
+    "kozszolgaltatasok"
    ],
-   "n": 3
+   "n": 4
   },
   "group_4c8e8f5108": {
    "d": "2026-12-10",
@@ -7270,7 +7271,7 @@
     "szolo-utcai-ugy",
     "kdn-p"
    ],
-   "n": 36
+   "n": 37
   },
   "group_566b7f939b": {
    "d": "2026-12-10",
@@ -7330,18 +7331,17 @@
   },
   "group_59cdcabe06": {
    "d": "2026-12-10",
-   "s": "ukran-hirszerzes-40-ezres-hadero-telepiteset-tervezi-oroszorszag-kalinyingradban-2026-12-10-18-19-20",
-   "t": 1796926760,
-   "h": "Ukrán hírszerzés: 40 ezres haderő telepítését tervezi Oroszország Kalinyingrádban",
+   "s": "zelenszkij-szerint-40-ezernel-nagyobb-orosz-haderot-terveznek-kalinyingradba-2026-12-10-19-47-34",
+   "t": 1796932054,
+   "h": "Zelenszkij szerint 40 ezernél nagyobb orosz haderőt terveznek Kalinyingrádba",
    "c": "Politika",
    "g": [
     "kalinyingrad",
     "oroszorszag",
     "ukrajna",
-    "putyin",
-    "katonai-fenyegetes"
+    "katonai-hirszerzes"
    ],
-   "n": 4
+   "n": 6
   },
   "group_8bb0bd6bd9": {
    "d": "2026-12-10",
@@ -7783,17 +7783,17 @@
   },
   "group_cd687674dc": {
    "d": "2026-12-10",
-   "s": "windisch-laszlo-szerint-helyes-volt-az-mnb-alapitvanyok-letrehozasa-2026-12-10-18-04-00",
-   "t": 1796925840,
-   "h": "Windisch László szerint helyes volt az MNB-alapítványok létrehozása",
+   "s": "windisch-laszlo-tovabbra-is-tamogatja-a-jegybanki-alapitvanyok-letrehozasat-2026-12-10-19-53-00",
+   "t": 1796932380,
+   "h": "Windisch László továbbra is támogatja a jegybanki alapítványok létrehozását",
    "c": "Politika",
    "g": [
     "mnb",
-    "allami-szamvevoszek",
-    "jegybanki-alapitvanyok",
-    "windisch-laszlo"
+    "windisch-laszlo",
+    "asz",
+    "jegybanki-alapitvanyok"
    ],
-   "n": 4
+   "n": 6
   },
   "group_7e5aa25b3d": {
    "d": "2026-12-10",
@@ -7839,17 +7839,17 @@
   },
   "group_4b06436b72": {
    "d": "2026-12-10",
-   "s": "jogellenes-adatgyujtes-gyanujat-veti-fel-az-ah-atvilagitasarol-szolo-jelentes-2026-12-10-16-36-08",
-   "t": 1796920568,
-   "h": "Jogellenes adatgyűjtés gyanúját veti fel az AH átvilágításáról szóló jelentés",
+   "s": "uj-reszletek-kerultek-elo-az-ah-vizsgalatarol-a-bizottsagi-ulesen-vitattak-a-bizonyitekokat-2026-12-10-19-02-34",
+   "t": 1796929354,
+   "h": "Új részletek kerültek elő az AH vizsgálatáról, a bizottsági ülésen vitatták a bizonyítékokat",
    "c": "Politika",
    "g": [
-    "alkotmanyvedelmi-hivatal",
     "magyar-peter",
-    "titkosszolgaltatas",
-    "megfigyeles"
+    "alkotmanyvedelmi-hivatal",
+    "nemzetbiztonsag",
+    "tisza-part"
    ],
-   "n": 4
+   "n": 5
   },
   "group_0b3c554913": {
    "d": "2026-12-10",
@@ -7991,7 +7991,7 @@
     "megfigyeles",
     "titkosszolgalat"
    ],
-   "n": 2
+   "n": 3
   },
   "group_fde5d355ad": {
    "d": "2026-12-10",
@@ -8019,6 +8019,48 @@
     "taganrog",
     "drontamadas",
     "atlant-aero"
+   ],
+   "n": 2
+  },
+  "group_2ee63a93b5": {
+   "d": "2026-12-10",
+   "s": "tizenot-magyar-kulkepviseletet-szuntetnek-meg-2026-12-10-19-36-57",
+   "t": 1796931417,
+   "h": "Tizenöt magyar külképviseletet szüntetnek meg",
+   "c": "Politika",
+   "g": [
+    "kulugy",
+    "csad",
+    "kulkepviseletek",
+    "diplomacia"
+   ],
+   "n": 2
+  },
+  "group_f74fc2cac5": {
+   "d": "2026-12-10",
+   "s": "bizonytalan-kiadjak-e-stofa-gyorgyot-oroszorszagbol-2026-12-10-19-43-39",
+   "t": 1796931819,
+   "h": "Bizonytalan, kiadják-e Stofa Györgyöt Oroszországból",
+   "c": "Politika",
+   "g": [
+    "stofa-gyorgy",
+    "oroszorszag",
+    "kiadatas",
+    "magyar-orosz-kapcsolatok"
+   ],
+   "n": 2
+  },
+  "group_31a50f49b7": {
+   "d": "2026-12-10",
+   "s": "magyar-peter-szerint-sulyos-megallapitasokat-tartalmaz-az-ah-vizsgalat-2026-12-10-19-01-53",
+   "t": 1796929313,
+   "h": "Magyar Péter szerint súlyos megállapításokat tartalmaz az AH-vizsgálat",
+   "c": "Politika",
+   "g": [
+    "magyar-peter",
+    "titkosszolgalat",
+    "megfigyeles",
+    "partallam"
    ],
    "n": 2
   }
@@ -9171,6 +9213,16 @@
   "feljelentest-tett-a-tanitanek-az-ah-tuntetesekkel-kapcsolatos-adatgyujtese-miatt-2026-12-10-18-53-32": "group_2f0b514cc7",
   "jogserteseket-tart-fel-az-ah-belso-vizsgalata-magyar-peter-megfigyelesi-ugyeben-2026-12-10-18-36-10": "group_5c76e02664",
   "stockholmban-adtak-at-az-idei-nobel-dijakat-2026-12-10-18-25-00": "group_fde5d355ad",
-  "eltero-adatokat-kozoltek-a-taganrog-elleni-tamadas-aldozatairol-2026-12-10-18-11-37": "group_3349643af6"
+  "eltero-adatokat-kozoltek-a-taganrog-elleni-tamadas-aldozatairol-2026-12-10-18-11-37": "group_3349643af6",
+  "ujabb-reszletek-derultek-ki-a-fidesz-nevsorairol-es-a-nyomozasrol-2026-12-10-19-18-00": "group_d4aab48e5d",
+  "ujabb-jogi-lepesek-es-politikai-vita-a-fidesz-nevsorai-miatt-2026-12-10-19-46-11": "group_792cae92d2",
+  "windisch-laszlo-tovabbra-is-tamogatja-a-jegybanki-alapitvanyok-letrehozasat-2026-12-10-19-53-00": "group_cd687674dc",
+  "zelenszkij-szerint-40-ezernel-nagyobb-orosz-haderot-terveznek-kalinyingradba-2026-12-10-19-47-34": "group_59cdcabe06",
+  "egy-dollarra-csokkent-az-nvidia-vezerigazgatojanak-alapbere-2026-12-10-19-06-00": "group_05793af015",
+  "uj-reszletek-kerultek-elo-az-ah-vizsgalatarol-a-bizottsagi-ulesen-vitattak-a-bizonyitekokat-2026-12-10-19-02-34": "group_4b06436b72",
+  "kozlekedesi-atalakitasokkal-es-dijemelesekkel-sporolna-budapest-2026-12-10-19-28-33": "group_7c2c45d4c4",
+  "tizenot-magyar-kulkepviseletet-szuntetnek-meg-2026-12-10-19-36-57": "group_2ee63a93b5",
+  "bizonytalan-kiadjak-e-stofa-gyorgyot-oroszorszagbol-2026-12-10-19-43-39": "group_f74fc2cac5",
+  "magyar-peter-szerint-sulyos-megallapitasokat-tartalmaz-az-ah-vizsgalat-2026-12-10-19-01-53": "group_31a50f49b7"
  }
 }
