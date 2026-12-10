@@ -3605,62 +3605,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_2d4d2734ef",
-    "tags": [
-      "openai",
-      "chatgpt",
-      "energiafogyasztas",
-      "vizfelhasznalas"
-    ],
-    "fingerprint": "35adaae59139b3a929c6a3e9894eb9d6",
-    "synth_links": [
-      "https://444.hu/2026/12/10/az-openai-elarulta-mennyi-vizet-es-aramot-fogyaszt-egyetlen-chatgpt-s-lekerdezes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "https://telex.hu/techtud/2026/12/10/az-openai-elarulta-mennyi-vizet-fogyaszt-egy-lekerdezes-a-chatgpt-n",
-      "https://transtelex.ro/techtud/2026/12/10/az-openai-elarulta-mennyi-vizet-fogyaszt-egy-lekerdezes-a-chatgpt-n",
-      "https://www.portfolio.hu/gazdasag/20261210/feny-derult-az-igazsagra-ennyi-vizet-fogyaszt-egyetlen-chatgpt-nek-kuldott-kerdes-882686"
-    ],
-    "category": "Általános",
-    "image": "https://assets.telex.hu/images/20261210/1796885173-temp-1ef43uioc176fbfablj_cimlap-normal.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 5,
-    "sources": [
-      {
-        "source": "Portfolio - Gazdaság",
-        "title": "Fény derült az igazságra: ennyi vizet fogyaszt egyetlen ChatGPT-nek küldött kérdés",
-        "link": "https://www.portfolio.hu/gazdasag/20261210/feny-derult-az-igazsagra-ennyi-vizet-fogyaszt-egyetlen-chatgpt-nek-kuldott-kerdes-882686"
-      },
-      {
-        "source": "444.hu",
-        "title": "Az OpenAI elárulta, mennyi vizet és áramot fogyaszt egyetlen ChatGPT-s lekérdezés",
-        "link": "https://444.hu/2026/12/10/az-openai-elarulta-mennyi-vizet-es-aramot-fogyaszt-egyetlen-chatgpt-s-lekerdezes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-      },
-      {
-        "source": "Telex - Belföld",
-        "title": "Az OpenAI elárulta, mennyi vizet és áramot fogyaszt egy lekérdezés a ChatGPT-n",
-        "link": "https://telex.hu/techtud/2026/12/10/az-openai-elarulta-mennyi-vizet-fogyaszt-egy-lekerdezes-a-chatgpt-n"
-      },
-      {
-        "source": "Transtelex",
-        "title": "Az OpenAI elárulta, mennyi vizet és áramot fogyaszt egy lekérdezés a ChatGPT-n",
-        "link": "https://transtelex.ro/techtud/2026/12/10/az-openai-elarulta-mennyi-vizet-fogyaszt-egy-lekerdezes-a-chatgpt-n"
-      },
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "Kiderült, mennyi vizet és áramot használ a ChatGPT egyetlen üzenethez",
-        "link": "https://24.hu/tech/2026/12/10/chatgpt-vizfogyasztas-aramfogyasztas-openai/"
-      }
-    ],
-    "published_at": 1796888280,
-    "title_hu": "Az OpenAI közzétette a ChatGPT-lekérdezések energia- és vízigényét",
-    "lead_hu": "Az OpenAI első részletes tanulmánya szerint egy ChatGPT-lekérdezés átlagosan 2,9 wattóra villamos energiát igényel. A közvetlen adatközponti vízfelhasználás mellett a tanulmány az áramtermelés vízigényét is számításba veszi.",
-    "content_hu": "• **Átlagosan 2,9 wattóra áram** jut egy lekérdezésre, de a fogyasztás a feladat összetettségétől függ: egy kód átdolgozása több energiát igényelhet, mint egy egyszerű kérdés megválaszolása.\n\n• **Közel 1 milliliter közvetlen vízfelhasználás** kapcsolódik egy lekérdezéshez az adatközpontban. Az amerikai létesítmények áramellátásához további 11 milliliter víz szükséges az OpenAI közlése szerint.\n\n• **A tanulmány az áramtermelés vízigényét is feltünteti**, így az adatközpontok közvetlen vízhasználata mellett a működésükhöz szükséges energia előállítását is figyelembe veszi.\n\n• **Az adatközpontok erőforrásigénye vitákat vált ki**: az energia- és vízfogyasztás, a növekvő költségek és a mesterséges intelligencia környezeti hatása miatt is aggályok merülnek fel.\n\n• **Más szolgáltatókról kevés összehasonlítható adat érhető el**: a Google korábban becslést közölt a Gemini szöveges lekérdezéseinek energiaigényéről, az Anthropic pedig nem tett közzé hasonló adatokat.",
-    "importance_score": 65.0,
-    "top_rank": 32,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_676e260641",
     "tags": [
       "altalanos"
@@ -3706,7 +3650,7 @@
     "lead_hu": "Baleset történt szerda délután Kölesd határában....",
     "content_hu": "Baleset történt szerda délután Kölesd határában.",
     "importance_score": 65.0,
-    "top_rank": 33,
+    "top_rank": 32,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3768,7 +3712,7 @@
     "lead_hu": "December 8-án, kedden délután személyautó és Szarvas felé tartó vonat ütközött a mezőtúri Földvári úti vasúti átjáróban. Az autó egyik utasa meghalt, a súlyosan sérült sofőrt kórházba vitték; a vonaton utazók közül senki sem sérült meg.",
     "content_hu": "• **A baleset helyszíne** Az ütközés a 4628-as út 27. kilométerénél, a Földvári úti vasúti átjáróban történt. A Mezőtúrról Szarvas felé haladó személyvonat egy eddig tisztázatlan okból a sínekre hajtó autóval karambolozott.\n\n• **Halálos áldozat és súlyos sérült** Az autó két utasa beszorult a roncsba. A mezőtúri és szarvasi tűzoltók, valamint a megyei katasztrófavédelmi műveleti szolgálat is részt vett a mentésben; a tűzoltók feszítővágóval, illetve a tető eltávolításával fértek hozzájuk. Az egyik utas a helyszínen meghalt, a sofőrt súlyos sérülésekkel vitték kórházba. Mentőhelikopter is érkezett.\n\n• **A vonat utasai sértetlenek maradtak** A szerelvényen 25-en utaztak, közülük senki nem sérült meg.\n\n• **Lezárt átjáró és pótlóbuszok** A Földvári úti átjárót a mentés és a helyszínelés idejére teljes szélességében lezárták, a vasúti forgalmat pedig pótlóbuszokkal helyettesítették. A rendőrség vizsgálja a baleset körülményeit.",
     "importance_score": 65.0,
-    "top_rank": 34,
+    "top_rank": 33,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3830,7 +3774,7 @@
     "lead_hu": "A Flextronics 550 dolgozó elbocsátásával számol sárvári telephelyén, ahol a közelmúltban még 1200-nál is többen dolgoztak. A szerdán elindult egyeztetések első napján nem tárgyaltak a leépítés pontos mértékéről; a változás 2027 első negyedévében valósulhat meg.",
     "content_hu": "• **A leépítés nagysága** A sárvári gyárban 550 állás szűnhet meg. A telephelyen nemrég még több mint 1200 munkavállaló dolgozott, így a tervezett csökkentés az állomány közel felét érintheti.\n\n• **Munkaügyi egyeztetés kezdődött** Szerdán a vállalat vezetése és az üzemi tanács konzultációt indított, amelybe a Vasas Szakszervezeti Szövetség is bekapcsolódott. Az első alkalommal nem vették napirendre a létszámcsökkentés konkrét mértékét.\n\n• **A gyár működése folytatódhat** László Zoltán szakszervezeti elnök tájékoztatása szerint a sárvári üzem bezárását nem tervezik, a létszámot az új gyártási feladatokhoz igazítanák. Strompová Viktória közlése alapján a kávéfőzők gyártását orvostechnikai eszközök előállítása válthatja fel.\n\n• **December 1-jén jelentették be a leépítést** A munkaügyi hivatalhoz ezen a napon érkezett bejelentés az 550 fős csökkentésről. A változás a Flex saját alkalmazottait is érinti, nem csupán a korábban foglalkoztatott kölcsönzött munkaerőt.\n\n• **2027 elejére várják a változást** A szakszervezeti elnök szerint az elbocsátásokra 2027 első negyedévében kerülhet sor.\n\n• **A dolgozók érdekeinek védelme** A szakszervezet egyeztetésekkel, jogi tanácsadással és szükség esetén nyomásgyakorlással igyekszik elérni, hogy a távozók megkapják járandóságaikat, és kedvező feltételekkel válhassanak meg a munkahelyüktől.",
     "importance_score": 60.0,
-    "top_rank": 35,
+    "top_rank": 34,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3893,6 +3837,62 @@
     "lead_hu": "Három személyautó karambolozott december 9-én, szerda délután Szekszárd Rákóczi utcájában. Az ütközés után az egyik jármű lángra kapott, az érintett útszakaszt a beavatkozás idejére lezárták.",
     "content_hu": "• **Három autó ütközött össze** szerda délután a szekszárdi Rákóczi utcában.\n\n• **Az egyik jármű kigyulladt**, a helyi hivatásos tűzoltók vízsugárral eloltották a tüzet.\n\n• **Teljes útzárat rendeltek el** az érintett útszakaszon a mentési és oltási munkálatok idejére.",
     "importance_score": 60.0,
+    "top_rank": 35,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_2d4d2734ef",
+    "tags": [
+      "openai",
+      "chatgpt",
+      "energiafogyasztas",
+      "vizfelhasznalas"
+    ],
+    "fingerprint": "35adaae59139b3a929c6a3e9894eb9d6",
+    "synth_links": [
+      "https://444.hu/2026/12/10/az-openai-elarulta-mennyi-vizet-es-aramot-fogyaszt-egyetlen-chatgpt-s-lekerdezes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "https://telex.hu/techtud/2026/12/10/az-openai-elarulta-mennyi-vizet-fogyaszt-egy-lekerdezes-a-chatgpt-n",
+      "https://transtelex.ro/techtud/2026/12/10/az-openai-elarulta-mennyi-vizet-fogyaszt-egy-lekerdezes-a-chatgpt-n",
+      "https://www.portfolio.hu/gazdasag/20261210/feny-derult-az-igazsagra-ennyi-vizet-fogyaszt-egyetlen-chatgpt-nek-kuldott-kerdes-882686"
+    ],
+    "category": "Általános",
+    "image": "https://assets.telex.hu/images/20261210/1796885173-temp-1ef43uioc176fbfablj_cimlap-normal.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 5,
+    "sources": [
+      {
+        "source": "Portfolio - Gazdaság",
+        "title": "Fény derült az igazságra: ennyi vizet fogyaszt egyetlen ChatGPT-nek küldött kérdés",
+        "link": "https://www.portfolio.hu/gazdasag/20261210/feny-derult-az-igazsagra-ennyi-vizet-fogyaszt-egyetlen-chatgpt-nek-kuldott-kerdes-882686"
+      },
+      {
+        "source": "444.hu",
+        "title": "Az OpenAI elárulta, mennyi vizet és áramot fogyaszt egyetlen ChatGPT-s lekérdezés",
+        "link": "https://444.hu/2026/12/10/az-openai-elarulta-mennyi-vizet-es-aramot-fogyaszt-egyetlen-chatgpt-s-lekerdezes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+      },
+      {
+        "source": "Telex - Belföld",
+        "title": "Az OpenAI elárulta, mennyi vizet és áramot fogyaszt egy lekérdezés a ChatGPT-n",
+        "link": "https://telex.hu/techtud/2026/12/10/az-openai-elarulta-mennyi-vizet-fogyaszt-egy-lekerdezes-a-chatgpt-n"
+      },
+      {
+        "source": "Transtelex",
+        "title": "Az OpenAI elárulta, mennyi vizet és áramot fogyaszt egy lekérdezés a ChatGPT-n",
+        "link": "https://transtelex.ro/techtud/2026/12/10/az-openai-elarulta-mennyi-vizet-fogyaszt-egy-lekerdezes-a-chatgpt-n"
+      },
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Kiderült, mennyi vizet és áramot használ a ChatGPT egyetlen üzenethez",
+        "link": "https://24.hu/tech/2026/12/10/chatgpt-vizfogyasztas-aramfogyasztas-openai/"
+      }
+    ],
+    "published_at": 1796888280,
+    "title_hu": "Az OpenAI közzétette a ChatGPT-lekérdezések energia- és vízigényét",
+    "lead_hu": "Az OpenAI első részletes tanulmánya szerint egy ChatGPT-lekérdezés átlagosan 2,9 wattóra villamos energiát igényel. A közvetlen adatközponti vízfelhasználás mellett a tanulmány az áramtermelés vízigényét is számításba veszi.",
+    "content_hu": "• **Átlagosan 2,9 wattóra áram** jut egy lekérdezésre, de a fogyasztás a feladat összetettségétől függ: egy kód átdolgozása több energiát igényelhet, mint egy egyszerű kérdés megválaszolása.\n\n• **Közel 1 milliliter közvetlen vízfelhasználás** kapcsolódik egy lekérdezéshez az adatközpontban. Az amerikai létesítmények áramellátásához további 11 milliliter víz szükséges az OpenAI közlése szerint.\n\n• **A tanulmány az áramtermelés vízigényét is feltünteti**, így az adatközpontok közvetlen vízhasználata mellett a működésükhöz szükséges energia előállítását is figyelembe veszi.\n\n• **Az adatközpontok erőforrásigénye vitákat vált ki**: az energia- és vízfogyasztás, a növekvő költségek és a mesterséges intelligencia környezeti hatása miatt is aggályok merülnek fel.\n\n• **Más szolgáltatókról kevés összehasonlítható adat érhető el**: a Google korábban becslést közölt a Gemini szöveges lekérdezéseinek energiaigényéről, az Anthropic pedig nem tett közzé hasonló adatokat.",
+    "importance_score": 58.0,
     "top_rank": 36,
     "is_top_hero": false,
     "is_top_list": true
@@ -4902,6 +4902,51 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_ea9bf403a9",
+    "tags": [
+      "budapesti-eromu",
+      "habony-arpad",
+      "chp-energia",
+      "veolia",
+      "energetika"
+    ],
+    "fingerprint": "8a93fb216b78df815d4e1536d3eb48b1",
+    "synth_links": [
+      "https://444.hu/2026/12/10/tizmilliardokert-dolgoztak-be-habony-arpadek-a-tulajdonukban-allo-budapesti-eromunek?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "https://hvg.hu/gazdasag/20261210_habony-arpad-budapesti-eromu-szerzodes-veolia"
+    ],
+    "category": "Gazdaság",
+    "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/ace906e9-0a38-4aba-a165-2bc3166230bc.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 3,
+    "sources": [
+      {
+        "source": "HVG - Gazdaság",
+        "title": "Tízmilliárdokért dolgoztak be Habony Árpádék a Budapesti Erőműnek",
+        "link": "https://hvg.hu/gazdasag/20261210_habony-arpad-budapesti-eromu-szerzodes-veolia"
+      },
+      {
+        "source": "444.hu",
+        "title": "Tízmilliárdokért dolgoztak be Habony Árpádék a tulajdonukban álló Budapesti Erőműnek",
+        "link": "https://444.hu/2026/12/10/tizmilliardokert-dolgoztak-be-habony-arpadek-a-tulajdonukban-allo-budapesti-eromunek?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+      },
+      {
+        "source": "Index - Címlap",
+        "title": "Tízmilliárdokért dolgozott be Habony Árpád cége a Budapesti Erőműnek",
+        "link": "https://index.hu/belfold/2026/12/10/mekh-veolia-habony-arpad-szabalytalansag/"
+      }
+    ],
+    "published_at": 1796889315,
+    "title_hu": "Több tízmilliárdos szolgáltatási díjakat könyvelt el a Budapesti Erőmű",
+    "lead_hu": "A Budapesti Erőmű 2023-ban kötött szolgáltatási megállapodást többségi tulajdonosával, a CHP Energia Zrt.-vel, amely Habony Árpád és Tombor András érdekeltsége. Sajtóértesülések szerint a szerződéshez kapcsolódó összegek jelentősen emelkedtek, miközben szabálytalanságra utaló jelzést is kaptak az érintett szervezetek.",
+    "content_hu": "• **A megállapodás kezdete** A Budapesti Erőmű és többségi tulajdonosa, a CHP Energia Zrt. 2023. március 1-jétől szolgáltatási szerződés alapján működött együtt. A CHP energia- és kapacitásértékesítési, valamint tüzelőanyag-beszerzéshez kapcsolódó adminisztratív feladatokat látott el.\n\n• **A könyvelésben szereplő összegek** A beszámolókban a szolgáltatások értéke 2023-ban 8,1 milliárd, 2024-ben 14,49 milliárd, 2025-ben pedig 29,65 milliárd forintként jelent meg.\n\n• **A költségek alakulása** A Budapesti Erőmű igénybe vett szolgáltatásainak díja a 2022-es, valamivel 2 milliárd forint feletti szintről 2025-re 33,197 milliárd forintra nőtt. A beszámolók alapján a feladatok kiszervezése nem eredményezett költségcsökkenést, miközben az erőmű bevétele folyamatosan apadt.\n\n• **Szabálytalansági jelzés** A sajtó birtokába került dokumentum alapján a Magyar Energetikai és Közmű-szabályozási Hivatal, a Veolia és a Budapesti Erőmű könyvvizsgálója, a Deloitte is kapott szabálytalanságra utaló jelzést a konstrukcióval kapcsolatban.\n\n• **A tulajdonosi háttér** A CHP Energia Zrt. Habony Árpád és Tombor András érdekeltsége. A 24.hu korábbi értesülése szerint a két üzletember fejenként mintegy 11 milliárd forintért szállhat ki a Veolia magyarországi leányvállalataiból.",
+    "importance_score": 45.0,
+    "top_rank": 57,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_f03117972a",
     "tags": [
       "christian-eriksen",
@@ -4947,7 +4992,7 @@
     "lead_hu": "A 151-szeres dán válogatott Christian Eriksen bejelentette, hogy visszavonul a profi labdarúgástól. A döntését azután hozta meg, hogy pályafutása során kétszer is összeesett válogatott mérkőzésen.",
     "content_hu": "• **Visszavonulás** Eriksen közösségi médiában közzétett videóban jelentette be, hogy befejezi profi labdarúgó-karrierjét.\n\n• **Egészségügyi előzmények** A dán játékos 2021-ben, a Finnország elleni Európa-bajnoki mérkőzésen esett össze, majd újraélesztették és beültetett defibrillátort kapott. Később, egy Ukrajna elleni barátságos találkozón ismét rosszul lett, ekkor a beültetett eszköz lépett működésbe.\n\n• **Saját elhatározás** Eriksen elmondása szerint sem orvos, sem más nem kérte a visszavonulásra; a második rosszullét után jutott arra, hogy mentálisan készen áll a pályafutása lezárására.\n\n• **Klub- és válogatottkarrier** A 151 válogatottságig jutó középpályás az Ajaxban, a Tottenham Hotspurben, a Brentfordban, a Manchester Unitedben, az Internazionaléban és a Wolfsburgban is játszott. Utolsó klubjával, a Wolfsburggal szeptemberben váltak el útjaik.",
     "importance_score": 45.0,
-    "top_rank": 57,
+    "top_rank": 58,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4986,7 +5031,47 @@
     "lead_hu": "Robert Pattinson a Dűne harmadik részének londoni premierjén beszélt arról, hogy ő alakítja a következő James Bondot. A színész elmondása szerint mindössze húsz perccel a hivatalos bejelentés előtt tudta meg, hogy megkapta a szerepet.",
     "content_hu": "• **Húsz perccel korábban kapott értesítést** Pattinson arról, hogy ő lesz a következő 007-es ügynök; a nyilvános bejelentést vezetés közben, egy kijelzőn látta meg.\n\n• **A szerep még nem vált számára teljesen valóságossá** – mondta a Reutersnek. Hozzátette, hogy Batman megformálásának tényét sem dolgozta fel teljesen, noha már évek óta játssza a karaktert.\n\n• **A Bond-szerepet november 16-án jelentették be.** A 40 éves Pattinson Daniel Craiget követi a szerepben, és a hetedik színész lesz, aki a mozifilmekben eljátssza a brit titkosügynököt.\n\n• **Pattinson a Dűne harmadik részében is szerepel**, Scytale karakterét alakítja. A londoni bemutatón a közösségi médiában terjedő, új szerepeivel kapcsolatos mémekre is reagált, tréfásan kisebb munkáknak nevezve az elvállalt feladatokat.",
     "importance_score": 40.0,
-    "top_rank": 58,
+    "top_rank": 59,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_edebde9e85",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.beol.hu/2026/12/sKlBJrYhm5F-mf8KQt2ezRHmprSjf2Cnbw6fs_PUAzs/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1iZW9sL2ltYWdlcy8yMDI2LzEyLzA5LzllNzY1M2NmMTA5ZmUwMzRiOTMzMDRlZjMxNDc3YTYxYjA1MjdlMGUzMjUxZGY4Y2I4NzNmMGE5NzY3NjM1ZWE.jpg",
+    "is_synthesized": false,
+    "sources_count": 4,
+    "sources": [
+      {
+        "source": "BEOL (Békés)",
+        "title": "Megérkezett a Mikulás, ünnepi díszbe öltözött Újkígyós",
+        "link": "https://www.beol.hu/helyi-kozelet/2026/12/mikulas-karacsonyfa-diszites-ujkigyos?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "Femina",
+        "title": "Szoboszlai Dominik totyogós kislányával ment karácsonyfát vásárolni: ez a december legcukibb fotója",
+        "link": "https://femina.hu/karacsony/szoboszlai-dominik-kislanya-karacsonyfa-vasarlas-foto/"
+      },
+      {
+        "source": "Hír TV",
+        "title": "Ünnepi csoda Kaposváron: ajándékokkal lepték meg a rászoruló családok gyermekeit",
+        "link": "https://hirtv.origo.hu/hirtvszines/2026/12/unnepi-csoda-kaposvaron-ajandekokkal-leptek-meg-a-raszorulo-csaladok-gyermekeit"
+      },
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Ajándéktippek minden családtagodnak",
+        "link": "https://24.hu/kozelet/2026/12/10/ajandektippek-minden-csaladtagodnak/"
+      }
+    ],
+    "published_at": 1796849100,
+    "title_hu": "Megérkezett a Mikulás, ünnepi díszbe öltözött Újkígyós",
+    "lead_hu": "Személyesen fogadta a gyermekeket a Mikulás....",
+    "content_hu": "Személyesen fogadta a gyermekeket a Mikulás.",
+    "importance_score": 40.0,
+    "top_rank": 60,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5036,7 +5121,7 @@
     "lead_hu": "A brit ügyészség négy rendbeli, egy 15 éves lányt érintő, 2012-es szexuális bűncselekménnyel vádolja Andrew Tate-et. Az influencer és testvére, Tristan az Egyesült Államokban van őrizetben; kiadatásuk ügyében január 14-én tartanak meghallgatást.",
     "content_hu": "• **Újabb vádpontok** A brit ügyészség szerint Andrew Tate 2012-ben négy alkalommal követett el szexuális bűncselekményt egy 15 éves lánnyal szemben.\n\n• **Kiadatási eljárás** Andrew és Tristan Tate Floridában van őrizetben, és ellenzik, hogy az Egyesült Királyságba szállítsák őket. A kiadatásukról január 14-én tartanak meghallgatást.\n\n• **Korábbi vádak** A brit hatóságok Andrew Tate ellen összesen 42 vádpontot sorakoztattak fel; a testvérek tagadják, hogy bűncselekményeket követtek volna el.",
     "importance_score": 40.0,
-    "top_rank": 59,
+    "top_rank": 61,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5087,7 +5172,7 @@
     "lead_hu": "A Paksi Atomerőmű 4-es blokkjának teljesítménye december 8-án este egy gépészeti berendezés hibája miatt 160 megawattal csökkent, majd december 9-én reggel ismét elérte a névleges szintet. Az eset nem járt nukleáris biztonsági kockázattal vagy környezeti hatással; az erőmű másik három blokkjából kettő nem névleges teljesítményen üzemelt.",
     "content_hu": "• **Teljesítménycsökkenés:** A 4-es blokk 2026. december 8-án 18:49-kor automatikus védelmi működés nyomán 160 megawattal visszavette a teljesítményét.\n\n• **A hiba körülményei:** A visszaterhelés hátterében egy gépészeti berendezés meghibásodása állt; a hiba kivizsgálását az üzemeltető megkezdte. Az esemény nem veszélyeztette a nukleáris biztonságot, és nem volt környezeti hatása.\n\n• **A 4-es blokk helyreállása:** Az egység december 9-én reggel, 05:58-tól ismét névleges teljesítményen működött.\n\n• **A többi blokk állapota:** A december 9-i adatok szerint az 1-es blokk szintén névleges teljesítményen üzemelt. A 2-es blokk főjavítás miatt állt, a 3-as pedig egy terven felüli karbantartás részeként végzett kondenzátortisztítás idején névleges teljesítményének felén termelt.",
     "importance_score": 40.0,
-    "top_rank": 60,
+    "top_rank": 62,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5138,7 +5223,7 @@
     "lead_hu": "December 8-tól Bánhidy Ferenc, a Semmelweis Egyetem általános rektorhelyettese irányítja a rektori feladatokat. Merkely Bélát a fenntartó alapítvány kuratóriuma a feltételezett munkajogi kötelezettségszegések vizsgálatának idejére mentesítette e feladatok alól.",
     "content_hu": "• **Bánhidy Ferenc veszi át a rektori teendőket**: Az egyetem szülész-nőgyógyász professzora és általános rektorhelyettese 2015 óta tölti be jelenlegi tisztségét.\n\n• **Merkely Béla feladatainak átadásáról a kuratórium döntött**: A Nemzeti Egészségügyi és Orvosképzésért Alapítvány testülete december 8-án, egy vizsgálat időtartamára mentesítette őt a rektori vezetői teendők alól.\n\n• **Munkajogi kötelezettségszegés gyanúját vizsgálják**: Az intézmény közlése szerint a fenntartó kuratóriuma rendelte el az eljárást; a vizsgálat lezárultáig Merkelyt a rektori feladatokhoz kapcsolódó munkavégzés alól is felmentették.\n\n• **Az egyetem működése a tájékoztatás szerint folyamatos marad**: A betegellátás, az oktatás, a vizsgák és a kutatómunka a tervek szerint folytatódik.\n\n• **Merkely korábban 2027. január 1-jével tervezte távozását**: A mostani intézkedés előtt már bejelentette, hogy lemond rektori megbízatásáról.",
     "importance_score": 40.0,
-    "top_rank": 61,
+    "top_rank": 63,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5188,7 +5273,7 @@
     "lead_hu": "Az Országos Onkológiai Intézet elismerte, hogy egy március 31-i műtét után egy 22 centiméteres fogó maradt egy beteg testében. Az eszközt 108 nappal később távolították el; az intézet bocsánatot kért és belső vizsgálatot indított.",
     "content_hu": "• **A műtét után a betegben maradt az eszköz** – A Heves vármegyei férfinél daganatos betegséget kezeltek, majd 2026. március 31-én újabb hasi műtétet végeztek rajta az Országos Onkológiai Intézetben. A 22 centiméteres fogó a beavatkozás után a testében maradt.\n\n• **108 nappal később távolították el** – A férfi erős fájdalomról és a bordaíve alatti keménységről számolt be. Elmondása szerint több alkalommal is segítséget kért, de nem végeztek rajta képalkotó vizsgálatot. Később egy fémeszköz vált láthatóvá a hasfalán keresztül.\n\n• **Az intézet elismerte a történteket** – Az Országos Onkológiai Intézet közölte, hogy műtét után eszköz maradt a beteg hasában, és bocsánatot kért. Belső vizsgálatot indítottak, az esetet rendszerszintű hibaként kezelték, és szigorították a műtői munkavégzés szabályait.\n\n• **A fenntartó nem kapott tájékoztatást** – Az Országos Kórházi Főigazgatóság a sajtó megkeresésére azt jelezte, hogy korábban nem értesült az esetről. A beteg kártérítést követel az intézettől és az egri Markhot Ferenc Kórháztól is.",
     "importance_score": 40.0,
-    "top_rank": 62,
+    "top_rank": 64,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5238,7 +5323,7 @@
     "lead_hu": "Az Anthropic szigorította több mesterségesintelligencia-modellje védelmi intézkedéseit, hogy nehezítse a digitális rendszerek feltörését célzó felhasználást. A lépés a kriptográfiai képességek gyors fejlődése és az internetes titkosításokkal kapcsolatos aggodalmak közepette érkezett.",
     "content_hu": "• **Modellek és védelem** Az Anthropic a Fable 5.2, az Opus 5.5 és a Mythos 5.2 modellek kiberbiztonsági korlátozásait bővítette, és a használati szabályzatát is frissítette.\n\n• **A korlátozás célja** A cég intézkedései azt hivatottak megakadályozni, hogy a Claude segítségével a digitális infrastruktúrát védő titkosítások feltörésére alkalmas módszereket dolgozzanak ki.\n\n• **Fejlődő képességek** Sam McCandlish, az Anthropic társalapítója szerint a mesterséges intelligencia matematikai és kriptográfiai képességei gyorsan fejlődnek, ezért a biztonsági intézkedéseknek is lépést kell tartaniuk.\n\n• **Kockázatok és figyelmeztetések** Brad Smith, a Microsoft elnöke a BBC-nek arról beszélt, hogy szabályozás nélkül az MI 2027-ben akár egy város vízellátását célzó kibertámadásban is szerepet kaphat. Az amerikai Nemzetbiztonsági Ügynökség szintén felhívta a figyelmet a digitális rendszereket fenyegető veszélyekre.",
     "importance_score": 40.0,
-    "top_rank": 63,
+    "top_rank": 65,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5289,7 +5374,7 @@
     "lead_hu": "Lannert Judit oktatási és gyermekügyi miniszter szerdán azt közölte, hogy az MCC-ben tanuló tehetségek képzését a szükséges oktatói és szervezeti háttérrel fenntartják. A politikai célúként értékelt tevékenységek közpénzből történő támogatását megszüntetik, az alapítvány átvilágítása pedig folytatódik.",
     "content_hu": "• **A képzések folytatódnak:** Lannert bejelentése szerint az MCC-s fiatalok tehetséggondozását a szükséges szervezeti háttérrel és oktatói létszámmal viszik tovább.\n\n• **A politikai célú tevékenységek finanszírozása megszűnik:** A miniszter közlése alapján a politikai kifizetőhelyként jellemzett működésre nem fordítanak tovább közpénzt.\n\n• **Folytatják az átvilágítást:** Lannert azt írta, hogy az MCC működésének vizsgálata tovább tart.\n\n• **485 milliárd forintról számolt be:** A miniszter szerint az Orbán-kormány ekkora közvagyont juttatott az MCC-hez tehetséggondozás címén, és az alapítvány vezetőinek döntéseit bírálta.",
     "importance_score": 40.0,
-    "top_rank": 64,
+    "top_rank": 66,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5334,7 +5419,7 @@
     "lead_hu": "Az Nvidia vezérigazgatója, Jensen Huang visszatért a vállalat élére, de korábbi 1,5 millió dolláros éves alapbére helyett mostantól egy dollárt kap. A cég közlése szerint 2028-ig nem részesül készpénzes ösztönzőkben, és újabb részvényjuttatást sem kap.",
     "content_hu": "• **Egy dolláros éves alapbér** Az Nvidia a vezérigazgatói posztra való visszatérése után csökkentette Jensen Huang alapfizetését a korábbi 1,5 millió dollárról egy dollárra.\n\n• **Elmaradó juttatások 2028-ig** A vállalat SEC-beadványa szerint Huang 2028-ig nem kap készpénzes ösztönzőt vagy újabb részvényjuttatást. Lemondásakor 189 millió dollár értékű részvényjuttatástól esett el.\n\n• **Exportkorlátozások miatti kockázat** Az Nvidia arra figyelmeztette befektetőit, hogy az amerikai exportkorlátozások esetleges megsértése miatt jelentős bírságokkal nézhet szembe.\n\n• **Emelkedő részvényárfolyam** A bejelentést követő éjszakai kereskedésben a vállalat részvényei hozzávetőleg egy százalékkal drágultak.",
     "importance_score": 38.0,
-    "top_rank": 65,
+    "top_rank": 67,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5364,7 +5449,7 @@
     "lead_hu": "10 ezer dollárért vállalta a fuvart. The post Ecuadorból, fogászati készüléknek álcázva akart hat kiló kokaint becsempészni egy nyugdíjas Ferihegyen first appeared on 24.hu.",
     "content_hu": "10 ezer dollárért vállalta a fuvart. The post Ecuadorból, fogászati készüléknek álcázva akart hat kiló kokaint becsempészni egy nyugdíjas Ferihegyen first appeared on 24.hu.",
     "importance_score": 35.0,
-    "top_rank": 66,
+    "top_rank": 68,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5403,7 +5488,7 @@
     "lead_hu": "Bemutatták az 1987-es sci-fi-paródia folytatásának első kedvcsinálóját, amelyben több régi szereplő is feltűnik. Az új film premierjét 2027. április 23-ra tűzték ki.",
     "content_hu": "• **Új előzetes** Szerdán tették közzé az Űrgolyhók második részének első videós kedvcsinálóját, csaknem négy évtizeddel az eredeti film után.\n\n• **Visszatérő színészek** A szereplők között látható Mel Brooks, Rick Moranis és Bill Pullman; az előzetesben George Wyner és Daphne Zuniga is felbukkan.\n\n• **Filmes utalások** A folytatás a Star Wars mellett a Dűnét és az Avatart is parodizálja.\n\n• **Új szereplők és premier** Josh Gad kapta a főszerepet, a további új szereplők között Keke Palmer, Anthony Carrigan és Lewis Pullman szerepel. A bemutató tervezett dátuma 2027. április 23.",
     "importance_score": 35.0,
-    "top_rank": 67,
+    "top_rank": 69,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5442,7 +5527,7 @@
     "lead_hu": "A Twin Peaks univerzumában játszódó videójátékot fejleszt az Observer Interactive David Lynch örököseinek közreműködésével, Mark Frost jóváhagyásával. A retró megjelenésű alkotásban Dale Cooper ügynököt irányíthatják a játékosok, a megjelenés időpontja egyelőre nem ismert.",
     "content_hu": "• **Az Observer Interactive fejlesztése** a Twin Peaks világát ülteti át videójátékba; a projektet David Lynch örökösei támogatják, Mark Frost pedig jóváhagyta.\n\n• **Dale Cooper története** a sorozat második és harmadik évada közötti időszakban játszódik. A főhős a Fekete Barlangból próbál kijutni, miközben Laura Palmer halálának körülményeit is vizsgálja.\n\n• **Nyomozás és túlélőhorror** alkotja a játékmenet alapját: a játékosok helyszíneket kutathatnak át, nyomokat gyűjthetnek és gyanúsítottakat kérdezhetnek ki. A tervek szerint legalább harminc, a sorozatból ismert szereplő jelenik meg.\n\n• **Retró, izometrikus látványvilágot** ígérnek a készítők, a játék pedig PC-re, PlayStation 5-re, Xbox Series X/S-re és Switch 2-re is megjelenik. A pontos dátumot még nem jelentették be.",
     "importance_score": 35.0,
-    "top_rank": 68,
+    "top_rank": 70,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5481,7 +5566,7 @@
     "lead_hu": "A K&H Bank nevében olyan megtévesztő e-mailek terjednek, amelyek szerint hiba történt az ügyféladatokkal, ezért nem érkeznek meg az átutalások. A csalók egy levélben küldött linkre irányítják a címzetteket, a bank pedig arra kéri őket, hogy ne adják meg ott személyes vagy pénzügyi adataikat.",
     "content_hu": "• **A csalás módszere:** Az üzenetek azt állítják, hogy az ügyfél adatainak hibája miatt nem dolgozhatók fel a beérkező átutalások, és egy hivatkozáson keresztüli bejelentkezést, illetve adatfrissítést sürgetnek.\n\n• **Felismerhető jelek:** A levél a bank arculati elemeit is használhatja, és akár gondosan megfogalmazottnak tűnhet. Gyanúra adhat okot a sürgetés, a fiók korlátozásával való fenyegetés, valamint az, ha a feladó címe nem egyezik a bank hivatalos elérhetőségével.\n\n• **A bank figyelmeztetése:** A K&H nem kér e-mailben ügyfélazonosítót, és nem kéri, hogy az ügyfelek a levélben található linken lépjenek be az e-bankba.\n\n• **Javasolt teendő:** Gyanús üzenet linkjét ne nyissák meg, és azon keresztül ne adjanak meg adatokat. Kétség esetén a bank hivatalos weboldalán vagy alkalmazásában ellenőrizzék az értesítést; a gyanús levelek az [email protected] címen jelenthetők.",
     "importance_score": 35.0,
-    "top_rank": 69,
+    "top_rank": 71,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5511,7 +5596,7 @@
     "lead_hu": "Télen jóval több időt töltünk a négy fal között, ezért ilyenkor különösen feltűnő, ha huzatos az ablak, hideg a padló vagy már délután is sötét van a nappaliban.",
     "content_hu": "Télen jóval több időt töltünk a négy fal között, ezért ilyenkor különösen feltűnő, ha huzatos az ablak, hideg a padló vagy már délután is sötét van a nappaliban.",
     "importance_score": 35.0,
-    "top_rank": 70,
+    "top_rank": 72,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5550,7 +5635,7 @@
     "lead_hu": "Pósfai Gábor közlése szerint május óta 1551 korábban leszerelt rendvédelmi dolgozó jelezte, hogy visszatérne az állományba. Közülük 496 ember kinevezése már megtörtént vagy jóváhagyásra került, 243 jelentkező ügyét pedig még intézik.",
     "content_hu": "• **1551 visszatérési szándék** Május óta ennyien jelezték, hogy ismét a rendvédelmi szerveknél dolgoznának.\n\n• **496 kinevezés** Ennyi jelentkező kinevezése vagy annak jóváhagyása már megtörtént; további 243 ember esetében folyamatban van az eljárás.\n\n• **Rendőri létszámhiány** A júliusi adatok szerint országosan mintegy 9000 rendőr hiányzik, közülük több mint 2000 Budapesten.\n\n• **Budapesti intézkedések** A Belügyminisztérium 750 millió forintot szán a frekventált fővárosi helyszíneken szolgálatot teljesítő rendőrök számának növelésére.",
     "importance_score": 35.0,
-    "top_rank": 71,
+    "top_rank": 73,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5580,7 +5665,7 @@
     "lead_hu": "A műszaki mentés már zajlik.",
     "content_hu": "A műszaki mentés már zajlik.",
     "importance_score": 35.0,
-    "top_rank": 72,
+    "top_rank": 74,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5619,7 +5704,7 @@
     "lead_hu": "A Real Madrid 4–2-re nyert az Arsenal vendégeként a Bajnokok Ligája alapszakaszának hatodik fordulójában. José Mourinho csapata mind a hat eddigi mérkőzését megnyerte, és biztosította helyét a nyolcaddöntőben.",
     "content_hu": "• **Gólgazdag első félidő** A madridiak és az Arsenal a szünetig összesen hat gólt szerzett; a Real 4–2-es vezetéssel vonulhatott pihenőre.\n\n• **A mérkőzés végeredménye** A második félidőben már nem változott az állás, így a Real Madrid 4–2-re győzött Londonban.\n\n• **Hibátlan mérleg** Mourinho együttese mind a hat alapszakaszbeli találkozóját megnyerte, és megerősítette vezető helyét a tabellán.\n\n• **Továbbjutás** A madridi klub biztosította helyét a Bajnokok Ligája nyolcaddöntőjében.",
     "importance_score": 35.0,
-    "top_rank": 73,
+    "top_rank": 75,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5649,7 +5734,7 @@
     "lead_hu": "Erste-s ügyvéd válthatja Kármán András közigazgatási államtitkárát.",
     "content_hu": "Erste-s ügyvéd válthatja Kármán András közigazgatási államtitkárát.",
     "importance_score": 35.0,
-    "top_rank": 74,
+    "top_rank": 76,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5688,7 +5773,7 @@
     "lead_hu": "A parlamenti statisztikák alapján a Tisza Párt 141 képviselőjének több mint fele legfeljebb tízszer szólalt fel a ciklus kezdete óta. A Magyar Nemzet összeállítása Bódis Kriszta, Csézy Erzsébet, Nagy Ervin és Radnai Márk felszólalásainak számát is ismerteti.",
     "content_hu": "• **A képviselőcsoport adatai** A parlament honlapján elérhető statisztikák szerint a 141 tiszás képviselő több mint fele tíz vagy annál kevesebb alkalommal szólalt fel az országgyűlési ciklus kezdete óta.\n\n• **Bódis Kriszta** A képviselő hét parlamenti felszólalást tartott.\n\n• **Csézy Erzsébet** Az énekesből lett képviselő két alkalommal szólalt fel; mindkét felszólalása a nyári időszakra esett.\n\n• **Nagy Ervin** A parlamenti statisztika három felszólalást tart nyilván nála, mindet június 15-én.\n\n• **Radnai Márk** A Tisza Párt alelnöke eddig négy alkalommal szólalt fel az Országgyűlésben.",
     "importance_score": 35.0,
-    "top_rank": 75,
+    "top_rank": 77,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5727,7 +5812,7 @@
     "lead_hu": "A kisvállalkozások 2027-től évi 22 millió forintos belföldi bevételig választhatják az alanyi áfamentességet. Az új értékhatár azoknak is lehetőséget adhat a visszatérésre, akik korábban túllépték a bevételi korlátot.",
     "content_hu": "• **Új értékhatár 2027-től:** Az alanyi adómentesség bevételi korlátja 20 millióról 22 millió forintra nő. A választás feltétele, hogy a vállalkozás belföldi értékesítésből és szolgáltatásból származó bevétele az érintett években ne lépje túl ezt az összeget.\n\n• **Visszatérés az adómentességhez:** Azok a vállalkozások is újra választhatják ezt az adózási formát, amelyek az elmúlt két évben átlépték az akkori határt. A NAV példája szerint egy 21 millió forintos idei forgalmú fodrászat januártól ismét áfamentesen működhet.\n\n• **Az új kata keretéhez igazodik:** Az új katát választó egyéni vállalkozóknál a 40 százalékos adó éves bevételi kerete szintén 22 millió forint lesz. A két lehetőség együttes igénybevételéhez mindkét adózási forma feltételeinek meg kell felelni, és a választást jelezni kell a NAV-nak.\n\n• **Külföldi kisvállalkozásokra is kiterjed:** Az uniós SME-rendszerben részt vevő, más tagállambeli vállalkozások is értékesíthetnek Magyarországon áfamentesen, ha teljesítik az előírásokat; rájuk is a megemelt hazai értékhatár vonatkozik.",
     "importance_score": 35.0,
-    "top_rank": 76,
+    "top_rank": 78,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5757,47 +5842,7 @@
     "lead_hu": "A neveket a szülők hozzájárulása után, a kórházból kapott névsor alapján tesszük közzé.",
     "content_hu": "A neveket a szülők hozzájárulása után, a kórházból kapott névsor alapján tesszük közzé.",
     "importance_score": 35.0,
-    "top_rank": 77,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_ea9bf403a9",
-    "tags": [
-      "budapesti-eromu",
-      "habony-arpad",
-      "chp-energia",
-      "veolia",
-      "energetika"
-    ],
-    "fingerprint": "8a93fb216b78df815d4e1536d3eb48b1",
-    "synth_links": [
-      "https://444.hu/2026/12/10/tizmilliardokert-dolgoztak-be-habony-arpadek-a-tulajdonukban-allo-budapesti-eromunek?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "https://hvg.hu/gazdasag/20261210_habony-arpad-budapesti-eromu-szerzodes-veolia"
-    ],
-    "category": "Gazdaság",
-    "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/ace906e9-0a38-4aba-a165-2bc3166230bc.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "HVG - Gazdaság",
-        "title": "Tízmilliárdokért dolgoztak be Habony Árpádék a Budapesti Erőműnek",
-        "link": "https://hvg.hu/gazdasag/20261210_habony-arpad-budapesti-eromu-szerzodes-veolia"
-      },
-      {
-        "source": "444.hu",
-        "title": "Tízmilliárdokért dolgoztak be Habony Árpádék a tulajdonukban álló Budapesti Erőműnek",
-        "link": "https://444.hu/2026/12/10/tizmilliardokert-dolgoztak-be-habony-arpadek-a-tulajdonukban-allo-budapesti-eromunek?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-      }
-    ],
-    "published_at": 1796889315,
-    "title_hu": "Több tízmilliárdos szolgáltatási díjakat könyvelt el a Budapesti Erőmű",
-    "lead_hu": "A Budapesti Erőmű 2023-ban kötött szolgáltatási megállapodást többségi tulajdonosával, a CHP Energia Zrt.-vel, amely Habony Árpád és Tombor András érdekeltsége. Sajtóértesülések szerint a szerződéshez kapcsolódó összegek jelentősen emelkedtek, miközben szabálytalanságra utaló jelzést is kaptak az érintett szervezetek.",
-    "content_hu": "• **A megállapodás kezdete** A Budapesti Erőmű és többségi tulajdonosa, a CHP Energia Zrt. 2023. március 1-jétől szolgáltatási szerződés alapján működött együtt. A CHP energia- és kapacitásértékesítési, valamint tüzelőanyag-beszerzéshez kapcsolódó adminisztratív feladatokat látott el.\n\n• **A könyvelésben szereplő összegek** A beszámolókban a szolgáltatások értéke 2023-ban 8,1 milliárd, 2024-ben 14,49 milliárd, 2025-ben pedig 29,65 milliárd forintként jelent meg.\n\n• **A költségek alakulása** A Budapesti Erőmű igénybe vett szolgáltatásainak díja a 2022-es, valamivel 2 milliárd forint feletti szintről 2025-re 33,197 milliárd forintra nőtt. A beszámolók alapján a feladatok kiszervezése nem eredményezett költségcsökkenést, miközben az erőmű bevétele folyamatosan apadt.\n\n• **Szabálytalansági jelzés** A sajtó birtokába került dokumentum alapján a Magyar Energetikai és Közmű-szabályozási Hivatal, a Veolia és a Budapesti Erőmű könyvvizsgálója, a Deloitte is kapott szabálytalanságra utaló jelzést a konstrukcióval kapcsolatban.\n\n• **A tulajdonosi háttér** A CHP Energia Zrt. Habony Árpád és Tombor András érdekeltsége. A 24.hu korábbi értesülése szerint a két üzletember fejenként mintegy 11 milliárd forintért szállhat ki a Veolia magyarországi leányvállalataiból.",
-    "importance_score": 35.0,
-    "top_rank": 78,
+    "top_rank": 79,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5836,7 +5881,7 @@
     "lead_hu": "Egy UNICEF Magyarország és az NN Biztosító által készített kutatás szerint a 14–19 évesek 59 százaléka tapasztalt kortárs bántalmazást az előző évben. A válaszadók több mint harmadát legalább egyszer ki is közösítették egy társaságból.",
     "content_hu": "• **A fiatalok többsége érintett volt:** a felmérésben részt vevő 14–19 évesek 59 százaléka számolt be arról, hogy az elmúlt évben bántották a kortársai.\n\n• **A gúnyolódás és a sértegetés is gyakori:** a megkérdezettek 41 százalékát csúfolták vagy terjesztettek róluk rosszindulatú híreket, 39 százalékuk pedig bántó megjegyzéseket vagy üzeneteket kapott.\n\n• **A lányok gyakrabban számoltak be kirekesztésről:** a jelenséget a fiúk 25, a lányok 43 százaléka élte át; összességében a fiatalok 34 százalékát zárták ki valamilyen társaságból.\n\n• **Sokan egyedül próbálják megoldani a problémáikat:** a válaszadók 46 százaléka jellemzően nem kér segítséget. A megszólalást a szégyenérzet, a komolyan vételtől való félelem és a történtek nyilvánosságra kerülésétől való aggodalom is nehezíti.\n\n• **A szemlélőknek is szerepük lehet a zaklatás megszüntetésében:** az UNICEF Magyarország „Ne nézz félre!” kampánya arra hívja fel a figyelmet, hogy a bántalmazás az egész közösségre hatással van.",
     "importance_score": 35.0,
-    "top_rank": 79,
+    "top_rank": 80,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5865,45 +5910,6 @@
     "title_hu": "Mbappé nagy meccse: Messi és Ronaldo rekordját is megdöntötte",
     "lead_hu": "Nem csoda, hogy José Mourinho is elégedett volt. The post Mbappé nagy meccse: Messi és Ronaldo rekordját is megdöntötte first appeared on 24.hu.",
     "content_hu": "Nem csoda, hogy José Mourinho is elégedett volt. The post Mbappé nagy meccse: Messi és Ronaldo rekordját is megdöntötte first appeared on 24.hu.",
-    "importance_score": 35.0,
-    "top_rank": 80,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_ddeb2371de",
-    "tags": [
-      "uzemanyagarak",
-      "benzin",
-      "gazolaj",
-      "holtankoljak"
-    ],
-    "fingerprint": "0b65a726a23fc6c4c94c1311a9a9203e",
-    "synth_links": [
-      "https://www.baon.hu/helyi-kozelet/2026/12/uzemanyag-december-9-benzin-gazolaj?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-      "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/uzemanyag-ar-valtozas-december-csutortok-dizel-csokken?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-    ],
-    "category": "Gazdaság",
-    "image": "https://cdn.baon.hu/2026/12/W2AKWsRBy1uayQVExw0Zg5ub26U26oNXTzoixgXVxTU/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1iYW9uL2ltYWdlcy8yMDI2LzEyLzA5LzcyNjczOGRmZGJkNmVhYzZkMTcxMDg3NDU0MDdhMjM4Y2Y0MDQ5ZjVjYzAzMTk0NDQ3NDAxYjBjZjgyNzhjM2Y.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Világgazdaság",
-        "title": "Üzemanyagárak: ilyen nincs, a dízelesek néznek, hogy ez igaz-e – kijöttek az üzemanyagárak, ennyiért tankolhatunk csütörtöktől",
-        "link": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/uzemanyag-ar-valtozas-december-csutortok-dizel-csokken?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "BAON (Bács-Kiskun)",
-        "title": "Megint drágult a benzin, de a dízelesek most örülhetnek – mutatjuk a szerdai árakat",
-        "link": "https://www.baon.hu/helyi-kozelet/2026/12/uzemanyag-december-9-benzin-gazolaj?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1796888438,
-    "title_hu": "A benzin és a dízel ára eltérő irányba mozdult",
-    "lead_hu": "A Holtankoljak.hu adatai szerint szerdán a benzin átlagára emelkedett, miközben a gázolajé csökkent. Csütörtökön a benzin ára már nem változott, a dízelé pedig tovább mérséklődött.",
-    "content_hu": "• **Szerdai változás** A 95-ös benzin országos átlagára literenként 1 forinttal nőtt, a gázolajé 3 forinttal csökkent az előző naphoz viszonyítva.\n\n• **Csütörtöki ármozgás** A benzin átlagára változatlan maradt, a dízelé újabb 4 forinttal mérséklődött.\n\n• **Árkülönbség** Szerdán a két üzemanyagtípus között literenként 93 forint volt a különbség; az egyes töltőállomások árai eltérhetnek az országos átlagtól.",
     "importance_score": 35.0,
     "top_rank": 81,
     "is_top_hero": false,
@@ -6522,46 +6528,40 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_92da9e9a75",
+    "group_id": "group_ddeb2371de",
     "tags": [
-      "kozmedia",
-      "sportkozvetites",
-      "kozvetitesi-jogok",
-      "sporttv"
+      "uzemanyagarak",
+      "benzin",
+      "gazolaj",
+      "holtankoljak"
     ],
-    "fingerprint": "4cf009465cf4f9851721255b08ace23f",
+    "fingerprint": "0b65a726a23fc6c4c94c1311a9a9203e",
     "synth_links": [
-      "https://24.hu/sport/2026/12/09/latvanysportok-kozvetites-kozmedia-koltsegcsokkentes-labdarugas-kosarlabda/",
-      "https://hvg.hu/gazdasag/20261209_mrtv-mtva-kozmedia-sportkozvetitesek-latvanycsapatsportok",
-      "https://index.hu/sport/2026/12/09/kozmedia-sportteleviziozas-labdarugas-kosarlabda-kezilabda-vizilabda-jegkorong-roplabda-finanszirozas-koltsegvetes/"
+      "https://www.baon.hu/helyi-kozelet/2026/12/uzemanyag-december-9-benzin-gazolaj?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+      "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/uzemanyag-ar-valtozas-december-csutortok-dizel-csokken?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
     ],
     "category": "Gazdaság",
-    "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/09da4c24-4d12-42c1-857e-cad4e10ca577.jpg",
+    "image": "https://cdn.baon.hu/2026/12/W2AKWsRBy1uayQVExw0Zg5ub26U26oNXTzoixgXVxTU/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1iYW9uL2ltYWdlcy8yMDI2LzEyLzA5LzcyNjczOGRmZGJkNmVhYzZkMTcxMDg3NDU0MDdhMjM4Y2Y0MDQ5ZjVjYzAzMTk0NDQ3NDAxYjBjZjgyNzhjM2Y.jpg",
     "is_synthesized": true,
     "rejected": false,
-    "sources_count": 3,
+    "sources_count": 2,
     "sources": [
       {
-        "source": "Index - Címlap",
-        "title": "Négymilliárddal kevesebb jut a focira, lefeleződött a kosárlabda – így változtak a közmédia közvetítési díjai",
-        "link": "https://index.hu/sport/2026/12/09/kozmedia-sportteleviziozas-labdarugas-kosarlabda-kezilabda-vizilabda-jegkorong-roplabda-finanszirozas-koltsegvetes/"
+        "source": "Világgazdaság",
+        "title": "Üzemanyagárak: ilyen nincs, a dízelesek néznek, hogy ez igaz-e – kijöttek az üzemanyagárak, ennyiért tankolhatunk csütörtöktől",
+        "link": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/uzemanyag-ar-valtozas-december-csutortok-dizel-csokken?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
       },
       {
-        "source": "24.hu - Legfrissebb",
-        "title": "Ennyivel fizet kevesebbet a látványsportok közvetítéséért a közmédia",
-        "link": "https://24.hu/sport/2026/12/09/latvanysportok-kozvetites-kozmedia-koltsegcsokkentes-labdarugas-kosarlabda/"
-      },
-      {
-        "source": "HVG - Gazdaság",
-        "title": "Megtudtuk, mennyivel fizet kevesebbet a látványsportok közvetítéseiért a közmédia",
-        "link": "https://hvg.hu/gazdasag/20261209_mrtv-mtva-kozmedia-sportkozvetitesek-latvanycsapatsportok"
+        "source": "BAON (Bács-Kiskun)",
+        "title": "Megint drágult a benzin, de a dízelesek most örülhetnek – mutatjuk a szerdai árakat",
+        "link": "https://www.baon.hu/helyi-kozelet/2026/12/uzemanyag-december-9-benzin-gazolaj?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
       }
     ],
-    "published_at": 1796812920,
-    "title_hu": "Jelentősen csökkenti sportközvetítési kiadásait a közmédia",
-    "lead_hu": "A közmédia költségvetése a beszámolók szerint a több mint 141 milliárd forintos idei összegről 80 milliárdra mérséklődik. A sportközvetítési jogokért is kevesebbet fizetnek: a labdarúgás mellett a kosárlabda is veszít a korábbi keretéből, a kézilabda közvetítése pedig a Sport TV-hez került.",
-    "content_hu": "• **Kisebb költségvetés** A Magyar Rádió és Televízió Nonprofit Zrt. költségvetése a több mint 141 milliárd forintos idei szintről 80 milliárd forintra csökkenhet. Kert Attila megválasztott vezérigazgató a sportközvetítések jogdíjainak mérséklését is a megtakarítási lehetőségek között említette.\n\n• **Kevesebb pénz a futballra** A labdarúgó-közvetítési jogokért a korábbi, közel 10 milliárd forint helyett 6 milliárdot fizet a közmédia.\n\n• **Változik a kosárlabda-megállapodás** A korábbi, 80 millió forintos csomag teljes kizárólagosságot biztosított. Az új szerződésben a közmédia elsőként választhat mérkőzést, a szövetség pedig más partnerekkel is egyeztethet; az egyik beszámoló szerint a kosárlabdára jutó összeg a korábbi felére csökken.\n\n• **A kézilabda a Sport TV-n** A közmédia korábban idényenként 250 millió forintot fizetett a kézilabda-közvetítésekért. A hazai mérkőzések jogai az új idényben az AMC Global Media csoporthoz tartozó Sport TV-hez kerültek.\n\n• **Több szerződés csak később rendeződött** A beszámolók szerint a vízilabdán kívül több sportág esetében még nem volt aláírt megállapodás, amikor a közmédia megkezdte a mérkőzések közvetítését. Kert Attila emellett négycsatornás portfólióról beszélt, amelyben a sportközvetítések az M2-re kerülnének, az M4 Sport pedig megszűnhet.",
-    "importance_score": 30.0,
+    "published_at": 1796888438,
+    "title_hu": "A benzin és a dízel ára eltérő irányba mozdult",
+    "lead_hu": "A Holtankoljak.hu adatai szerint szerdán a benzin átlagára emelkedett, miközben a gázolajé csökkent. Csütörtökön a benzin ára már nem változott, a dízelé pedig tovább mérséklődött.",
+    "content_hu": "• **Szerdai változás** A 95-ös benzin országos átlagára literenként 1 forinttal nőtt, a gázolajé 3 forinttal csökkent az előző naphoz viszonyítva.\n\n• **Csütörtöki ármozgás** A benzin átlagára változatlan maradt, a dízelé újabb 4 forinttal mérséklődött.\n\n• **Árkülönbség** Szerdán a két üzemanyagtípus között literenként 93 forint volt a különbség; az egyes töltőállomások árai eltérhetnek az országos átlagtól.",
+    "importance_score": 28.0,
     "top_rank": 96,
     "is_top_hero": false,
     "is_top_list": true
@@ -6949,36 +6949,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_edebde9e85",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.beol.hu/2026/12/sKlBJrYhm5F-mf8KQt2ezRHmprSjf2Cnbw6fs_PUAzs/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1iZW9sL2ltYWdlcy8yMDI2LzEyLzA5LzllNzY1M2NmMTA5ZmUwMzRiOTMzMDRlZjMxNDc3YTYxYjA1MjdlMGUzMjUxZGY4Y2I4NzNmMGE5NzY3NjM1ZWE.jpg",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "BEOL (Békés)",
-        "title": "Megérkezett a Mikulás, ünnepi díszbe öltözött Újkígyós",
-        "link": "https://www.beol.hu/helyi-kozelet/2026/12/mikulas-karacsonyfa-diszites-ujkigyos?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "Femina",
-        "title": "Szoboszlai Dominik totyogós kislányával ment karácsonyfát vásárolni: ez a december legcukibb fotója",
-        "link": "https://femina.hu/karacsony/szoboszlai-dominik-kislanya-karacsonyfa-vasarlas-foto/"
-      }
-    ],
-    "published_at": 1796849100,
-    "title_hu": "Megérkezett a Mikulás, ünnepi díszbe öltözött Újkígyós",
-    "lead_hu": "Személyesen fogadta a gyermekeket a Mikulás....",
-    "content_hu": "Személyesen fogadta a gyermekeket a Mikulás.",
-    "importance_score": 20.0,
-    "top_rank": 107,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_1388312379",
     "tags": [
       "bdpst-group",
@@ -7013,7 +6983,7 @@
     "lead_hu": "A Wine & Wild Kft. és a GLOB Kft. megvásárolja a Dorothea Hotelben működő Alelí és BiBo Budapest éttermeket üzemeltető társaságot. A BDPST Group megtartja a hotel és az éttermeknek otthont adó ingatlan tulajdonjogát.",
     "content_hu": "• **A két étterem üzemeltetője gazdát cserél:** A Dorottya Étteremüzemeltető Zrt.-t a Wine & Wild Kft. és a GLOB Kft. szerzi meg, fele-fele arányban.\n\n• **Az adásvételi szerződést november 30-án írták alá:** A tranzakció pénzügyi részleteit nem közölték.\n\n• **A BDPST Group megtartja az ingatlanokat:** A Dorothea Hotel és az éttermeknek helyet adó ingatlan továbbra is a cégcsoport tulajdonában marad.\n\n• **Az éttermek változatlanul működnek tovább:** Az Alelí és a BiBo Budapest megőrzi nevét és koncepcióját, és továbbra is Dani García gasztronómiai elképzeléseit követi.",
     "importance_score": 20.0,
-    "top_rank": 108,
+    "top_rank": 107,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7052,7 +7022,7 @@
     "lead_hu": "A hétvégén indulhat meg a Duna vízszintjének növekedése a fővárosnál, és keddre a jelenlegi állásnál akár másfél méterrel magasabb értéket is elérhet. A vízgyűjtőre érkező csapadék, majd a jövő hétre jelzett enyhülés tovább növelheti a folyókba jutó vízmennyiséget.",
     "content_hu": "• **Budapesti vízállás** Az előrejelzések szerint a hétvégén kezdődő emelkedés keddre akár 1,5 méterrel is meghaladhatja a mostani szintet a Duna fővárosi szakaszán.\n\n• **Csapadék a vízgyűjtőn** A térségen átvonuló ciklonok több mellékfolyón, így az Innen, a Salzachon, a Traunon és az Isaron is árhullámot indíthatnak. Az alacsonyabban fekvő területeken eső, a hegyekben hó várható.\n\n• **Hó és közlekedés** Egy elemzés szerint az Alpok egyes részein, 1000–1500 méter fölött 48 óra alatt 50–100 centiméternél is több hó eshet, ami közlekedési nehézségeket okozhat.\n\n• **Várható olvadás** A jövő hét közepétől érkező melegebb időben a hó gyorsan olvadhat, és a hét második felében további víz kerülhet a folyókba.",
     "importance_score": 20.0,
-    "top_rank": 109,
+    "top_rank": 108,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7082,7 +7052,7 @@
     "lead_hu": "„Ki mondaná meg, hova lettek / a boldogtalan álmodók? / Fiatal tündöklésű testek, / Fiatal napra tárulók? (...) Ki mondhatja meg, hogyan éltek? / Ki fejti meg szívük Atlantisát?” (Vas István)",
     "content_hu": "„Ki mondaná meg, hova lettek / a boldogtalan álmodók? / Fiatal tündöklésű testek, / Fiatal napra tárulók? (...) Ki mondhatja meg, hogyan éltek? / Ki fejti meg szívük Atlantisát?” (Vas István)",
     "importance_score": 20.0,
-    "top_rank": 110,
+    "top_rank": 109,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7122,7 +7092,7 @@
     "lead_hu": "A korrupció elleni küzdelem világnapján, december 9-én tartott konferenciát a Transparency International Magyarország. Az eseményen Unger Anna, a Nemzeti Vagyonvédelmi és Vagyonvisszaszerzési Hivatal vezetője a szervezet induló időszakáról és a magyar tapasztalatok iránti külföldi érdeklődésről beszélt.",
     "content_hu": "• **Konferencia december 9-én** A Transparency International Magyarország a korrupció elleni küzdelem világnapjához kapcsolódva rendezett tanácskozást a rendszerváltásról, a közvagyon védelméről és visszaszerzéséről.\n\n• **Az NVVH induló időszaka** Unger Anna, az idén létrehozott Nemzeti Vagyonvédelmi és Vagyonvisszaszerzési Hivatal elnöke ismertette a szervezet helyzetét és az eddigi működés tapasztalatait. Előadásában jelezte, hogy a hivatal munkájáról később, a 2028-as konferencia idején részletesebben is beszámolhatnak.\n\n• **Külföldi érdeklődés a magyar tapasztalatok iránt** Unger szerint amerikai és francia szereplőket is foglalkoztat, miként lehet megelőzni az autoriter rendszerek kialakulását, illetve hogyan lehet kilépni belőlük.\n\n• **Magyarország rendezi a 2028-as IACC-t** Martin József Péter, a Transparency International Magyarország ügyvezető igazgatója arról beszélt, hogy döntés született a Nemzetközi Antikorrupciós Konferencia 2028-as magyarországi megrendezéséről.",
     "importance_score": 20.0,
-    "top_rank": 111,
+    "top_rank": 110,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7152,7 +7122,7 @@
     "lead_hu": "Egy gázpalack is felrobbant a szerda reggeli tűzesetben....",
     "content_hu": "Egy gázpalack is felrobbant a szerda reggeli tűzesetben.",
     "importance_score": 20.0,
-    "top_rank": 112,
+    "top_rank": 111,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7191,7 +7161,7 @@
     "lead_hu": "Bochkor Gábor több alkalommal is meghívta régi barátját, Friderikusz Sándort, hogy töltse velük a karácsonyt, de a tévés mindig visszautasította a lehetőséget. Egy 2015-ös műsorban arról beszélt, hogy számára az ünnep a család szűk köréhez kötődik.",
     "content_hu": "• **Többszöri meghívás** Bochkor Gábor rádiós műsorvezető az évek során több otthonába is invitálta Friderikusz Sándort karácsonyozni, a tévés azonban egyszer sem fogadta el a meghívást.\n\n• **Friderikusz indoka** A 2015-ös Összezárva Friderikusszal című műsorban azt mondta, hogy a karácsonyt alapvetően családi eseménynek tekinti, ezért kényelmetlenül érezte volna magát a vendég szerepében.\n\n• **Bochkor álláspontja** A rádiós szerint egy őszinte meghívás esetén az ünnepi szeretet másokkal is megosztható.",
     "importance_score": 20.0,
-    "top_rank": 113,
+    "top_rank": 112,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7230,7 +7200,7 @@
     "lead_hu": "A Nébih december 9-én visszahívást rendelt el a 125 grammos Golden Turtle Wasabi Crackersre, mert egyes tételekben magas glicidil-észter-tartalmat állapítottak meg. A holland beszállító vizsgálata szerint további tételek is érintettek lehetnek.",
     "content_hu": "• **Érintett termék** A visszahívás a 125 grammos Golden Turtle Wasabi Crackers megjelölt minőségmegőrzési idejű tételeire vonatkozik; a termék holland kereskedő közvetítésével magyar vállalkozásokhoz is eljutott.\n\n• **Lehetséges egészségügyi kockázat** A glicidil-észterek a finomított növényi olajok előállítása során keletkezhetnek. Emésztés után glicidollá alakulnak, amely állatkísérletekben DNS-károsító és rákkeltő hatást mutatott.\n\n• **Teendő a vásárlóknak** A Nébih azt kéri, hogy az érintett terméket ne fogyasszák el, hanem vigyék vissza a vásárlás helyére.",
     "importance_score": 20.0,
-    "top_rank": 114,
+    "top_rank": 113,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7269,7 +7239,7 @@
     "lead_hu": "A Magyar Fejlesztési Bankhoz augusztusban átutalt 644,98 milliárd forintból eddig nem folyósítottak hitelt és fejlesztési célú befektetés sem történt. A bank tájékoztatása szerint a kapcsolódó pénzügyi konstrukciók még készülnek, a programok legkorábban 2027-ben indulhatnak el.",
     "content_hu": "• **A tőkeemelés összege** Az állam július 30-i döntése nyomán 644,98 milliárd forint érkezett az MFB-hez augusztus 10-én. Ebből 230,1 milliárd forinttal a jegyzett tőkét növelték, a fennmaradó részt pedig a bank saját tőkéjéhez adták.\n\n• **Egyelőre nincs folyósítás** A bank adatszolgáltatása szerint a tőkeemelés óta egyetlen hitelprogramban sem helyeztek ki pénzt, és fejlesztési befektetést sem hajtottak végre. A konstrukciók kidolgozása még folyamatban van.\n\n• **A programok célja** A forrást mikro-, kis- és középvállalkozások fejlesztéseire, tőkebefektetések ösztönzésére és megfizethető lakhatási célokra szánják. A folyósítás a jelenlegi tervek szerint legkorábban 2027-ben kezdődhet.\n\n• **A pénz elhelyezése nem ismert részleteiben** Az MFB kamatozó eszközökben tartja az összeget, de nem közölte, hogy pontosan milyen befektetéseket választott, illetve mekkora hozamot ér el.\n\n• **Az uniós források beérkezése** A tőkeemelés az uniós helyreállítási programhoz kapcsolódott, és a határidő teljesítéséhez elegendő volt a bank tőkéjének megemelése. A Magyar Államkincstár adatai szerint április és szeptember között 162 milliárd forint uniós támogatás érkezett a kincstári számlára.",
     "importance_score": 20.0,
-    "top_rank": 115,
+    "top_rank": 114,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7308,7 +7278,7 @@
     "lead_hu": "A Volkswagen akár 50 ezer eurós különjuttatást kínál azoknak a munkavállalóknak, akik közös megegyezéssel távoznak a vállalattól. A német autógyártó emellett rövid távon mintegy 7500 munkahely megszüntetésével számol.",
     "content_hu": "• **Akár 50 ezer eurós bónusz** A Volkswagen a korai távozást vállaló dolgozóknak a végkielégítésen felül legfeljebb 50 ezer eurót fizethet. A források eltérően jelölik meg az első határidőt: az egyik február 27-ét, a másik február 28-át említi 2027-ben.\n\n• **Később kisebb összeg járhat** A korai határidő után elfogadott megállapodások esetén a maximális juttatás 25 ezer euróra csökkenhet; a program 2027. június 30-án ér véget. A kifizetés feltétele a munkáltató jóváhagyása is, az összeg pedig a fizetéstől és a cégnél eltöltött időtől függhet.\n\n• **Több ezer állás szűnhet meg** A vállalat rövid távon mintegy 7500 németországi munkahely megszüntetésével számol. A távozási ajánlatok és a részleges nyugdíjazás lehetősége együtt hozzávetőleg 15 ezer alkalmazottat érinthet.\n\n• **Hosszabb távú takarékossági terv** A Volkswagen 2030-ig körülbelül 100 ezer fővel csökkentené a dolgozói létszámot, és a tervek szerint mintegy 3 milliárd eurót takarítana meg.",
     "importance_score": 20.0,
-    "top_rank": 116,
+    "top_rank": 115,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7338,7 +7308,7 @@
     "lead_hu": "Képeslapra kívánkozik a zúzmarás táj, ami Salgótarján közelében tárul elénk.",
     "content_hu": "Képeslapra kívánkozik a zúzmarás táj, ami Salgótarján közelében tárul elénk.",
     "importance_score": 20.0,
-    "top_rank": 117,
+    "top_rank": 116,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7368,7 +7338,7 @@
     "lead_hu": "Újabb részletek derültek ki a fejlesztésekről és a gyorshajtók megfékezéséről.",
     "content_hu": "Újabb részletek derültek ki a fejlesztésekről és a gyorshajtók megfékezéséről.",
     "importance_score": 20.0,
-    "top_rank": 118,
+    "top_rank": 117,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7407,7 +7377,7 @@
     "lead_hu": "Orbán Balázs december 8-án angol nyelvű X-bejegyzésben mutatott be egy férfit, aki a Tisza Pártot bírálta. A videóban szereplő személy Balla Péter, a DK egykori egri választókerületi elnöke és országgyűlési képviselőjelöltje.",
     "content_hu": "• **A videó közzététele** Orbán Balázs olyan férfit mutatott be, aki korábban Orbán Viktor ellen szavazott, és a felvételen a Tisza Pártot bírálja. A videó egy, a politikai foglyok szabadon bocsátását követelő, a Legfőbb Ügyészség Markó utcai épületénél tartott tüntetésen készült.\n\n• **Balla Péter azonosítása** A férfi a Demokratikus Koalíció korábbi egri választókerületi vezetője és országgyűlési képviselőjelöltje. Orbán Balázs bejegyzése nem nevezte meg őt.\n\n• **A júliusi éttermi eset** Balla Péter egy budapesti szálloda éttermében több mint 50 ezer forintos fogyasztás után fizetés nélkül próbált távozni. A rendőrség előállította, és 72 órára őrizetbe vette.",
     "importance_score": 20.0,
-    "top_rank": 119,
+    "top_rank": 118,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7446,7 +7416,7 @@
     "lead_hu": "December 12-én 17 órára hirdettek szimpátiatüntetést a Legfőbb Ügyészség Markó utcai épülete elé. A szervezők gyertyát kérnek a résztvevőktől.",
     "content_hu": "• **Időpont és helyszín** A demonstrációt december 12-én, szombaton 17 órakor tartják a Legfőbb Ügyészség Markó utca 16. szám alatti épülete előtt.\n\n• **A tüntetés célja** A résztvevők Hankó Balázs és Varga-Bajusz Veronika mellett kívánnak kiállni; a szervezők azt kérték, hogy vigyenek magukkal egy-egy gyertyát.\n\n• **Az ügy háttere** Hankó Balázst és Varga-Bajusz Veronikát az NKA-üggyel összefüggésben vették őrizetbe, majd letartóztatták. Hankót különösen jelentős vagyoni hátrányt okozó, bűnszövetségben elkövetett hűtlen kezeléssel gyanúsítják.",
     "importance_score": 20.0,
-    "top_rank": 120,
+    "top_rank": 119,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7485,7 +7455,7 @@
     "lead_hu": "Az Európai Néppárt, a szocialisták és a liberálisok újra megerősítették az Európai Parlamentben kötött együttműködési megállapodásukat. Az egyezség szorosabb egyeztetést ösztönöz, de nem zárja ki, hogy a frakciók más politikai csoportokkal is együtt szavazzanak.",
     "content_hu": "• **Három frakció együttműködése** Az Európai Néppárt, a szocialisták és a liberálisok vezetői Brüsszelben bejelentették, hogy megújítják a 2024-es EP-választás után kialakított megállapodásukat.\n\n• **Nincs tiltás az alkalmi szövetségekre** A dokumentum jóhiszemű egyeztetést ír elő a résztvevőknek, de nem akadályozza meg őket abban, hogy egyes ügyekben más frakciókkal működjenek együtt.\n\n• **Jogalkotási területek** A felek több gazdasági, szociális és környezetvédelmi jogszabály esetében is közös fellépésre törekednek. Bármelyik csoport felfüggesztheti részvételét, vagy kiléphet a megállapodásból.\n\n• **Metsola újra indulhat** Manfred Weber tájékoztatása szerint az Európai Néppárt frakciója egyhangúlag támogatja Roberta Metsolát abban, hogy ismét pályázzon az Európai Parlament elnöki tisztségére.",
     "importance_score": 20.0,
-    "top_rank": 121,
+    "top_rank": 120,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7525,7 +7495,7 @@
     "lead_hu": "Bacsa György, a Mol-csoport stratégiai ügyvezető igazgatója szerint a vállalat lezárta a tárgyalásokat a szerb NIS többségi részesedésének megszerzéséről. Az ügylethez még amerikai hatósági engedélyekre van szükség, az ezekhez kapcsolódó eljárás pedig lassan halad.",
     "content_hu": "• **Lezárultak a tárgyalások** A Mol megállapodásra jutott a szerb állammal és az eladóval a NIS többségi részesedésének megszerzéséről.\n\n• **Amerikai engedélyekre várnak** A tranzakció végrehajtásához szükséges hatósági jóváhagyásokat még be kell szerezni; Bacsa szerint a szankciós engedélyezési folyamat lassú.\n\n• **Több olajbeszerzési útvonalra lenne szükség** Bacsa az Adria-vezeték mellett az Odessza–Brodi vezeték fejlesztését is fontosnak nevezte, és úgy vélte, a régió nem cserélheti fel az egyik energiafüggőségét egy másikra.",
     "importance_score": 20.0,
-    "top_rank": 122,
+    "top_rank": 121,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7555,7 +7525,7 @@
     "lead_hu": "A tavasszal meghalt költő, nyelvész, műfordító összegyűjtött költeményei jövő februárban jelennek meg a kiadó tervei szerint.",
     "content_hu": "A tavasszal meghalt költő, nyelvész, műfordító összegyűjtött költeményei jövő februárban jelennek meg a kiadó tervei szerint.",
     "importance_score": 20.0,
-    "top_rank": 123,
+    "top_rank": 122,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7594,7 +7564,7 @@
     "lead_hu": "Az NVVH szerdán közölte, hogy egy volt országgyűlési képviselőt gyanúsítottként hallgatott ki a Seszták-ügyben, de a nevét nem hozta nyilvánosságra. Csézy Erzsébet azt állítja, hogy az érintett Tállai András; a gyanúsított tagadta a bűncselekmény elkövetését.",
     "content_hu": "• **A kihallgatás ténye** Az NVVH szerdai tájékoztatása szerint egy volt országgyűlési képviselőt gyanúsítottként hallgattak ki a Seszták-ügyben. A hatóság nem nevezte meg az érintettet.\n\n• **Csézy állítása** A tiszás országgyűlési képviselő, Csézy Erzsébet Tállai Andrást nevezte meg a kihallgatott politikusként.\n\n• **A gyanú alapja** Az NVVH közlése szerint a volt képviselő egy sportegyesület elnökeként a sportszálló kivitelezőjétől jogtalan előnyt fogadhatott el a projekt elnyerésének lehetőségéért. A gyanú üzletszerűen és bűnszövetségben elkövetett vesztegetés elfogadására vonatkozik.\n\n• **Tállai reakciója és az eljárás** A gyanúsított tagadta a bűncselekmény elkövetését, és nem tett vallomást. A nyomozás folyamatban van, az NVVH további részleteket nem közölt.",
     "importance_score": 20.0,
-    "top_rank": 124,
+    "top_rank": 123,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7624,7 +7594,7 @@
     "lead_hu": "Gulyás Virág, Csizmadia Tamás és Stier Gábor voltak a vendégeink.",
     "content_hu": "Gulyás Virág, Csizmadia Tamás és Stier Gábor voltak a vendégeink.",
     "importance_score": 20.0,
-    "top_rank": 125,
+    "top_rank": 124,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7663,7 +7633,7 @@
     "lead_hu": "Rehák Róbert a végrehajtói visszaéléseket vizsgáló bizottság előtt beszélt az ügyben játszott szerepéről. Azt állította, hogy Schadl György ismeretsége miatt került a büntetőeljárásba, és visszautasította a zsarolás vádját.",
     "content_hu": "• **A részvételt tagadta** Rehák azt mondta a bizottsági meghallgatáson, hogy sem végrehajtási, sem felszámolási ügyekben nem vett részt. Állítása szerint a többi gyanúsított közül többeket nem ismer, Völner Pállal pedig nem találkozott.\n\n• **Schadl ismerőseként került az ügybe** Rehák szerint Schadl Györgyöt ismerte, más érintettekkel pedig legfeljebb Schadl irodájában találkozott. Úgy vélte, kettejük kapcsolata egyenrangú volt, Schadl pedig másokat is hasonló megszólítással illetett.\n\n• **Egy papírra készített feljegyzéseket** Rehák elmondása szerint egy, magániskolát működtető nőtől kapott egy kormánytagok neveit tartalmazó A4-es lapot, amelyre megjegyzéseket írt. Tagadta, hogy bárkit megzsarolt volna.\n\n• **A kényszerintézkedéseket kifogásolta** Rehák arról beszélt, hogy hat éve áll vele szemben kényszerintézkedés; elmondása szerint kezdetben börtönben volt, azóta pedig mozgásában korlátozzák.",
     "importance_score": 20.0,
-    "top_rank": 126,
+    "top_rank": 125,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7693,7 +7663,7 @@
     "lead_hu": "A kalocsai tűzoltók dolgoznak a helyszínen.",
     "content_hu": "A kalocsai tűzoltók dolgoznak a helyszínen.",
     "importance_score": 20.0,
-    "top_rank": 127,
+    "top_rank": 126,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7723,7 +7693,7 @@
     "lead_hu": "A Körmendi úton forgalomkorlátozásra kell számítani....",
     "content_hu": "A Körmendi úton forgalomkorlátozásra kell számítani.",
     "importance_score": 20.0,
-    "top_rank": 128,
+    "top_rank": 127,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7762,7 +7732,7 @@
     "lead_hu": "A román képviselőház december 9-én döntő fórumként elfogadta a részmunkaidős munkavállalók járulékfizetését átalakító törvénymódosítást. A szabály várhatóan 2027. január 1-jétől teszi lehetővé, hogy a befizetések alapja a tényleges kereset legyen.",
     "content_hu": "• **A járulék alapja a tényleges jövedelem lesz** A módosítás szerint a részmunkaidős dolgozók társadalombiztosítási és egészségbiztosítási befizetéseit nem a minimálbérhez, hanem a megkeresett összeghez igazítják.\n\n• **A képviselőház elfogadta a tervezetet** A parlament alsóháza december 9-én döntő házként szavazta meg a jogszabályt; a hatálybalépéshez az államfői kihirdetés és a Hivatalos Közlönyben való megjelenés is szükséges.\n\n• **A változás a 2022-es szabályozást írja felül** Az addigi előírás alapján a részmunkaidős alkalmazottak után is legalább a bruttó minimálbérből számított járulékot kellett megfizetni, akkor is, ha a keresetük ennél alacsonyabb volt.\n\n• **A módosítás 2027 elejétől lehet érvényes** A változtatás célja, hogy arányosabbá tegye a közterheket, és vonzóbbá tegye a részmunkaidős foglalkoztatást.",
     "importance_score": 20.0,
-    "top_rank": 129,
+    "top_rank": 128,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7801,7 +7771,7 @@
     "lead_hu": "A SimplePay digitális szolgáltatásai többek között parkolás, közlekedési jegyek és csekkek intézésére használhatók. A vállalat 2013 óta fejleszt pénzügyi megoldásokat lakossági ügyfeleknek és vállalkozásoknak.",
     "content_hu": "• **A mindennapi teendők időigényesek:** A KSH időmérleg-felmérése szerint a magyarok naponta átlagosan 8,5 órát fordítanak munkára, tanulásra és házimunkára. A budapestiek utazással töltött ideje napi 116 perc, a hétköznapi ügyintézés pedig jellemzően egy órát vesz igénybe.\n\n• **A SimplePay 2013-ban indult:** Az OTP Csoporthoz tartozó vállalat lakossági és üzleti felhasználóknak fejleszt fintech megoldásokat. A kínálatban a Simple alkalmazás, a SimpleBiztosítás és a SimplePay szolgáltatásai is szerepelnek.\n\n• **Egy alkalmazásban több ügy is intézhető:** A Simple appon keresztül közterületi parkolás, autópálya-matrica, buszjegy és bérlet vásárolható, valamint csekkbefizetésre is lehetőség van.\n\n• **Egységesítették a szolgáltatások megjelenését:** A vállalat tavaly kezdte összehangolni fizetési megoldásait, az új arculatot és logót pedig január végén vezette be.",
     "importance_score": 20.0,
-    "top_rank": 130,
+    "top_rank": 129,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7840,7 +7810,7 @@
     "lead_hu": "Az Europion felmérése szerint a magyarok mintegy kétharmada elvben támogatná a halálbüntetés visszaállítását. A konkrét bűncselekmények megítélésekor azonban ennél kevesebben választanák ezt a büntetést.",
     "content_hu": "• **Kétharmados elvi támogatottság** A kutatás válaszadóinak körülbelül kétharmada elvben támogatná a halálbüntetést, amely nem része a hatályos magyar jogrendnek.\n\n• **Eltérések a párttáborok között** A halálbüntetést támogatók aránya a Mi Hazánk szavazói között 86, a Fidesz szavazóinál 71, a Tisza Párt támogatóinál pedig 60 százalék.\n\n• **A konkrét esetek árnyalják a képet** Különös kegyetlenséggel elkövetett emberölés esetén a megkérdezettek 44 százaléka választaná a halálbüntetést, míg 38 százalék az életfogytig tartó szabadságvesztést jelölte meg.\n\n• **Szigorúbb büntetéseket is sokan szeretnének** A felmérés szerint 51 százalék támogatná, hogy a törvényszegők a jelenleginél jóval szigorúbb büntetést kapjanak.",
     "importance_score": 20.0,
-    "top_rank": 131,
+    "top_rank": 130,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7870,7 +7840,7 @@
     "lead_hu": "Szolnokon csendben összeállt egy olyan gazdasági kör, amelyben a nehéz gépipar, a gyógyszergyártás és a fővárosi közelség egész sajátos lehetőségeket nyitott meg.",
     "content_hu": "Szolnokon csendben összeállt egy olyan gazdasági kör, amelyben a nehéz gépipar, a gyógyszergyártás és a fővárosi közelség egész sajátos lehetőségeket nyitott meg.",
     "importance_score": 20.0,
-    "top_rank": 132,
+    "top_rank": 131,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7900,7 +7870,7 @@
     "lead_hu": "Látványos munkálatok zajlanak Pakson, a Paks II. beruházás továbbra is halad – erről beszélt Hárfás Zsolt atomenergetikai szakértő.",
     "content_hu": "Látványos munkálatok zajlanak Pakson, a Paks II. beruházás továbbra is halad – erről beszélt Hárfás Zsolt atomenergetikai szakértő.",
     "importance_score": 20.0,
-    "top_rank": 133,
+    "top_rank": 132,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7930,7 +7900,7 @@
     "lead_hu": "Nem adta meg az elsőbbséget, videó rögzítette a durva Békés megyei ütközést.",
     "content_hu": "Nem adta meg az elsőbbséget, videó rögzítette a durva Békés megyei ütközést.",
     "importance_score": 20.0,
-    "top_rank": 134,
+    "top_rank": 133,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7960,9 +7930,159 @@
     "lead_hu": "Somogy megyéből nézve Nyíregyháza az ország túlsó sarkában fekszik, mégis meglepően ismerős folyamatok zajlanak errefelé is.",
     "content_hu": "Somogy megyéből nézve Nyíregyháza az ország túlsó sarkában fekszik, mégis meglepően ismerős folyamatok zajlanak errefelé is.",
     "importance_score": 20.0,
-    "top_rank": 135,
+    "top_rank": 134,
     "is_top_hero": false,
     "is_top_list": true
+  },
+  {
+    "group_id": "group_5c20511911",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://assets.telex.hu/images/20261210/1796899155-temp-81cvmqql2ksv9hhmfcj_cimlap-normal.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Telex - Belföld",
+        "title": "Brit tudósok: minden korábbinál melegebb év lehet 2027",
+        "link": "https://telex.hu/techtud/2026/12/10/brit-tudosok-minden-korabbinal-melegebb-ev-lehet-2027"
+      }
+    ],
+    "published_at": 1796899349,
+    "title_hu": "Brit tudósok: minden korábbinál melegebb év lehet 2027",
+    "lead_hu": "1,7 fokkal melegebb évet jósolnak 2027-re az összehasonlításhoz használt ötven év átlagához képest....",
+    "content_hu": "1,7 fokkal melegebb évet jósolnak 2027-re az összehasonlításhoz használt ötven év átlagához képest.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_675c9012e5",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "ATV",
+        "title": "150 ezres bírságot is kaphat az a kutyagazdi, aki elmulasztja a kötelező ebösszeírást – Ketyeg az óra, szűkösek a határidők",
+        "link": "https://www.atv.hu/belfold/20261210/ebosszeiras-elmulasztas-birsag/"
+      }
+    ],
+    "published_at": 1796899260,
+    "title_hu": "150 ezres bírságot is kaphat az a kutyagazdi, aki elmulasztja a kötelező ebösszeírást – Ketyeg az óra, szűkösek a határidők",
+    "lead_hu": "Hiába van mikrochipje a kutyának és hiába kapta meg az összes kötelező oltást, könnyen lehet, hogy még van egy fontos teendője az év végéig. Aki elmulasztja az önkormányzati ebösszeírást, annak akár 1...",
+    "content_hu": "Hiába van mikrochipje a kutyának és hiába kapta meg az összes kötelező oltást, könnyen lehet, hogy még van egy fontos teendője az év végéig. Aki elmulasztja az önkormányzati ebösszeírást, annak akár 150 ezer forintos bírság is landolhat a postaládájában.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_26144b62d0",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://assets.telex.hu/images/20261210/1796899112-temp-126257slnsfsecckffj_cimlap-normal.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Transtelex",
+        "title": "Havi 100 lejre emelik a téli villanyszámlák kifizetéséhez nyújtott támogatást",
+        "link": "https://transtelex.ro/kozelet/2026/12/10/100-lej-teli-villanyszamlak-kifizetese"
+      }
+    ],
+    "published_at": 1796899247,
+    "title_hu": "Havi 100 lejre emelik a téli villanyszámlák kifizetéséhez nyújtott támogatást",
+    "lead_hu": "Januártól márciusig duplájára emeli a kormány a támogatást, áprilistól azonban visszaállnak az 50 lejes összegre....",
+    "content_hu": "Januártól márciusig duplájára emeli a kormány a támogatást, áprilistól azonban visszaállnak az 50 lejes összegre.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_1d9d9ba57a",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://maszol.ro/resized/2026_December/10/cikk_magyar_parlament.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Maszol",
+        "title": "Románia után Magyarországon is napirenden a közigazgatási reform?",
+        "link": "https://maszol.ro/kulfold/Romania-utan-Magyarorszagon-is-napirendre-kerul-a-kozigazgatasi-reform"
+      }
+    ],
+    "published_at": 1796899140,
+    "title_hu": "Románia után Magyarországon is napirenden a közigazgatási reform?",
+    "lead_hu": "Miközben Romániában hónapok óta a politikai közbeszéd egyik meghatározó témája a területi-közigazgatási átszervezés, Magyarországon is egyre nagyobb bizonytalanság övezi az önkormányzati rendszer jövő...",
+    "content_hu": "Miközben Romániában hónapok óta a politikai közbeszéd egyik meghatározó témája a területi-közigazgatási átszervezés, Magyarországon is egyre nagyobb bizonytalanság övezi az önkormányzati rendszer jövőjét.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_9370cb8faa",
+    "tags": [
+      "sport"
+    ],
+    "category": "Sport",
+    "image": "https://cdn.kisalfold.hu/2026/12/q_XdkhWnpLjk-qf8mNHw05MgHtXhcVd1h201HwD9ceA/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1raXNhbGZvbGQvaW1hZ2VzLzIwMjYvMTIvMTAvYTAxYTFlZGFiMzMzMzkxOWFjZGVmNDAxZDUyYWQxMzhlZDBhOWEwYTM4OTJhNGMwZjA1NGIwODcyZDFkMTJlNw.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Kisalföld (Győr)",
+        "title": "Európa-bajnokság: a spanyolok ellen kezdi a középdöntőt a magyar válogatott",
+        "link": "https://www.kisalfold.hu/helyi-sport/2026/12/magyar-valogatott-spanyolorszag-elozetes?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1796899125,
+    "title_hu": "Európa-bajnokság: a spanyolok ellen kezdi a középdöntőt a magyar válogatott",
+    "lead_hu": "A két éve bronzérmes magyar válogatott első ellenfele Spanyolország lesz....",
+    "content_hu": "A két éve bronzérmes magyar válogatott első ellenfele Spanyolország lesz.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_7c2c45d4c4",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "444.hu",
+        "title": "Budapest jövőre megemelheti a lakbéreket",
+        "link": "https://444.hu/2026/12/10/budapest-jovore-megemelheti-a-lakbereket?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+      }
+    ],
+    "published_at": 1796899051,
+    "title_hu": "Budapest jövőre megemelheti a lakbéreket",
+    "lead_hu": "A 20 milliárd forintos spórolási csomag részeként a közétkeztetési és idősotthoni térítési díjakat is emelhetik....",
+    "content_hu": "A 20 milliárd forintos spórolási csomag részeként a közétkeztetési és idősotthoni térítési díjakat is emelhetik.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_691768c401",
@@ -7990,6 +8110,31 @@
     "is_top_list": false
   },
   {
+    "group_id": "group_84044d506d",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "https://cdn.vg.hu/2026/10/Ka-JptKjXRHTB8xJs1J_vvRHcvjMVDLfyZVtu7Z_sLI/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC12aWxhZ2dhemRhc2FnL2ltYWdlcy8yMDI2LzEwLzIwLzA2NmUwOTM3ZThjOThkZTcxMWFhZDNmODlkZjdiNDgzMDdhMzJmYjI0ODUyODlkNWY4OTNhYTFiNzgzN2IwMDU.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Világgazdaság",
+        "title": "Vége lesz a 100 milliós panelek és a teljesen elszállt ingatlanárak korszakának: a vevő diktál majd, egye komolyabb alkukkal vehetnek lakást – ezt okozhatja a Wekerle Plusz",
+        "link": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/ingatlan-otthon-wekerle-plusz-lakas-haz?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1796898914,
+    "title_hu": "Vége lesz a 100 milliós panelek és a teljesen elszállt ingatlanárak korszakának: a vevő diktál majd, egye komolyabb alkukkal vehetnek lakást – ezt okozhatja a Wekerle Plusz",
+    "lead_hu": "Jövőre már csak 110–120 ezer lakóingatlan cserélhet gazdát Magyarországon. Wekerle Plusz néven szűkebb körnek jár a kedvezményes hitel, így enyhülhet a kereslet és javulhat a vevők alkupozíciója....",
+    "content_hu": "Jövőre már csak 110–120 ezer lakóingatlan cserélhet gazdát Magyarországon. Wekerle Plusz néven szűkebb körnek jár a kedvezményes hitel, így enyhülhet a kereslet és javulhat a vevők alkupozíciója.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_b4a4e85b19",
     "tags": [
       "bulvar"
@@ -8009,6 +8154,31 @@
     "title_hu": "Embertelen kommentet kapott a rákbetegséggel küzdő Rubint Réka: a temetésével kapcsolatban írtak neki",
     "lead_hu": "Rubint Réka olyan kommentet kapott, ami minden határon túlmegy....",
     "content_hu": "Rubint Réka olyan kommentet kapott, ami minden határon túlmegy.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_4ad05e902d",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.kisalfold.hu/2026/12/MGWjqbr1gxc7XvgYcbCZYjxWsIGodW9Rhn8Xe9Mj56c/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1raXNhbGZvbGQvaW1hZ2VzLzIwMjYvMTIvMTAvMGIyNTY0NmFjZDM2MjE3YmQxODllODFmNjIxZDY5YTlhNDUyMzViZWZlYWZiMWJhMWJmN2I0Mjc5MzgyYWYyYg.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Kisalföld (Győr)",
+        "title": "Miért nem fogadjuk jól, ha dicsérnek?",
+        "link": "https://www.kisalfold.hu/helyi-kozelet/2026/12/dicser-nehez-konnyu-sopron?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1796898688,
+    "title_hu": "Miért nem fogadjuk jól, ha dicsérnek?",
+    "lead_hu": "Nehezen fogadjuk a dicséretet....",
+    "content_hu": "Nehezen fogadjuk a dicséretet.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -32859,181 +33029,6 @@
     "title_hu": "Közel százéves Zsolnay-különlegességre licitálhatunk karácsony előtt – ennyiről indul az árverés",
     "lead_hu": "A japán ihletésű virágdekorral díszített műtárgy az 1920-as évek végén készült Pécsett.",
     "content_hu": "A japán ihletésű virágdekorral díszített műtárgy az 1920-as évek végén készült Pécsett.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_3cee2b25a4",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.heol.hu/2026/11/Ne-w_AsUeXu9kolUi8zHRz8RkUOK4vLpB-lQylNPuok/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50L2UwYjIyZWJjZjBhYjQ1NDM4MTg1NmMwMDkyYWFkNmVi.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "HEOL (Heves)",
-        "title": "Brutális kontraszt: közel 300-zal több a diák, mégis osztályokat kellett összevonni hat hevesi faluban",
-        "link": "https://www.heol.hu/helyi-kozelet/2026/12/hatvani-tankeruleti-kozpont-iskolafelujitasok?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1796812985,
-    "title_hu": "Brutális kontraszt: közel 300-zal több a diák, mégis osztályokat kellett összevonni hat hevesi faluban",
-    "lead_hu": "257-tel nőtt a diáklétszám, de hat településen összevont osztályok indultak.",
-    "content_hu": "257-tel nőtt a diáklétszám, de hat településen összevont osztályok indultak.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_950e219140",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/f32f1ee9-7575-461e-814f-11a73a6c9747.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "HVG - Gazdaság",
-        "title": "Két éve még 27 eurót, most három eurót sem érnek a Stellantis részvények",
-        "link": "https://hvg.hu/cegauto/20261209_ket-eve-meg-27-eurot-most-harom-eurot-sem-ernek-a-stellantis-reszvenyek"
-      }
-    ],
-    "published_at": 1796812935,
-    "title_hu": "Két éve még 27 eurót, most három eurót sem érnek a Stellantis részvények",
-    "lead_hu": "Csak idén közel hetven százalékot esett a papírok ára.",
-    "content_hu": "Csak idén közel hetven százalékot esett a papírok ára.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_baac669fcc",
-    "tags": [
-      "politika"
-    ],
-    "category": "Politika",
-    "image": "",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "ATV",
-        "title": "Fontos megállapodást írt alá Orbán Anita a brit külügyminiszterrel: új lendületet vettek a nemzetek közötti kapcsolatok",
-        "link": "https://www.atv.hu/belfold/20261209/orban-anita-magyar-brit-kapcsolatok/"
-      }
-    ],
-    "published_at": 1796812860,
-    "title_hu": "Fontos megállapodást írt alá Orbán Anita a brit külügyminiszterrel: új lendületet vettek a nemzetek közötti kapcsolatok",
-    "lead_hu": "A kormányváltás óta élénkebbé vált a párbeszéd Magyarország és az Egyesült Királyság között – erről számolt be Orbán Anita külügyminiszter, aki Ed Miliband brit külügyminiszterrel is tárgyalt a kétold…",
-    "content_hu": "A kormányváltás óta élénkebbé vált a párbeszéd Magyarország és az Egyesült Királyság között – erről számolt be Orbán Anita külügyminiszter, aki Ed Miliband brit külügyminiszterrel is tárgyalt a kétoldalú kapcsolatok erősítéséről.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_d42efc476c",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "image": "https://pcdn.hu/articles/images-xl/c/o/n/concorde-6-610765.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Portfolio - Gazdaság",
-        "title": "Kevesebb államra és több unalomra van szüksége a magyar gazdaságnak, még mindig olcsó a magyar tőzsde",
-        "link": "https://www.portfolio.hu/gazdasag/20261209/kevesebb-allamra-es-tobb-unalomra-van-szuksege-a-magyar-gazdasagnak-meg-mindig-olcso-a-magyar-tozsde-882452"
-      }
-    ],
-    "published_at": 1796812800,
-    "title_hu": "Kevesebb államra és több unalomra van szüksége a magyar gazdaságnak, még mindig olcsó a magyar tőzsde",
-    "lead_hu": "2027-ben az európai választások, az AI-beruházások, valamint a geopolitikai kérdések alakulása határozhatja meg a világgazdaság alakulását - mondta el Móró Tamás, a Concorde vezető stratégája a szerve…",
-    "content_hu": "2027-ben az európai választások, az AI-beruházások, valamint a geopolitikai kérdések alakulása határozhatja meg a világgazdaság alakulását - mondta el Móró Tamás, a Concorde vezető stratégája a szervezet hagyományos tőkepiaci kitekintőjén. A magyar gazdaság kilátásai ennél már borúsabbak, hiszen az elmúlt években kifulladt a növekedés, összeomlottak a beruházások, a termelékenység pedig évek óta stagnál - figyelmeztetett Gyurcsik Attila, az Accorde vezérigazgatója. A szakértő szerint az országnak ezért leginkább kiszámíthatóságra van szüksége. A magyar tőkepiac kilátásaival kapcsolatban Bukta Gábor elmondta, hogy a BUX index részvényei átlagosan 28 százalékos diszkonton forognak regionális viszonylatban, a következő időszakban pedig a kockázati prémiumok mérséklődése tovább segítheti a részvényárfolyamok emelkedését.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_9b7c4c196e",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.teol.hu/2026/12/g63X9W9Sgsgtmgf2QeWWMf1yNTKFC86MUGPrVFsvYQI/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC10ZW9sL2ltYWdlcy8yMDI2LzEyLzA5L2ZkMWY0MTVmOTg3M2JmOTc1NTdkM2I0ODVkM2IwODRlNWQ4YjA5NjUwNTQxODZkYjIxNzg5YWQyZGYwNzA2MDg.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "TEOL (Tolna)",
-        "title": "Milyen karrierlehetőségek várják ma a dél-dunántúliakat Tolna megye közelében, Kaposváron?",
-        "link": "https://www.teol.hu/erdekes/2026/12/allas-karrierlehetoseg-del-dunantul-kaposvar?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1796812778,
-    "title_hu": "Milyen karrierlehetőségek várják ma a dél-dunántúliakat Tolna megye közelében, Kaposváron?",
-    "lead_hu": "Tolna megye nyugati feléből, főleg Dombóvár, Tamási vagy éppen Bonyhád térségéből sokan természetes irányként néznek Pécs vagy Szekszárd felé, amikor új munkahelyet keresnek.",
-    "content_hu": "Tolna megye nyugati feléből, főleg Dombóvár, Tamási vagy éppen Bonyhád térségéből sokan természetes irányként néznek Pécs vagy Szekszárd felé, amikor új munkahelyet keresnek.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_270e33376d",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Telex - Belföld",
-        "title": "Törvénytelen lehallgatások miatt is feljelentették a szerb hírszerzés vezetőjét",
-        "link": "https://telex.hu/kulfold/2026/12/09/szerbia-hirszerzes-feljelentes"
-      }
-    ],
-    "published_at": 1796812665,
-    "title_hu": "Törvénytelen lehallgatások miatt is feljelentették a szerb hírszerzés vezetőjét",
-    "lead_hu": "Vladimir Orlić korábban Aleksandar Vučić pártjában politizált.",
-    "content_hu": "Vladimir Orlić korábban Aleksandar Vučić pártjában politizált.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_b26dbcf70b",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://maszol.ro/resized/2026_December/09/cikk_szules_Pexels.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Maszol",
-        "title": "Januártól ismét teljes összegben kapják meg az édesanyák a gyermeknevelési támogatást",
-        "link": "https://maszol.ro/belfold/Januartol-ismet-teljes-osszegben-kapjak-meg-az-edesanyak-a-gyermeknevelesi-tamogatast"
-      }
-    ],
-    "published_at": 1796812620,
-    "title_hu": "Januártól ismét teljes összegben kapják meg az édesanyák a gyermeknevelési támogatást",
-    "lead_hu": "",
-    "content_hu": "",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
