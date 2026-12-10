@@ -4589,6 +4589,45 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_07ad4c4855",
+    "tags": [
+      "korhazadossag",
+      "egeszsegugy",
+      "allami-tamogatas",
+      "gyogyszertamogatas"
+    ],
+    "fingerprint": "0e96426aee3800e937ecb4fa49ec5ca0",
+    "synth_links": [
+      "https://hvg.hu/gazdasag/20261210_ismet-rendezik-a-korhazak-adossagait",
+      "https://telex.hu/gazdasag/2026/12/10/korhaz-adossag-rendezes-kormany"
+    ],
+    "category": "Gazdaság",
+    "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/8c657abd-e421-4e43-bd4b-4e76bab8fbbe.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Telex - Belföld",
+        "title": "A kormány 112 milliárd forintból rendezi a kórházak adósságát",
+        "link": "https://telex.hu/gazdasag/2026/12/10/korhaz-adossag-rendezes-kormany"
+      },
+      {
+        "source": "HVG - Gazdaság",
+        "title": "Ismét rendezik a kórházak adósságait",
+        "link": "https://hvg.hu/gazdasag/20261210_ismet-rendezik-a-korhazak-adossagait"
+      }
+    ],
+    "published_at": 1796941427,
+    "title_hu": "112 milliárd forinttal segítik a kórházak adósságrendezését",
+    "lead_hu": "A kormány 112 milliárd forintot fordít a közfinanszírozott egészségügyi szolgáltatók tartozásainak rendezésére. Emellett 28,04 milliárd forintot biztosítanak a támogatott gyógyszerek év végi ártámogatására.",
+    "content_hu": "• **112 milliárd forintos keret** A támogatás az állami, önkormányzati és egyházi fenntartású, valamint az egyetemi klinikai központként működő, közfinanszírozott járó- és fekvőbeteg-ellátóknak szól.\n\n• **Kötött felhasználás** Az összeget kizárólag fennálló tartozások kifizetésére lehet fordítani, a lejáratuk sorrendjében; felújításra és fejlesztésre nem használható.\n\n• **Az adósság felhalmozódásának vizsgálata** Az egészségügyi tárcának fel kell tárnia a tartozások keletkezésének és újratermelődésének okait, és javaslatot kell kidolgoznia a fenntartható gazdálkodásra.\n\n• **Gyógyszertámogatás** További 28,04 milliárd forint kerül az egészségbiztosítási alap gyógyszertámogatási keretébe, hogy az év végéig biztosított legyen a támogatott, vényköteles készítmények ártámogatása.",
+    "importance_score": 40.0,
+    "top_rank": 48,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_5a5c61a770",
     "tags": [
       "twin-peaks",
@@ -4635,45 +4674,6 @@
     "title_hu": "A Twin Peaks világába kalauzol a készülő videójáték",
     "lead_hu": "Twin Peaks: The Game címmel készít adaptációt az Observer Interactive David Lynch hagyatékának kezelőivel együttműködésben. A játékban Dale Cooper ügynök nyomozhat, miközben a Fekete Barlang rejtélyes tereit járja be; a megjelenés dátuma még nem ismert.",
     "content_hu": "• **A játék bejelentése** a Day of the Devs független videojátékos rendezvényen történt, a fejlesztő Observer Interactive ismertette a projektet. Mark Frost, a sorozat társkészítője nyilvánosan támogatásáról biztosította az alkotást.\n\n• **Dale Cooper története** a sorozat második és harmadik évada közötti időszakban játszódik. Az FBI-ügynök a Fekete Barlangból próbál kijutni, és széthullott emlékeit igyekszik összerendezni.\n\n• **Nyomozás és túlélés** egyaránt része lesz a játékmenetnek: a játékosok nyomokat gyűjthetnek, gyanúsítottakat hallgathatnak ki, rejtvényeket oldhatnak meg, és a sötétben felbukkanó lényekkel is szembekerülhetnek. A történet Laura Palmer meggyilkolásának rejtélyéhez kapcsolódik.\n\n• **A sorozat helyszínei és szereplői** közül több mint harminc ismert karakter, továbbá a Fekete Barlang és a Vörös Szoba is megjelenik. A játék retró, izometrikus látványvilágot kap.\n\n• **A tervezett platformok** között a PC, a PlayStation 5, az Xbox Series X/S és a Switch 2 szerepel; a megjelenés időpontját egyelőre nem közölték.",
-    "importance_score": 43.0,
-    "top_rank": 48,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_07ad4c4855",
-    "tags": [
-      "korhazadossag",
-      "egeszsegugy",
-      "allami-tamogatas",
-      "gyogyszertamogatas"
-    ],
-    "fingerprint": "0e96426aee3800e937ecb4fa49ec5ca0",
-    "synth_links": [
-      "https://hvg.hu/gazdasag/20261210_ismet-rendezik-a-korhazak-adossagait",
-      "https://telex.hu/gazdasag/2026/12/10/korhaz-adossag-rendezes-kormany"
-    ],
-    "category": "Gazdaság",
-    "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/8c657abd-e421-4e43-bd4b-4e76bab8fbbe.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Telex - Belföld",
-        "title": "A kormány 112 milliárd forintból rendezi a kórházak adósságát",
-        "link": "https://telex.hu/gazdasag/2026/12/10/korhaz-adossag-rendezes-kormany"
-      },
-      {
-        "source": "HVG - Gazdaság",
-        "title": "Ismét rendezik a kórházak adósságait",
-        "link": "https://hvg.hu/gazdasag/20261210_ismet-rendezik-a-korhazak-adossagait"
-      }
-    ],
-    "published_at": 1796941427,
-    "title_hu": "112 milliárd forinttal segítik a kórházak adósságrendezését",
-    "lead_hu": "A kormány 112 milliárd forintot fordít a közfinanszírozott egészségügyi szolgáltatók tartozásainak rendezésére. Emellett 28,04 milliárd forintot biztosítanak a támogatott gyógyszerek év végi ártámogatására.",
-    "content_hu": "• **112 milliárd forintos keret** A támogatás az állami, önkormányzati és egyházi fenntartású, valamint az egyetemi klinikai központként működő, közfinanszírozott járó- és fekvőbeteg-ellátóknak szól.\n\n• **Kötött felhasználás** Az összeget kizárólag fennálló tartozások kifizetésére lehet fordítani, a lejáratuk sorrendjében; felújításra és fejlesztésre nem használható.\n\n• **Az adósság felhalmozódásának vizsgálata** Az egészségügyi tárcának fel kell tárnia a tartozások keletkezésének és újratermelődésének okait, és javaslatot kell kidolgoznia a fenntartható gazdálkodásra.\n\n• **Gyógyszertámogatás** További 28,04 milliárd forint kerül az egészségbiztosítási alap gyógyszertámogatási keretébe, hogy az év végéig biztosított legyen a támogatott, vényköteles készítmények ártámogatása.",
     "importance_score": 40.0,
     "top_rank": 49,
     "is_top_hero": false,
@@ -7317,7 +7317,7 @@
     "title_hu": "Több vidéki étterem is megtartotta Michelin-elismerését",
     "lead_hu": "Bemutatták a Michelin Guide Hungary 2026-os válogatását, amelyben több vidéki étterem is szerepel. Az esztergomi 42 megőrizte csillagát, a somogyi Kistücsök pedig továbbra is Bib Gourmand-minősítésű.",
     "content_hu": "• **A 2026-os válogatás** összesen 88 éttermet sorol fel: egy kétcsillagos, nyolc egycsillagos és 17 Bib Gourmand-minősítésű helyet.\n\n• **Esztergomi elismerések**: a 42 étterem megtartotta Michelin-csillagát, a Kuzin pedig első alkalommal kapott Bib Gourmand-minősítést.\n\n• **A tatai Platán Bisztró** ismét Bib Gourmand-minősítést kapott.\n\n• **Somogyban** a balaton­szemesi Kistücsök továbbra is Bib Gourmand-minősítésű. Fonyódon a Lokal at the Lake és a Konyhám Stúdió 365 szerepel az ajánlott éttermek között.\n\n• **A Michelin Guide válogatása** 14 új helyet is bemutat; somogyi étterem idén nem kapott Michelin-csillagot.",
-    "importance_score": 23.0,
+    "importance_score": 20.0,
     "top_rank": 116,
     "is_top_hero": false,
     "is_top_list": true
