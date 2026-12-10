@@ -2988,6 +2988,69 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_2ee63a93b5",
+    "tags": [
+      "kulugy",
+      "kulpolitika",
+      "kul-kepviseletek",
+      "csad"
+    ],
+    "fingerprint": "18048ebafecb19a112a6c60478c58ed2",
+    "synth_links": [
+      "https://24.hu/belfold/2026/12/10/bezarjak-a-csadi-magyar-nagykovetseget/",
+      "https://444.hu/2026/12/10/bezarja-a-kulugyminiszterium-a-csadi-nagykovetseget?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "https://hvg.hu/gazdasag/20261210_bezarjak-csadban-a-magyar-nagykovetseget",
+      "https://index.hu/belfold/2026/12/10/kulkepviselet-bezaras-kormany-megujitas-csad/",
+      "https://telex.hu/belfold/2026/12/10/kulugyminiszterium-nagykovetseg-kepviselet-megszuntetes-csad",
+      "https://www.portfolio.hu/gazdasag/20261210/tobb-mint-egy-tucat-kulkepviseletet-zar-be-a-kulugyminiszterium-koztuk-a-csadi-nagykovetseget-882936"
+    ],
+    "category": "Politika",
+    "image": "https://assets.telex.hu/images/20261210/1796930591-temp-j5unq58qu4rf4pmgimf_cimlap-normal.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 6,
+    "sources": [
+      {
+        "source": "444.hu",
+        "title": "Bezárja a Külügyminisztérium a csádi nagykövetséget",
+        "link": "https://444.hu/2026/12/10/bezarja-a-kulugyminiszterium-a-csadi-nagykovetseget?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+      },
+      {
+        "source": "Telex - Belföld",
+        "title": "Spórol a kormány, bezárják a csádi nagykövetséget és több más külképviseletet",
+        "link": "https://telex.hu/belfold/2026/12/10/kulugyminiszterium-nagykovetseg-kepviselet-megszuntetes-csad"
+      },
+      {
+        "source": "Portfolio - Gazdaság",
+        "title": "Több mint egy tucat külképviseletet zár be a Külügyminisztérium, köztük a csádi nagykövetséget",
+        "link": "https://www.portfolio.hu/gazdasag/20261210/tobb-mint-egy-tucat-kulkepviseletet-zar-be-a-kulugyminiszterium-koztuk-a-csadi-nagykovetseget-882936"
+      },
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Bezárják a csádi magyar nagykövetséget",
+        "link": "https://24.hu/belfold/2026/12/10/bezarjak-a-csadi-magyar-nagykovetseget/"
+      },
+      {
+        "source": "Index - Címlap",
+        "title": "Tizenöt külképviselet bezárásáról döntött a kormány",
+        "link": "https://index.hu/belfold/2026/12/10/kulkepviselet-bezaras-kormany-megujitas-csad/"
+      },
+      {
+        "source": "HVG - Gazdaság",
+        "title": "Bezárják Csádban a magyar nagykövetséget",
+        "link": "https://hvg.hu/gazdasag/20261210_bezarjak-csadban-a-magyar-nagykovetseget"
+      }
+    ],
+    "published_at": 1796935895,
+    "title_hu": "2027 augusztusáig zárják be a 15 magyar külképviseletet",
+    "lead_hu": "A kormány 15 külképviselet megszüntetéséről döntött: egy nagykövetség, egy konzulátus és 13 nem önálló képviselet érintett. A bezárások végrehajtásának határideje 2027. augusztus 31.",
+    "content_hu": "• **A bezárások ütemezése** A külügyminiszternek 2027. január 31-ig kell elkészítenie a végrehajtás tervét és bemutatnia annak várható költségvetési hatásait; az intézkedéseket augusztus 31-ig kell lezárni.\n\n• **Az érintett helyszínek** A bezárandó önálló képviselet a csádi nagykövetség, illetve az oszakai konzulátus. A további 13 iroda Lusakában, Dar es Salaamban, Kinshasában, Kampalában, Dakarban, Abidjanban, Montevideóban, Dakkában, Phnompenben, Thesszalonikiben, Besztercebányán, Wrocławban és Hsziamenben található.\n\n• **A felszabaduló források felhasználása** A megszűnő álláshelyek és a hozzájuk rendelt költségvetési keret más külképviseletek megerősítésére fordítható.\n\n• **A külképviseletek felülvizsgálata** A tárca a 2014 és 2026 közötti hálózatbővülés után kezdte meg a működés áttekintését; jelenleg 93 nagykövetség, 37 konzulátus és 34 egyéb képviselet működik. Egyes kijelölt irodák nem kezdték meg működésüket, vagy hosszabb ideje szünetelnek.\n\n• **A diplomáciai és konzuli feladatok folytatása** A külügy szerint az érintett országokban a bezárás után is biztosítják a szükséges feladatellátást, és az intézkedés nem jelenti a kétoldalú kapcsolatok leértékelését.\n\n• **A csádi képviselet előzménye** Szijjártó Péter 2024 szeptemberében jelentette be, hogy a n’djamenai képviseletet nagykövetséggé fejlesztik; a tervet védelmi, gazdasági és oktatási együttműködéssel indokolták.",
+    "importance_score": 80.0,
+    "top_rank": 20,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_ac67737bb9",
     "tags": [
       "fbi",
@@ -3057,69 +3120,6 @@
     "title_hu": "Kash Patel Moszkvában egyeztetett orosz tisztviselőkkel",
     "lead_hu": "Todd Blanche amerikai igazságügyi miniszter megerősítette, hogy Kash Patel FBI-igazgató a héten Moszkvában tárgyalt orosz partnerekkel. Hasonló látogatásra legutóbb 2013-ban került sor.",
     "content_hu": "• **A látogatás ténye** Blanche szerdán közölte, hogy Patel Moszkvába utazott, és orosz tisztviselőkkel folytatott megbeszéléseket. Ez volt az első ilyen út 2013 óta.\n\n• **A tárgyalások témái** Az amerikai igazságügyi miniszter szerint a felek kiberbiztonsági, terrorizmusellenes és más együttműködési kérdésekről egyeztettek. Az FBI a látogatás további részleteit nem ismertette.\n\n• **A lehetséges résztvevők** Az Axios értesülése szerint Patel találkozott Alekszandr Bortnyikovval, az orosz FSZB vezetőjével. A repülési adatok alapján az amerikai igazságügyi minisztérium egyik gépe vasárnap és kedden is Moszkvában járt.",
-    "importance_score": 83.0,
-    "top_rank": 20,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_2ee63a93b5",
-    "tags": [
-      "kulugy",
-      "kulpolitika",
-      "kul-kepviseletek",
-      "csad"
-    ],
-    "fingerprint": "18048ebafecb19a112a6c60478c58ed2",
-    "synth_links": [
-      "https://24.hu/belfold/2026/12/10/bezarjak-a-csadi-magyar-nagykovetseget/",
-      "https://444.hu/2026/12/10/bezarja-a-kulugyminiszterium-a-csadi-nagykovetseget?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "https://hvg.hu/gazdasag/20261210_bezarjak-csadban-a-magyar-nagykovetseget",
-      "https://index.hu/belfold/2026/12/10/kulkepviselet-bezaras-kormany-megujitas-csad/",
-      "https://telex.hu/belfold/2026/12/10/kulugyminiszterium-nagykovetseg-kepviselet-megszuntetes-csad",
-      "https://www.portfolio.hu/gazdasag/20261210/tobb-mint-egy-tucat-kulkepviseletet-zar-be-a-kulugyminiszterium-koztuk-a-csadi-nagykovetseget-882936"
-    ],
-    "category": "Politika",
-    "image": "https://assets.telex.hu/images/20261210/1796930591-temp-j5unq58qu4rf4pmgimf_cimlap-normal.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 6,
-    "sources": [
-      {
-        "source": "444.hu",
-        "title": "Bezárja a Külügyminisztérium a csádi nagykövetséget",
-        "link": "https://444.hu/2026/12/10/bezarja-a-kulugyminiszterium-a-csadi-nagykovetseget?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-      },
-      {
-        "source": "Telex - Belföld",
-        "title": "Spórol a kormány, bezárják a csádi nagykövetséget és több más külképviseletet",
-        "link": "https://telex.hu/belfold/2026/12/10/kulugyminiszterium-nagykovetseg-kepviselet-megszuntetes-csad"
-      },
-      {
-        "source": "Portfolio - Gazdaság",
-        "title": "Több mint egy tucat külképviseletet zár be a Külügyminisztérium, köztük a csádi nagykövetséget",
-        "link": "https://www.portfolio.hu/gazdasag/20261210/tobb-mint-egy-tucat-kulkepviseletet-zar-be-a-kulugyminiszterium-koztuk-a-csadi-nagykovetseget-882936"
-      },
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "Bezárják a csádi magyar nagykövetséget",
-        "link": "https://24.hu/belfold/2026/12/10/bezarjak-a-csadi-magyar-nagykovetseget/"
-      },
-      {
-        "source": "Index - Címlap",
-        "title": "Tizenöt külképviselet bezárásáról döntött a kormány",
-        "link": "https://index.hu/belfold/2026/12/10/kulkepviselet-bezaras-kormany-megujitas-csad/"
-      },
-      {
-        "source": "HVG - Gazdaság",
-        "title": "Bezárják Csádban a magyar nagykövetséget",
-        "link": "https://hvg.hu/gazdasag/20261210_bezarjak-csadban-a-magyar-nagykovetseget"
-      }
-    ],
-    "published_at": 1796935895,
-    "title_hu": "2027 augusztusáig zárják be a 15 magyar külképviseletet",
-    "lead_hu": "A kormány 15 külképviselet megszüntetéséről döntött: egy nagykövetség, egy konzulátus és 13 nem önálló képviselet érintett. A bezárások végrehajtásának határideje 2027. augusztus 31.",
-    "content_hu": "• **A bezárások ütemezése** A külügyminiszternek 2027. január 31-ig kell elkészítenie a végrehajtás tervét és bemutatnia annak várható költségvetési hatásait; az intézkedéseket augusztus 31-ig kell lezárni.\n\n• **Az érintett helyszínek** A bezárandó önálló képviselet a csádi nagykövetség, illetve az oszakai konzulátus. A további 13 iroda Lusakában, Dar es Salaamban, Kinshasában, Kampalában, Dakarban, Abidjanban, Montevideóban, Dakkában, Phnompenben, Thesszalonikiben, Besztercebányán, Wrocławban és Hsziamenben található.\n\n• **A felszabaduló források felhasználása** A megszűnő álláshelyek és a hozzájuk rendelt költségvetési keret más külképviseletek megerősítésére fordítható.\n\n• **A külképviseletek felülvizsgálata** A tárca a 2014 és 2026 közötti hálózatbővülés után kezdte meg a működés áttekintését; jelenleg 93 nagykövetség, 37 konzulátus és 34 egyéb képviselet működik. Egyes kijelölt irodák nem kezdték meg működésüket, vagy hosszabb ideje szünetelnek.\n\n• **A diplomáciai és konzuli feladatok folytatása** A külügy szerint az érintett országokban a bezárás után is biztosítják a szükséges feladatellátást, és az intézkedés nem jelenti a kétoldalú kapcsolatok leértékelését.\n\n• **A csádi képviselet előzménye** Szijjártó Péter 2024 szeptemberében jelentette be, hogy a n’djamenai képviseletet nagykövetséggé fejlesztik; a tervet védelmi, gazdasági és oktatási együttműködéssel indokolták.",
     "importance_score": 80.0,
     "top_rank": 21,
     "is_top_hero": false,
@@ -5260,36 +5260,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_ba1964f615",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://vadhajtasok.b-cdn.net/photos/shares/posfai-1793254353.jpg",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Vadhajtások",
-        "title": "Szánalmas hazudozás a megfigyelés! Hazudtak és ismét lebuktak",
-        "link": "https://www.vadhajtasok.hu/2026/12/10/szanalmas-hazudozas-a-megfigyeles-hazudtak-es-ismet-lebuktak"
-      },
-      {
-        "source": "Vadhajtások",
-        "title": "Megfigyelés-lepkefing: a tiszás propaganda erőlködött, aztán befosott",
-        "link": "https://www.vadhajtasok.hu/2026/12/10/megfigyeles-lepkefing-a-tiszas-propaganda-erolkodott-aztan-befosott"
-      }
-    ],
-    "published_at": 1796927962,
-    "title_hu": "Szánalmas hazudozás a megfigyelés! Hazudtak és ismét lebuktak",
-    "lead_hu": "Tiszás megfigyelési lepkefing: se bizonyítékot nem mutattak, se vizsgálatot nem támogattak! A tiszás propaganda őrjöng a tiszás titkosszolgálati jelentésen, hogy a Fidesz megfigyeltette a Rovart. Megi…",
-    "content_hu": "Tiszás megfigyelési lepkefing: se bizonyítékot nem mutattak, se vizsgálatot nem támogattak! A tiszás propaganda őrjöng a tiszás titkosszolgálati jelentésen, hogy a Fidesz megfigyeltette a Rovart. Megint hazudnak! Horváth László fideszes képviselő többszöri kérésére sem mutattak semmilyen…",
-    "importance_score": 35.0,
-    "top_rank": 64,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_bf62c78c57",
     "tags": [
       "windisch-laszlo",
@@ -5325,7 +5295,7 @@
     "lead_hu": "Windisch Lászlót, az Állami Számvevőszék elnökét és a jegybank korábbi alelnökét az MNB-alapítványok működését vizsgáló parlamenti testület hallgatta meg. Azt mondta, az alapítványok létrehozását továbbra is helyes döntésnek tartja, bár később nem valósultak meg az eredeti célok.",
     "content_hu": "• **A meghallgatás témája** Windisch László az országgyűlési vizsgálóbizottság előtt válaszolt az MNB-hez és a jegybanki alapítványokhoz kapcsolódó kérdésekre.\n\n• **Az alapítványok létrehozása** A volt jegybanki alelnök szerint a 2014-es alapítás jogszerű keretek között történt, és a döntést ma is helyesnek tartja. Hozzátette, hogy az alapítványok későbbi működése nem teljesítette az eredeti célkitűzéseket.\n\n• **Az ÁSZ vizsgálata** Windisch közölte, hogy az Állami Számvevőszék az ő elnöksége idején ellenőrizte az alapítványok gazdálkodását, majd 2025-ben feljelentést tett az ügyben.",
     "importance_score": 33.0,
-    "top_rank": 65,
+    "top_rank": 64,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5364,7 +5334,7 @@
     "lead_hu": "Az uniós döntéshozatalban nem kapott támogatást az a javaslat, amely a tíz évnél idősebb személyautók és kisteherautók éves műszaki vizsgáját írta volna elő. A végleges jogalkotási folyamat még folytatódik, addig a jelenlegi vizsgarend marad érvényben.",
     "content_hu": "• **Nem támogatott éves vizsga** Az Európai Bizottság 2025 áprilisában kezdeményezte, hogy a tíz évnél idősebb személyautókat és kisteherautókat évente ellenőrizzék. A javaslatot az uniós közlekedési tanács és az Európai Parlament közlekedési bizottsága sem támogatta.\n\n• **Marad a jelenlegi rend** A mostani szabályok szerint az első műszaki vizsga a forgalomba helyezést követő negyedik évben esedékes, ezután kétévente kell megismételni. A nehéz-tehergépjárművekre és az autóbuszokra továbbra is éves vizsga vonatkozik.\n\n• **A folyamat még nem zárult le** A december 2-i ideiglenes megállapodás a közúti alkalmassági szabályok módosításáról szól. A jogalkotási egyeztetések folytatódnak, ezért a kérdés még visszakerülhet a parlamenti vitába.\n\n• **A javaslat célja** Az éves ellenőrzést a közlekedésbiztonság javításával és a környezetszennyezés mérséklésével indokolták. A magyar minisztérium szerint a gyakoribb vizsgáztatás többletköltséget jelentett volna, miközben a várt előnyök nem bizonyítottak.",
     "importance_score": 33.0,
-    "top_rank": 66,
+    "top_rank": 65,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5394,7 +5364,7 @@
     "lead_hu": "Két személyautó ütközött Zalaegerszegen, az Ebergényi utcában.",
     "content_hu": "Két személyautó ütközött Zalaegerszegen, az Ebergényi utcában.",
     "importance_score": 33.0,
-    "top_rank": 67,
+    "top_rank": 66,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5433,7 +5403,7 @@
     "lead_hu": "Csütörtökön egy tehervonat elütött egy embert Szolnok és Újszász között, az áldozat a helyszínen életét vesztette. A baleset miatt késések és kerülő útvonalak érintették a térség vonatközlekedését.",
     "content_hu": "• **Halálos baleset** Szolnok és Újszász között egy tehervonat elgázolt egy embert, aki olyan súlyos sérüléseket szenvedett, hogy a helyszínen meghalt.\n\n• **Vizsgálat indult** A rendőrség közigazgatási hatósági eljárásban vizsgálja az eset körülményeit.\n\n• **Vasúti fennakadások** A helyszínelés idején korlátozottan jártak a vonatok az érintett szakaszon. A G60-as, Z60-as és S820-as járatok, valamint a Szolnok és Vámosgyörk között utazók hosszabb menetidővel számolhattak.\n\n• **Kerülő útvonalak** A békéscsabai és a romániai nemzetközi InterCityk módosított útvonalon közlekedtek, és a Keleti pályaudvar irányába Zuglóban is megálltak.",
     "importance_score": 33.0,
-    "top_rank": 68,
+    "top_rank": 67,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5463,7 +5433,7 @@
     "lead_hu": "Személyi sérülés nem történt. A balesetben két jármű érintett.",
     "content_hu": "Személyi sérülés nem történt. A balesetben két jármű érintett.",
     "importance_score": 33.0,
-    "top_rank": 69,
+    "top_rank": 68,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5508,7 +5478,7 @@
     "lead_hu": "A magyar női kézilabda-válogatott 32–24-re legyőzte Spanyolországot a kontinenstorna középdöntőjének első fordulójában. Golovin Vlagyimir csapata Kolozsváron játszott, következő ellenfele Románia lesz.",
     "content_hu": "• **Nyolcgólos magyar győzelem** A válogatott 32–24-re múlta felül a spanyol együttest csütörtökön, Kolozsváron.\n\n• **Sikeres középdöntős rajt** A találkozó az Európa-bajnokság középdöntőjének első fordulója volt; a magyar csapat végig kézben tartotta a mérkőzést.\n\n• **Folytatás Románia ellen** Golovin Vlagyimir együttese két nappal később a házigazda román válogatottal találkozik.",
     "importance_score": 33.0,
-    "top_rank": 70,
+    "top_rank": 69,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5552,7 +5522,7 @@
     "lead_hu": "Oroszországban 5 év és 10 hónap szabadságvesztésre ítélték Oleg Roldugint, a Novaja Gazeta újságíróját. A bíróság személyes adatok jogellenes felhasználásában mondta ki bűnösnek; Roldugin fellebbez az ítélet ellen.",
     "content_hu": "• **Az ítélet** Egy orosz bíróság 5 év és 10 hónap börtönbüntetést szabott ki Oleg Rolduginra személyes adatok jogellenes felhasználása miatt.\n\n• **Az újságíró ügye** Roldugint áprilisban vették őrizetbe, miután házkutatást tartottak nála és a Novaja Gazeta szerkesztőségében.\n\n• **A védekezés** Roldugin részben elismerte a bűnösségét, és azt mondta, hogy a Telegramon elérhető Sherlock eszközzel gyűjtött információkat, de nem gondolta, hogy ezzel törvényt sért.\n\n• **A fellebbezés** A lap szóvivője közölte, hogy Roldugin megtámadja a döntést.",
     "importance_score": 33.0,
-    "top_rank": 71,
+    "top_rank": 70,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5596,7 +5566,7 @@
     "lead_hu": "Hegedűs Zsolt egészségügyi miniszter az állami ellátás megerősítését és a magán- és közfinanszírozott szolgáltatások viszonyának szabályozását tervezi. A 2030-ig szóló célok között szerepel az egészségügyi kiadások növelése, valamint az alapellátás és a kórházi rendszer átszervezése.",
     "content_hu": "• **A magán- és állami ellátás viszonya** A miniszter a magánszolgáltatók működésének megszüntetése helyett azt szeretné elérni, hogy a magánellátás ne az állami rendszer gyengülésével növekedjen. A szabályozás célja a lakosság közvetlen egészségügyi kiadásainak mérséklése: ezek jelenleg a kiadások 20–25 százalékát teszik ki, szemben a hozzávetőleg 15 százalékos uniós átlaggal.\n\n• **Növekvő állami finanszírozás** A tervek szerint 2030-ra a GDP 4,8 százalékáról 7 százalékára emelkedne az egészségügyre fordított állami források aránya. A következő évi költségvetésben 510 milliárd forint többlettel számolnak, ezen belül 192 milliárd jutna mintegy 123 ezer, nem orvosi munkakörben dolgozó egészségügyi alkalmazott bérrendezésére.\n\n• **Az alapellátás fejlesztése** A tervek 30 milliárd forintot különítenek el az alapellátás megerősítésére. A javaslatok között szerepel a háziorvosi finanszírozás emelése, pályakezdők támogatása, 160 integrált központ létrehozása és a telemedicina bővítése a kisebb településeken.\n\n• **Kórházi és gyógyszerellátási változások** A reformtervek a kórházhálózat átszervezését, hat centrumkórház kialakítását és a gyógyszerellátás korszerűsítését is tartalmazzák. A várólisták rövidítésére és a CT- és MR-kapacitások bővítésére szintén forrásokat fordítanának.",
     "importance_score": 33.0,
-    "top_rank": 72,
+    "top_rank": 71,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5640,7 +5610,7 @@
     "lead_hu": "A hét közepén a benzin átlagára kissé emelkedett, miközben a gázolajé csökkent. Csütörtökön a benzin ára már nem változott, a dízelé pedig tovább mérséklődött.",
     "content_hu": "• **Szerdai változás** A 95-ös benzin országos átlagára literenként 1 forinttal nőtt, a gázolajé pedig 3 forinttal csökkent. A két üzemanyag ára között ekkor 93 forint volt a különbség.\n\n• **Csütörtöki adatok** A benzin átlagára az előző napi szinten maradt, a gázolajé újabb 4 forinttal mérséklődött. A dízel és a benzin közötti árkülönbség 89 forintra változott.\n\n• **Eltérő kúti árak** Az országos átlagoktól az egyes töltőállomások árai eltérhetnek.",
     "importance_score": 33.0,
-    "top_rank": 73,
+    "top_rank": 72,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5684,7 +5654,7 @@
     "lead_hu": "A NAV nyomozói csütörtök hajnalban három jászsági településen tartottak házkutatást Pócs János lányánál és két munkatársánál. Molnár Áron a közösségi oldalán összefüggésbe hozta az intézkedést a 2024-es jászsági aratónap támogatásainak elszámolásáról korábban tett állításaival.",
     "content_hu": "• **Házkutatások a Jászságban** A NAV nyomozói Jászapátin, Jánoshidán és Jásziványon tartottak házkutatást. Pócs János közlése szerint dokumentumokat, telefonokat és számítógépeket foglaltak le a lányánál és két munkatársánál; őrizetbe vétel nem történt.\n\n• **Molnár Áron reakciója** A színész-aktivista közösségi bejegyzésben utalt arra, hogy szerinte az intézkedés kapcsolódik a korábban nyilvánosságra hozott ügyhöz.\n\n• **A támogatásokkal kapcsolatos állítások** Molnár szerint a 2024-es aratónapra két, Pócs Jánoshoz köthető szervezet is kapott állami támogatást, és a Jászapáti Gazdakörnek juttatott tízmillió forintból ötmilliót a képviselő lánya, Tari-Pócs Mónika vállalkozása kapott étkeztetésért.\n\n• **Vitatott elszámolások** Molnár az étkeztetés mellett a hús, a rétes és a rágcsálnivalók költségeinek elszámolását is kifogásolta. Pócs korábban politikai leszámolásnak nevezte az intézkedést.",
     "importance_score": 33.0,
-    "top_rank": 74,
+    "top_rank": 73,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5728,7 +5698,7 @@
     "lead_hu": "A Magvető 2027 februárjára tervezi Nádasdy Ádám összegyűjtött verseinek kiadását. A kötet az életmű korábbi anyagai mellett a hagyatékban fennmaradt költeményeket is tartalmazza.",
     "content_hu": "• **Megjelenés** A Magvető 2027 februárjában adja ki Nádasdy Ádám összegyűjtött verseit, születésének nyolcvanadik évfordulójához kapcsolódva.\n\n• **A kötet tartalma** A válogatás a költő korábbi verseskönyveinek anyagát és mintegy ötven év költői munkásságát fogja össze; külön ciklusban közli a hagyatékban talált verseket.\n\n• **Nádasdy Ádám** A költő, nyelvész és műfordító 2026. március 29-én, 79 éves korában hunyt el.",
     "importance_score": 33.0,
-    "top_rank": 75,
+    "top_rank": 74,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5772,7 +5742,7 @@
     "lead_hu": "Több mint hat kilogramm kokaint találtak egy fogászati berendezésnek álcázott alumíniumkofferben egy 72 éves férfi poggyászában a budapesti repülőtéren. A Fővárosi Főügyészség fegyházbüntetés kiszabását kérte a kábítószer-kereskedelemmel vádolt férfira.",
     "content_hu": "• **A megbízás** A férfi 2025 májusában egy üzenetküldő alkalmazáson keresztül vállalta, hogy 10 ezer amerikai dollárért kokaint szállít Ecuadorból Magyarországra, majd Új-Zélandra.\n\n• **A szállítmány** Júliusban Ecuadorban hat csomagban vette át a több mint hat kilogramm kábítószert, amelyet egy hordozható fogászati készüléknek álcázott alumíniumkofferbe rejtettek.\n\n• **A budapesti elfogás** A férfi 2025. július 22-én érkezett Budapestre. A Nemzeti Adó- és Vámhivatal munkatársai a repülőtéren átvizsgálták a poggyászt, megtalálták és lefoglalták a kokaint.\n\n• **Az ügyészségi indítvány** A Fővárosi Főügyészség jelentős mennyiségű kábítószerre elkövetett kábítószer-kereskedelem miatt emelt vádat, és fegyházbüntetést indítványozott.",
     "importance_score": 33.0,
-    "top_rank": 76,
+    "top_rank": 75,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5816,7 +5786,7 @@
     "lead_hu": "Május 1. és december 7. között 1551 korábbi dolgozó jelezte, hogy ismét rendvédelmi területen vállalna munkát. Pósfai Gábor belügyminiszter közlése szerint 496 kinevezés már megtörtént, 243 ügyben pedig még tart az eljárás.",
     "content_hu": "• **1551 visszatérési szándék** Május 1. és december 7. között ennyien jelezték, hogy ismét a rendvédelmi szerveknél dolgoznának.\n\n• **496 jóváhagyott kinevezés** Ennyi ember kinevezése vagy kinevezésének engedélyezése már lezárult.\n\n• **243 folyamatban lévő ügy** További visszatérők esetében még nem fejeződött be az eljárás.\n\n• **A tapasztalat megtartása** A belügyminiszter szerint a korábban megszerzett szakmai tudásra szükség van, ezért a korábban távozóknak is igyekeznek vonzó, kiszámítható pályát kínálni.",
     "importance_score": 33.0,
-    "top_rank": 77,
+    "top_rank": 76,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5861,7 +5831,7 @@
     "lead_hu": "Hadházy Ákos bejelentette, hogy elkészült a Hatvanpusztával kapcsolatos feljelentése, amelyet a Nemzeti Vagyonvisszaszerzési Hivatalhoz kíván eljuttatni. A politikus szerint a bérleti konstrukció, a kőszállítások és egyes közbeszerzések vizsgálata segíthet feltárni a feltételezett korrupciós összefüggéseket.",
     "content_hu": "• **A feljelentés benyújtása** Hadházy Ákos közösségi oldalán arról számolt be, hogy elkészült a Hatvanpuszta ügyében összeállított beadványa, amelyet a Nemzeti Vagyonvisszaszerzési Hivatalnak szán.\n\n• **A felvetett ügyek** Hadházy a terület bérleti szerződését, a kőszállításokat és Mészáros Lőrinchez köthető közbeszerzéseket jelölte meg vizsgálandó témaként. Állításai szerint a bérleti díj évente 15 millió forint volt, és a szerződés körülményei további ellenőrzést indokolnak.\n\n• **A korrupciós láncról szóló állítás** A politikus úgy véli, hogy állami beruházásokból származó pénzek is kapcsolódhattak az ingatlanszerzéshez. Ezt a beadványban felvetett gyanúként ismertette, nem jogerős hatósági megállapításként.\n\n• **A helyszín őrzése** Hadházy beszámolója szerint a hatvanpusztai területet jelenleg kevesebb biztonsági őr felügyeli, mint korábban; a bejáratnál kamerát és kutyát is alkalmaznak.",
     "importance_score": 30.0,
-    "top_rank": 78,
+    "top_rank": 77,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5896,7 +5866,7 @@
     "lead_hu": "A műszaki mentés már zajlik.",
     "content_hu": "A műszaki mentés már zajlik.",
     "importance_score": 30.0,
-    "top_rank": 79,
+    "top_rank": 78,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5941,7 +5911,7 @@
     "lead_hu": "A TiberisDigital és a Fafner Capital közös megegyezéssel megszüntette a Gránit Bank részvényeinek átruházásáról szóló szerződést. A tervezett ügylet így nem valósul meg, és a bank tulajdonosi összetétele sem változik.",
     "content_hu": "• **A szerződés megszűnt:** A Tiborcz István érdekeltségébe tartozó TiberisDigital és a Fafner Capital december 7-én közös megegyezéssel lezárta a részvényadásvételi megállapodást.\n\n• **Nem változik a tulajdonosi szerkezet:** A tervezett tranzakció elmaradása miatt a Gránit Bankban fennálló tulajdonosi viszonyok változatlanok maradnak.\n\n• **Visszavont engedélykérelmek:** A Fafner Capital és tulajdonosai visszavonták a Magyar Nemzeti Bankhoz benyújtott kérelmüket, majd a TiberisDigital és tulajdonosai is visszaléptek a részesedéscsökkentésre vonatkozó felügyeleti bejelentéseiktől.\n\n• **A tervezett részesedés mértéke:** Az ügylet lezárásával a Fafner Capital 20,48 százalékos tulajdonrészt és 30,22 százalékos szavazati arányt szerzett volna a bankban.",
     "importance_score": 30.0,
-    "top_rank": 80,
+    "top_rank": 79,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5986,7 +5956,7 @@
     "lead_hu": "A budapesti karácsonyi vásárokat a látogatók elsősorban az adventi atmoszféra és a közös programok miatt keresik fel. A KSH adatai szerint 2025 decemberében éves összevetésben 12 százalékkal nőtt a magyarországi szálláshelyek vendégforgalma.",
     "content_hu": "• **Növekvő vendégforgalom** A KSH legutóbbi teljes decemberi adatai alapján 2025-ben 12 százalékkal több vendég érkezett a magyarországi szálláshelyekre, mint 2024 decemberében; a vendégéjszakák száma is emelkedett.\n\n• **Az ünnepi élmény a fő vonzerő** Az Advent Bazilika és a Vörösmarty Classic Xmas látogatóiról készült Europion-felmérésben a válaszadók több mint kétharmada az adventi hangulatot vagy a családdal, barátokkal töltött időt jelölte meg a vásárlás fő okaként. A hangulatot 43, a közös programot 26 százalékuk emelte ki.\n\n• **A látvány is számít** A megkérdezettek 59 százaléka kedvezően értékelte a vásárok vizuális elemeit. A válaszadók 36 százaléka hallott az Advent Bazilika nemzetközi elismeréséről, 49 százalékuk pedig úgy vélte, hogy a díjak hitelesen jelzik a budapesti vásárok színvonalát.\n\n• **Kisebb összegből is látogathatók** A kutatás résztvevőinek 35 százaléka szerint alkalmanként 6000 forintnál kevesebből is élvezhetők a vásárok programjai és kínálata. Az Advent Bazilika és a Vörösmarty Classic Xmas az ételes standoknál új jelöléssel segíti a vendégeket az igényeikhez és költési keretükhöz illő ajánlatok megtalálásában.",
     "importance_score": 30.0,
-    "top_rank": 81,
+    "top_rank": 80,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6030,7 +6000,7 @@
     "lead_hu": "Abelardo de la Espriella szerint az ellene irányuló dróntámadás a helikopterét vette célba Pastóban. A robbanásban egy nő meghalt, egy másik ember súlyosan megsérült.",
     "content_hu": "• **A helikopter lehetett a célpont** – De la Espriella az első vizsgálatok alapján úgy véli, hogy a drón az ő szállítására kijelölt légi járművet próbálta eltalálni; a robbanás a közelben történt.\n\n• **Halálos áldozat és sérült** – A délnyugat-kolumbiai Pastóban bekövetkezett robbanásban egy nő életét vesztette, egy másik ember pedig súlyos állapotba került.\n\n• **Egy volt gerillacsoport is felmerült** – Az előzetes bizonyítékok a Jacobo Arenas nevű, a 2016-os békemegállapodást ellenző egykori Farc-gerillákból alakult csoport lehetséges szerepére utalnak. Az elnök a támadás végrehajtóinak és kitervelőinek felkutatására utasította a biztonsági erőket.\n\n• **Washington is reagált** – Marco Rubio amerikai külügyminiszter aggodalmát fejezte ki, és terrorcselekményként beszélt a merényletkísérletről. Kiemelte, hogy De la Espriella amerikai állampolgár is.\n\n• **Sok dróntámadást tartanak nyilván** – Kolumbia hivatalos adatai szerint 2024 eleje óta körülbelül 500 ilyen támadás történt; ezekben 35 katona meghalt, 475 ember pedig megsebesült.",
     "importance_score": 30.0,
-    "top_rank": 82,
+    "top_rank": 81,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6074,6 +6044,36 @@
     "lead_hu": "2017 szeptemberében még 2538 bankfiók működött Magyarországon, tavaly szeptember végére viszont 1237-re apadt a számuk. A fiókhálózat zsugorodását a bankpiac koncentrációja és az online, illetve mobilbankolás terjedése is magyarázza.",
     "content_hu": "• **Fiókok száma:** A jegybank adatai szerint 2017 szeptemberében 2538 bankfiók működött az országban, tavaly szeptember végén pedig 1237. A BiztosDöntés.hu becslése szerint a szám azóta 1200 körülire csökkenhetett.\n\n• **A legnagyobb hálózatok:** Az OTP, az MBH és a K&H együtt csaknem 850 fiókot üzemeltet, ami a teljes hálózat hozzávetőleg 70 százaléka. Az MBH-nak 368, az OTP-csoportnak 304, a K&H-nak pedig 176 egysége van.\n\n• **A csökkenés okai:** A piaci szereplők számának mérséklődése és a banki szolgáltatások digitalizációja egyaránt hozzájárult a fiókhálózat zsugorodásához. Az ügyfelek egyre több ügyet intéznek interneten vagy mobilbankon keresztül, a készpénzforgalom pedig mindinkább az ATM-ekhez kötődik.",
     "importance_score": 30.0,
+    "top_rank": 82,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_ba1964f615",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://vadhajtasok.b-cdn.net/photos/shares/posfai-1793254353.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Vadhajtások",
+        "title": "Szánalmas hazudozás a megfigyelés! Hazudtak és ismét lebuktak",
+        "link": "https://www.vadhajtasok.hu/2026/12/10/szanalmas-hazudozas-a-megfigyeles-hazudtak-es-ismet-lebuktak"
+      },
+      {
+        "source": "Vadhajtások",
+        "title": "Megfigyelés-lepkefing: a tiszás propaganda erőlködött, aztán befosott",
+        "link": "https://www.vadhajtasok.hu/2026/12/10/megfigyeles-lepkefing-a-tiszas-propaganda-erolkodott-aztan-befosott"
+      }
+    ],
+    "published_at": 1796927962,
+    "title_hu": "Szánalmas hazudozás a megfigyelés! Hazudtak és ismét lebuktak",
+    "lead_hu": "Tiszás megfigyelési lepkefing: se bizonyítékot nem mutattak, se vizsgálatot nem támogattak! A tiszás propaganda őrjöng a tiszás titkosszolgálati jelentésen, hogy a Fidesz megfigyeltette a Rovart. Megi…",
+    "content_hu": "Tiszás megfigyelési lepkefing: se bizonyítékot nem mutattak, se vizsgálatot nem támogattak! A tiszás propaganda őrjöng a tiszás titkosszolgálati jelentésen, hogy a Fidesz megfigyeltette a Rovart. Megint hazudnak! Horváth László fideszes képviselő többszöri kérésére sem mutattak semmilyen…",
+    "importance_score": 28.0,
     "top_rank": 83,
     "is_top_hero": false,
     "is_top_list": true
@@ -7572,7 +7572,7 @@
     "title_hu": "Hatalmas tűz volt Nagykárolyban – 36 személy otthona vált lakhatatlanná (VIDEÓ)",
     "lead_hu": "Csütörtök hajnalban csaptak fel a lángok, a környező épületeket is elhagyták a lakók. Csak a reggeli órákra sikerült megfékezni a tüzet.",
     "content_hu": "Csütörtök hajnalban csaptak fel a lángok, a környező épületeket is elhagyták a lakók. Csak a reggeli órákra sikerült megfékezni a tüzet.",
-    "importance_score": 23.0,
+    "importance_score": 20.0,
     "top_rank": 123,
     "is_top_hero": false,
     "is_top_list": true
@@ -32370,56 +32370,6 @@
     "title_hu": "Elképesztő leolvadás a végjátékban, a Porto meglepte a Szoboszlaiékat a végén beállító Liverpoolt",
     "lead_hu": "Az Arsenal és a Real Madrid egészen elképesztő gólgálát rendezett a szünetig Londonban.",
     "content_hu": "Az Arsenal és a Real Madrid egészen elképesztő gólgálát rendezett a szünetig Londonban.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_7c36da98cc",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "image": "https://pcdn.hu/articles/images-xl/5/5/2/55257407178-d1e9e246b0-o-843510.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Portfolio - Befektetés",
-        "title": "Elszakadt a cérna Trumpnál: szerinte a Fed szándékosan teszi tönkre az amerikai gazdaságot",
-        "link": "https://www.portfolio.hu/befektetes/20261209/elszakadt-a-cerna-trumpnal-szerinte-a-fed-szandekosan-teszi-tonkre-az-amerikai-gazdasagot-882644"
-      }
-    ],
-    "published_at": 1796852580,
-    "title_hu": "Elszakadt a cérna Trumpnál: szerinte a Fed szándékosan teszi tönkre az amerikai gazdaságot",
-    "lead_hu": "Élesen bírálta a Federal Reserve-t Donald Trump amerikai elnök szerdán, miután az intézmény 25 bázisponttal megemelte az irányadó kamatsávot, és a hitelfelvételi költségek további növekedését vetített…",
-    "content_hu": "Élesen bírálta a Federal Reserve-t Donald Trump amerikai elnök szerdán, miután az intézmény 25 bázisponttal megemelte az irányadó kamatsávot, és a hitelfelvételi költségek további növekedését vetítette előre a 2027-es évre.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_d2d14ac2f2",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://maszol.ro/resized/2026_December/09/cikk_cfr_illusztracio_foci_cfr.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Maszol",
-        "title": "Drasztikus pontlevonással büntették a Kolozsvári CFR-t",
-        "link": "https://maszol.ro/sport/Drasztikus-pontlevonassal-buntettek-a-Kolozsvari-CFR-t"
-      }
-    ],
-    "published_at": 1796852399,
-    "title_hu": "Drasztikus pontlevonással büntették a Kolozsvári CFR-t",
-    "lead_hu": "Pontlevonással büntette a Kolozsvári CFR élvonalbeli labdarúgó-csapatát a Román Labdarúgó-szövetség (FRF) licencadó bizottsága.",
-    "content_hu": "Pontlevonással büntette a Kolozsvári CFR élvonalbeli labdarúgó-csapatát a Román Labdarúgó-szövetség (FRF) licencadó bizottsága.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
