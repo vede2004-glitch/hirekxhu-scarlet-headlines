@@ -272,6 +272,219 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_3520d28f4a",
+    "tags": [
+      "havazas",
+      "idojaras",
+      "szabolcs-szatmar-bereg",
+      "nograd",
+      "bekes"
+    ],
+    "fingerprint": "532deb877c1a6c8a3acd8b265d9315c6",
+    "synth_links": [
+      "https://444.hu/2026/12/09/havazas-es-onos-eso-is-elofordulhat-szerdan-keleten-akar-ot-centi-ho-is-hullhat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "https://borsonline.origo.hu/kozelet/2026/12/idojaras-fagy-havazas-onos-eso",
+      "https://hvg.hu/cegauto/20261209_havazas-onos-eso-idojaras-elorejelzes-idokep",
+      "https://index.hu/belfold/2026/12/09/idojaras-elorejelzes-radar-eso-borus-ido-ho-onos-eso/",
+      "https://www.beol.hu/helyi-idojaras/2026/12/idojaras-bekes-megye-havazas?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+      "https://www.heol.hu/helyi-kozelet/2026/12/ho-matraszentistvan-sipalya-siszezon?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+      "https://www.nool.hu/helyi-idojaras/2026/12/idojaras-havazas-elorejelzes-hetvege-nograd-megye?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+      "https://www.sonline.hu/helyi-idojaras/2026/12/megtorik-a-teli-hideg-somogyban?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+      "https://www.szoljon.hu/helyi-idojaras/2026/12/idojaras-havas-eso-valtozekony-ido?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+      "https://www.szon.hu/helyi-idojaras/2026/12/havazas-szabolcsban-figyelmezteto-elorejelzes?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+    ],
+    "category": "Általános",
+    "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1126859943-onos-eso-jeg-fagy-szemelygepkocsi-tel-idojaras-homerseklet-csapad-799869.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 35,
+    "sources": [
+      {
+        "source": "Portfolio - Gazdaság",
+        "title": "Berobban a sarkvidéki levegő - Mutatjuk, hol kell havazásra és ónos esőre számítani",
+        "link": "https://www.portfolio.hu/gazdasag/20261206/berobban-a-sarkvideki-levego-mutatjuk-hol-kell-havazasra-es-onos-esore-szamitani-881728"
+      },
+      {
+        "source": "Telex - Belföld",
+        "title": "Havazás, ónos eső és erős szél is várható a jövő héten",
+        "link": "https://telex.hu/belfold/2026/12/06/havazas-onos-szitalas-es-eros-szel-is-varhato-a-jovo-heten-idojaras"
+      },
+      {
+        "source": "Index - Címlap",
+        "title": "Mínusz 9 fok, havazás és erős szél csap le, kemény fordulat jön a héten",
+        "link": "https://index.hu/belfold/2026/12/07/idojaras-elorejelzes-radar-ho-havas-eso-szel/"
+      },
+      {
+        "source": "Femina",
+        "title": "Kegyetlen fordulatot tartogat az időjárás a héten: mínusz 9 fok, havazás és széllökések jönnek",
+        "link": "https://femina.hu/karacsony/idojaras-elorejelzes-het-minusz-kilenc-fok-havazas/"
+      },
+      {
+        "source": "Délmagyar (Csongrád)",
+        "title": "Lehűlés érkezik, kemény fagyokkal párosul az ónos eső a héten",
+        "link": "https://www.delmagyar.hu/helyi-idojaras/2026/12/lehules-onos-eso-havazas-fagy?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "BAON (Bács-Kiskun)",
+        "title": "Havazással, ónos esővel és mínusz 9 fokos hajnallal keményít be az időjárás a héten",
+        "link": "https://www.baon.hu/helyi-idojaras/2026/12/lehules-havazas-onos-eso-magyarorszag?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "BEOL (Békés)",
+        "title": "Hószállingózással folytatódik a hét, a hőmérséklet fagypont körül marad",
+        "link": "https://www.beol.hu/helyi-idojaras/2026/12/milyen-ido-lesz-holnap-kedd-bekes-megye?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "SZOLJON (Szolnok)",
+        "title": "Hideg és borongós kedd vár a Jászkunságra – akár még hó is eshet",
+        "link": "https://www.szoljon.hu/helyi-idojaras/2026/12/milyen-idojaras-lesz-holnap-a-jaszkunsagban-5?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "SZON (Szabolcs)",
+        "title": "Nem ússzuk meg szárazon! Ekkor jön a havazás Szabolcsba – erre készülj a héten!",
+        "link": "https://www.szon.hu/helyi-idojaras/2026/12/heti-idojaras-szabolcs-szatmar-beregben-havazas-jon?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "Maszol",
+        "title": "Kéthetes előrejelzés: hideg és szinte naponta havazás, havas eső, vagy eső",
+        "link": "https://maszol.ro/belfold/Ket-hetes-elorejelzes-hideg-es-szinte-naponta-havazas-havas-eso-vagy-eso"
+      },
+      {
+        "source": "ZAOL (Zala)",
+        "title": "Ködlámpára is szükség lehet, tovább folytatódik a kemény hideg",
+        "link": "https://www.zaol.hu/helyi-idojaras/2026/12/idojaras-kodlampara-is-szukseg-lehet-tovabb-folytatodik-a-kemeny-hideg?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "FEOL (Fejér)",
+        "title": "Ködlámpára is szükség lehet, tovább folytatódik a kemény hideg",
+        "link": "https://www.feol.hu/helyi-idojaras/2026/12/idojaras-kodlampara-is-szukseg-lesz-tovabb-folytatodik-a-kemeny-hideg?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "VEOL (Veszprém)",
+        "title": "Ködlámpára is szükség lehet, tovább folytatódik a kemény hideg",
+        "link": "https://www.veol.hu/helyi-idojaras/2026/12/idojaras-kodlampara-is-szukseg-lehet-tovabb-folytatodik-a-kemeny-hideg?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Ónos szitálás és hószállingózás is jöhet kedden",
+        "link": "https://24.hu/belfold/2026/12/08/idojaras-elorejelzes-december-8/"
+      },
+      {
+        "source": "Telex - Belföld",
+        "title": "Hószállingózás és ónos szitálás is juthat keddre",
+        "link": "https://telex.hu/belfold/2026/12/08/idojaras-onos-szitalas-kod-hoszallingozas"
+      },
+      {
+        "source": "444.hu",
+        "title": "Lesz, ahol kisüt kedden a nap",
+        "link": "https://444.hu/2026/12/08/lesz-ahol-kisut-kedden-a-nap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+      },
+      {
+        "source": "Bors",
+        "title": "Folytatódnak a fagyos napok, néhol kisebb havazás is lehet",
+        "link": "https://borsonline.origo.hu/kozelet/2026/12/idojaras-elorejelzes-fagy-havazas"
+      },
+      {
+        "source": "Vadhajtások",
+        "title": "Hószállingózás és ónos szitálás is érkezhet keddre",
+        "link": "https://www.vadhajtasok.hu/2026/12/08/hoszallingozas-es-onos-szitalas-is-erkezhet-keddre"
+      },
+      {
+        "source": "HAON (Hajdú-Bihar)",
+        "title": "Mínuszok, havazás és erős szél csap le, kemény fordulat jön az időjárásban a héten",
+        "link": "https://www.haon.hu/helyi-idojaras/2026/12/idojaras-havazas-onos-eso-csapadek-minuszok-debrecen?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "Femina",
+        "title": "Húzd elő a télikabátot: kemény fagyok és havazás jön, ilyen idő vár ránk a héten",
+        "link": "https://femina.hu/terasz/idojaras-heten-havazas-fagy-minusztiz/"
+      },
+      {
+        "source": "BEOL (Békés)",
+        "title": "Nagy pelyhekben hull a hó – meglepő fordulat az időjárásban, erre készüljünk!",
+        "link": "https://www.beol.hu/helyi-idojaras/2026/12/idojaras-bekesben-onos-eso-havazas-front?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "ATV",
+        "title": "Akár 5 centi hó is hullhat holnap, éjszaka mínusz 6 fokig süllyedhet a hőmérséklet",
+        "link": "https://www.atv.hu/belfold/20261208/ho-ejszaka-minusz-fok-homerseklet/"
+      },
+      {
+        "source": "VAOL (Vas)",
+        "title": "Időjárás: Kemény éjszakai fagy és kettős fronthatás érkezik – de jön-e a havazás?",
+        "link": "https://www.vaol.hu/helyi-kozelet/2026/12/idojaras-fagy-kettos-front-havazas?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "Index - Címlap",
+        "title": "Hó, havas eső és ónos eső érkezik szerdán, egy megyére kiadták a figyelmeztetést",
+        "link": "https://index.hu/belfold/2026/12/09/idojaras-elorejelzes-radar-eso-borus-ido-ho-onos-eso/"
+      },
+      {
+        "source": "Bors",
+        "title": "Fagyosan indul a hajnal, aztán jön a havazás és az ónos eső",
+        "link": "https://borsonline.origo.hu/kozelet/2026/12/idojaras-fagy-havazas-onos-eso"
+      },
+      {
+        "source": "SONLINE (Somogy)",
+        "title": "Megtörik a téli hideg Somogyban, csütörtökön már 7 fok és napsütés is lehet",
+        "link": "https://www.sonline.hu/helyi-idojaras/2026/12/megtorik-a-teli-hideg-somogyban?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "444.hu",
+        "title": "Havazás és ónos eső is előfordulhat szerdán, keleten akár öt centi hó is hullhat",
+        "link": "https://444.hu/2026/12/09/havazas-es-onos-eso-is-elofordulhat-szerdan-keleten-akar-ot-centi-ho-is-hullhat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+      },
+      {
+        "source": "HVG - Itthon",
+        "title": "Újabb havazás jön és ónos eső is előfordulhat",
+        "link": "https://hvg.hu/cegauto/20261209_havazas-onos-eso-idojaras-elorejelzes-idokep"
+      },
+      {
+        "source": "HEOL (Heves)",
+        "title": "Hivatalos: újra benépesülnek a sípályák, ekkor rajtol a szezon a Mátrában!",
+        "link": "https://www.heol.hu/helyi-kozelet/2026/12/ho-matraszentistvan-sipalya-siszezon?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "BEOL (Békés)",
+        "title": "Több centiméter hó is eshet az éjszaka Békés megyében",
+        "link": "https://www.beol.hu/helyi-idojaras/2026/12/idojaras-bekes-megye-havazas?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "NOOL (Nógrád)",
+        "title": "Már szakad a hó Nógrádban, és még csak most jön a java: ennyi hó hullhat reggelig!",
+        "link": "https://www.nool.hu/helyi-idojaras/2026/12/idojaras-havazas-elorejelzes-hetvege-nograd-megye?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "SZON (Szabolcs)",
+        "title": "Elő a hólapátokkal! Mutatjuk, mekkora havazásra készülhetünk Szabolcsban",
+        "link": "https://www.szon.hu/helyi-idojaras/2026/12/havazas-szabolcsban-figyelmezteto-elorejelzes?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "SZOLJON (Szolnok)",
+        "title": "Havas esővel indul a csütörtök, de délelőtt megszűnik a csapadék a Jászságban",
+        "link": "https://www.szoljon.hu/helyi-idojaras/2026/12/idojaras-havas-eso-valtozekony-ido?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "HEOL (Heves)",
+        "title": "Fehérbe borulhat reggelre Heves megye: Akár 5 centis hó is eshet, de délután nagy fordulat jön!",
+        "link": "https://www.heol.hu/helyi-idojaras/2026/12/holnapi-idojaras-heves-havazas?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "ZAOL (Zala)",
+        "title": "Szeles időjárás lesz csütörtökön – de havazhat is",
+        "link": "https://www.zaol.hu/idojaras/2026/12/idojaras-havazas-szel-csutortok?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1796835600,
+    "title_hu": "Több vármegyében is havazhat, a Mátrában megnyílik a sípark",
+    "lead_hu": "Szerda estétől csütörtök délelőttig több térségben havazás, havas eső vagy eső várható. Szabolcs egyes részein öt centiméternél több hó is hullhat, a Mátraszentistváni Sípark pedig december 10-én kezdi meg a szezont.",
+    "content_hu": "• **Hétfőn borult, párás idő várható** A felhőzet főként nyugaton szakadozhat fel, helyenként ónos szitálás vagy hószállingózás is előfordulhat. Délután mínusz 3 és plusz 3 fok közötti hőmérséklet valószínű.\n\n• **Kedden többféle csapadék érkezhet** Északkeleten, keleten és a Dunántúli-középhegységben havazás, másutt eső vagy havas eső lehet. Hajdú-Bihar egyes részein vékony hótakaró, illetve 1–2 centiméter friss hó alakulhat ki, Békésben pedig eső, havas eső és ónos szitálás is előfordulhat.\n\n• **Szerdától több északi és keleti térségben havazhat** A csapadék kezdetben nyugaton és északnyugaton lehet gyenge, később egyre többfelé várható. Nógrádban főként hó hullhat, és helyenként összefüggő, akár 5 centiméteres hótakaró is kialakulhat.\n\n• **Szabolcs keleti részén öt centiméternél több hó is eshet** A vármegye keleti területein vastagabb, tapadó hóréteg valószínű, máshol jellemzően lepel és 5 centiméter közötti friss hó várható. A csapadék csütörtök délelőttre elállhat, a síkvidéki hó olvadni kezdhet; este északkeleten átmeneti sűrű köd is kialakulhat.\n\n• **Békésben 1–5 centiméter olvadó hó gyűlhet össze** A térségben vizes, olvadó hótakaró jöhet létre, miközben a hőmérséklet mínusz 5 és plusz 1 fok között alakulhat.\n\n• **A Jászságban csütörtök délelőttig tarthat a csapadék** Hajnalban és kora reggel havas eső, illetve hó is előfordulhat, majd a csapadékzóna kelet felé távozik. Kora reggel nulla fok körüli, napközben legfeljebb 6 fokos hőmérséklet várható. A nedves, helyenként latyakos utak és az alföldi szakaszokon élénk oldalszél miatt fokozott óvatosság indokolt.\n\n• **Csütörtökön újabb csapadék érkezhet, pénteken megerősödhet a szél** Napközben többfelé eső, északon és keleten havas eső vagy hó fordulhat elő, estére pedig északnyugat felől újabb csapadékhullám jöhet. Pénteken az északnyugati, majd északi szél többfelé megerősödhet, szombaton pedig több helyen havazás valószínű.\n\n• **Vasárnap hajnalban akár mínusz 9 fok is lehet** A csapadék esélye csökkenhet, de felhős, szeles idő maradhat; napközben legfeljebb 0 fok várható. Az Északi-középhegységben újabb hó hullhat.\n\n• **December 10-én reggel megnyílik a Mátraszentistváni Sípark** A pályák 9 óra 30 perctől használhatók. Az üzemeltetők fejlesztették a hókészítő rendszert, új beléptetőkapukat telepítettek, fedett mozgójárdákat állítottak üzembe, és bővítették a kölcsönző felszerelését. A nyitóhétvégére napos, fagyos időt várnak, éjszaka mínusz 7–8 fok is lehet.",
+    "importance_score": 353.0,
+    "top_rank": 2,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_4eda5cc6c6",
     "tags": [
       "mnb-ugy",
@@ -504,214 +717,6 @@
     "lead_hu": "Az orosz rendőrök december 9-én Moszkvában elfogták Stofa Györgyöt, akit az MNB alapítványainak vagyonkezelésével kapcsolatos büntetőügyben köröztek. Magyarországra történő kiadatásáról az illetékes igazságügyi szervek döntenek; Matolcsy Ádám felkutatása továbbra is folyamatban van.",
     "content_hu": "• **Moszkvai elfogás:** Az orosz rendőrök december 9-én őrizetbe vették Stofa Györgyöt, miután a magyar nyomozók azonosították feltételezett tartózkodási helyét.\n\n• **Nemzetközi együttműködés:** Az intézkedést magyar és orosz hatósági egyeztetés, valamint az Interpol közreműködése segítette.\n\n• **Kiadatás:** Stofa Magyarországra szállításáról az illetékes igazságügyi szervek határoznak; az elfogás önmagában nem jelenti a kiadatást.\n\n• **Matolcsy Ádám:** A volt jegybankelnök fia ellen továbbra is érvényben van az elfogatóparancs, felkutatása folyamatban van.\n\n• **A büntetőügy:** Az eljárás az MNB-alapítványok vagyonkezelését is érinti, és gazdasági csalás gyanúja miatt folyik; az érintettek bűnösségéről bíróság dönthet.",
     "importance_score": 350.0,
-    "top_rank": 2,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_3520d28f4a",
-    "tags": [
-      "havazas",
-      "idojaras",
-      "szabolcs-szatmar-bereg",
-      "nograd",
-      "bekes"
-    ],
-    "fingerprint": "532deb877c1a6c8a3acd8b265d9315c6",
-    "synth_links": [
-      "https://444.hu/2026/12/09/havazas-es-onos-eso-is-elofordulhat-szerdan-keleten-akar-ot-centi-ho-is-hullhat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "https://borsonline.origo.hu/kozelet/2026/12/idojaras-fagy-havazas-onos-eso",
-      "https://hvg.hu/cegauto/20261209_havazas-onos-eso-idojaras-elorejelzes-idokep",
-      "https://index.hu/belfold/2026/12/09/idojaras-elorejelzes-radar-eso-borus-ido-ho-onos-eso/",
-      "https://www.beol.hu/helyi-idojaras/2026/12/idojaras-bekes-megye-havazas?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-      "https://www.heol.hu/helyi-kozelet/2026/12/ho-matraszentistvan-sipalya-siszezon?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-      "https://www.nool.hu/helyi-idojaras/2026/12/idojaras-havazas-elorejelzes-hetvege-nograd-megye?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-      "https://www.sonline.hu/helyi-idojaras/2026/12/megtorik-a-teli-hideg-somogyban?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-      "https://www.szoljon.hu/helyi-idojaras/2026/12/idojaras-havas-eso-valtozekony-ido?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-      "https://www.szon.hu/helyi-idojaras/2026/12/havazas-szabolcsban-figyelmezteto-elorejelzes?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-    ],
-    "category": "Általános",
-    "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1126859943-onos-eso-jeg-fagy-szemelygepkocsi-tel-idojaras-homerseklet-csapad-799869.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 34,
-    "sources": [
-      {
-        "source": "Portfolio - Gazdaság",
-        "title": "Berobban a sarkvidéki levegő - Mutatjuk, hol kell havazásra és ónos esőre számítani",
-        "link": "https://www.portfolio.hu/gazdasag/20261206/berobban-a-sarkvideki-levego-mutatjuk-hol-kell-havazasra-es-onos-esore-szamitani-881728"
-      },
-      {
-        "source": "Telex - Belföld",
-        "title": "Havazás, ónos eső és erős szél is várható a jövő héten",
-        "link": "https://telex.hu/belfold/2026/12/06/havazas-onos-szitalas-es-eros-szel-is-varhato-a-jovo-heten-idojaras"
-      },
-      {
-        "source": "Index - Címlap",
-        "title": "Mínusz 9 fok, havazás és erős szél csap le, kemény fordulat jön a héten",
-        "link": "https://index.hu/belfold/2026/12/07/idojaras-elorejelzes-radar-ho-havas-eso-szel/"
-      },
-      {
-        "source": "Femina",
-        "title": "Kegyetlen fordulatot tartogat az időjárás a héten: mínusz 9 fok, havazás és széllökések jönnek",
-        "link": "https://femina.hu/karacsony/idojaras-elorejelzes-het-minusz-kilenc-fok-havazas/"
-      },
-      {
-        "source": "Délmagyar (Csongrád)",
-        "title": "Lehűlés érkezik, kemény fagyokkal párosul az ónos eső a héten",
-        "link": "https://www.delmagyar.hu/helyi-idojaras/2026/12/lehules-onos-eso-havazas-fagy?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "BAON (Bács-Kiskun)",
-        "title": "Havazással, ónos esővel és mínusz 9 fokos hajnallal keményít be az időjárás a héten",
-        "link": "https://www.baon.hu/helyi-idojaras/2026/12/lehules-havazas-onos-eso-magyarorszag?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "BEOL (Békés)",
-        "title": "Hószállingózással folytatódik a hét, a hőmérséklet fagypont körül marad",
-        "link": "https://www.beol.hu/helyi-idojaras/2026/12/milyen-ido-lesz-holnap-kedd-bekes-megye?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "SZOLJON (Szolnok)",
-        "title": "Hideg és borongós kedd vár a Jászkunságra – akár még hó is eshet",
-        "link": "https://www.szoljon.hu/helyi-idojaras/2026/12/milyen-idojaras-lesz-holnap-a-jaszkunsagban-5?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "SZON (Szabolcs)",
-        "title": "Nem ússzuk meg szárazon! Ekkor jön a havazás Szabolcsba – erre készülj a héten!",
-        "link": "https://www.szon.hu/helyi-idojaras/2026/12/heti-idojaras-szabolcs-szatmar-beregben-havazas-jon?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "Maszol",
-        "title": "Kéthetes előrejelzés: hideg és szinte naponta havazás, havas eső, vagy eső",
-        "link": "https://maszol.ro/belfold/Ket-hetes-elorejelzes-hideg-es-szinte-naponta-havazas-havas-eso-vagy-eso"
-      },
-      {
-        "source": "ZAOL (Zala)",
-        "title": "Ködlámpára is szükség lehet, tovább folytatódik a kemény hideg",
-        "link": "https://www.zaol.hu/helyi-idojaras/2026/12/idojaras-kodlampara-is-szukseg-lehet-tovabb-folytatodik-a-kemeny-hideg?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "FEOL (Fejér)",
-        "title": "Ködlámpára is szükség lehet, tovább folytatódik a kemény hideg",
-        "link": "https://www.feol.hu/helyi-idojaras/2026/12/idojaras-kodlampara-is-szukseg-lesz-tovabb-folytatodik-a-kemeny-hideg?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "VEOL (Veszprém)",
-        "title": "Ködlámpára is szükség lehet, tovább folytatódik a kemény hideg",
-        "link": "https://www.veol.hu/helyi-idojaras/2026/12/idojaras-kodlampara-is-szukseg-lehet-tovabb-folytatodik-a-kemeny-hideg?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "Ónos szitálás és hószállingózás is jöhet kedden",
-        "link": "https://24.hu/belfold/2026/12/08/idojaras-elorejelzes-december-8/"
-      },
-      {
-        "source": "Telex - Belföld",
-        "title": "Hószállingózás és ónos szitálás is juthat keddre",
-        "link": "https://telex.hu/belfold/2026/12/08/idojaras-onos-szitalas-kod-hoszallingozas"
-      },
-      {
-        "source": "444.hu",
-        "title": "Lesz, ahol kisüt kedden a nap",
-        "link": "https://444.hu/2026/12/08/lesz-ahol-kisut-kedden-a-nap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-      },
-      {
-        "source": "Bors",
-        "title": "Folytatódnak a fagyos napok, néhol kisebb havazás is lehet",
-        "link": "https://borsonline.origo.hu/kozelet/2026/12/idojaras-elorejelzes-fagy-havazas"
-      },
-      {
-        "source": "Vadhajtások",
-        "title": "Hószállingózás és ónos szitálás is érkezhet keddre",
-        "link": "https://www.vadhajtasok.hu/2026/12/08/hoszallingozas-es-onos-szitalas-is-erkezhet-keddre"
-      },
-      {
-        "source": "HAON (Hajdú-Bihar)",
-        "title": "Mínuszok, havazás és erős szél csap le, kemény fordulat jön az időjárásban a héten",
-        "link": "https://www.haon.hu/helyi-idojaras/2026/12/idojaras-havazas-onos-eso-csapadek-minuszok-debrecen?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "Femina",
-        "title": "Húzd elő a télikabátot: kemény fagyok és havazás jön, ilyen idő vár ránk a héten",
-        "link": "https://femina.hu/terasz/idojaras-heten-havazas-fagy-minusztiz/"
-      },
-      {
-        "source": "BEOL (Békés)",
-        "title": "Nagy pelyhekben hull a hó – meglepő fordulat az időjárásban, erre készüljünk!",
-        "link": "https://www.beol.hu/helyi-idojaras/2026/12/idojaras-bekesben-onos-eso-havazas-front?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "ATV",
-        "title": "Akár 5 centi hó is hullhat holnap, éjszaka mínusz 6 fokig süllyedhet a hőmérséklet",
-        "link": "https://www.atv.hu/belfold/20261208/ho-ejszaka-minusz-fok-homerseklet/"
-      },
-      {
-        "source": "VAOL (Vas)",
-        "title": "Időjárás: Kemény éjszakai fagy és kettős fronthatás érkezik – de jön-e a havazás?",
-        "link": "https://www.vaol.hu/helyi-kozelet/2026/12/idojaras-fagy-kettos-front-havazas?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "Index - Címlap",
-        "title": "Hó, havas eső és ónos eső érkezik szerdán, egy megyére kiadták a figyelmeztetést",
-        "link": "https://index.hu/belfold/2026/12/09/idojaras-elorejelzes-radar-eso-borus-ido-ho-onos-eso/"
-      },
-      {
-        "source": "Bors",
-        "title": "Fagyosan indul a hajnal, aztán jön a havazás és az ónos eső",
-        "link": "https://borsonline.origo.hu/kozelet/2026/12/idojaras-fagy-havazas-onos-eso"
-      },
-      {
-        "source": "SONLINE (Somogy)",
-        "title": "Megtörik a téli hideg Somogyban, csütörtökön már 7 fok és napsütés is lehet",
-        "link": "https://www.sonline.hu/helyi-idojaras/2026/12/megtorik-a-teli-hideg-somogyban?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "444.hu",
-        "title": "Havazás és ónos eső is előfordulhat szerdán, keleten akár öt centi hó is hullhat",
-        "link": "https://444.hu/2026/12/09/havazas-es-onos-eso-is-elofordulhat-szerdan-keleten-akar-ot-centi-ho-is-hullhat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-      },
-      {
-        "source": "HVG - Itthon",
-        "title": "Újabb havazás jön és ónos eső is előfordulhat",
-        "link": "https://hvg.hu/cegauto/20261209_havazas-onos-eso-idojaras-elorejelzes-idokep"
-      },
-      {
-        "source": "HEOL (Heves)",
-        "title": "Hivatalos: újra benépesülnek a sípályák, ekkor rajtol a szezon a Mátrában!",
-        "link": "https://www.heol.hu/helyi-kozelet/2026/12/ho-matraszentistvan-sipalya-siszezon?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "BEOL (Békés)",
-        "title": "Több centiméter hó is eshet az éjszaka Békés megyében",
-        "link": "https://www.beol.hu/helyi-idojaras/2026/12/idojaras-bekes-megye-havazas?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "NOOL (Nógrád)",
-        "title": "Már szakad a hó Nógrádban, és még csak most jön a java: ennyi hó hullhat reggelig!",
-        "link": "https://www.nool.hu/helyi-idojaras/2026/12/idojaras-havazas-elorejelzes-hetvege-nograd-megye?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "SZON (Szabolcs)",
-        "title": "Elő a hólapátokkal! Mutatjuk, mekkora havazásra készülhetünk Szabolcsban",
-        "link": "https://www.szon.hu/helyi-idojaras/2026/12/havazas-szabolcsban-figyelmezteto-elorejelzes?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "SZOLJON (Szolnok)",
-        "title": "Havas esővel indul a csütörtök, de délelőtt megszűnik a csapadék a Jászságban",
-        "link": "https://www.szoljon.hu/helyi-idojaras/2026/12/idojaras-havas-eso-valtozekony-ido?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "HEOL (Heves)",
-        "title": "Fehérbe borulhat reggelre Heves megye: Akár 5 centis hó is eshet, de délután nagy fordulat jön!",
-        "link": "https://www.heol.hu/helyi-idojaras/2026/12/holnapi-idojaras-heves-havazas?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1796835600,
-    "title_hu": "Több vármegyében is havazhat, a Mátrában megnyílik a sípark",
-    "lead_hu": "Szerda estétől csütörtök délelőttig több térségben havazás, havas eső vagy eső várható. Szabolcs egyes részein öt centiméternél több hó is hullhat, a Mátraszentistváni Sípark pedig december 10-én kezdi meg a szezont.",
-    "content_hu": "• **Hétfőn borult, párás idő várható** A felhőzet főként nyugaton szakadozhat fel, helyenként ónos szitálás vagy hószállingózás is előfordulhat. Délután mínusz 3 és plusz 3 fok közötti hőmérséklet valószínű.\n\n• **Kedden többféle csapadék érkezhet** Északkeleten, keleten és a Dunántúli-középhegységben havazás, másutt eső vagy havas eső lehet. Hajdú-Bihar egyes részein vékony hótakaró, illetve 1–2 centiméter friss hó alakulhat ki, Békésben pedig eső, havas eső és ónos szitálás is előfordulhat.\n\n• **Szerdától több északi és keleti térségben havazhat** A csapadék kezdetben nyugaton és északnyugaton lehet gyenge, később egyre többfelé várható. Nógrádban főként hó hullhat, és helyenként összefüggő, akár 5 centiméteres hótakaró is kialakulhat.\n\n• **Szabolcs keleti részén öt centiméternél több hó is eshet** A vármegye keleti területein vastagabb, tapadó hóréteg valószínű, máshol jellemzően lepel és 5 centiméter közötti friss hó várható. A csapadék csütörtök délelőttre elállhat, a síkvidéki hó olvadni kezdhet; este északkeleten átmeneti sűrű köd is kialakulhat.\n\n• **Békésben 1–5 centiméter olvadó hó gyűlhet össze** A térségben vizes, olvadó hótakaró jöhet létre, miközben a hőmérséklet mínusz 5 és plusz 1 fok között alakulhat.\n\n• **A Jászságban csütörtök délelőttig tarthat a csapadék** Hajnalban és kora reggel havas eső, illetve hó is előfordulhat, majd a csapadékzóna kelet felé távozik. Kora reggel nulla fok körüli, napközben legfeljebb 6 fokos hőmérséklet várható. A nedves, helyenként latyakos utak és az alföldi szakaszokon élénk oldalszél miatt fokozott óvatosság indokolt.\n\n• **Csütörtökön újabb csapadék érkezhet, pénteken megerősödhet a szél** Napközben többfelé eső, északon és keleten havas eső vagy hó fordulhat elő, estére pedig északnyugat felől újabb csapadékhullám jöhet. Pénteken az északnyugati, majd északi szél többfelé megerősödhet, szombaton pedig több helyen havazás valószínű.\n\n• **Vasárnap hajnalban akár mínusz 9 fok is lehet** A csapadék esélye csökkenhet, de felhős, szeles idő maradhat; napközben legfeljebb 0 fok várható. Az Északi-középhegységben újabb hó hullhat.\n\n• **December 10-én reggel megnyílik a Mátraszentistváni Sípark** A pályák 9 óra 30 perctől használhatók. Az üzemeltetők fejlesztették a hókészítő rendszert, új beléptetőkapukat telepítettek, fedett mozgójárdákat állítottak üzembe, és bővítették a kölcsönző felszerelését. A nyitóhétvégére napos, fagyos időt várnak, éjszaka mínusz 7–8 fok is lehet.",
-    "importance_score": 343.0,
     "top_rank": 3,
     "is_top_hero": false,
     "is_top_list": true
@@ -7327,6 +7332,31 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_c764b31008",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.magyarnemzet.hu/2026/12/uApsdH7Tz3S8Ad8fk6I2K5fGMFN-YvLD8k3QvzU-QIo/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTIvMDkvOTk4NWQ2ZDg2YjRhYTNhMDY5Njk3ZTgwMmM4ZTBmNjQxYzE3OGViM2MwOTk3NzczOTk0MzcwMDQyYTUxOWZiYw.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Magyar Nemzet",
+        "title": "Megrendelések nélkül nagyon sötét lesz a jövő",
+        "link": "https://magyarnemzet.hu/gazdasag/2026/12/epitoipar-gazdasag-2?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1796875800,
+    "title_hu": "Megrendelések nélkül nagyon sötét lesz a jövő",
+    "lead_hu": "Az építőipar vergődése előbb-utóbb minden területet elér....",
+    "content_hu": "Az építőipar vergődése előbb-utóbb minden területet elér.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_6aceed7110",
     "tags": [
       "bulvar"
@@ -7377,6 +7407,31 @@
     "is_top_list": false
   },
   {
+    "group_id": "group_cde6f433e3",
+    "tags": [
+      "bulvar"
+    ],
+    "category": "Bulvár",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "NLC (Nők Lapja Café)",
+        "title": "Hatalmas családi botrány lett a menyasszony bizarr kéréséből",
+        "link": "https://nlc.hu/csalad/20261210/durvan-osszeveszett-a-menyasszony-es-sogorno-tetovalas-miatt/f3cb5jl"
+      }
+    ],
+    "published_at": 1796875380,
+    "title_hu": "Hatalmas családi botrány lett a menyasszony bizarr kéréséből",
+    "lead_hu": "Egészen elképesztő kéréssel állt elő egy menyasszony, aki tökéletes esküvőről álmodott. Amikor leendő sógornője megtagadta a teljesítését, hatalmas családi konfliktus kerekedett. The post Hatalmas csa...",
+    "content_hu": "Egészen elképesztő kéréssel állt elő egy menyasszony, aki tökéletes esküvőről álmodott. Amikor leendő sógornője megtagadta a teljesítését, hatalmas családi konfliktus kerekedett. The post Hatalmas családi botrány lett a menyasszony bizarr kéréséből first appeared on nlc.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_e475665e02",
     "tags": [
       "altalanos"
@@ -7396,6 +7451,31 @@
     "title_hu": "Nem informatikusból van kevés, hanem az MI-t használni képes magyarból",
     "lead_hu": "A gépi intelligencia egyre olcsóbb lesz. Az értő emberi intelligencia egyre értékesebb. Nekünk az utóbbiba kell befektetnünk....",
     "content_hu": "A gépi intelligencia egyre olcsóbb lesz. Az értő emberi intelligencia egyre értékesebb. Nekünk az utóbbiba kell befektetnünk.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_683222ef81",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://assets.telex.hu/images/20261209/1796812520-temp-22b3b7vscqtjclehcbc_cimlap-normal.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Telex - Belföld",
+        "title": "Külföldön is szavazhasson személyesen, aki csak tud!",
+        "link": "https://telex.hu/belfold/2026/12/10/laszlo-robert-political-capital-levelszavazas-kulhoni-magyarok"
+      }
+    ],
+    "published_at": 1796875317,
+    "title_hu": "Külföldön is szavazhasson személyesen, aki csak tud!",
+    "lead_hu": "A levélszavazásnak leáldozott. Vagy mégsem teljesen? László Róbert, a Political Capital választási szakértője a legtöbb külföldön élő választó számára megteremtené a személyes szavazás lehetőségét, de...",
+    "content_hu": "A levélszavazásnak leáldozott. Vagy mégsem teljesen? László Róbert, a Political Capital választási szakértője a legtöbb külföldön élő választó számára megteremtené a személyes szavazás lehetőségét, de ahol ez nem lehetséges, ott akár maradhatna is a levélszavazás.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -32732,31 +32812,6 @@
     "top_rank": 132,
     "is_top_hero": false,
     "is_top_list": true
-  },
-  {
-    "group_id": "group_683222ef81",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://assets.telex.hu/images/20261209/1796812520-temp-22b3b7vscqtjclehcbc_cimlap-normal.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Telex - Belföld",
-        "title": "Külföldön is szavazhasson személyesen, aki csak tud!",
-        "link": "https://telex.hu/belfold/2026/12/10/laszlo-robert-political-capital-levelszavazas-kulhoni-magyarok"
-      }
-    ],
-    "published_at": 1796875317,
-    "title_hu": "Külföldön is szavazhasson személyesen, aki csak tud!",
-    "lead_hu": "A levélszavazásnak leáldozott. Vagy mégsem teljesen? László Róbert, a Political Capital választási szakértője a legtöbb külföldön élő választó számára megteremtené a személyes szavazás lehetőségét, de...",
-    "content_hu": "A levélszavazásnak leáldozott. Vagy mégsem teljesen? László Róbert, a Political Capital választási szakértője a legtöbb külföldön élő választó számára megteremtené a személyes szavazás lehetőségét, de ahol ez nem lehetséges, ott akár maradhatna is a levélszavazás.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
   },
   {
     "group_id": "group_93885a0bdd",
