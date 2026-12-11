@@ -2701,7 +2701,7 @@
     "title_hu": "Heti 34 órát fordítanak adminisztrációra a felmért KKV-k",
     "lead_hu": "Az MBH Bank megbízásából készült felmérés szerint a ráfordított időt megbecsülni képes kis- és középvállalkozások heti átlagban 34 órát töltenek adminisztrációval, az éves költséget számszerűsítő cégek pedig közel 8 millió forintos terhet jeleztek. Az adatok mellett a forrás egy pénzügyi digitális megoldás funkcióit is ismerteti.",
     "content_hu": "• **Heti idő- és költségráfordítás:** A felmérésben az adminisztrációs időt megbecsülni tudó KKV-k átlagosan heti 34 órát fordítottak erre. Az éves költséget felmérő vállalkozásoknál az átlagos összeg megközelítette a 8 millió forintot; ebbe a munkatársak, az infrastruktúra és a külső szolgáltatók ráfordításai is beleszámítottak.\n\n• **Növekvő adminisztráció:** A megkérdezett KKV-k 46, az egyéni vállalkozók 62 százaléka úgy érzékelte, hogy két év alatt több adminisztratív feladata lett. A KKV-k a hatósági ügyintézés és a számlakezelés egyszerűsítését tartanák fontosnak; az egyéni vállalkozóknak a könyvelés és az adózás is nehézséget okoz. Mindkét csoport az új ügyfelek szerzésére fordítaná elsősorban az automatizálással felszabaduló időt.\n\n• **Mesterséges intelligencia a munkában:** A KKV-k 44 százaléka, az egyéni vállalkozók 68 százaléka használ már MI-t, főként információkereséshez, szövegíráshoz és fordításhoz.\n\n• **Digitális pénzügyi ügyintézés:** Az MBH Csoporthoz tartozó, az eFin Technologies által fejlesztett megoldás a beérkező számlák alapján a költségek rendszerezését is támogatja. A támogatott bankok összekapcsolt számláinak adatait egy felületen jeleníti meg, a NAV-kapcsolaton keresztül pedig a bejövő és kimenő számlák információi automatikusan bekerülhetnek akkor is, ha a vállalkozás más számlázóprogramot használ. A felhasználó így áttekintheti a rendelkezésére álló pénzt, a rendezetlen számlákat és a közelgő fizetési határidőket.\n\n• **Pénzforgalmi előrejelzés:** A BUPA Iránytű előre jelzi a közeljövő várható bevételeit és kiadásait, ezzel a vállalkozások pénzügyi tervezését segíti.\n\n• **Fejlesztési tervek:** Az MBH Bank adatai szerint a KKV-k 31 százaléka, az egyéni vállalkozók 67 százaléka tervezett beruházást vagy fejlesztést a következő 12 hónapban. A fejlesztést tervezők közül külső finanszírozást a KKV-k 49, az egyéni vállalkozók 56 százaléka venne igénybe.",
-    "importance_score": 203.0,
+    "importance_score": 200.0,
     "top_rank": 13,
     "is_top_hero": false,
     "is_top_list": true
@@ -3130,6 +3130,116 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_21641d48b6",
+    "tags": [
+      "politika"
+    ],
+    "category": "Politika",
+    "image": "https://kep.index.hu/1/0/7292/72923/729231/72923103_5371553_ee9272e08be8dfc4a5b1841f4c6b99d4_wm.jpg",
+    "is_synthesized": false,
+    "sources_count": 18,
+    "sources": [
+      {
+        "source": "Index - Címlap",
+        "title": "Meghalt Gyürk András, az Európai Parlament fideszes képviselője",
+        "link": "https://index.hu/belfold/2026/12/11/gyurk-andras-fidesz-europai-parlament-kepviselo-fidesz/"
+      },
+      {
+        "source": "Telex - Belföld",
+        "title": "Meghalt Gyürk András, a Fidesz európai parlamenti képviselője",
+        "link": "https://telex.hu/belfold/2026/12/11/meghalt-gyurk-andras-fidesz-europai-parlamenti-kepviselo"
+      },
+      {
+        "source": "HVG - Itthon",
+        "title": "Meghalt Gyürk András fideszes EP-képviselő",
+        "link": "https://hvg.hu/itthon/20261211_gyurk-andras-halal-europai-parlamenti-kepviselo"
+      },
+      {
+        "source": "Magyar Nemzet",
+        "title": "Elhunyt Gyürk András, a Fidesz európai parlamenti képviselője",
+        "link": "https://magyarnemzet.hu/belfold/2026/12/elhunyt-gyurk-andras-a-fidesz-europai-parlamenti-kepviseloje?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Elhunyt Gyürk András",
+        "link": "https://24.hu/belfold/2026/12/11/meghalt-gyurk-andras-breaking/"
+      },
+      {
+        "source": "444.hu",
+        "title": "Meghalt Gyürk András, a Fidesz korábbi kampányfőnöke",
+        "link": "https://444.hu/2026/12/11/meghalt-gyurk-andras-a-fidesz-korabbi-kampanyfonoke?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+      },
+      {
+        "source": "Vadhajtások",
+        "title": "Tragikus hirtelenséggel elhunyt Gyürk András európai parlamenti képviselő",
+        "link": "https://www.vadhajtasok.hu/2026/12/11/tragikus-hirtelenseggel-elhunyt-gyurk-andras-europai-parlamenti-kepviselo"
+      },
+      {
+        "source": "Hír TV",
+        "title": "Elhunyt Gyürk András, a Fidesz európai parlamenti képviselője",
+        "link": "https://hirtv.origo.hu/ahirtvhirei/2026/12/elhunyt-gyurk-andras-nekrolog"
+      },
+      {
+        "source": "Portfolio - Gazdaság",
+        "title": "Elhunyt Gyürk András, a Fidesz európai parlamenti képviselője",
+        "link": "https://www.portfolio.hu/gazdasag/20261211/elhunyt-gyurk-andras-a-fidesz-europai-parlamenti-kepviseloje-883172"
+      },
+      {
+        "source": "ATV",
+        "title": "Elhunyt Gyürk András fideszes európai parlamenti képviselő",
+        "link": "https://www.atv.hu/belfold/20261211/gyurk-andras-halalhir/"
+      },
+      {
+        "source": "Magyar Hang",
+        "title": "Elhunyt Gyürk András",
+        "link": "https://hang.hu/belfold/elhunyt-gyurk-andras-194594"
+      },
+      {
+        "source": "ZAOL (Zala)",
+        "title": "Tragikus hír érkezett: 54 éves korában elhunyt Gyürk András",
+        "link": "https://www.zaol.hu/orszag-vilag/2026/12/gyurk-andras-elhunyt-54-eves-fidesz-kepviselo?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "HAON (Hajdú-Bihar)",
+        "title": "Tragikus hír érkezett: 54 éves korában elhunyt Gyürk András",
+        "link": "https://www.haon.hu/orszag-vilag/2026/12/gyurk-andras-elhunyt-54-eves-fidesz-kepviselo?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "Kisalföld (Győr)",
+        "title": "Tragikus hír érkezett: 54 éves korában elhunyt Gyürk András",
+        "link": "https://www.kisalfold.hu/orszag-vilag/2026/12/gyurk-andras-elhunyt-54-eves-fidesz-kepviselo?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "SZON (Szabolcs)",
+        "title": "Tragikus hír érkezett: 54 éves korában elhunyt Gyürk András",
+        "link": "https://www.szon.hu/orszag-vilag/2026/12/gyurk-andras-elhunyt-54-eves-fidesz-kepviselo?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "Délmagyar (Csongrád)",
+        "title": "Tragikus hír érkezett: 54 éves korában elhunyt Gyürk András",
+        "link": "https://www.delmagyar.hu/orszag-vilag/2026/12/gyurk-andras-elhunyt-54-eves-fidesz-kepviselo?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "HEOL (Heves)",
+        "title": "Tragikus hír érkezett: 54 éves korában elhunyt Gyürk András",
+        "link": "https://www.heol.hu/orszag-vilag/2026/12/gyurk-andras-elhunyt-54-eves-fidesz-kepviselo?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "VAOL (Vas)",
+        "title": "Tragikus hír érkezett: 54 éves korában elhunyt Gyürk András",
+        "link": "https://www.vaol.hu/orszag-vilag/2026/12/gyurk-andras-elhunyt-54-eves-fidesz-kepviselo?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797012720,
+    "title_hu": "Meghalt Gyürk András, az Európai Parlament fideszes képviselője",
+    "lead_hu": "54 éves volt....",
+    "content_hu": "54 éves volt.",
+    "importance_score": 195.0,
+    "top_rank": 17,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_79bcc32a53",
     "tags": [
       "hatoslotto",
@@ -3266,7 +3376,7 @@
     "lead_hu": "A csütörtöki Hatoslottó-sorsoláson nem talált gazdára a 60 millió forintos főnyeremény. A kisebb nyerőosztályokban több mint 13 ezer szelvény ért el nyereményt.",
     "content_hu": "• **Nem született telitalálat:** Az 50. heti csütörtöki húzáson egyetlen szelvényen sem szerepelt mind a hat nyerőszám.\n\n• **Öttalálatosok:** 12 szelvény tulajdonosa egyenként 840 535 forintot nyert.\n\n• **Négy- és háromtalálatosok:** 743 játékos 13 575 forintot, míg 12 465 szelvény 3740 forintot ért.\n\n• **Következő sorsolás:** A december 13-i húzáson 130 millió forint lesz a főnyeremény.",
     "importance_score": 190.0,
-    "top_rank": 17,
+    "top_rank": 18,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3401,7 +3511,7 @@
     "lead_hu": "Pénteken Kiskunfélegyházán meghibásodott a Nyugati pályaudvarról Szegedre tartó Napfény InterCity mozdonya. A segítségül küldött mozdony is műszaki problémát észlelt, ezért az utasok a következő járattal folytatták az útjukat.",
     "content_hu": "• **Meghibásodott a 732-es járat mozdonya:** A délelőtt 9:50-kor Budapestről induló Napfény InterCity Kiskunfélegyházán állt meg műszaki hiba miatt.\n\n• **A tartalék mozdony sem tudta továbbítani a szerelvényt:** Az utasok ezért nem az eredeti járattal utaztak tovább.\n\n• **A 704-es InterCityvel folytatták az utat:** A Mávinform tájékoztatása szerint az érintettek ezzel a következő Szeged felé tartó járattal mehettek tovább.\n\n• **A miniszter a járműpark korára is kitért:** Vitézy Dávid közlése szerint az InterCity-flotta átlagéletkora 47,1 év, az InterCityként közlekedő, de nem ilyen minőségű kocsiké pedig 53,9 év. A járműbeszerzések újraindítását is fontosnak nevezte.",
     "importance_score": 188.0,
-    "top_rank": 18,
+    "top_rank": 19,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3536,7 +3646,7 @@
     "lead_hu": "Az MBH Bank Wekerle Plusz konstrukciója 18–45 évesek első otthonának megvásárlására vagy építésére kínálhat legfeljebb 50 millió forintot, maximum 25 éves futamidőre. Rendszeres havi jóváírással alacsonyabb kamat, további akciókkal pedig akár több százezer forintnyi jóváírás érhető el.",
     "content_hu": "• **A hitel fő feltételei** A konstrukció első lakás vagy ház vásárlására, illetve építésére vehető igénybe 18 és 45 év közötti ügyfeleknek; a maximális összeg 50 millió forint, a futamidő legfeljebb 25 év.\n\n• **Kamatok és jóváírási vállalás** Az államilag támogatott kamat használt ingatlannál 5, új lakásnál vagy építésnél 3 százalék. Havi legalább 700 ezer forint rendszeres jóváírás vállalásával ezek 4,95, illetve 2,95 százalékra mérséklődhetnek; a közölt THM 5,08, illetve 3,01 százalék.\n\n• **Példaként közölt törlesztőrészletek** Egy 50 millió forintos, 25 éves hitelnél a havi részlet használt lakás vásárlásakor 291 291 forint, új ingatlannál vagy építésnél 236 030 forint lehet.\n\n• **Akciók és megtakarítási lehetőség** Az ügyfelek akár 480 ezer forint jóváírást kaphatnak, egyes hitelfelvételi díjak elengedése vagy visszatérítése pedig további, legfeljebb 145 ezer forintos előnyt jelenthet. Az MBH Egyenlítő konstrukcióban a hitelhez tartozó számlán tartott szabad pénz napi egyenlege kamatkedvezményt adhat.\n\n• **A megtakarítás hatása a példában** A közölt számítás szerint 50 millió forintos, 4,95 százalékos kamatozású hitelnél, havi 700 ezer forint jóváírás és évi 500 ezer forint megtakarítás mellett a teljes visszafizetés hozzávetőleg 9 millió forinttal csökkenhet, a futamidő pedig több mint két és fél évvel rövidülhet.",
     "importance_score": 183.0,
-    "top_rank": 19,
+    "top_rank": 20,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3664,101 +3774,6 @@
     "lead_hu": "Görög Márta igazságügyi miniszter az igazságszolgáltatásban dolgozók megfélemlítését és listázását bírálta, az Alkotmánybíróság pedig a testület egyik tagjának névsorra vételét kifogásolta. A Fidesz honlapján közéleti szereplők mellett hatósági dolgozók neve, beosztása és egyes eljárási cselekményei is megjelentek.",
     "content_hu": "• **A miniszter a megfélemlítés ellen foglalt állást** Görög Márta szerint az igazságszolgáltatásban részt vevők listázása akkor is elfogadhatatlan, ha eltérő szereplők ellen irányul. Hozzátette: az Igazságügyi Minisztérium céljai között szerepel az igazságszolgáltatás függetlenségének és tekintélyének erősítése.\n\n• **Az Alkotmánybíróság Ligeti Miklós listázását kifogásolta** A testület szerint egy tag politikai célú megbélyegzése fenyegetésként is értelmezhető, és veszélyeztetheti a bírói függetlenséget. Ligeti a „feljelentők” között szerepel.\n\n• **Hatósági dolgozók adatai is felkerültek a honlapra** A Fidesz „ÁVH-figyelő” nevű felületén ügyészségi, adóhatósági és bírósági munkatársakat sorolnak fel; a közzétett adatok között nevük, beosztásuk és eljárási cselekményeik is szerepelnek. A névsorok mellett közéleti szereplők listája is készült, amelyen Ligeti Miklós mellett Panyi Szabolcs, Molnár Áron és Velkey György neve is megtalálható.\n\n• **A miniszter a véleményszabadság határaira is kitért** Görög Márta szerint a közhatalom működése nyilvános vita tárgya lehet, de a véleménynyilvánítás nem irányulhat egy teljes hivatásrend ellen. Az igazságszolgáltatás függetlenségét a jogállam alapvető biztosítékának nevezte.\n\n• **A névsorok miatt nyomozás indult** A Fejér Megyei Főügyészség hivatalos személy elleni erőszak kísérletének és más bűncselekményeknek a gyanúja miatt rendelt el nyomozást. A Fidesz sajtófőnöke korábban azt közölte, hogy a párt nem lát jogi akadályt a honlap működtetésében.",
     "importance_score": 173.0,
-    "top_rank": 20,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_21641d48b6",
-    "tags": [
-      "politika"
-    ],
-    "category": "Politika",
-    "image": "https://kep.index.hu/1/0/7292/72923/729231/72923103_5371553_ee9272e08be8dfc4a5b1841f4c6b99d4_wm.jpg",
-    "is_synthesized": false,
-    "sources_count": 15,
-    "sources": [
-      {
-        "source": "Index - Címlap",
-        "title": "Meghalt Gyürk András, az Európai Parlament fideszes képviselője",
-        "link": "https://index.hu/belfold/2026/12/11/gyurk-andras-fidesz-europai-parlament-kepviselo-fidesz/"
-      },
-      {
-        "source": "Telex - Belföld",
-        "title": "Meghalt Gyürk András, a Fidesz európai parlamenti képviselője",
-        "link": "https://telex.hu/belfold/2026/12/11/meghalt-gyurk-andras-fidesz-europai-parlamenti-kepviselo"
-      },
-      {
-        "source": "HVG - Itthon",
-        "title": "Meghalt Gyürk András fideszes EP-képviselő",
-        "link": "https://hvg.hu/itthon/20261211_gyurk-andras-halal-europai-parlamenti-kepviselo"
-      },
-      {
-        "source": "Magyar Nemzet",
-        "title": "Elhunyt Gyürk András, a Fidesz európai parlamenti képviselője",
-        "link": "https://magyarnemzet.hu/belfold/2026/12/elhunyt-gyurk-andras-a-fidesz-europai-parlamenti-kepviseloje?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "Elhunyt Gyürk András",
-        "link": "https://24.hu/belfold/2026/12/11/meghalt-gyurk-andras-breaking/"
-      },
-      {
-        "source": "444.hu",
-        "title": "Meghalt Gyürk András, a Fidesz korábbi kampányfőnöke",
-        "link": "https://444.hu/2026/12/11/meghalt-gyurk-andras-a-fidesz-korabbi-kampanyfonoke?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-      },
-      {
-        "source": "Vadhajtások",
-        "title": "Tragikus hirtelenséggel elhunyt Gyürk András európai parlamenti képviselő",
-        "link": "https://www.vadhajtasok.hu/2026/12/11/tragikus-hirtelenseggel-elhunyt-gyurk-andras-europai-parlamenti-kepviselo"
-      },
-      {
-        "source": "Hír TV",
-        "title": "Elhunyt Gyürk András, a Fidesz európai parlamenti képviselője",
-        "link": "https://hirtv.origo.hu/ahirtvhirei/2026/12/elhunyt-gyurk-andras-nekrolog"
-      },
-      {
-        "source": "Portfolio - Gazdaság",
-        "title": "Elhunyt Gyürk András, a Fidesz európai parlamenti képviselője",
-        "link": "https://www.portfolio.hu/gazdasag/20261211/elhunyt-gyurk-andras-a-fidesz-europai-parlamenti-kepviseloje-883172"
-      },
-      {
-        "source": "ATV",
-        "title": "Elhunyt Gyürk András fideszes európai parlamenti képviselő",
-        "link": "https://www.atv.hu/belfold/20261211/gyurk-andras-halalhir/"
-      },
-      {
-        "source": "Magyar Hang",
-        "title": "Elhunyt Gyürk András",
-        "link": "https://hang.hu/belfold/elhunyt-gyurk-andras-194594"
-      },
-      {
-        "source": "ZAOL (Zala)",
-        "title": "Tragikus hír érkezett: 54 éves korában elhunyt Gyürk András",
-        "link": "https://www.zaol.hu/orszag-vilag/2026/12/gyurk-andras-elhunyt-54-eves-fidesz-kepviselo?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "HAON (Hajdú-Bihar)",
-        "title": "Tragikus hír érkezett: 54 éves korában elhunyt Gyürk András",
-        "link": "https://www.haon.hu/orszag-vilag/2026/12/gyurk-andras-elhunyt-54-eves-fidesz-kepviselo?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "Kisalföld (Győr)",
-        "title": "Tragikus hír érkezett: 54 éves korában elhunyt Gyürk András",
-        "link": "https://www.kisalfold.hu/orszag-vilag/2026/12/gyurk-andras-elhunyt-54-eves-fidesz-kepviselo?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "SZON (Szabolcs)",
-        "title": "Tragikus hír érkezett: 54 éves korában elhunyt Gyürk András",
-        "link": "https://www.szon.hu/orszag-vilag/2026/12/gyurk-andras-elhunyt-54-eves-fidesz-kepviselo?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1797012720,
-    "title_hu": "Meghalt Gyürk András, az Európai Parlament fideszes képviselője",
-    "lead_hu": "54 éves volt....",
-    "content_hu": "54 éves volt.",
-    "importance_score": 165.0,
     "top_rank": 21,
     "is_top_hero": false,
     "is_top_list": true
@@ -4761,6 +4776,67 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_c28a46f772",
+    "tags": [
+      "fidesz",
+      "alkotmanyvedelmi-hivatal",
+      "nemzetbiztonsag",
+      "havasi-bertalan"
+    ],
+    "fingerprint": "bc545b311edc7917bd3a21409a6d37f6",
+    "synth_links": [
+      "https://24.hu/belfold/2026/12/11/havasi-bertalan-fidesz-jelentes-titkosszolgalat/",
+      "https://hvg.hu/itthon/20261211_havasi-bertalan-fidesz-alkotmanyvedelmi-hivatal-jelentese",
+      "https://telex.hu/belfold/2026/12/11/a-fidesz-szerint-az-ah-jelentes-semmilyen-bizonyitekot-nem-tartalmaz",
+      "https://www.vadhajtasok.hu/2026/12/11/fidesz-az-ah-jelentes-bizonyitatlan-fantazmagoria"
+    ],
+    "category": "Politika",
+    "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/828ad10e-a69d-485d-af61-b2256379751e.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 6,
+    "sources": [
+      {
+        "source": "Vadhajtások",
+        "title": "Reagált a Fidesz: Az AH-jelentés bizonyítatlan fantazmagória",
+        "link": "https://www.vadhajtasok.hu/2026/12/11/fidesz-az-ah-jelentes-bizonyitatlan-fantazmagoria"
+      },
+      {
+        "source": "Telex - Belföld",
+        "title": "A Fidesz szerint az AH-jelentés bizonyítatlan fantazmagória",
+        "link": "https://telex.hu/belfold/2026/12/11/a-fidesz-szerint-az-ah-jelentes-semmilyen-bizonyitekot-nem-tartalmaz"
+      },
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Havasi Bertalan: az úgynevezett titkosszolgálati jelentés semmit sem bizonyít",
+        "link": "https://24.hu/belfold/2026/12/11/havasi-bertalan-fidesz-jelentes-titkosszolgalat/"
+      },
+      {
+        "source": "HVG - Itthon",
+        "title": "Havasi Bertalan szerint „fantazmagória” az Alkotmányvédelmi Hivatal jelentése",
+        "link": "https://hvg.hu/itthon/20261211_havasi-bertalan-fidesz-alkotmanyvedelmi-hivatal-jelentese"
+      },
+      {
+        "source": "Magyar Nemzet",
+        "title": "Havasi Bertalan: Semmilyen bizonyítékot nem tartalmaz a titkosszolgálati jelentés",
+        "link": "https://magyarnemzet.hu/belfold/2026/12/havasi-bertalan-fidesz-nem-tartalmaz-bizonyitekot-titkosszolgalati-jelentes?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "Telex - Belföld",
+        "title": "Valótlanságot és félreértelmezéseket tartalmaz a titkosszolgálati jelentés a Fidesz volt nemzetbiztonsági államtitkára szerint",
+        "link": "https://telex.hu/belfold/2026/12/11/farkas-ors-allamtitkar-alkotmanyvedelmi-hivatal-jelentes-magyar-peter-adatgyujtes"
+      }
+    ],
+    "published_at": 1797000225,
+    "title_hu": "Havasi Bertalan bizonyítékokat hiányol az AH jelentéséből",
+    "lead_hu": "Havasi Bertalan, a Fidesz sajtófőnöke pénteken azt közölte, hogy pártja szerint az Alkotmányvédelmi Hivatal tevékenységéről szóló jelentés nem támasztja alá a benne szereplő állításokat. A dokumentumot csütörtökön hozták nyilvánosságra, és a 2022–2026 közötti időszakot vizsgálja.",
+    "content_hu": "• **Havasi álláspontja** A Fidesz sajtófőnöke szerint a jelentés nem tartalmaz bizonyítékot az állítások igazolására, ezért pártja azokat bizonyítatlannak tartja.\n\n• **Bizonyítékok bemutatása** Havasi azt mondta, hogy a Fidesz képviselői a parlament nemzetbiztonsági bizottságában kérték a bizonyítékok ismertetését, de nem kapták meg azokat.\n\n• **A jelentés témája** A csütörtökön közzétett dokumentum az AH 2022 és 2026 közötti működését tekinti át, és többek között jogosulatlan információgyűjtés, hivatali visszaélés és minősített adattal való visszaélés gyanúját veti fel.",
+    "importance_score": 68.0,
+    "top_rank": 35,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_6c1bbca5f7",
     "tags": [
       "bicskei-gyermekotthon",
@@ -4813,7 +4889,7 @@
     "lead_hu": "A parlamenti vizsgálóbizottság elé egy 2016 őszén írt e-mail-folyam került, amely a bicskei gyermekotthonban 2011–2012-ben történt tanúbefolyásolásra és eltussolásra figyelmeztetett. A testület Czibere Károlyt és Kunstár Bélát is meghallgatja; utóbbi beidézését Novák Előd büntetés-végrehajtási intézménybe javasolta.",
     "content_hu": "• **Új dokumentumok:** A bizottság zárt ülésén egy önként jelentkező, korábbi gyermekotthoni munkatárs átadott egy 2016 őszén keletkezett e-mail-folyamot.\n\n• **A levelek címzettjei:** Az üzeneteket Balog Zoltán akkori miniszternek, Czibere Károly államtitkárnak és Nyitrai Imre helyettes államtitkárnak küldték.\n\n• **A levelek témája:** Az írók a 2011–2012-es tanúbefolyásolásról és az ügy eltussolásáról írtak, és arra kérték a címzetteket, hogy akadályozzák meg az ilyen események megismétlődését.\n\n• **További meghallgatások:** A testület beidézi Czibere Károlyt, valamint meghallgatja Kunstár Bélát, a bicskei gyermekbántalmazási ügy másodrendű vádlottjaként elítélt volt nevelőt.\n\n• **Novák Előd javaslata:** A bizottság alelnöke Kunstár meghallgatását büntetés-végrehajtási intézményben tartaná, hogy feltárják politikai kapcsolatait és vádalkuját, illetve megóvják az Országház méltóságát.\n\n• **A vizsgálóbizottság megalakulása:** A testület 2026. szeptember 2-án tartotta alakuló ülését.",
     "importance_score": 65.0,
-    "top_rank": 35,
+    "top_rank": 36,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4876,7 +4952,7 @@
     "lead_hu": "A kormány 15 külképviselet megszüntetéséről döntött: egy nagykövetség, egy konzulátus és 13 nem önálló képviselet érintett. A bezárások végrehajtásának határideje 2027. augusztus 31.",
     "content_hu": "• **A bezárások ütemezése** A külügyminiszternek 2027. január 31-ig kell elkészítenie a végrehajtás tervét és bemutatnia annak várható költségvetési hatásait; az intézkedéseket augusztus 31-ig kell lezárni.\n\n• **Az érintett helyszínek** A bezárandó önálló képviselet a csádi nagykövetség, illetve az oszakai konzulátus. A további 13 iroda Lusakában, Dar es Salaamban, Kinshasában, Kampalában, Dakarban, Abidjanban, Montevideóban, Dakkában, Phnompenben, Thesszalonikiben, Besztercebányán, Wrocławban és Hsziamenben található.\n\n• **A felszabaduló források felhasználása** A megszűnő álláshelyek és a hozzájuk rendelt költségvetési keret más külképviseletek megerősítésére fordítható.\n\n• **A külképviseletek felülvizsgálata** A tárca a 2014 és 2026 közötti hálózatbővülés után kezdte meg a működés áttekintését; jelenleg 93 nagykövetség, 37 konzulátus és 34 egyéb képviselet működik. Egyes kijelölt irodák nem kezdték meg működésüket, vagy hosszabb ideje szünetelnek.\n\n• **A diplomáciai és konzuli feladatok folytatása** A külügy szerint az érintett országokban a bezárás után is biztosítják a szükséges feladatellátást, és az intézkedés nem jelenti a kétoldalú kapcsolatok leértékelését.\n\n• **A csádi képviselet előzménye** Szijjártó Péter 2024 szeptemberében jelentette be, hogy a n’djamenai képviseletet nagykövetséggé fejlesztik; a tervet védelmi, gazdasági és oktatási együttműködéssel indokolták.",
     "importance_score": 65.0,
-    "top_rank": 36,
+    "top_rank": 37,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4933,7 +5009,7 @@
     "lead_hu": "Magyar Péter szerint 2030-ra elkészülhet a Budai Centrumkórház, miközben több százmilliárd forinttal fejlesztenék az egészségügyet és átalakítanák a betegellátást. A bejelentések között az alapellátás megújítása, az online gyógyszerrendelés lehetősége és a kórházi működést érintő további intézkedések is szerepeltek.",
     "content_hu": "• **A Budai Centrumkórház határideje** Magyar Péter azt közölte, hogy az intézmény 2030-ra készülhet el; a beruházás helyszínéről egyelőre nem született döntés.\n\n• **Az egészségügyi rendszer átalakítása** A tervek szerint jelentősen átszervezik a betegellátást, fejlesztik az alapellátást, és több százmilliárd forintot fordítanak az egészségügyre.\n\n• **További fejlesztési célpontok** Hegedűs Zsolt kiemelt intézményként említette a Semmelweis Egyetem Korányi-tömbjét és a Honvédkórházat. Vidéken Miskolc, Győr, Székesfehérvár, Szeged, Pécs és Debrecen szerepel a fejlesztési célpontok között. A konkrét elképzelések bemutatása három-hat hónapon belül várható.\n\n• **Lehetséges online gyógyszerrendelés** A bejelentés szerint márciustól vényköteles gyógyszereket is lehetne interneten rendelni.\n\n• **Szűrések és kórházi intézkedések** A bejelentett témák között szerepeltek a szűrővizsgálatok, az általános kórházigazgatói választás, valamint a belgyógyászati osztályok válságára adott válasz is; ezek részleteiről a források nem közöltek információt.\n\n• **További kórházi vállalások** A kórházi étkeztetés fejlesztésére 10 milliárd forintot szánnának, a fűtő-hűtő rendszerek korszerűsítésére pedig 2027-ben 12,5 milliárd forintot terveznek fordítani. Az egészségügyi fejlesztésekhez a következő hétéves uniós költségvetés Magyarországnak jutó, 30–35 milliárd eurós keretéből is forrásokat kívánnak szerezni.",
     "importance_score": 63.0,
-    "top_rank": 37,
+    "top_rank": 38,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4995,7 +5071,7 @@
     "lead_hu": "81 éves korában meghalt Don McLean amerikai folkénekes és dalszerző. Az 1971-ben megjelent American Pie tette világszerte ismertté; halálát szívbetegségének szövődményei okozták.",
     "content_hu": "• **Halálhír** Don McLean egy kaliforniai kórházban hunyt el, haláláról hivatalos felületein számoltak be.\n\n• **American Pie** A közel nyolcperces dalt McLean 24 évesen írta. A mű az 1959-es repülőgép-szerencsétlenségre utal, amelyben Buddy Holly, Ritchie Valens és J. P. Richardson vesztette életét.\n\n• **Listasiker** Az American Pie 1972-ben az amerikai slágerlista első helyére került, a brit rangsorban pedig a második pozíciót érte el.\n\n• **További munkák** McLean ismert dalai közé tartozik a Vincent, valamint Roy Orbison Crying című számának feldolgozása. 2004-ben bekerült a Dalszerzők Hírességek Csarnokába.",
     "importance_score": 63.0,
-    "top_rank": 38,
+    "top_rank": 39,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5056,7 +5132,7 @@
     "lead_hu": "Az Alkotmányvédelmi Hivatal 2022 és 2026 közötti működését vizsgáló, nyilvánosságra hozott összefoglaló jogellenes megfigyelésekre és bűncselekmények gyanújára utal. Magyar Péter egy interjúban további érintetti csoportokról és egy magáncélú megfigyelésről beszélt; a részletes vizsgálati anyag nem nyilvános.",
     "content_hu": "• **A belső vizsgálat megállapításai** Az AH 2022 és 2026 közötti működésének áttekintése jogosulatlan titkos információgyűjtésre, hivatali visszaélésre és minősített adatokkal kapcsolatos visszaélésre utaló eseteket jelzett.\n\n• **Magyar Péter megfigyelése** A közzétett összefoglaló szerint 2024 márciusától iktatás nélkül napi és heti jelentések készültek Magyar Péterről, felsővezetői vagy államtitkári utasítás nyomán.\n\n• **A megfigyelések további érintettjei** Magyar Péter az interjúban azt állította, hogy ellenzéki politikusok és hozzátartozóik mellett civileket, művészeket, influenszereket, bírákat, újságírókat és gazdasági szereplőket is megfigyelhettek. Beszámolója szerint a KATA-val kapcsolatos, tanári és gyermekvédelmi demonstrációk résztvevőit az erőszakos csoportok felderítésére hivatkozva figyelték, továbbá védett személyek is érintettek voltak a tudtuk és beleegyezésük nélkül.\n\n• **Magáncélú megfigyelésről szóló állítás** Magyar Péter egy volt fideszes miniszter esetét említette: állítása szerint a politikus titkosszolgálatokkal figyeltette meg volt felesége lovasedzőjét. Magyar szerint a hivatalosan megjelölt indokokat nem támasztották alá, a megfigyelés valódi célja pedig magánjellegű volt.\n\n• **Politikai utasításokra vonatkozó állítások** Magyar Péter úgy nyilatkozott, hogy a megfigyeléseket politikai utasításra, az érintettek nyomás alá helyezésére, illetve zsarolásra is felhasználták. Ezek az állítások az interjúban hangzottak el.\n\n• **A jelentés nyilvánosságának korlátai** Tóth Péter nemzetbiztonsági főtanácsadó feloldotta a közzétett összefoglaló minősítését, a részletes vizsgálati anyag azonban nem hozzáférhető. Magyar Péter szerint a nyilvános dokumentum előzetes, önbevalláson alapuló áttekintés, és más szolgálatok, köztük a KNBSZ vizsgálata még nem történt meg.",
     "importance_score": 60.0,
-    "top_rank": 39,
+    "top_rank": 40,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5119,62 +5195,6 @@
     "lead_hu": "Az MNB korábbi alelnöke a parlamenti vizsgálóbizottság előtt ismét helyesnek nevezte a 2014-es alapítást. Az ÁSZ Windisch vezetése alatt vizsgálta az alapítványok gazdálkodását; a számvevőszéki megállapítások a bizottsági munka alapjául is szolgálnak.",
     "content_hu": "• **Az alapítványok létrehozása** Windisch László a parlamenti bizottság meghallgatásán arról beszélt, hogy a 2014-es alapítás összhangban állt az akkori szabályozással, és közfeladatok finanszírozását szolgálta. A későbbi működés szerinte nem teljesítette az eredeti célokat.\n\n• **Windisch korábbi tisztsége** Az ÁSZ elnöke 2013 és 2019 között volt az MNB alelnöke. Elmondása szerint nem vett részt a 2013-as jegybanktörvény kidolgozásában, és alelnöki időszakában nem tapasztalt gyanús ügyleteket.\n\n• **Az alapítványi vagyon rendeltetése** Windisch szerint a juttatott pénzt hosszú távon meg kellett volna őrizni, nem pedig elkölteni. A 2018-as számvevőszéki ellenőrzés még alapvetően megfelelőnek találta a gazdálkodást.\n\n• **A vitatott tranzakciók ideje** Windisch a bűncselekmény gyanúját felvető ügyleteket alelnöki megbízatásának lejárta utáni időszakra tette. Azt kifogásolta, hogy a bizottság a 2020 utáni döntésekből kiindulva vizsgálja az alapítványok korábbi létrehozását; büntetőjogi felelősségről még nem született megállapítás.\n\n• **A jegybank osztaléka és a devizahitelek** Windisch szerint az MNB osztalékának állami befizetése nem minden esetben csökkenti a költségvetési hiányt, a pénz egy részét közfeladatokra is fordíthatják. Visszautasította azt az állítást, hogy a jegybank nyereségre tett volna szert a devizahiteleseken.\n\n• **Az ÁSZ vizsgálata** A számvevőszék Windisch elnöksége alatt ellenőrizte az alapítványok gazdálkodását, és a vizsgálati megállapítások a parlamenti bizottság munkájának alapjául szolgálnak. Az ÁSZ 2022-ben indította el az ellenőrzéseket, majd 2025-ben feljelentést tett; Windisch szerint a jelentés közzététele előtt az érintettek megtehették észrevételeiket.\n\n• **Matolcsy György szerepe** Windisch közlése szerint az ÁSZ nem állapított meg büntetőjogi felelősséget a volt jegybankelnöknél. Matolcsy nem volt tagja azoknak az irányító vagy ellenőrző testületeknek, amelyek iratait a vizsgálat áttekintette.",
     "importance_score": 60.0,
-    "top_rank": 40,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_c28a46f772",
-    "tags": [
-      "fidesz",
-      "alkotmanyvedelmi-hivatal",
-      "nemzetbiztonsag",
-      "havasi-bertalan"
-    ],
-    "fingerprint": "bc545b311edc7917bd3a21409a6d37f6",
-    "synth_links": [
-      "https://24.hu/belfold/2026/12/11/havasi-bertalan-fidesz-jelentes-titkosszolgalat/",
-      "https://hvg.hu/itthon/20261211_havasi-bertalan-fidesz-alkotmanyvedelmi-hivatal-jelentese",
-      "https://telex.hu/belfold/2026/12/11/a-fidesz-szerint-az-ah-jelentes-semmilyen-bizonyitekot-nem-tartalmaz",
-      "https://www.vadhajtasok.hu/2026/12/11/fidesz-az-ah-jelentes-bizonyitatlan-fantazmagoria"
-    ],
-    "category": "Politika",
-    "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/828ad10e-a69d-485d-af61-b2256379751e.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 5,
-    "sources": [
-      {
-        "source": "Vadhajtások",
-        "title": "Reagált a Fidesz: Az AH-jelentés bizonyítatlan fantazmagória",
-        "link": "https://www.vadhajtasok.hu/2026/12/11/fidesz-az-ah-jelentes-bizonyitatlan-fantazmagoria"
-      },
-      {
-        "source": "Telex - Belföld",
-        "title": "A Fidesz szerint az AH-jelentés bizonyítatlan fantazmagória",
-        "link": "https://telex.hu/belfold/2026/12/11/a-fidesz-szerint-az-ah-jelentes-semmilyen-bizonyitekot-nem-tartalmaz"
-      },
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "Havasi Bertalan: az úgynevezett titkosszolgálati jelentés semmit sem bizonyít",
-        "link": "https://24.hu/belfold/2026/12/11/havasi-bertalan-fidesz-jelentes-titkosszolgalat/"
-      },
-      {
-        "source": "HVG - Itthon",
-        "title": "Havasi Bertalan szerint „fantazmagória” az Alkotmányvédelmi Hivatal jelentése",
-        "link": "https://hvg.hu/itthon/20261211_havasi-bertalan-fidesz-alkotmanyvedelmi-hivatal-jelentese"
-      },
-      {
-        "source": "Magyar Nemzet",
-        "title": "Havasi Bertalan: Semmilyen bizonyítékot nem tartalmaz a titkosszolgálati jelentés",
-        "link": "https://magyarnemzet.hu/belfold/2026/12/havasi-bertalan-fidesz-nem-tartalmaz-bizonyitekot-titkosszolgalati-jelentes?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1797000225,
-    "title_hu": "Havasi Bertalan bizonyítékokat hiányol az AH jelentéséből",
-    "lead_hu": "Havasi Bertalan, a Fidesz sajtófőnöke pénteken azt közölte, hogy pártja szerint az Alkotmányvédelmi Hivatal tevékenységéről szóló jelentés nem támasztja alá a benne szereplő állításokat. A dokumentumot csütörtökön hozták nyilvánosságra, és a 2022–2026 közötti időszakot vizsgálja.",
-    "content_hu": "• **Havasi álláspontja** A Fidesz sajtófőnöke szerint a jelentés nem tartalmaz bizonyítékot az állítások igazolására, ezért pártja azokat bizonyítatlannak tartja.\n\n• **Bizonyítékok bemutatása** Havasi azt mondta, hogy a Fidesz képviselői a parlament nemzetbiztonsági bizottságában kérték a bizonyítékok ismertetését, de nem kapták meg azokat.\n\n• **A jelentés témája** A csütörtökön közzétett dokumentum az AH 2022 és 2026 közötti működését tekinti át, és többek között jogosulatlan információgyűjtés, hivatali visszaélés és minősített adattal való visszaélés gyanúját veti fel.",
-    "importance_score": 58.0,
     "top_rank": 41,
     "is_top_hero": false,
     "is_top_list": true
@@ -7761,36 +7781,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_20a19888aa",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.szon.hu/2026/12/fLGINu4tfVQwdSU183B7IVRwF6SBSXz0s72uPy9fBLY/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1zem9uL2ltYWdlcy8yMDI2LzEyLzExL2ZlMjUwZjU3M2Q4ZGY4ZmUwYjY0OWE5ZmRiOTNkZDk0MjU2YzNlMTgxZWMwMTA0MDVhMTdhZjUzMWY3YzNiMjc.jpg",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "SZON (Szabolcs)",
-        "title": "Karácsonyi tálak Nyíregyházáról? Elárulták a szabolcsiak, nekik mi vált be igazán!",
-        "link": "https://www.szon.hu/helyi-kozelet/2026/12/karacsonyi-tal-nyiregyhaza?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "SZON (Szabolcs)",
-        "title": "Karácsonyi tálak Nyíregyházáról? Elárulták a szabolcsiak, nekik mi vált be igazán!",
-        "link": "https://www.szon.hu/helyi-kozelet2/2026/12/karacsonyi-tal-nyiregyhaza?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1796994038,
-    "title_hu": "Karácsonyi tálak Nyíregyházáról? Elárulták a szabolcsiak, nekik mi vált be igazán!",
-    "lead_hu": "Karácsonyi tálak Nyíregyházáról? Meglepő válaszokat kaptunk az ünnepi menüről.",
-    "content_hu": "Karácsonyi tálak Nyíregyházáról? Meglepő válaszokat kaptunk az ünnepi menüről.",
-    "importance_score": 28.0,
-    "top_rank": 103,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_58e86f8386",
     "tags": [
       "cristian-busoi",
@@ -7826,7 +7816,7 @@
     "lead_hu": "Cristian Bușoi harminc év után távozott a Nemzeti Liberális Pártból, majd energiaügyi miniszteri tisztséget vállalt a Niculescu-kormányban. A PNL szerint a politikus a PSD-t képviseli, Bușoi viszont függetlenként határozta meg kormányzati szerepét.",
     "content_hu": "• **Pártja elhagyása:** Bușoi december 10-én lépett ki a PNL-ből; döntését azzal indokolta, hogy miniszteri szerepe nem egyeztethető össze a párttagsággal.\n\n• **Miniszteri kinevezés:** Nicușor Dan államfő pénteken írta alá Bușoi energiaügyi miniszteri kinevezését.\n\n• **Eltérő álláspontok:** A PNL közleménye szerint Bușoi a PSD képviselőjeként dolgozik a kormányban, az új miniszter azonban azt közölte, hogy függetlenként látja el feladatát.\n\n• **A tárca előzménye:** Dumitru Chisăliță december 6-án jelentette be lemondását, ezután Luca Niculescu ideiglenesen irányította az energiaügyi minisztériumot.",
     "importance_score": 28.0,
-    "top_rank": 104,
+    "top_rank": 103,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7865,7 +7855,7 @@
     "lead_hu": "A PSD és az AUR megállapodott több parlamenti szakbizottsági elnöki poszt betöltésének módosításáról. Egy másik, az Adevărul által idézett értesülés szerint a szenátus elnökének leváltása is felmerült, de erre még nincs megerősített döntés.",
     "content_hu": "• **Bizottsági vezetőcserék** A PSD-s Eugen Dogariu a költségvetési és pénzügyi bizottság élén Gabriela Horgát, az AUR-os Mircia Chelaru a védelmi bizottságban Silviu Iulian Coşát, Sorin Lavric pedig a kulturális bizottság vezetőjeként Gheorghe Botát válthatja.\n\n• **Felmerült a szenátusi elnökváltás** Az Adevărul politikai forrásokra hivatkozva arról számolt be, hogy Mircea Abrudean helyére Sorin Cîmpeanu kerülhet. A lehetséges utódok között az AUR-os Petrișor Peiu neve is szerepel; a személycsere február elején, a tavaszi ülésszak kezdetén történhet meg.\n\n• **Ellenzéki bírálatok** A PNL és az USR kifogásolta a PSD és az AUR együttműködését a szenátusi bizottságok vezetőinek cseréjében.",
     "importance_score": 28.0,
-    "top_rank": 105,
+    "top_rank": 104,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7904,7 +7894,7 @@
     "lead_hu": "A román legfelsőbb bíróság elutasította az Állandó Választási Hatóság fellebbezését Nicușor Dan kampányköltségeinek ügyében. A döntés alapján az intézménynek 930 283 lejt kell visszafizetnie az államfőnek.",
     "content_hu": "• **Jogerős ítélet** A legfelsőbb bíróság fenntartotta a bukaresti ítélőtábla május 5-i határozatát, amely a kampánykiadások fennmaradó részének megtérítésére kötelezte a hatóságot.\n\n• **A vitatott összeg** Nicușor Dan mintegy 930 ezer lej visszatérítését kérte, miután az Állandó Választási Hatóság korábban nem fizette ki a teljes összeget.\n\n• **A kampány finanszírozása** Dan közlése szerint a két elnökválasztási fordulóban összesen körülbelül 61 millió lejt használt fel; ebből 58,5 millió kölcsönből, 2,5 millió pedig adományokból származott.",
     "importance_score": 28.0,
-    "top_rank": 106,
+    "top_rank": 105,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7943,7 +7933,7 @@
     "lead_hu": "A Miskolci Járásbíróság négy hónappal, 2027. április 18-ig meghosszabbította az M3-ason történt halálos buszbaleset gyanúsítottjának bűnügyi felügyeletét. A balesetben 12 ember meghalt, hárman életveszélyesen, húszan súlyosan megsérültek.",
     "content_hu": "• **Meghosszabbított intézkedés** A lengyel buszsofőr bűnügyi felügyelete 2027. április 18-ig tart; a döntést a Miskolci Járásbíróság hozta meg.\n\n• **A baleset körülményei** A gyanú szerint a férfi 2026. augusztus 16-án, az M3-as autópályán Nyíregyháza felé haladva fáradtság miatt elaludt, a busz letért az útról, majd felborult.\n\n• **Áldozatok és sérültek** A balesetben 12 ember életét vesztette, három személy életveszélyesen, húsz pedig súlyosan megsérült.\n\n• **A bíróság indoklása** A bíróság szerint továbbra is fennállnak a kényszerintézkedés feltételei, köztük a szökés vagy elrejtőzés veszélye. A sofőr magyarországi lakhatása és megélhetése igazolt, ezért jelenléte enyhébb korlátozással, bűnügyi felügyelettel is biztosítható.",
     "importance_score": 28.0,
-    "top_rank": 107,
+    "top_rank": 106,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7982,7 +7972,7 @@
     "lead_hu": "Pénteken jelentősen csökkent a Brent és a WTI jegyzése, miután az Egyesült Államokban és Izraelben is a konfliktus mérséklését lehetővé tevő politikai változások történtek. Elemzők szerint a befektetők a háborús kockázatok enyhülésének lehetőségét árazzák, de a béke és az olajszállítások biztonsága továbbra sem garantált.",
     "content_hu": "• **Jelentős áresés:** A Brent ára 3,6 százalékkal, a WTI-é 4 százalékkal csökkent. A jegyzések augusztus vége, illetve augusztus eleje óta nem látott mélypontra kerültek.\n\n• **Heti veszteség:** Mindkét olajfajta második egymást követő hetét zárhatja mínuszban; az árfolyamok a héten eddig több mint 5 százalékot estek.\n\n• **Amerikai döntés:** Az amerikai képviselőház csütörtökön olyan határozatot fogadott el, amely kongresszusi felhatalmazás hiányában leállítaná az Irán elleni amerikai–izraeli hadműveleteket.\n\n• **Változás Izraelben:** Gadi Eisenkot váltotta Benjámin Netanjahut a miniszterelnöki tisztségben. Az új kormányfő egy kisebbségi kormány élén kapott parlamenti felhatalmazást.\n\n• **Továbbra is fennálló kockázatok:** Elemzői értékelés szerint a piac a béke esélyét, nem pedig annak biztos bekövetkeztét veszi figyelembe. A konfliktus lezárása és a Hormuzi-szoroson át zajló szállítás zavartalansága nem garantált.",
     "importance_score": 28.0,
-    "top_rank": 108,
+    "top_rank": 107,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8021,7 +8011,7 @@
     "lead_hu": "Pálinger Katalin lemondott a Győri ETO Kézilabda Club elnökségi tagságáról, amelyet 15 éven át töltött be. Döntését a klubot működtető Győri ETO Kft. pénzügyi helyzetével és a közelmúltban megismert hiányosságokkal indokolta.",
     "content_hu": "• **15 év után távozik** Pálinger Katalin lemondott a Győri ETO Kézilabda Club elnökségi tagságáról.\n\n• **Nem volt rálátása a működtető cég gazdálkodására** Elmondása szerint nem vett részt a csapatot működtető Győri ETO Kft. operatív irányításában, illetve gazdasági döntéseiben.\n\n• **A pénzügyi helyzet miatt hozta meg döntését** Pálinger az elmúlt napokban megismert hiányosságok és kockázatok miatt nem tud közösséget vállalni a klub működésével.\n\n• **Több vezető távozása előzte meg a lemondást** Egy héttel korábban Görbicz Anita sportigazgató, valamint Fata Edina és Vanyus Attila ügyvezetők is távoztak tisztségükből.",
     "importance_score": 28.0,
-    "top_rank": 109,
+    "top_rank": 108,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8060,7 +8050,7 @@
     "lead_hu": "Magyar Péter miniszterelnök és Hegedűs Zsolt egészségügyi miniszter a Dél-pesti Centrumkórházban ismertette a kormány egészségügyi terveit. A bejelentések között szerepel a háziorvosok feladatkörének bővítése, képzések indítása és a magánegészségügyi szolgáltatások szabályozásának felülvizsgálata.",
     "content_hu": "• **Egészségügyi helyzetkép** Magyar Péter szerint a rendszer régóta finanszírozási, adósság- és szakemberhiánnyal küzd, infrastruktúrája pedig elavult. A miniszterelnök a Dél-pesti Centrumkórház belgyógyászati osztályán 90 százalék feletti kapacitáskihasználtságról is beszélt.\n\n• **Azonnali intézkedések** A kormányfő közlése szerint új részlegek megnyitásával és további ágyak bevonásával igyekeznek biztosítani a budapesti és Pest vármegyei betegek ellátását. A helyi és ágazati egészségügyi vezetés már hónapok óta dolgozik a megoldáson, a válságstábot pedig októberben hozták létre.\n\n• **Háziorvosi ellátás** Porpáczy Krisztina államtitkár a háziorvosok kompetenciáinak fejlesztését és képzését jelentette be. A Krónikus Betegmenedzsment Programot meghosszabbították, és a háziorvosok számára több laborvizsgálat, valamint CT- és MR-vizsgálat kezdeményezését is lehetővé tennék.\n\n• **Helyben elérhető segítség** A tervek szerint a háziorvosi praxisok munkáját dietetikusok és gyógytornászok is segíthetik, hogy a kórházból hazatérő betegek lakóhelyükön folytathassák a gyógyulást.\n\n• **Magánegészségügy és állami ellátás** Hegedűs Zsolt a magánszolgáltatók működésének szabályozását felülvizsgálná, és hangsúlyozta az állami egészségügyi rendszer megerősítésének szándékát. Elmondása szerint megfelelő minőség esetén az állami finanszírozó magánszolgáltatást is igénybe vehet.",
     "importance_score": 28.0,
-    "top_rank": 110,
+    "top_rank": 109,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8099,6 +8089,36 @@
     "lead_hu": "A kormány 112 milliárd forintot fordít a közfinanszírozott egészségügyi szolgáltatók tartozásainak rendezésére. Emellett 28,04 milliárd forintot biztosítanak a támogatott gyógyszerek év végi ártámogatására.",
     "content_hu": "• **112 milliárd forintos keret** A támogatás az állami, önkormányzati és egyházi fenntartású, valamint az egyetemi klinikai központként működő, közfinanszírozott járó- és fekvőbeteg-ellátóknak szól.\n\n• **Kötött felhasználás** Az összeget kizárólag fennálló tartozások kifizetésére lehet fordítani, a lejáratuk sorrendjében; felújításra és fejlesztésre nem használható.\n\n• **Az adósság felhalmozódásának vizsgálata** Az egészségügyi tárcának fel kell tárnia a tartozások keletkezésének és újratermelődésének okait, és javaslatot kell kidolgoznia a fenntartható gazdálkodásra.\n\n• **Gyógyszertámogatás** További 28,04 milliárd forint kerül az egészségbiztosítási alap gyógyszertámogatási keretébe, hogy az év végéig biztosított legyen a támogatott, vényköteles készítmények ártámogatása.",
     "importance_score": 25.0,
+    "top_rank": 110,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_20a19888aa",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.szon.hu/2026/12/fLGINu4tfVQwdSU183B7IVRwF6SBSXz0s72uPy9fBLY/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1zem9uL2ltYWdlcy8yMDI2LzEyLzExL2ZlMjUwZjU3M2Q4ZGY4ZmUwYjY0OWE5ZmRiOTNkZDk0MjU2YzNlMTgxZWMwMTA0MDVhMTdhZjUzMWY3YzNiMjc.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "SZON (Szabolcs)",
+        "title": "Karácsonyi tálak Nyíregyházáról? Elárulták a szabolcsiak, nekik mi vált be igazán!",
+        "link": "https://www.szon.hu/helyi-kozelet/2026/12/karacsonyi-tal-nyiregyhaza?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "SZON (Szabolcs)",
+        "title": "Karácsonyi tálak Nyíregyházáról? Elárulták a szabolcsiak, nekik mi vált be igazán!",
+        "link": "https://www.szon.hu/helyi-kozelet2/2026/12/karacsonyi-tal-nyiregyhaza?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1796994038,
+    "title_hu": "Karácsonyi tálak Nyíregyházáról? Elárulták a szabolcsiak, nekik mi vált be igazán!",
+    "lead_hu": "Karácsonyi tálak Nyíregyházáról? Meglepő válaszokat kaptunk az ünnepi menüről.",
+    "content_hu": "Karácsonyi tálak Nyíregyházáról? Meglepő válaszokat kaptunk az ünnepi menüről.",
+    "importance_score": 23.0,
     "top_rank": 111,
     "is_top_hero": false,
     "is_top_list": true
@@ -9523,6 +9543,81 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_6ca5f39711",
+    "tags": [
+      "bulvar"
+    ],
+    "category": "Bulvár",
+    "image": "https://cdn.borsonline.hu/2026/12/3HaGR0SI3Y_gqwV7UwlwNEEb0KU-X_mPpTSDG-1fCdk/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1ib3JzL2ltYWdlcy8yMDI2LzEyLzA5LzQzYWU3NjRkNDMxOTQyMTZiNWMxYjJiOGZkZTM0ZTkyNDgzZTE3ZTQ0NzMwYzc5MTk2NmVmYTdkNmViMzRkOTU.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Bors",
+        "title": "Ezekre költöttek milliókat a Kincsvadászok sztárjai",
+        "link": "https://borsonline.origo.hu/magyar-sztarhirek/2026/12/kincsvadaszok-kereskedok-rekordok"
+      }
+    ],
+    "published_at": 1797015600,
+    "title_hu": "Ezekre költöttek milliókat a Kincsvadászok sztárjai",
+    "lead_hu": "Új évaddal tért vissza a képernyőre a TV2 egyik legsikeresebb műsora. A Kincsvadászok kereskedője, Molnár Viktor már az első adásban mélyen a zsebébe nyúlt: 1,4 millióért vett meg egy érmét. Ennek kap...",
+    "content_hu": "Új évaddal tért vissza a képernyőre a TV2 egyik legsikeresebb műsora. A Kincsvadászok kereskedője, Molnár Viktor már az első adásban mélyen a zsebébe nyúlt: 1,4 millióért vett meg egy érmét. Ennek kapcsán összegyűjtöttük a műtárgy-kereskedő show eddigi rekord eladásait: néhány tárgy egészen elképesztő összegért került a kereskedők tulajdonába.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_1bd03a8f3f",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.heol.hu/2026/12/6TDBSa7PNcyzOTk7VGEJtjS9lPpsvOSCkH5vzWbmIfU/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1oZW9sL2ltYWdlcy8yMDI2LzEyLzExLzNjN2ZhYmYzODg1ZGMwYzFhODg4NjU1NjA0NjRkNDIzMjZhOWY0Y2YxNThjMDdiYTYyNWFiNTgxOGVkOWNiZmI.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "HEOL (Heves)",
+        "title": "Különleges mosolya már 10 millió lájkot zsebelt be - ehhez elég Mezőtárkányban pecázni",
+        "link": "https://www.heol.hu/helyi-kozelet/2026/12/nyeremeny-horgasz-mezotarkany-horgaszto-lajk?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797015592,
+    "title_hu": "Különleges mosolya már 10 millió lájkot zsebelt be - ehhez elég Mezőtárkányban pecázni",
+    "lead_hu": "Lakatos András grimaszai már 10 millió lájkot értek...",
+    "content_hu": "Lakatos András grimaszai már 10 millió lájkot értek",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_9118e97ff2",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://kep.index.hu/1/0/7292/72923/729232/72923297_5371567_19acfb488ba693cdd52cf22366f3d9d1_wm.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Index - Címlap",
+        "title": "Fontos változást jelentett be a minisztérium, januártól új rendszer jön a kulturális intézményeknél",
+        "link": "https://index.hu/belfold/2026/12/11/miniszterium-palyazat-vezeto-muzeum-konyvtar-kozmuvelodes/"
+      }
+    ],
+    "published_at": 1797015360,
+    "title_hu": "Fontos változást jelentett be a minisztérium, januártól új rendszer jön a kulturális intézményeknél",
+    "lead_hu": "A tárca szerint a szakmai szempontok kerülnek előtérbe....",
+    "content_hu": "A tárca szerint a szakmai szempontok kerülnek előtérbe.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_5b5ad88def",
     "tags": [
       "altalanos"
@@ -9592,6 +9687,31 @@
     "title_hu": "Öt ország közös fellépését sürgeti Magyarország, rendkívüli kihívásokra készülnek",
     "lead_hu": "Az orosz gázról való leválásról viszont nincs egységes álláspont....",
     "content_hu": "Az orosz gázról való leválásról viszont nincs egységes álláspont.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_e1a1a99914",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.heol.hu/2026/12/l8zMCaLHjzLkGJOTZeJJGpbWrUw09xkPrK7leIssr_I/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1oZW9sL2ltYWdlcy8yMDI2LzEyLzA0L2FhYWM5M2YyMjA1MGQxYjMxMjI2NzI2NDlmNjIyMWM4NDQ4ZjNmNzFmYjY1NGQyNmRjMDllZDdiM2QxZTY2MzU.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "HEOL (Heves)",
+        "title": "A csendes gyilkos népbetegség hazánkban, évente több tízezer elkerülhető halálesettel hozható összefüggésbe",
+        "link": "https://www.heol.hu/helyi-kozelet/2026/12/magas-vernyomas-betegseg-kardiologus-szakorvos?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797014789,
+    "title_hu": "A csendes gyilkos népbetegség hazánkban, évente több tízezer elkerülhető halálesettel hozható összefüggésbe",
+    "lead_hu": "Gyöngyösi belgyógyász-kardiológus főorvos beszélt portálunknak a magas vérnyomás veszélyeiről...",
+    "content_hu": "Gyöngyösi belgyógyász-kardiológus főorvos beszélt portálunknak a magas vérnyomás veszélyeiről",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -22248,6 +22368,31 @@
     "is_top_list": false
   },
   {
+    "group_id": "group_2d2d532f7d",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.magyarnemzet.hu/2026/12/Ba4Tk9M6v8xC1imud_HKmlOern4k-yq8qXpDSTvO4u8/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTIvMTEvMTQyYjlhMDBhNzg5NmY0ZTgwNmVhZDAyNGZlODJiZTQ5MjMwOGQ3ZWJmOGE2ZDJmOTMwNzg4OWI4YmZiOGRkNA.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Magyar Nemzet",
+        "title": "Egy hete vadásznak Indiában a gyilkos tigrisre: elefántokat is bevetettek a hajsza során",
+        "link": "https://magyarnemzet.hu/kulfold/2026/12/egy-hete-vadasznak-indiaban-a-gyilkos-tigrisre-elefantokat-is-bevetettek-a-hajsza-soran?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1796983367,
+    "title_hu": "Egy hete vadásznak Indiában a gyilkos tigrisre: elefántokat is bevetettek a hajsza során",
+    "lead_hu": "A hatóságok nem akarják megölni a rendkívül értékes nagyvadat....",
+    "content_hu": "A hatóságok nem akarják megölni a rendkívül értékes nagyvadat.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_996c632186",
     "tags": [
       "altalanos"
@@ -33017,231 +33162,6 @@
     "title_hu": "Magyar Péter: Az Orbán-kormánynak mától papírja van arról, hogy pártállamot épített",
     "lead_hu": "A miniszterelnök a 444 stúdiójában beszél a csütörtökön nyilvánosságra hozott jelentésről, ami az Alkotmányvédelmi Hivatal működését tárta fel.",
     "content_hu": "A miniszterelnök a 444 stúdiójában beszél a csütörtökön nyilvánosságra hozott jelentésről, ami az Alkotmányvédelmi Hivatal működését tárta fel.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_ada0f53e2f",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.veol.hu/2026/12/p9bsgjN7dgNk4-5DEK5obonXjEdypkFUwWP0or-0TZ8/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC12ZW9sL2ltYWdlcy8yMDI2LzEyLzA5LzhjOWMwZDY2N2IxYmExYThmY2U0MjUxOGVjYTdhZjk5NWU3ZDFhMjIxNGRlZDc4NTkwZDRjMGVhYWNmMjFiNzc.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "VEOL (Veszprém)",
-        "title": "Adriai város névrokona ez a Veszprém megyei falu – földje világraszóló kincset rejtett (+ galéria)",
-        "link": "https://www.veol.hu/helyi-kultura/2026/12/horvat-varos-nevrokona-veszprem-megyei-falu-pula?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1796929258,
-    "title_hu": "Adriai város névrokona ez a Veszprém megyei falu – földje világraszóló kincset rejtett (+ galéria)",
-    "lead_hu": "Megyénk egyik legritkábban lakott falujáról még egy őskori állatot is elneveztek. Na, kitalálod?",
-    "content_hu": "Megyénk egyik legritkábban lakott falujáról még egy őskori állatot is elneveztek. Na, kitalálod?",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_1d1c8cff82",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.bama.hu/2026/12/0-GypdfhzQd5LSaRvlsgCrxUFEIInhsl8gNV4RiFf6c/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1iYW1hL2ltYWdlcy8yMDI2LzEyLzEwLzU5MjIyZmJiOTVhOTU1ZjhiOGY0MzJjMmZmYzNhNGQ3YTFmMTdlZmIyN2JhNjU5YmM5Zjk3ZTk1YmE3YzAwNTQ.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "BAMA (Baranya)",
-        "title": "Péterffy ígéretet tett: nem szüntetik meg több mint száz ember munkahelyét",
-        "link": "https://www.bama.hu/helyi-kozelet/2026/12/pecsi-polgarmester-igeret-pecsi-zenekar?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1796929236,
-    "title_hu": "Péterffy ígéretet tett: nem szüntetik meg több mint száz ember munkahelyét",
-    "lead_hu": "Végveszély helyett remény?",
-    "content_hu": "Végveszély helyett remény?",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_af4ba93389",
-    "tags": [
-      "politika"
-    ],
-    "category": "Politika",
-    "image": "https://cdn.teol.hu/2026/12/jnAPcR_RJQj30qE2evb99HnE7fugegaE9kOJ5wSBP5M/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC10ZW9sL2ltYWdlcy8yMDI2LzEyLzEwLzlhMTRiZWRkYjkwNGU0NmQxYjA1MTFmMGJmZDc0OWVlMTFmNWRlYjc0ODc0ZDlkNTc3MWVlZjNmNjZhNGVhY2U.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "TEOL (Tolna)",
-        "title": "Polgármester nélkül maradhat 101 település Tolnában? – Nem tartják reálisnak, de változtatnának az önkormányzati rendszeren",
-        "link": "https://www.teol.hu/helyi-kozelet/2026/12/onkormanyzatok-megszuntetese-tolna-megye?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1796929230,
-    "title_hu": "Polgármester nélkül maradhat 101 település Tolnában? – Nem tartják reálisnak, de változtatnának az önkormányzati rendszeren",
-    "lead_hu": "Nem tartják reálisnak a híreszteléseket, de elképzeléseik vannak, hogyan működnének jobban.",
-    "content_hu": "Nem tartják reálisnak a híreszteléseket, de elképzeléseik vannak, hogyan működnének jobban.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_3f04cff704",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "image": "https://cdn.sonline.hu/2026/12/Z4pyUb2UVqme7rhVltWvLhR3mV99qe68gb6q-L6Zm5U/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1zb25saW5lL2ltYWdlcy8yMDI2LzEyLzEwLzE3OTVmOWYyMGI1YzQwYWFiZDYyMjY5OWQxOGExMmQzMzg5NzJlMWI5M2ViYmNiZmMxYjgxZGU1MTJmYTcwNTk.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "SONLINE (Somogy)",
-        "title": "Vegyes évet zártak a somogyi vállalkozások, de így is milliárdokban mérhető a TOP 100 cég árbevétele",
-        "link": "https://www.sonline.hu/helyi-gazdasag/2026/12/top-100-somogy-skik-vallalkozas?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1796929221,
-    "title_hu": "Vegyes évet zártak a somogyi vállalkozások, de így is milliárdokban mérhető a TOP 100 cég árbevétele",
-    "lead_hu": "A TOP 100 kiadvány adatai szerint a rangsorban szereplő vállalkozások nettó árbevétele 2025-ben 2354 milliárd forint volt, ami 126 milliárd forinttal maradt el az előző évitől.",
-    "content_hu": "A TOP 100 kiadvány adatai szerint a rangsorban szereplő vállalkozások nettó árbevétele 2025-ben 2354 milliárd forint volt, ami 126 milliárd forinttal maradt el az előző évitől.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_2d1d17d4e0",
-    "tags": [
-      "bulvar"
-    ],
-    "category": "Bulvár",
-    "image": "https://cdn.borsonline.hu/2026/12/HrzjrtWf-oT7yX_8JhGbuBlc9JHynH36kZ0xuho858E/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1ib3JzL2ltYWdlcy8yMDI2LzEyLzEwL2YyMWYyNWQzNjEyZDI0NDQwNzAwZjAxYWIxYjcxMjNjYThjOTFlZmQ3MGUxYTBkZjU3MmUxZmFmNzlkMzJkNTE.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Bors",
-        "title": "„Menjünk haza, és össze is veszhetünk” – L.L. Junior és Frey Timi már a Nyerő Páros első részében összebalhéztak",
-        "link": "https://borsonline.origo.hu/magyar-sztarhirek/2026/12/nyero-paros-ll-junior-frey-timi-osszeveszes"
-      }
-    ],
-    "published_at": 1796929200,
-    "title_hu": "„Menjünk haza, és össze is veszhetünk” – L.L. Junior és Frey Timi már a Nyerő Páros első részében összebalhéztak",
-    "lead_hu": "Az egykori sztárpár az első napot sem bírta ki vita nélkül.",
-    "content_hu": "Az egykori sztárpár az első napot sem bírta ki vita nélkül.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_8c52b71016",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://maszol.ro/resized/2026_December/10/cikk_repulok_MAPN_Fb.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Maszol",
-        "title": "Új tengeri járőrhajót és légtérfigyelő repülőgépet szerez be Románia",
-        "link": "https://maszol.ro/belfold/Uj-tengeri-jarorhajot-es-legterfigyelo-repulogepet-szerez-be-Romania"
-      }
-    ],
-    "published_at": 1796929200,
-    "title_hu": "Új tengeri járőrhajót és légtérfigyelő repülőgépet szerez be Románia",
-    "lead_hu": "A kormány csütörtöki ülésén jóváhagyta egy 137,9 millió lej értékű part menti tengeri járőrhajó beszerzését a határrendőrség számára.",
-    "content_hu": "A kormány csütörtöki ülésén jóváhagyta egy 137,9 millió lej értékű part menti tengeri járőrhajó beszerzését a határrendőrség számára.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_4cfc2a2dba",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.zaol.hu/2026/12/IVc26TUGcPGA8R9-_95E4J7WxPABBaBcN2jxu3F3K6I/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC16YW9sL2ltYWdlcy8yMDI2LzEyLzEwL2VmMzNiYTg4ODZmY2MwZjEyOTU4YzkzOGViODRhOTBhYzJkMTQ1YTRlMTg0ZDQ2ZjAzYTQ5MjA1OTdlN2E5M2Y.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "ZAOL (Zala)",
-        "title": "Nem dőlt el a keszthelyi gyermekosztály sorsa: indulatok és kételyek a fórumon",
-        "link": "https://www.zaol.hu/helyi-kozelet/2026/12/gyermekosztaly-keszthely-forum?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1796929200,
-    "title_hu": "Nem dőlt el a keszthelyi gyermekosztály sorsa: indulatok és kételyek a fórumon",
-    "lead_hu": "Kedden este még szakmai konszenzus volt, szerdára azonban megváltozott a helyzet.",
-    "content_hu": "Kedden este még szakmai konszenzus volt, szerdára azonban megváltozott a helyzet.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_fa869f93f9",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.feol.hu/2026/12/o35MgGVF_0x5KW0XgyJNXb-ghzsjiDjaWgu4RV502nY/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1mZW9sL2ltYWdlcy8yMDI2LzEyLzEwLzJkNzUxMDQ4MmZiN2ExNDU4MWUxOGZlYTNkYjk4OTI0YjQ3N2ZjOTlhZWM3YzAzZTRmYzE4MDRmMWJiY2Q4YTY.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "FEOL (Fejér)",
-        "title": "Történelmet írt: a világ legszebbjei közé jutott a 17 éves székesfehérvári lány (+ galéria)",
-        "link": "https://www.feol.hu/helyi-kozelet/2026/12/szekesfehervar-diak-world-top-model-peter-jazmin-garda?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1796929200,
-    "title_hu": "Történelmet írt: a világ legszebbjei közé jutott a 17 éves székesfehérvári lány (+ galéria)",
-    "lead_hu": "Fejér megye nem csak a legcsodálatosabb vidék, de itt élnek a legszebb lányok is.",
-    "content_hu": "Fejér megye nem csak a legcsodálatosabb vidék, de itt élnek a legszebb lányok is.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_57bb0c3fcb",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.nool.hu/2026/12/zCi4qO1p4yZ-OxGRUpqIdH7e36VrNRQ45RLUH9neUMY/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1ub29sL2ltYWdlcy8yMDI2LzEyLzEwL2Y2Y2IxZTQzMDY2OGM1N2JmN2NiYTgyMDM5NGMyMDdjNjUzNTM4NGVhODc0YWYyYTljMmYwYjk3NmY4OWI5YWI.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "NOOL (Nógrád)",
-        "title": "Példát mutatnak a diákoknak: díjazták Nógrád megye legjobb testnevelőit, íme a névsor – fotókkal",
-        "link": "https://www.nool.hu/helyi-sport/2026/12/diaksport-nograd-megye-legaktivabb-testnevelo-iskola?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1796929063,
-    "title_hu": "Példát mutatnak a diákoknak: díjazták Nógrád megye legjobb testnevelőit, íme a névsor – fotókkal",
-    "lead_hu": "A diáksport jeles képviselőinek járt a taps.",
-    "content_hu": "A diáksport jeles képviselőinek járt a taps.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
