@@ -6862,7 +6862,7 @@
     "adatvedelem",
     "ugyeszseg"
    ],
-   "n": 23
+   "n": 24
   },
   "group_521b8f311e": {
    "d": "2026-12-10",
@@ -7093,14 +7093,14 @@
   },
   "group_8cfe500b75": {
    "d": "2026-12-10",
-   "s": "fegyhazbuntetest-ker-az-ugyeszseg-a-kokaint-szallito-72-eves-ferfira-2026-12-11-03-04-00",
+   "s": "vadat-emeltek-a-kokaint-szallito-72-eves-ferfi-ellen-2026-12-11-03-04-00",
    "t": 1796958240,
-   "h": "Fegyházbüntetést kér az ügyészség a kokaint szállító 72 éves férfira",
+   "h": "Vádat emeltek a kokaint szállító 72 éves férfi ellen",
    "c": "Általános",
    "g": [
-    "kokaincsempeszet",
-    "budapesti-repuloter",
-    "kabitoszer-kereskedelem",
+    "kokain",
+    "drogcsempeszet",
+    "repuloter",
     "ugyeszseg"
    ],
    "n": 4
@@ -8179,15 +8179,43 @@
   },
   "group_4f6146342a": {
    "d": "2026-12-11",
-   "s": "alacsony-nemet-gaztartalekok-miatt-merulhet-fel-ellatasi-korlatozas-2026-12-11-03-50-32",
+   "s": "alacsony-nemet-gaztartalekok-miatt-merult-fel-az-ellatasi-korlatozas-kockazata-2026-12-11-03-50-32",
    "t": 1796961032,
-   "h": "Alacsony német gáztartalékok miatt merülhet fel ellátási korlátozás",
+   "h": "Alacsony német gáztartalékok miatt merült fel az ellátási korlátozás kockázata",
    "c": "Gazdaság",
    "g": [
     "nemetorszag",
-    "foldgaz",
+    "gazellatas",
     "gaztarolok",
-    "energiaellatas"
+    "energiapiac"
+   ],
+   "n": 2
+  },
+  "group_3e1bc7e87f": {
+   "d": "2026-12-11",
+   "s": "esos-szeles-pentekre-keszulhetunk-2026-12-11-04-08-05",
+   "t": 1796962085,
+   "h": "Esős, szeles péntekre készülhetünk",
+   "c": "Általános",
+   "g": [
+    "idojaras",
+    "esozes",
+    "szel",
+    "homerseklet"
+   ],
+   "n": 3
+  },
+  "group_918b72e654": {
+   "d": "2026-12-11",
+   "s": "a-fradi-edzoje-megbanta-a-kiallitast-koveto-indulatat-2026-12-11-05-00-11",
+   "t": 1796965211,
+   "h": "A Fradi edzője megbánta a kiállítást követő indulatát",
+   "c": "Sport",
+   "g": [
+    "ferencvaros",
+    "europa-liga",
+    "lech-poznan",
+    "borbely-balazs"
    ],
    "n": 2
   }
@@ -9369,6 +9397,10 @@
   "megszakadt-a-ferencvaros-veretlensege-poznanban-2026-12-10-22-03-13": "group_7f2f08423a",
   "debreceni-egyetemista-nyerte-a-robotex-lego-vonalkoveto-versenyet-2026-12-11-02-33-00": "group_936ca592ef",
   "fegyhazbuntetest-ker-az-ugyeszseg-a-kokaint-szallito-72-eves-ferfira-2026-12-11-03-04-00": "group_8cfe500b75",
-  "alacsony-nemet-gaztartalekok-miatt-merulhet-fel-ellatasi-korlatozas-2026-12-11-03-50-32": "group_4f6146342a"
+  "alacsony-nemet-gaztartalekok-miatt-merulhet-fel-ellatasi-korlatozas-2026-12-11-03-50-32": "group_4f6146342a",
+  "vadat-emeltek-a-kokaint-szallito-72-eves-ferfi-ellen-2026-12-11-03-04-00": "group_8cfe500b75",
+  "esos-szeles-pentekre-keszulhetunk-2026-12-11-04-08-05": "group_3e1bc7e87f",
+  "a-fradi-edzoje-megbanta-a-kiallitast-koveto-indulatat-2026-12-11-05-00-11": "group_918b72e654",
+  "alacsony-nemet-gaztartalekok-miatt-merult-fel-az-ellatasi-korlatozas-kockazata-2026-12-11-03-50-32": "group_4f6146342a"
  }
 }
