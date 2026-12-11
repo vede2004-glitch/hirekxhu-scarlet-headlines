@@ -6749,7 +6749,7 @@
     "embercsempeszes",
     "ugyeszseg"
    ],
-   "n": 9
+   "n": 10
   },
   "group_2d4d2734ef": {
    "d": "2026-12-10",
@@ -6777,7 +6777,7 @@
     "film",
     "dune"
    ],
-   "n": 2
+   "n": 3
   },
   "group_b49d634384": {
    "d": "2026-12-10",
@@ -7093,15 +7093,15 @@
   },
   "group_8cfe500b75": {
    "d": "2026-12-10",
-   "s": "vadat-emeltek-a-kokaint-szallito-72-eves-ferfi-ellen-2026-12-11-03-04-00",
+   "s": "fegyhazbuntetest-kernek-a-kokaincsempeszettel-vadolt-72-eves-ferfira-2026-12-11-03-04-00",
    "t": 1796958240,
-   "h": "Vádat emeltek a kokaint szállító 72 éves férfi ellen",
+   "h": "Fegyházbüntetést kérnek a kokaincsempészettel vádolt 72 éves férfira",
    "c": "Általános",
    "g": [
-    "kokain",
-    "drogcsempeszet",
-    "repuloter",
-    "ugyeszseg"
+    "kokaincsempeszet",
+    "kabszerkereskedelem",
+    "budapesti-repuloter",
+    "ecuador"
    ],
    "n": 4
   },
@@ -7135,23 +7135,23 @@
   },
   "group_948d17f5d8": {
    "d": "2026-12-10",
-   "s": "le-pen-a-magyar-alaptorveny-modositasat-biralta-2026-12-10-13-37-00",
-   "t": 1796909820,
-   "h": "Le Pen a magyar Alaptörvény módosítását bírálta",
+   "s": "le-pen-szerint-brusszel-eltero-mercet-alkalmaz-magyar-peter-ugyeben-2026-12-11-05-06-00",
+   "t": 1796965560,
+   "h": "Le Pen szerint Brüsszel eltérő mércét alkalmaz Magyar Péter ügyében",
    "c": "Politika",
    "g": [
     "marine-le-pen",
     "magyar-peter",
-    "jogallamisag",
-    "europai-bizottsag"
+    "europai-bizottsag",
+    "jogallamisag"
    ],
-   "n": 5
+   "n": 6
   },
   "group_cce2c116d4": {
    "d": "2026-12-10",
-   "s": "tobb-videki-etterem-is-megtartotta-michelin-elismereset-2026-12-10-11-43-46",
-   "t": 1796903026,
-   "h": "Több vidéki étterem is megtartotta Michelin-elismerését",
+   "s": "kilenc-magyar-etterem-orizte-meg-michelin-csillagat-2026-12-11-05-34-20",
+   "t": 1796967260,
+   "h": "Kilenc magyar étterem őrizte meg Michelin-csillagát",
    "c": "Általános",
    "g": [
     "michelin-guide",
@@ -7159,7 +7159,7 @@
     "bib-gourmand",
     "magyar-gasztronomia"
    ],
-   "n": 2
+   "n": 20
   },
   "group_26144b62d0": {
    "d": "2026-12-10",
@@ -7341,7 +7341,7 @@
     "ukrajna",
     "katonai-hirszerzes"
    ],
-   "n": 6
+   "n": 7
   },
   "group_8bb0bd6bd9": {
    "d": "2026-12-10",
@@ -7524,7 +7524,7 @@
     "mesterseges-intelligencia",
     "anthropic"
    ],
-   "n": 2
+   "n": 3
   },
   "group_8b730a9080": {
    "d": "2026-12-10",
@@ -7665,7 +7665,7 @@
     "nuklearis-kozpont",
     "robbanas"
    ],
-   "n": 2
+   "n": 3
   },
   "group_a82947dce4": {
    "d": "2026-12-10",
@@ -8091,7 +8091,7 @@
     "benjamin-netanjahu",
     "kneszet"
    ],
-   "n": 4
+   "n": 5
   },
   "group_e17ad8509a": {
    "d": "2026-12-10",
@@ -8109,17 +8109,17 @@
   },
   "group_8005240657": {
    "d": "2026-12-10",
-   "s": "von-der-leyen-2029-utan-nem-vallal-ujabb-bizottsagi-ciklust-2026-12-10-21-24-38",
-   "t": 1796937878,
-   "h": "Von der Leyen 2029 után nem vállal újabb bizottsági ciklust",
+   "s": "von-der-leyen-2029-ben-tavozik-az-europai-bizottsag-elerol-2026-12-11-05-50-16",
+   "t": 1796968216,
+   "h": "Von der Leyen 2029-ben távozik az Európai Bizottság éléről",
    "c": "Politika",
    "g": [
     "ursula-von-der-leyen",
-    "europai-bizottsag",
+    "eu-bizottsag",
     "eu-politika",
-    "brusszel"
+    "ukrajna"
    ],
-   "n": 4
+   "n": 10
   },
   "group_07ad4c4855": {
    "d": "2026-12-10",
@@ -8179,43 +8179,141 @@
   },
   "group_4f6146342a": {
    "d": "2026-12-11",
-   "s": "alacsony-nemet-gaztartalekok-miatt-merult-fel-az-ellatasi-korlatozas-kockazata-2026-12-11-03-50-32",
+   "s": "alacsony-nemet-gaztartalekok-miatt-merulhet-fel-ellatasi-korlatozas-2026-12-11-03-50-32",
    "t": 1796961032,
-   "h": "Alacsony német gáztartalékok miatt merült fel az ellátási korlátozás kockázata",
+   "h": "Alacsony német gáztartalékok miatt merülhet fel ellátási korlátozás",
    "c": "Gazdaság",
    "g": [
     "nemetorszag",
     "gazellatas",
     "gaztarolok",
-    "energiapiac"
+    "energia"
    ],
    "n": 2
   },
   "group_3e1bc7e87f": {
    "d": "2026-12-11",
-   "s": "esos-szeles-pentekre-keszulhetunk-2026-12-11-04-08-05",
-   "t": 1796962085,
-   "h": "Esős, szeles péntekre készülhetünk",
+   "s": "eltero-penteki-elorejelzesek-eso-havas-eso-es-eros-szel-is-varhato-2026-12-11-05-01-00",
+   "t": 1796965260,
+   "h": "Eltérő pénteki előrejelzések: eső, havas eső és erős szél is várható",
    "c": "Általános",
    "g": [
     "idojaras",
-    "esozes",
-    "szel",
-    "homerseklet"
+    "penteki-elorejelzes",
+    "csapadek",
+    "szel"
    ],
-   "n": 3
+   "n": 4
   },
   "group_918b72e654": {
    "d": "2026-12-11",
-   "s": "a-fradi-edzoje-megbanta-a-kiallitast-koveto-indulatat-2026-12-11-05-00-11",
+   "s": "a-fradi-veresege-utan-megbanta-indulatos-reakciojat-a-vezetoedzo-2026-12-11-05-00-11",
    "t": 1796965211,
-   "h": "A Fradi edzője megbánta a kiállítást követő indulatát",
+   "h": "A Fradi veresége után megbánta indulatos reakcióját a vezetőedző",
    "c": "Sport",
    "g": [
     "ferencvaros",
     "europa-liga",
     "lech-poznan",
     "borbely-balazs"
+   ],
+   "n": 2
+  },
+  "group_f54c0c73c9": {
+   "d": "2026-12-11",
+   "s": "uj-mobilalkalmazassal-bovult-a-marosvasarhelyi-radio-2026-12-11-05-02-51",
+   "t": 1796965371,
+   "h": "Új mobilalkalmazással bővült a Marosvásárhelyi Rádió",
+   "c": "Általános",
+   "g": [
+    "marosvasarhelyi-radio",
+    "mobilalkalmazas",
+    "radio",
+    "digitalis-media"
+   ],
+   "n": 3
+  },
+  "group_45fce57f59": {
+   "d": "2026-12-11",
+   "s": "esos-pentek-utan-naposabb-adventi-szombat-johet-a-del-dunantulon-2026-12-11-06-00-52",
+   "t": 1796968852,
+   "h": "Esős péntek után naposabb adventi szombat jöhet a Dél-Dunántúlon",
+   "c": "Általános",
+   "g": [
+    "idojaras",
+    "hidegfront",
+    "adventi-hetvege",
+    "del-dunantul"
+   ],
+   "n": 3
+  },
+  "group_7777ec7270": {
+   "d": "2026-12-11",
+   "s": "takacs-peter-a-budapesti-betegellatas-nehezsegeirol-beszelt-2026-12-11-05-07-00",
+   "t": 1796965620,
+   "h": "Takács Péter a budapesti betegellátás nehézségeiről beszélt",
+   "c": "Politika",
+   "g": [
+    "egeszsegugy",
+    "budapest",
+    "takacs-peter",
+    "korhazak"
+   ],
+   "n": 2
+  },
+  "group_899426354d": {
+   "d": "2026-12-11",
+   "s": "negyedik-gyermeket-varja-mark-zuckerberg-es-priscilla-chan-2026-12-11-06-00-00",
+   "t": 1796968800,
+   "h": "Negyedik gyermekét várja Mark Zuckerberg és Priscilla Chan",
+   "c": "Bulvár",
+   "g": [
+    "mark-zuckerberg",
+    "priscilla-chan",
+    "csalad",
+    "babavaras"
+   ],
+   "n": 2
+  },
+  "group_6255ccd9e9": {
+   "d": "2026-12-11",
+   "s": "sorosdobozokbol-keszult-betlehem-disziti-kisgyalant-2026-12-11-05-31-51",
+   "t": 1796967111,
+   "h": "Sörösdobozokból készült betlehem díszíti Kisgyalánt",
+   "c": "Kultúra",
+   "g": [
+    "kisgyalan",
+    "somogy",
+    "betlehem",
+    "soros-dobozok"
+   ],
+   "n": 2
+  },
+  "group_de90179639": {
+   "d": "2026-12-11",
+   "s": "masodszor-is-tuz-utott-ki-egy-szombathelyi-lakasban-2026-12-11-05-23-46",
+   "t": 1796966626,
+   "h": "Másodszor is tűz ütött ki egy szombathelyi lakásban",
+   "c": "Általános",
+   "g": [
+    "szombathely",
+    "lakastuz",
+    "tuzoltok",
+    "katasztrofavedelem"
+   ],
+   "n": 2
+  },
+  "group_1d29acfe51": {
+   "d": "2026-12-11",
+   "s": "meghalt-don-mclean-az-american-pie-szerzoje-2026-12-11-05-33-39",
+   "t": 1796967219,
+   "h": "Meghalt Don McLean, az American Pie szerzője",
+   "c": "Kultúra",
+   "g": [
+    "don-mclean",
+    "american-pie",
+    "zene",
+    "folkzene"
    ],
    "n": 2
   }
@@ -9401,6 +9499,19 @@
   "vadat-emeltek-a-kokaint-szallito-72-eves-ferfi-ellen-2026-12-11-03-04-00": "group_8cfe500b75",
   "esos-szeles-pentekre-keszulhetunk-2026-12-11-04-08-05": "group_3e1bc7e87f",
   "a-fradi-edzoje-megbanta-a-kiallitast-koveto-indulatat-2026-12-11-05-00-11": "group_918b72e654",
-  "alacsony-nemet-gaztartalekok-miatt-merult-fel-az-ellatasi-korlatozas-kockazata-2026-12-11-03-50-32": "group_4f6146342a"
+  "alacsony-nemet-gaztartalekok-miatt-merult-fel-az-ellatasi-korlatozas-kockazata-2026-12-11-03-50-32": "group_4f6146342a",
+  "kilenc-magyar-etterem-orizte-meg-michelin-csillagat-2026-12-11-05-34-20": "group_cce2c116d4",
+  "von-der-leyen-2029-ben-tavozik-az-europai-bizottsag-elerol-2026-12-11-05-50-16": "group_8005240657",
+  "le-pen-szerint-brusszel-eltero-mercet-alkalmaz-magyar-peter-ugyeben-2026-12-11-05-06-00": "group_948d17f5d8",
+  "eltero-penteki-elorejelzesek-eso-havas-eso-es-eros-szel-is-varhato-2026-12-11-05-01-00": "group_3e1bc7e87f",
+  "fegyhazbuntetest-kernek-a-kokaincsempeszettel-vadolt-72-eves-ferfira-2026-12-11-03-04-00": "group_8cfe500b75",
+  "uj-mobilalkalmazassal-bovult-a-marosvasarhelyi-radio-2026-12-11-05-02-51": "group_f54c0c73c9",
+  "esos-pentek-utan-naposabb-adventi-szombat-johet-a-del-dunantulon-2026-12-11-06-00-52": "group_45fce57f59",
+  "takacs-peter-a-budapesti-betegellatas-nehezsegeirol-beszelt-2026-12-11-05-07-00": "group_7777ec7270",
+  "negyedik-gyermeket-varja-mark-zuckerberg-es-priscilla-chan-2026-12-11-06-00-00": "group_899426354d",
+  "sorosdobozokbol-keszult-betlehem-disziti-kisgyalant-2026-12-11-05-31-51": "group_6255ccd9e9",
+  "masodszor-is-tuz-utott-ki-egy-szombathelyi-lakasban-2026-12-11-05-23-46": "group_de90179639",
+  "a-fradi-veresege-utan-megbanta-indulatos-reakciojat-a-vezetoedzo-2026-12-11-05-00-11": "group_918b72e654",
+  "meghalt-don-mclean-az-american-pie-szerzoje-2026-12-11-05-33-39": "group_1d29acfe51"
  }
 }
