@@ -1261,7 +1261,7 @@
     "title_hu": "54 éves korában elhunyt Gyürk András",
     "lead_hu": "Gyürk András, a Fidesz európai parlamenti képviselője 54 évesen meghalt. Halálhírét Orbán Viktor pénteken közölte a közösségi oldalán.",
     "content_hu": "• **Gyürk András halála** A Fidesz európai parlamenti képviselője 54 éves korában elhunyt.\n\n• **Orbán Viktor bejelentése** A politikus haláláról a miniszterelnök pénteken adott hírt a közösségi oldalán.\n\n• **Uniós képviselet** Gyürk András európai parlamenti képviselőként Magyarországot képviselte az uniós törvényhozásban.",
-    "importance_score": 315.0,
+    "importance_score": 308.0,
     "top_rank": 4,
     "is_top_hero": false,
     "is_top_list": true
@@ -7092,39 +7092,30 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_dbb4828875",
+    "group_id": "group_b3cdc9cdd4",
     "tags": [
-      "uzemanyagarak",
-      "benzin",
-      "gazolaj",
-      "holtankoljak"
+      "bulvar"
     ],
-    "fingerprint": "464cc9494d720203c4c36d3f8c96fa5f",
-    "synth_links": [
-      "https://femina.hu/terasz/uzemanyagarak-pentek-dizel-benzin-valtozas/",
-      "https://www.boon.hu/helyi-kozelet/2026/12/uzemanyag-arak-valtozas-benzin-gazolaj?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-    ],
-    "category": "Gazdaság",
-    "image": "https://femina.hu/neon/media/renditions/441/441102/4b1b9b016a189ae4.jpg",
-    "is_synthesized": true,
-    "rejected": false,
+    "category": "Bulvár",
+    "image": "",
+    "is_synthesized": false,
     "sources_count": 2,
     "sources": [
       {
-        "source": "BOON (Borsod)",
-        "title": "Így változtak az üzemanyagárak a hét utolsó munkanapján",
-        "link": "https://www.boon.hu/helyi-kozelet/2026/12/uzemanyag-arak-valtozas-benzin-gazolaj?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+        "source": "NLC (Nők Lapja Café)",
+        "title": "Egyre gyorsabban terjed a koronavírus Magyarországon: 23 százalék fölé emelkedett a pozitív tesztek aránya",
+        "link": "https://nlc.hu/eletmod/20261211/koronavirus-magyarorszag-friss-adatok/3r772vm"
       },
       {
-        "source": "Femina",
-        "title": "Pénteken így változik a dízel ára: a benzinről is megszólaltak a szakemberek",
-        "link": "https://femina.hu/terasz/uzemanyagarak-pentek-dizel-benzin-valtozas/"
+        "source": "NLC (Nők Lapja Café)",
+        "title": "Egyre gyorsabban terjed a koronavírus Magyarországon: 23 százalék fölé emelkedett a pozitív tesztek aránya",
+        "link": "https://nlc.hu/ezvan/20261211/koronavirus-magyarorszag-friss-adatok/e70r99j"
       }
     ],
-    "published_at": 1797004205,
-    "title_hu": "Két forinttal olcsóbb lett a gázolaj pénteken",
-    "lead_hu": "Pénteken a gázolaj országos átlagára literenként 2 forinttal csökkent, a 95-ös benziné nem változott. Az egyes kutak árai között jelentős eltérések voltak.",
-    "content_hu": "• **Pénteki árváltozás** A gázolaj literenként 2 forinttal került kevesebbe az előző naphoz képest, a 95-ös benzin ára változatlan maradt.\n\n• **A legolcsóbb töltőállomás** Az Auchan kútjain a 95-ös benzin literenként 569 forintba, a gázolaj 657 forintba került.\n\n• **A legmagasabb árak** A benzin a Molnál volt a legdrágább, literenként 583 forintért; a gázolajért a Rockoilnál kérték a legtöbbet, 671,9 forintot literenként.",
+    "published_at": 1797003180,
+    "title_hu": "Egyre gyorsabban terjed a koronavírus Magyarországon: 23 százalék fölé emelkedett a pozitív tesztek aránya",
+    "lead_hu": "Országszerte emelkedik a koronavírus örökítőanyagának koncentrációja a szennyvízben, és már valamennyi vizsgált területen kimutatható a vírus jelenléte. Az Országos Népegészségügyi Intézet legfrissebb…",
+    "content_hu": "Országszerte emelkedik a koronavírus örökítőanyagának koncentrációja a szennyvízben, és már valamennyi vizsgált területen kimutatható a vírus jelenléte. Az Országos Népegészségügyi Intézet legfrissebb jelentése szerint a laboratóriumi vizsgálatok is egyre több fertőzést igazolnak: a háziorvosok által beküldött minták pozitivitási aránya egyetlen hét alatt 17,1-ről 23,4 százalékra nőtt. A szakemberek arra számítanak, hogy a következő időszakban tovább emelkedhet a COVID–19-es megbetegedések száma. The post Egyre gyorsabban terjed a koronavírus Magyarországon: 23 százalék fölé emelkedett a pozitív tesztek aránya first appeared on nlc.",
     "importance_score": 28.0,
     "top_rank": 93,
     "is_top_hero": false,
@@ -7600,6 +7591,45 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_dbb4828875",
+    "tags": [
+      "uzemanyagarak",
+      "benzin",
+      "gazolaj",
+      "holtankoljak"
+    ],
+    "fingerprint": "464cc9494d720203c4c36d3f8c96fa5f",
+    "synth_links": [
+      "https://femina.hu/terasz/uzemanyagarak-pentek-dizel-benzin-valtozas/",
+      "https://www.boon.hu/helyi-kozelet/2026/12/uzemanyag-arak-valtozas-benzin-gazolaj?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+    ],
+    "category": "Gazdaság",
+    "image": "https://femina.hu/neon/media/renditions/441/441102/4b1b9b016a189ae4.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "BOON (Borsod)",
+        "title": "Így változtak az üzemanyagárak a hét utolsó munkanapján",
+        "link": "https://www.boon.hu/helyi-kozelet/2026/12/uzemanyag-arak-valtozas-benzin-gazolaj?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "Femina",
+        "title": "Pénteken így változik a dízel ára: a benzinről is megszólaltak a szakemberek",
+        "link": "https://femina.hu/terasz/uzemanyagarak-pentek-dizel-benzin-valtozas/"
+      }
+    ],
+    "published_at": 1797004205,
+    "title_hu": "Két forinttal olcsóbb lett a gázolaj pénteken",
+    "lead_hu": "Pénteken a gázolaj országos átlagára literenként 2 forinttal csökkent, a 95-ös benziné nem változott. Az egyes kutak árai között jelentős eltérések voltak.",
+    "content_hu": "• **Pénteki árváltozás** A gázolaj literenként 2 forinttal került kevesebbe az előző naphoz képest, a 95-ös benzin ára változatlan maradt.\n\n• **A legolcsóbb töltőállomás** Az Auchan kútjain a 95-ös benzin literenként 569 forintba, a gázolaj 657 forintba került.\n\n• **A legmagasabb árak** A benzin a Molnál volt a legdrágább, literenként 583 forintért; a gázolajért a Rockoilnál kérték a legtöbbet, 671,9 forintot literenként.",
+    "importance_score": 23.0,
+    "top_rank": 106,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_d02e3539a8",
     "tags": [
       "altalanos"
@@ -7625,7 +7655,7 @@
     "lead_hu": "A keddi tüntetésen több százan gyűltek össze a Legfőbb Ügyészség épülete előtt.",
     "content_hu": "A keddi tüntetésen több százan gyűltek össze a Legfőbb Ügyészség épülete előtt.",
     "importance_score": 23.0,
-    "top_rank": 106,
+    "top_rank": 107,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7664,7 +7694,7 @@
     "lead_hu": "A tervek szerint 2027 második negyedévében ismét működhet a májusi robbanásban megrongálódott tiszaújvárosi Olefin–1 üzem. A Mol közlése alapján a helyreállítás az ütemterv szerint halad, miközben a hatósági vizsgálat 38 millió forintos bírságot eredményezett.",
     "content_hu": "• **Az újraindítás tervezett időpontja** A Mol célja, hogy a tiszaújvárosi Olefin–1 létesítmény 2027 második negyedévében ismét termeljen.\n\n• **Előrehaladó rekonstrukció** A bontási és műszaki vizsgálatok lezárultak, a kompresszorok olajrendszereit üzembe helyezték, és folyik a kábelek cseréje. Az egyik fő kolonnát már a helyére emelték, a másik érkezését december közepére várták.\n\n• **A májusi robbanás következményei** A 2026. május 22-i üzemi balesetben egy dolgozó meghalt, négyen súlyosan, tizenegyen könnyebben sérültek meg.\n\n• **Hatósági megállapítások** A szeptemberben lezárt munkavédelmi vizsgálat súlyos biztonsági hiányosságokat tárt fel, és 38 millió forintos bírságot szabott ki a Mol Petrolkémiára.",
     "importance_score": 23.0,
-    "top_rank": 107,
+    "top_rank": 108,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7703,7 +7733,7 @@
     "lead_hu": "A Geminidák december 14-én, magyar idő szerint várhatóan délután három óra körül éri el aktivitásának csúcsát. A legjobb megfigyelési lehetőség az esti órákban kínálkozik, amikor fényes meteorok, akár tűzgömbök is feltűnhetnek.",
     "content_hu": "• **A maximum december 14-ére esik** – a raj legaktívabb időszaka hozzávetőleg 10–12 órán át tart, középpontja pedig délután három óra körül várható.\n\n• **Az esti órákban érdemes az eget figyelni** – Magyarországról ekkor lehet a legnagyobb eséllyel megpillantani a Geminidák meteorjait, köztük különösen fényes tűzgömböket.\n\n• **A holdfény nem zavarja számottevően a megfigyelést** – szabad szemmel is követhető a jelenség, lehetőleg sötét, városi fényektől távoli helyről, az égbolt nagy részét figyelve.\n\n• **A meteorraj december 4. és 20. között aktív** – a hideg miatt célszerű melegen, rétegesen felöltözni; a csillaghullás online közvetítésben is követhető.",
     "importance_score": 23.0,
-    "top_rank": 108,
+    "top_rank": 109,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7733,7 +7763,7 @@
     "lead_hu": "Hogyan kéne úgy átalakítani a nyugdíjrendszert, hogy ne csak fenntarthatóbb legyen, de igazságosabb is? A legfontosabb állítások a Magyarország jövő időben legújabb adásából.",
     "content_hu": "Hogyan kéne úgy átalakítani a nyugdíjrendszert, hogy ne csak fenntarthatóbb legyen, de igazságosabb is? A legfontosabb állítások a Magyarország jövő időben legújabb adásából.",
     "importance_score": 23.0,
-    "top_rank": 109,
+    "top_rank": 110,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7772,7 +7802,7 @@
     "lead_hu": "Radics Peti nyilvánosan elnézést kért Semjén Zsolttól, amiért korábban paródiát készített a vele kapcsolatos vádakról. Azt írta, túl könnyen hitt a történetnek, és bírálta, ha bárki politikai célra használta fel az ügyet.",
     "content_hu": "• **Bocsánatkérés** Radics Peti közölte, hogy elnézést kér Semjén Zsolttól a vele kapcsolatos vádak nyomán készített paródiáért.\n\n• **A korábbi reakció indoka** Az influenszer azt írta, hogy személyes gyerekkori tapasztalatai miatt könnyen azonosult a történettel, ezért elhitte az állításokat.\n\n• **A vádak megítélése** Radics hangsúlyozta: szerinte a bizonyíték hiánya önmagában nem igazolja, hogy valaki hazudik, ugyanakkor egy vádemelés sem bizonyítja az érintett bűnösségét.\n\n• **Politikai felhasználás** Azt is felvetette, hogy az ügyet politikai célokra használhatták fel, és elítélte az ilyen gyakorlatot.",
     "importance_score": 23.0,
-    "top_rank": 110,
+    "top_rank": 111,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7811,7 +7841,37 @@
     "lead_hu": "A kegyelmi botrány körülményeit vizsgáló testület zárt ülésen hallgatott meg egy volt gyermekvédelmi dolgozót. A tanú 2016-os e-maileket is átadott, amelyek a 2011–2012-es bicskei eseményekkel kapcsolatban vetnek fel kérdéseket.",
     "content_hu": "• **A volt dolgozó 2016-ban jelzett** Balog Zoltán akkori miniszternek és Czibere Károly korábbi szociális államtitkárnak, hogy intézkedjenek a 2011–2012-es események megismétlődésének megelőzéséért.\n\n• **E-mailek is a bizottsághoz kerültek**: a levelezés címzettjei között Balog Zoltán, Czibere Károly és Nyitrai Imre helyettes államtitkár szerepelt. A bizottság elnöke szerint az üzenetek tanúbefolyásolásra és eltussolásra utaló körülményeket említenek.\n\n• **Újabb meghallgatások következhetnek**: a testület Czibere Károlyt, valamint Kunstár Bélát is beidézi.",
     "importance_score": 23.0,
-    "top_rank": 111,
+    "top_rank": 112,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_1efe24daab",
+    "tags": [
+      "bulvar"
+    ],
+    "category": "Bulvár",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "NLC (Nők Lapja Café)",
+        "title": "Tóth Ildikó szerint nagy a pánik a Fideszben, hamarosan Tiborcz Istvánt is kihallgathatják",
+        "link": "https://nlc.hu/sztarok/20261211/toth-ildiko-szerint-epp-kihallgatnak-egy-fontos-ner-est/345hwzc"
+      },
+      {
+        "source": "NLC (Nők Lapja Café)",
+        "title": "Tóth Ildikó szerint nagy a pánik a Fideszben, hamarosan Tiborcz Istvánt is kihallgathatják",
+        "link": "https://nlc.hu/ezvan/20261211/toth-ildiko-szerint-epp-kihallgatnak-egy-fontos-ner-est/bv99862"
+      }
+    ],
+    "published_at": 1796998080,
+    "title_hu": "Tóth Ildikó szerint nagy a pánik a Fideszben, hamarosan Tiborcz Istvánt is kihallgathatják",
+    "lead_hu": "Tóth Ildikó hónapok óta segíti a hatóságok munkáját. Az üzletasszony szerint egyre több NER-es tesz vallomást, és hamarosan Tiborcz Istvánt is kihallgathatják. The post Tóth Ildikó szerint nagy a páni…",
+    "content_hu": "Tóth Ildikó hónapok óta segíti a hatóságok munkáját. Az üzletasszony szerint egyre több NER-es tesz vallomást, és hamarosan Tiborcz Istvánt is kihallgathatják. The post Tóth Ildikó szerint nagy a pánik a Fideszben, hamarosan Tiborcz Istvánt is kihallgathatják first appeared on nlc.",
+    "importance_score": 23.0,
+    "top_rank": 113,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7850,7 +7910,7 @@
     "lead_hu": "Tóth Vera Osváth Zsolt Életroham című műsorában Tóth Gabival való viszonyáról is mesélt. Elmondása szerint vannak köztük nézeteltérések, és ma már kevésbé próbálja irányítani a húgát.",
     "content_hu": "• **A nővérek kapcsolata** Tóth Vera szerint egy ideje nem felhőtlen, és több kérdésben eltér a véleményük.\n\n• **A nyilvánosság visszhangja** Vera úgy látja, hogy Tóth Gabi nem minden esetben érzékeli, milyen reakciókat válthat ki a viselkedése.\n\n• **A korábbi próbálkozások** Az énekesnő arról beszélt, hogy korábban igyekezett terelgetni a húgát, most azonban lazábban kezeli ezt.\n\n• **A testvéri rivalizálás** Tóth Vera tagadta, hogy féltékeny lenne Gabi címlapszerepléseire, ugyanakkor színpadi versengésről beszélt.\n\n• **Egy közeli barát** Az NLC beszámolója szerint Vera azt is elmondta, hogy van olyan barátja, aki közelebb áll hozzá, mint a húga.",
     "importance_score": 23.0,
-    "top_rank": 112,
+    "top_rank": 114,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7889,7 +7949,7 @@
     "lead_hu": "A Nemzeti Közszolgálati Egyetem tanárjelöltjei tovább tiltakoznak a Nemeskürty István Tanárképző Kar átalakítása miatt. A hallgatók azt kérik, hogy megkezdett képzésüket az eredeti feltételekkel az NKE-n fejezhessék be.",
     "content_hu": "• **A hallgatók követelése** A tanárjelöltek ragaszkodnak ahhoz, hogy már megkezdett tanulmányaikat a Nemzeti Közszolgálati Egyetemen végezhessék el. A júniusban ismertetett ígéret szerint a képzésben részt vevőket nem érné hátrány.\n\n• **A tervezett átalakítás** A minisztériumi elképzelés alapján 2027. július 1-jétől az Eötvös Loránd Tudományegyetem venné át az érintett hallgatókat. A Nemeskürty István Tanárképző Kar megszűnése a korábban vártnál hamarabb is bekövetkezhet.\n\n• **Tiltakozások és petíció** A diákok október 18-án petíciót indítottak, amelyhez november elejére több mint 3500-an csatlakoztak. November 6-án a Miniszterelnökségnél, november 25-én pedig az oktatási tárca épülete előtt demonstráltak.\n\n• **Párbeszédet és mielőbbi választ kérnek** A hallgatók szerint a velük tartott fórumon már meghozott döntést ismertettek, nem pedig a jövőjükről egyeztettek. Azt szeretnék, ha legkésőbb a vizsgaidőszak után egyértelmű tájékoztatást kapnának, hogy tanulmányaikra összpontosíthassanak.",
     "importance_score": 23.0,
-    "top_rank": 113,
+    "top_rank": 115,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7928,7 +7988,7 @@
     "lead_hu": "Kapitány István Brüsszelben azt szorgalmazta, hogy az épületekre és a közúti közlekedésre is kiterjedő uniós karbonrendszer indulását 2030-ig halasszák el. A miniszter az energia- és üzemanyagárak, valamint a lakosságra nehezedő terhek mérséklésével indokolta javaslatát.",
     "content_hu": "• **A halasztás időpontja** Kapitány István gazdasági és energetikai miniszter szerint az ETS2 kiterjesztését a jelenlegi, 2028-as céldátum helyett legalább 2030-ig kellene eltolni.\n\n• **A javaslat indokai** A miniszter a megfizethető energia és üzemanyag, a versenyképesség megőrzése, valamint a háztartások túlzott terheinek elkerülése mellett érvelt.\n\n• **A rendszer hatóköre** Az ETS2 az épületek fűtéséből és a közúti közlekedésben használt üzemanyagok elégetéséből eredő kibocsátásra is árat szabna.\n\n• **További kezdeményezések** A Tisza európai parlamenti képviselőcsoportja módosító indítványokkal készül fellépni a kiterjesztés ellen; Kapitány emellett a jelenlegi rendszer bevételeiből finanszírozott alap szintjének megőrzését is kérte.",
     "importance_score": 23.0,
-    "top_rank": 114,
+    "top_rank": 116,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7958,7 +8018,7 @@
     "lead_hu": "Az igazságtétel az, amikor emberek, társadalmi csoportok megkapják a kárpótlást, az erkölcsit vagy az anyagit, az előző rendszer bűnei után. The post Jámbor András: Az antiorbánizmus és az igazságtéte…",
     "content_hu": "Az igazságtétel az, amikor emberek, társadalmi csoportok megkapják a kárpótlást, az erkölcsit vagy az anyagit, az előző rendszer bűnei után. The post Jámbor András: Az antiorbánizmus és az igazságtétel nem ugyanaz first appeared on 24.hu.",
     "importance_score": 23.0,
-    "top_rank": 115,
+    "top_rank": 117,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7988,7 +8048,7 @@
     "lead_hu": "Karácsonyi tálak Nyíregyházáról? Meglepő válaszokat kaptunk az ünnepi menüről.",
     "content_hu": "Karácsonyi tálak Nyíregyházáról? Meglepő válaszokat kaptunk az ünnepi menüről.",
     "importance_score": 23.0,
-    "top_rank": 116,
+    "top_rank": 118,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8027,7 +8087,7 @@
     "lead_hu": "A Kiskunfélegyházánál meghibásodott mozdonyú Napfény InterCity 732-es járat nem tudta folytatni útját Szeged felé. A segítségére küldött tartalék mozdony is üzemképtelenné vált, ezért az utasoknak a következő InterCityvel kellett továbbutazniuk.",
     "content_hu": "• **Két mozdony is meghibásodott** A Nyugati pályaudvarról 9:50-kor Szegedre indult Napfény InterCity 732-es járat Kiskunfélegyházánál vesztegelt, miután a mozdony és a helyette küldött tartalék mozdony is meghibásodott.\n\n• **Másik járattal folytathatták az utat** Az érintett utasok a következő, 704-es számú Napfény InterCityvel utazhattak tovább.",
     "importance_score": 23.0,
-    "top_rank": 117,
+    "top_rank": 119,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8057,7 +8117,7 @@
     "lead_hu": "Legutóbb szép győzelmet arattak a spanyolok ellen a magyarok",
     "content_hu": "Legutóbb szép győzelmet arattak a spanyolok ellen a magyarok",
     "importance_score": 23.0,
-    "top_rank": 118,
+    "top_rank": 120,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8096,7 +8156,7 @@
     "lead_hu": "A Nemzeti Tehetség Központ csoportos létszámcsökkentést tervez az egykori MCC-s dolgozók körében. Az átalakítással évente mintegy négymilliárd forintot takarítanának meg, miközben a gyermekek oktatási és tehetséggondozó programjai folytatódnak.",
     "content_hu": "• **Létszámcsökkentés** Lannert Judit oktatási és gyermekügyi miniszter bejelentése szerint az MCC-től átvett munkavállalók egy részét érinti a csoportos leépítés.\n\n• **Felülvizsgálat** Az MCC Alapítványtól átvett közfeladatokat augusztus 31. óta a Nemzeti Tehetség Központ végzi. A szervezet áttekintése alapján olyan munkaköröket is azonosítottak, amelyek nem szükségesek a jövőbeni feladatellátáshoz.\n\n• **Megtakarítás** Az átszervezés révén a tervek szerint éves szinten hozzávetőleg négymilliárd forint maradhat meg, amelyet a kormány oktatási célokra fordítana.\n\n• **Programok** A változtatás nem érinti a gyermekeknek szóló oktatási és tehetséggondozó tevékenységeket; ezek tovább működnek. Az NTK egyeztetést kezd az üzemi tanáccsal, és a munkajogi szabályok szerint jár el.",
     "importance_score": 23.0,
-    "top_rank": 119,
+    "top_rank": 121,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8135,7 +8195,7 @@
     "lead_hu": "Székelyudvarhelyen tartották a FöldMentor Program udvarhelyszéki díjátadóját, ahol 131 diák és 10 pedagógus kapott elismerést. A környezetvédelmi kezdeményezésben 11 iskola 13 oktatási intézménye vett részt a térségből.",
     "content_hu": "• **131 diák és 10 pedagógus munkáját ismerték el** a Hargita Megye Tanácsa által szervezett program székelyudvarhelyi eseményén.\n\n• **Tizenegy iskola 13 oktatási intézménye csatlakozott** idén a program udvarhelyszéki részéhez; a díjátadó a csíki és gyergyói alkalmak után következett.\n\n• **A résztvevők három területen végeztek feladatokat:** betétdíjas italcsomagolásokat gyűjtöttek és váltottak vissza, környezetüket gondozták, valamint a tudatos vásárlással foglalkoztak. Munkájukról összesen 827 beszámolót küldtek a szervezőknek.\n\n• **A két legeredményesebb iskola a székelyudvarhelyi Tompa László Általános Iskola és a farkaslaki Tamási Áron Általános Iskola lett.**",
     "importance_score": 23.0,
-    "top_rank": 120,
+    "top_rank": 122,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8174,7 +8234,7 @@
     "lead_hu": "Pénteken a gázolaj országos átlagára literenként 2 forinttal mérséklődött, a 95-ös benziné nem változott. A Holtankoljak.hu adatai szerint a dízel átlagára 87 forinttal volt magasabb a benzinénél.",
     "content_hu": "• **A gázolaj ára csökkent:** Péntekre az előző naphoz képest 2 forinttal mérséklődött az országos átlagár.\n\n• **A benzin ára változatlan maradt:** A 95-ös benzin átlagára nem mozdult el.\n\n• **87 forint volt a különbség:** A gázolaj országos átlagára ennyivel haladta meg a benzinét a közölt adatok szerint.\n\n• **Az adatok országos átlagot mutatnak:** A Holtankoljak.hu a magyarországi töltőállomások árai alapján számolta az értékeket; az egyes kutak árai eltérhetnek.",
     "importance_score": 23.0,
-    "top_rank": 121,
+    "top_rank": 123,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8213,7 +8273,7 @@
     "lead_hu": "Pénteken elpusztult Punch, az Icsikava Városi Állatkert makákója, akit plüssjátékához bújva ismertek meg világszerte. A fiatal állat egészségi állapota az utóbbi időben romlott, halálának pontos okát vizsgálják.",
     "content_hu": "• **Pénteken elpusztult Punch** – a japán állatkert közlése szerint a makákó állapota a kezelések ellenére rosszabbodott.\n\n• **Emésztőrendszeri betegséget diagnosztizáltak nála** – Punch étvágytalansággal és bélgyulladással küzdött; a halál pontos okát egyelőre nem hozták nyilvánosságra.\n\n• **A gondozók nevelték fel** – Punchot nem sokkal a születése után magára hagyta az anyja, ezért az állatkerti dolgozók vették gondjaikba.\n\n• **Plüssjátékával vált ismertté** – a makákó gyakran ölelte magához a gondozóktól kapott játékot, a róla készült felvételek pedig világszerte elterjedtek.\n\n• **Később beilleszkedett a makákók közé** – a kezdeti elutasítás után társai egyre inkább befogadták.",
     "importance_score": 23.0,
-    "top_rank": 122,
+    "top_rank": 124,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8252,7 +8312,7 @@
     "lead_hu": "A Kaposvári Törvényszék egy volt járási hivatali osztályvezetőt öt, a pénzt átadó férfit két év szabadságvesztésre ítélt. A Pécsi Fellebbviteli Főügyészség mindkét büntetés súlyosítását indítványozta.",
     "content_hu": "• **Az ügyészség szigorítást kér** A Pécsi Fellebbviteli Főügyészség december 11-én közölte, hogy fenntartja a mindkét vádlott büntetésének súlyosítására irányuló fellebbezést.\n\n• **Pénzért gyorsították a vizsgákat** A vád szerint 2018 novembere és 2019 januárja között egy gépjárművizsgáztatást intéző férfi négy alkalommal készpénzt adott a hivatal osztályvezetőjének, hogy több száz autó soron kívül jusson műszaki vizsgához. Az összegek nagyságát nem tudták megállapítani.\n\n• **Jelentősen rövidült a várakozás** A vizsgák a szokásos négy–nyolc hét helyett egy–négy nap alatt megtörténtek az osztályvezető felügyelete alá tartozó állomáson.\n\n• **Elsőfokú ítélet és fellebbezések** A volt osztályvezető öt év börtönt, 800 ezer forint pénzbüntetést és öt év közügyektől eltiltást kapott; a másik vádlott büntetése két év szabadságvesztés és két év eltiltás. Az ítélet nem jogerős: az ügyészség súlyosítást, a vádlottak és védőik felmentést kértek.",
     "importance_score": 23.0,
-    "top_rank": 123,
+    "top_rank": 125,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8291,7 +8351,7 @@
     "lead_hu": "A BRFK a Nemzeti Védelmi Szolgálat feljelentése nyomán nyomoz egy állami cég közbeszerzésének befolyásolása miatt. December 9-én tizenegy helyszínen tartottak kutatást, köztük a büntetés-végrehajtás főtisztjeinek szolgálati helyein.",
     "content_hu": "• **A nyomozás tárgya** A hatóságok hivatali visszaélés és a közbeszerzési eljárásban a versenyt korlátozó megállapodás gyanúját vizsgálják.\n\n• **A feltételezett befolyásolás** A nyomozás adatai szerint egy állami kft. pályázatának menetét előzetes egyeztetésekkel úgy alakíthatták, hogy egy meghatározott másik vállalat nyerjen.\n\n• **A december 9-i akció** A rendőrök összesen tizenegy helyszínen kutattak, társaságok telephelyein és büntetés-végrehajtási főtisztek szolgálati helyein.\n\n• **A lefoglalt anyagok** Informatikai eszközöket és a pályázatokhoz kapcsolódó iratokat vittek el; ezek tartalmát a rendőrség vizsgálja.",
     "importance_score": 23.0,
-    "top_rank": 124,
+    "top_rank": 126,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8321,7 +8381,7 @@
     "lead_hu": "Elhalasztják az informális szavazást a G20-csúcs utáni napokra.",
     "content_hu": "Elhalasztják az informális szavazást a G20-csúcs utáni napokra.",
     "importance_score": 23.0,
-    "top_rank": 125,
+    "top_rank": 127,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8360,7 +8420,7 @@
     "lead_hu": "Január és október között több mint 1100 milliárd forinttal csökkent a magyar építőipari cégek szerződésállományának értéke. Októberben az új szerződések volumene éves összevetésben jelentősen visszaesett, miközben a termelés növekedést mutatott.",
     "content_hu": "• **Szerződésállomány:** Január és október között több mint 1100 milliárd forinttal mérséklődött a hazai építőipari vállalatok szerződéseinek értéke.\n\n• **Októberi megrendelések:** Az új építőipari szerződések volumene 39,1 százalékkal maradt el az előző év azonos hónapjától. Az épületek kivitelezésére szóló megállapodások 14,6, az egyéb építményekre vonatkozók 54,6 százalékkal csökkentek.\n\n• **Fennálló állomány:** Október végén a szerződésállomány volumene 17,9 százalékkal volt kisebb az egy évvel korábbinál. Az épületeknél 7,3 százalékos emelkedést, az egyéb építményeknél 25,2 százalékos visszaesést mértek.\n\n• **Termelés:** Az építőipari termelés októberben 3 százalékkal haladta meg az előző év azonos időszakának szintjét, havi összevetésben pedig 9 százalékkal nőtt. Az év első tíz hónapjának teljesítménye 0,4 százalékkal volt magasabb az előző év azonos időszakáénál.",
     "importance_score": 23.0,
-    "top_rank": 126,
+    "top_rank": 128,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8390,7 +8450,7 @@
     "lead_hu": "A vasárnaptól életbe lépő új vasúti menetrend érinti Szabolcs-Szatmár-Bereg megyét is.",
     "content_hu": "A vasárnaptól életbe lépő új vasúti menetrend érinti Szabolcs-Szatmár-Bereg megyét is.",
     "importance_score": 23.0,
-    "top_rank": 127,
+    "top_rank": 129,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8420,7 +8480,7 @@
     "lead_hu": "A tűzoltók Dunaalmás közelében áramtalanítanak egy autót.",
     "content_hu": "A tűzoltók Dunaalmás közelében áramtalanítanak egy autót.",
     "importance_score": 23.0,
-    "top_rank": 128,
+    "top_rank": 130,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8459,7 +8519,7 @@
     "lead_hu": "Befejeződött a Transavia 200 millió eurós beruházásában épült üzem kivitelezése a Gyulafehérvár melletti Dombáron. A gyártás 2027 elején kezdődhet meg, a létesítmény körülbelül 500 munkahelyet teremt.",
     "content_hu": "• **Az üzem kapacitása** A 65 ezer négyzetméteres gyár napi 1000 tonna kutya- és macskaeledel előállítására lesz képes.\n\n• **A beruházás finanszírozása** A romániai baromfihús-termelő Transavia 200 millió eurót fordított a létesítményre; a vállalat vezetőjének közlése szerint a projektet hitelek és közpénz nélkül valósították meg.\n\n• **Saját alapanyagok** A gyártáshoz a cég húsfeldolgozásából származó fehérjéket és saját termesztésű gabonát használnak. A Transavia mintegy 10 ezer hektáron gazdálkodik.\n\n• **Piaci kilátások** Egy piackutató becslése szerint a romániai állateledel-piac értéke jelenleg körülbelül 1,2 milliárd dollár, és 2031-re 1,632 milliárd dollárra emelkedhet. Az éves import értékét mintegy 500 millió dollárra teszik.",
     "importance_score": 23.0,
-    "top_rank": 129,
+    "top_rank": 131,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8498,7 +8558,7 @@
     "lead_hu": "A Limp Bizkit 2027. július 21-én a Papp László Budapest Sportarénában lép fel. A zenekar legutóbb 2019-ben koncertezett Magyarországon, a Campus Fesztiválon.",
     "content_hu": "• **A koncert időpontja és helyszíne** A Limp Bizkit 2027. július 21-én önálló koncertet ad a Papp László Budapest Sportarénában.\n\n• **Jegyértékesítés** A Live Nation regisztrált tagjai december 11-én déltől vásárolhatnak jegyet; az általános értékesítés december 14-én, déli 12 órakor kezdődik.\n\n• **A zenekar korábbi magyarországi fellépése** Az együttes legutóbb 2019-ben járt Magyarországon, amikor a debreceni Campus Fesztiválon koncertezett.\n\n• **A Limp Bizkit pályafutása** A Jacksonville-ben 1994-ben alakult nu metal-zenekar népszerű dalai közé tartozik a My Generation, a Rollin’ és a Break Stuff. A Chocolate Starfish and the Hot Dog Flavored Water című albumuk 2000-ben jelent meg, és a Billboard 200-as lista első helyén debütált.",
     "importance_score": 23.0,
-    "top_rank": 130,
+    "top_rank": 132,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8537,7 +8597,7 @@
     "lead_hu": "A Fővárosi Főügyészség szerint 2025. december 20-án egy 15 éves lány és társai bántalmaztak egy vele egykorú fiatalt egy Nagymező utcai szórakozóhely közelében. A sértett életveszélyes szúrást szenvedett, és életmentő műtéten esett át.",
     "content_hu": "• **A vádirat szerint a támadás** hajnalban történt, miután a 15 éves vádlott korábbi vitájuk rendezésére odahívta ismerősét. A lányt két társa is bántalmazta.\n\n• **A sérülést okozó késelés** közben a 15 éves vádlott mellkason szúrta a sértettet, majd visszafordult, és újra bántalmazta. A sérültet kórházban életmentő műtéttel kezelték.\n\n• **A három lányt vádemelés érinti:** a 15 éves fiatalt emberölés kísérletével, 17 és 18 éves társait csoportosan elkövetett garázdasággal vádolják. Az ügyészség velük szemben végrehajtandó szabadságvesztést indítványozott.\n\n• **A 24 éves férfit bűnpártolással vádolják:** a főügyészség szerint a késelés után a benzinkúton összetörte, majd kidobta a kést. Vele szemben felfüggesztett börtönbüntetést indítványoztak.",
     "importance_score": 23.0,
-    "top_rank": 131,
+    "top_rank": 133,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8567,7 +8627,7 @@
     "lead_hu": "A rendőrök a lakosság segítségét kérik a 19 éves hetyefői férfi megtalálása érdekében.",
     "content_hu": "A rendőrök a lakosság segítségét kérik a 19 éves hetyefői férfi megtalálása érdekében.",
     "importance_score": 23.0,
-    "top_rank": 132,
+    "top_rank": 134,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8596,8 +8656,8 @@
     "title_hu": "Munka után a tatamin: 24 éve karatézik a Lidl munkatársa",
     "lead_hu": "Nagy Viktória számára a harcművészet nem csupán sport, hanem életforma: önfegyelmet, kitartást és lelki egyensúlyt adott neki. The post Munka után a tatamin: 24 éve karatézik a Lidl munkatársa first a…",
     "content_hu": "Nagy Viktória számára a harcművészet nem csupán sport, hanem életforma: önfegyelmet, kitartást és lelki egyensúlyt adott neki. The post Munka után a tatamin: 24 éve karatézik a Lidl munkatársa first appeared on 24.hu.",
-    "importance_score": 23.0,
-    "top_rank": 133,
+    "importance_score": 20.0,
+    "top_rank": 135,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8627,7 +8687,7 @@
     "lead_hu": "A Nemzetközi Energiaügynökség (IEA) jelentősen rontotta a jövő évi globális olajkínálatra vonatkozó előrejelzését, mivel a közel-keleti és oroszországi energetikai infrastruktúrát, valamint a tankerek…",
     "content_hu": "A Nemzetközi Energiaügynökség (IEA) jelentősen rontotta a jövő évi globális olajkínálatra vonatkozó előrejelzését, mivel a közel-keleti és oroszországi energetikai infrastruktúrát, valamint a tankereket érő támadások visszavetik a kitermelést. A biztonsági kockázatok növekedése ellenére az olajárak mégis meredeken estek pénteken, miután a legfrissebb amerikai és izraeli politikai fejlemények csökkentették a katonai eszkalációtól való félelmeket - közölte a CNBC.",
     "importance_score": 20.0,
-    "top_rank": 134,
+    "top_rank": 136,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8666,7 +8726,7 @@
     "lead_hu": "Nicușor Dan román államfő szerint Călin Georgescu volt elnökjelöltnek vannak olyan oroszországi kapcsolatai, amelyekről eddig nem értesült a nyilvánosság. Az ezekről szóló információkat a választási kampányt és a romániai orosz befolyást vizsgáló jelentésben ismertetik majd.",
     "content_hu": "• **Nem nyilvános kapcsolatok** Nicușor Dan a Digi24-nek adott interjúban azt mondta, hogy Georgescu Oroszországhoz fűződő, eddig ismeretlen kapcsolatairól a titkosszolgálatoktól kapott tájékoztatást.\n\n• **Nem feltétlenül bűncselekmény** Az államfő szerint egyelőre nincs teljes körű értékelése ezeknek a kapcsolatokról, de jelenlegi benyomása alapján azok nem feltétlenül alapoznak meg büntetőjogi felelősséget.\n\n• **Készülő jelentés** Dan közölte, hogy a dokumentum a 2024-es elnökválasztást érő orosz befolyást is vizsgálja, és a romániai nyilvánosság helyzetét akár egy évtizedre visszamenően tekinti át. A közzététel időpontjára nem adott konkrét határidőt.\n\n• **A választás érvénytelenítése** Dan különválasztotta az orosz befolyás kérdését a választás megsemmisítésének jogi indokaitól. Utóbbiak között az átláthatatlan kampányfinanszírozást, a kampányszabályok megsértését és a közösségi média algoritmusainak szabálytalan használatát említette.",
     "importance_score": 20.0,
-    "top_rank": 135,
+    "top_rank": 137,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8705,7 +8765,7 @@
     "lead_hu": "Hegedűs Zsolt egészségügyi miniszter ismertette az ágazat új stratégiáját, amely szerint 2030-ra a GDP 7 százalékára emelnék az egészségügyi közkiadásokat. A hat hónap alatt kidolgozott terv egyes elemeinek megvalósítása már idén megkezdődött.",
     "content_hu": "• **A közkiadások növelése** Az egészségügyi kiadások GDP-hez viszonyított arányát a jelenlegi 4,8 százalékról 2030-ra 7 százalékra emelnék.\n\n• **Hat hónap alatt készült el a stratégia** A minisztérium szakmai csapata a kormányprogramra támaszkodva dolgozta ki a tervet, amelynek egyes részeit már idén elkezdték megvalósítani.\n\n• **Több területet érint az átalakítás** A stratégia külön foglalkozik többek között a népegészségüggyel, az alapellátással, a kórházi ellátással, a digitális egészségüggyel és a gyógyszerellátással.\n\n• **Három betegigényre épülnek a célok** A terv az egészség megőrzését, az időben és megfelelő helyen történő ellátást, valamint a biztonságos és szakszerű betegellátást helyezi előtérbe.",
     "importance_score": 20.0,
-    "top_rank": 136,
+    "top_rank": 138,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8735,7 +8795,7 @@
     "lead_hu": "Traktoros felvonulások, adventi koncertek és jótékonysági bálok is várják az érdeklődőket hétvégén.",
     "content_hu": "Traktoros felvonulások, adventi koncertek és jótékonysági bálok is várják az érdeklődőket hétvégén.",
     "importance_score": 20.0,
-    "top_rank": 137,
+    "top_rank": 139,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8774,7 +8834,7 @@
     "lead_hu": "A 2027-es kifizetéshez az érintetteknek 2026-ban legalább egy napig jogosító ellátásban kellett részesülniük, és 2027 februárjában is jogosultnak kell lenniük rá. A csak 2027-ben nyugdíjba vonulók közül azok maradhatnak ki, akiknek 2026-ban nem volt ilyen ellátásuk.",
     "content_hu": "• **A jogosultság két feltétele**: az érintettnek 2026-ban legalább egy napig társadalombiztosítási nyugellátást vagy más, jogszabályban meghatározott ellátást kellett kapnia, és 2027 februárjában is jogosultnak kell lennie az ellátásra.\n\n• **A 2027-ben nyugdíjba vonulók egy része nem kap kiegészítést**: aki januárban vagy később vonul nyugdíjba, és 2026-ban nem részesült jogosító ellátásban, nem jogosult a februári 13. havi juttatásra.\n\n• **A 2026 decemberében nyugdíjba vonulók is jogosulttá válhatnak**: ha februárban továbbra is fennáll az ellátásra való jogosultságuk, megkaphatják a kiegészítést, akkor is, ha nem töltöttek egy teljes évet nyugdíjasként.\n\n• **Többféle ellátás is megalapozhatja a jogosultságot**: a források példaként említik az öregségi és özvegyi nyugdíjat, az árvaellátást, a szülői nyugdíjat, valamint egyes hozzátartozói ellátásokat. Több ellátás esetén az egyes jogosultságokat külön vizsgálják.\n\n• **A kifizetés februárban történik**: a 13. havi nyugdíj összege a februárra járó nyugellátással egyezik meg; folyósításához a jogosultnak nem kell külön kérelmet benyújtania.",
     "importance_score": 20.0,
-    "top_rank": 138,
+    "top_rank": 140,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8804,7 +8864,7 @@
     "lead_hu": "A tűzoltók a Kertes dűlő közelében végeznek műszaki mentést.",
     "content_hu": "A tűzoltók a Kertes dűlő közelében végeznek műszaki mentést.",
     "importance_score": 20.0,
-    "top_rank": 139,
+    "top_rank": 141,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8834,7 +8894,7 @@
     "lead_hu": "Gázolás árnyékolta be a péntek reggelt Nyíregyházán.",
     "content_hu": "Gázolás árnyékolta be a péntek reggelt Nyíregyházán.",
     "importance_score": 20.0,
-    "top_rank": 140,
+    "top_rank": 142,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8873,7 +8933,7 @@
     "lead_hu": "A csapadékzóna napközben kelet felé elhagyja az országot, és többfelé kisüt a nap. Késő délutántól északnyugaton ismét megnövekedhet a felhőzet, záporok és hózáporok is kialakulhatnak.",
     "content_hu": "• **Napközbeni időjárás** Északnyugat felől csökken a felhőzet, délután átmenetileg nagy területen napos idő várható. A csapadékzóna délelőtt elvonul, bár északkeleten később is előfordulhat eső, havas eső vagy hó.\n\n• **Esti záporok** Késő délutántól, estétől az északnyugati országrészben újabb felhősödés kezdődhet, helyenként záporral vagy hózáporral. A Dunántúl nyugati felén és északkeleten is kialakulhatnak csapadékgócok.\n\n• **Szél és hőmérséklet** Az északnyugati szél többfelé megerősödik, az északi hegyvidéken és egyes dunántúli területeken viharos lökések is lehetnek. A nappali csúcshőmérséklet jellemzően 2–9 fok között alakul, Dél-Baranyában ennél enyhébb lehet.\n\n• **Éjszakai lehűlés** Éjjel többnyire -5 és +2 fok közötti minimumok várhatók, a szélcsendes északkeleti tájakon ennél hidegebb is lehet. Szombaton is számítani lehet felhőátvonulásokra és helyenként hózáporokra.",
     "importance_score": 20.0,
-    "top_rank": 141,
+    "top_rank": 143,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8903,7 +8963,7 @@
     "lead_hu": "Újabb 46 szakorvossal erősödött a gyógyító közösség.",
     "content_hu": "Újabb 46 szakorvossal erősödött a gyógyító közösség.",
     "importance_score": 20.0,
-    "top_rank": 142,
+    "top_rank": 144,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8933,7 +8993,7 @@
     "lead_hu": "Sopron és Röjtökmuzsaj környékén az állományszabályozó vadászatok miatt erdőlátogatási korlátozások",
     "content_hu": "Sopron és Röjtökmuzsaj környékén az állományszabályozó vadászatok miatt erdőlátogatási korlátozások",
     "importance_score": 20.0,
-    "top_rank": 143,
+    "top_rank": 145,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8972,7 +9032,7 @@
     "lead_hu": "Csepreghy Nándor 2025 januárjában tízfős küldöttség élén utazott hivatalos látogatásra Kínába. A delegáció négy tagja az Acemil Zrt.-t képviselte; a cég tulajdonosi hátterét és egyes vezetőinek korábbi ügyeit is vizsgálták a sajtóban.",
     "content_hu": "• **A delegáció összetétele** Csepreghy Nándor akkori közlekedési miniszterhelyettes vezetésével tízfős küldöttség járt Kínában négynapos hivatalos látogatáson. Az összetételt Lázár János miniszter megbízásából Csepreghy állította össze.\n\n• **Az Acemil képviselete** A küldöttség négy tagja az Acemil Zrt. nevében utazott. A céghez kötött szereplők között Kertész Balázs, Farkas Tibor, Kovács Dávid és David Wang szerepelt.\n\n• **A cég háttere** A beszámolók szerint az Acemil tulajdonosi és üzleti kapcsolatai Rogán Antal korábbi kabinetminiszter környezetéhez vezetnek. A delegációban az állami szereplők mellett a Rail Cargo Hungaria és a Gamax képviselői is helyet kaptak.\n\n• **Korábbi nyomozás** A Portfolio beszámolója szerint Farkas Tibor Norbert korábban az Acemil vezérigazgatója volt, és a lélegeztetőgép-beszerzésekhez kapcsolódó OTT-ONE-ügyben is érintettként szerepelt; az ügyben nyomozás indult ellene.",
     "importance_score": 20.0,
-    "top_rank": 144,
+    "top_rank": 146,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9011,7 +9071,7 @@
     "lead_hu": "Négy embert fogtak el a kolumbiai Abelardo de la Espriella elnök ellen Pastóban megkísérelt dróntámadással összefüggésben. A hatóságok egy egykori Farc-gerillákból szerveződött csoportot gyanúsítanak; a robbanásban egy ember meghalt, egy másik súlyosan megsérült.",
     "content_hu": "• **Négy őrizetbe vétel** Abelardo de la Espriella kolumbiai elnök csütörtökön az X-en jelentette be, hogy négy embert elfogtak a személye ellen Pastóban elkövetett támadással kapcsolatban.\n\n• **A gyanúsított csoport** Az elnök szerint a hírszerzés és a rendőrségi vizsgálat a Jacobo Arenas nevű, korábbi Farc-tagokból alakult szervezetet jelöli meg lehetséges elkövetőként. A csoportot a beszámolók Ivan Mordisco parancsnoksága alá sorolják.\n\n• **Drónnal vették célba a helikoptert** Szerdán, Pastóban egy drónnal próbálták eltalálni az elnököt szállító helikoptert, ám az eszköz a közelben csapódott be.\n\n• **Halálos áldozat és súlyos sérült** A robbanás következtében egy nő életét vesztette, egy másik ember pedig súlyosan megsérült.",
     "importance_score": 20.0,
-    "top_rank": 145,
+    "top_rank": 147,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9041,7 +9101,7 @@
     "lead_hu": "Jótékonysági ruhavásárral segítik a rászorulók karácsonyát Tasson....",
     "content_hu": "Jótékonysági ruhavásárral segítik a rászorulók karácsonyát Tasson.",
     "importance_score": 20.0,
-    "top_rank": 146,
+    "top_rank": 148,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9080,7 +9140,7 @@
     "lead_hu": "Péntek hajnalban ismét tűz keletkezett egy Rohonci úti lakásban, ahol előző este már beavatkoztak a tűzoltók. Az épületből 38 embernek kellett távoznia.",
     "content_hu": "• **Két tűzeset rövid időn belül** Csütörtök este az erkélyen csaptak fel a lángok, péntek hajnalban pedig a lakás egyik szobájában keletkezett tűz.\n\n• **Gyors oltás** A szombathelyi és sárvári hivatásos tűzoltók vízsugárral fékezték meg a lángokat.\n\n• **38 lakó hagyta el az épületet** A tízemeletes házból a tűz miatt ennyien mentek ki.\n\n• **Vizsgálatok indultak** A hőhatás miatt statikus ellenőrzi a lakást, a szakemberek pedig átvizsgálták a gázvezetékeket.",
     "importance_score": 20.0,
-    "top_rank": 147,
+    "top_rank": 149,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9119,7 +9179,7 @@
     "lead_hu": "A Ferencváros kikapott a Lech Poznańtól az Európa-liga főtábláján, de az ötödik helyen áll, így továbbra is a legjobb nyolc között van. Borbély Balázs vezetőedzőt a hajrában kiállították, és később arról beszélt, hogy megbánta indulatos reakcióját.",
     "content_hu": "• **A Ferencváros veresége** A zöld-fehérek a Lech Poznań ellen veszítettek, miután Lenny Joseph fejesével még egyenlítettek. Toon Raemaekers öngólja és Nathan Zohoré kiállítása után végül alulmaradtak.\n\n• **Borbély Balázs kiállítása** A játékvezető a mérkőzés végén elküldte a kispadtól a Fradi vezetőedzőjét, aki emiatt eltiltásra számíthat. Borbély elismerte, hogy elveszítette az önuralmát, és utólag megbánta a történteket.\n\n• **A csapat helyezése** A vereség ellenére a Ferencváros az Európa-liga alapszakaszának ötödik helyén áll, vagyis továbbra is a legjobb nyolc között szerepel.\n\n• **A következő ellenfél** A következő fordulóban a veretlenül listavezető Juventus látogat Budapestre.",
     "importance_score": 20.0,
-    "top_rank": 148,
+    "top_rank": 150,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9149,7 +9209,7 @@
     "lead_hu": "A Búza téri piacon több fajta árkategóriában válogathatunk a szaloncukrok közül.",
     "content_hu": "A Búza téri piacon több fajta árkategóriában válogathatunk a szaloncukrok közül.",
     "importance_score": 20.0,
-    "top_rank": 149,
+    "top_rank": 151,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9188,9 +9248,34 @@
     "lead_hu": "A Ferencváros 2–1-re kikapott a Lech Poznan vendégeként az Európa-liga alapszakaszának hatodik fordulójában. A magyar csapat tíz győzelem és három döntetlen után először szenvedett vereséget a nemzetközi kupaidényben.",
     "content_hu": "• **A Lech Poznan győzött**: a lengyel csapat 2–1-re múlta felül a Ferencvárost az Európa-liga alapszakaszának hatodik fordulójában.\n\n• **A mérkőzés góljait Agnero, Joseph és Raemaekers öngólja adta**: Agnero a 6. percben szerzett vezetést, Joseph a 37. percben egyenlített, majd Raemaekers öngólja az 56. percben ismét a hazaiakat juttatta előnyhöz.\n\n• **Zohoré kiállítása emberhátrányba hozta az FTC-t**: a ferencvárosi védő a 63. percben kapta meg második sárga lapját.\n\n• **Véget ért a Ferencváros nemzetközi veretlenségi sorozata**: a csapat korábban tíz győzelmet és három döntetlent jegyzett a kupaidényben. Az FTC 13 ponttal az ötödik helyen állt a forduló után.",
     "importance_score": 20.0,
-    "top_rank": 150,
+    "top_rank": 152,
     "is_top_hero": false,
     "is_top_list": true
+  },
+  {
+    "group_id": "group_8156bfad66",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "https://pcdn.hu/articles/images-xl/d/o/n/donald-trump-davosban-801302-vilaggazdasagi-forum-world-economic-forum-davos-konferencia-beszed-801840.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Portfolio - Gazdaság",
+        "title": "Új ellenséget talált Trump, az óraátállítást",
+        "link": "https://www.portfolio.hu/gazdasag/20261211/uj-ellenseget-talalt-trump-az-oraatallitast-883186"
+      }
+    ],
+    "published_at": 1797025560,
+    "title_hu": "Új ellenséget talált Trump, az óraátállítást",
+    "lead_hu": "Donald Trump amerikai elnök az évi kétszeri óraátállítás eltörlését és a nyári időszámítás állandósítását sürgeti. Bár hivatalos bejelentés egyelőre nem történt, Trump szerint a világosabb délutánok k...",
+    "content_hu": "Donald Trump amerikai elnök az évi kétszeri óraátállítás eltörlését és a nyári időszámítás állandósítását sürgeti. Bár hivatalos bejelentés egyelőre nem történt, Trump szerint a világosabb délutánok komoly gazdasági, közbiztonsági és egészségügyi előnyökkel járnának, ráadásul az embereknek már elegük van a folyamatos átállásból.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_4e6f51a2dd",
@@ -14768,31 +14853,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_b3cdc9cdd4",
-    "tags": [
-      "bulvar"
-    ],
-    "category": "Bulvár",
-    "image": "",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "NLC (Nők Lapja Café)",
-        "title": "Egyre gyorsabban terjed a koronavírus Magyarországon: 23 százalék fölé emelkedett a pozitív tesztek aránya",
-        "link": "https://nlc.hu/eletmod/20261211/koronavirus-magyarorszag-friss-adatok/3r772vm"
-      }
-    ],
-    "published_at": 1797003180,
-    "title_hu": "Egyre gyorsabban terjed a koronavírus Magyarországon: 23 százalék fölé emelkedett a pozitív tesztek aránya",
-    "lead_hu": "Országszerte emelkedik a koronavírus örökítőanyagának koncentrációja a szennyvízben, és már valamennyi vizsgált területen kimutatható a vírus jelenléte. Az Országos Népegészségügyi Intézet legfrissebb…",
-    "content_hu": "Országszerte emelkedik a koronavírus örökítőanyagának koncentrációja a szennyvízben, és már valamennyi vizsgált területen kimutatható a vírus jelenléte. Az Országos Népegészségügyi Intézet legfrissebb jelentése szerint a laboratóriumi vizsgálatok is egyre több fertőzést igazolnak: a háziorvosok által beküldött minták pozitivitási aránya egyetlen hét alatt 17,1-ről 23,4 százalékra nőtt. A szakemberek arra számítanak, hogy a következő időszakban tovább emelkedhet a COVID–19-es megbetegedések száma. The post Egyre gyorsabban terjed a koronavírus Magyarországon: 23 százalék fölé emelkedett a pozitív tesztek aránya first appeared on nlc.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_4cf53acf21",
     "tags": [
       "altalanos"
@@ -16512,31 +16572,6 @@
     "title_hu": "Székesfehérvár szépítő angyalai: megható adventi meglepetést kaptak az idősek (galéria)",
     "lead_hu": "Igazi ünnepi meglepetést vittek két fehérvári idősotthonba az Árpád Technikum szépész tanulói.",
     "content_hu": "Igazi ünnepi meglepetést vittek két fehérvári idősotthonba az Árpád Technikum szépész tanulói.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_1efe24daab",
-    "tags": [
-      "bulvar"
-    ],
-    "category": "Bulvár",
-    "image": "",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "NLC (Nők Lapja Café)",
-        "title": "Tóth Ildikó szerint nagy a pánik a Fideszben, hamarosan Tiborcz Istvánt is kihallgathatják",
-        "link": "https://nlc.hu/sztarok/20261211/toth-ildiko-szerint-epp-kihallgatnak-egy-fontos-ner-est/345hwzc"
-      }
-    ],
-    "published_at": 1796998080,
-    "title_hu": "Tóth Ildikó szerint nagy a pánik a Fideszben, hamarosan Tiborcz Istvánt is kihallgathatják",
-    "lead_hu": "Tóth Ildikó hónapok óta segíti a hatóságok munkáját. Az üzletasszony szerint egyre több NER-es tesz vallomást, és hamarosan Tiborcz Istvánt is kihallgathatják. The post Tóth Ildikó szerint nagy a páni…",
-    "content_hu": "Tóth Ildikó hónapok óta segíti a hatóságok munkáját. Az üzletasszony szerint egyre több NER-es tesz vallomást, és hamarosan Tiborcz Istvánt is kihallgathatják. The post Tóth Ildikó szerint nagy a pánik a Fideszben, hamarosan Tiborcz Istvánt is kihallgathatják first appeared on nlc.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -33012,56 +33047,6 @@
     "title_hu": "Eddig tartott a Fradi Európa Liga-veretlensége",
     "lead_hu": "Mindkét félidőt rosszul kezdte a Ferencváros labdarúgócsapata a Lech Poznan ellen, és ugyan Joseph egyszer tudott egyenlíteni, Zohoré kiállítása megpecsételte a magyar csapat sorsát. The post Eddig ta…",
     "content_hu": "Mindkét félidőt rosszul kezdte a Ferencváros labdarúgócsapata a Lech Poznan ellen, és ugyan Joseph egyszer tudott egyenlíteni, Zohoré kiállítása megpecsételte a magyar csapat sorsát. The post Eddig tartott a Fradi Európa Liga-veretlensége first appeared on 24.hu.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_04df6d2a89",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://kep.index.hu/1/0/7290/72905/729058/72905827_5370311_5aac809f28ca7c69b6e21e451c5d5bea_wm.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Index - Címlap",
-        "title": "Véget ért az álomszéria: az óriási hibákat vétő Fradi is elbukott a magyarverők otthonában",
-        "link": "https://index.hu/sport/futball/2026/12/10/europa-liga-2026-2027-ligaszakasz-6.-fordulo-lech-poznan-ferencvaros-osszefoglalo/"
-      }
-    ],
-    "published_at": 1796939400,
-    "title_hu": "Véget ért az álomszéria: az óriási hibákat vétő Fradi is elbukott a magyarverők otthonában",
-    "lead_hu": "Ebben az El-meccsben sokkal több volt a sokáig hatalmas fölényben lévő népligetiek számára.",
-    "content_hu": "Ebben az El-meccsben sokkal több volt a sokáig hatalmas fölényben lévő népligetiek számára.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_a77d4f3c72",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://assets.telex.hu/images/20261210/1796939094-temp-0cn7obhckgnkdgmbcai_cimlap-normal.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Telex - Belföld",
-        "title": "Videó, ahogy egy férfi úgy menekül el amerikai rendőrök elől, hogy égő folyadékot önt rájuk",
-        "link": "https://telex.hu/kulfold/2026/12/10/egyesult-allamok-letartoztatas-tuz"
-      }
-    ],
-    "published_at": 1796939165,
-    "title_hu": "Videó, ahogy egy férfi úgy menekül el amerikai rendőrök elől, hogy égő folyadékot önt rájuk",
-    "lead_hu": "Egy sheriffhelyettes könnyebben megsérült, a férfit másnap elkapták.",
-    "content_hu": "Egy sheriffhelyettes könnyebben megsérült, a férfit másnap elkapták.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
