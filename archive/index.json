@@ -8191,17 +8191,17 @@
   },
   "group_3e1bc7e87f": {
    "d": "2026-12-11",
-   "s": "naposabb-de-szeles-teli-ido-johet-szombaton-2026-12-12-04-00-53",
-   "t": 1797048053,
-   "h": "Naposabb, de szeles téli idő jöhet szombaton",
+   "s": "szombaton-napsutes-es-hozapor-is-johet-viharossa-valhat-a-szel-2026-12-12-06-00-00",
+   "t": 1797055200,
+   "h": "Szombaton napsütés és hózápor is jöhet, viharossá válhat a szél",
    "c": "Általános",
    "g": [
     "idojaras",
-    "fagy",
+    "hozapor",
     "szel",
-    "csapadek"
+    "hetvege"
    ],
-   "n": 13
+   "n": 15
   },
   "group_918b72e654": {
    "d": "2026-12-11",
@@ -8511,7 +8511,7 @@
     "nyugdijasok",
     "jogosultsag"
    ],
-   "n": 2
+   "n": 3
   },
   "group_2be402d23f": {
    "d": "2026-12-11",
@@ -8595,7 +8595,7 @@
     "orosz-himnusz",
     "ukrajnai-haboru"
    ],
-   "n": 4
+   "n": 5
   },
   "group_6718b82b36": {
    "d": "2026-12-11",
@@ -9073,7 +9073,7 @@
     "adomanygyujtes",
     "adventi-busz"
    ],
-   "n": 5
+   "n": 6
   },
   "group_c28a46f772": {
    "d": "2026-12-11",
@@ -9217,14 +9217,14 @@
   },
   "group_7b7f403fa9": {
    "d": "2026-12-11",
-   "s": "laszlo-imre-a-szent-imret-javasolja-a-del-budai-centrumkorhaz-helyszinenek-2026-12-12-04-24-00",
+   "s": "uj-helyszint-keresnek-a-del-budai-centrumkorhaznak-ujbuda-a-szent-imret-javasolja-2026-12-12-04-24-00",
    "t": 1797049440,
-   "h": "László Imre a Szent Imrét javasolja a dél-budai centrumkórház helyszínének",
+   "h": "Új helyszínt keresnek a dél-budai centrumkórháznak, Újbuda a Szent Imrét javasolja",
    "c": "Politika",
    "g": [
     "del-budai-centrumkorhaz",
     "szent-imre-korhaz",
-    "laszlo-imre",
+    "ujbuda",
     "egeszsegugy"
    ],
    "n": 4
@@ -9480,7 +9480,7 @@
     "becsuletesseg",
     "rendorseg"
    ],
-   "n": 2
+   "n": 3
   },
   "group_28a0e36671": {
    "d": "2026-12-11",
@@ -9582,17 +9582,18 @@
   },
   "group_5022898261": {
    "d": "2026-12-11",
-   "s": "unnepi-tuzszunetet-jelentett-be-trump-az-orosz-ukran-fronton-2026-12-11-19-55-07",
-   "t": 1797018907,
-   "h": "Ünnepi tűzszünetet jelentett be Trump az orosz–ukrán fronton",
+   "s": "zelenszkij-tartos-beket-remel-az-unnepi-tuzszunet-nyoman-2026-12-12-05-59-07",
+   "t": 1797055147,
+   "h": "Zelenszkij tartós békét remél az ünnepi tűzszünet nyomán",
    "c": "Politika",
    "g": [
-    "donald-trump",
-    "vlagyimir-putyin",
+    "orosz-ukran-haboru",
     "tuzszunet",
-    "orosz-ukran-haboru"
+    "fogolycsere",
+    "zelenszkij",
+    "trump"
    ],
-   "n": 9
+   "n": 11
   },
   "group_21641d48b6": {
    "d": "2026-12-11",
@@ -9759,6 +9760,48 @@
     "rendorseg",
     "csaladok",
     "henkel-magyarorszag"
+   ],
+   "n": 2
+  },
+  "group_cd8634045d": {
+   "d": "2026-12-12",
+   "s": "hiressegek-utleveladataihoz-is-hozzaferhettek-biztonsagi-resek-miatt-2026-12-12-05-26-00",
+   "t": 1797053160,
+   "h": "Hírességek útlevéladataihoz is hozzáférhettek biztonsági rések miatt",
+   "c": "Általános",
+   "g": [
+    "adatvedelem",
+    "kiberbiztonsag",
+    "utleveladatok",
+    "biztonsagi-res"
+   ],
+   "n": 2
+  },
+  "group_a798982cfd": {
+   "d": "2026-12-12",
+   "s": "meghalt-a-kamion-altal-elutott-12-eves-fiu-2026-12-12-05-04-00",
+   "t": 1797051840,
+   "h": "Meghalt a kamion által elütött 12 éves fiú",
+   "c": "Általános",
+   "g": [
+    "kozuti-baleset",
+    "papa",
+    "pappasalamon",
+    "adomanygyujtes"
+   ],
+   "n": 2
+  },
+  "group_b98fe9b0b4": {
+   "d": "2026-12-12",
+   "s": "nyitott-kerdeseket-hagyott-maga-utan-az-ah-rol-szolo-jelentes-2026-12-12-05-47-38",
+   "t": 1797054458,
+   "h": "Nyitott kérdéseket hagyott maga után az AH-ról szóló jelentés",
+   "c": "Politika",
+   "g": [
+    "alkotmanyvedelmi-hivatal",
+    "titkosszolgalat",
+    "rogan-antal",
+    "magyar-peter"
    ],
    "n": 2
   }
@@ -11259,6 +11302,12 @@
   "a-netflixhez-kerulhet-a-2030-as-es-a-2034-es-vb-amerikai-kozvetitese-2026-12-11-21-35-01": "group_bf9ee723b7",
   "negyszaz-csaladhoz-juttatnak-el-unnepi-ajandekcsomagot-2026-12-12-03-34-00": "group_565b044408",
   "naposabb-de-szeles-teli-ido-johet-szombaton-2026-12-12-04-00-53": "group_3e1bc7e87f",
-  "laszlo-imre-a-szent-imret-javasolja-a-del-budai-centrumkorhaz-helyszinenek-2026-12-12-04-24-00": "group_7b7f403fa9"
+  "laszlo-imre-a-szent-imret-javasolja-a-del-budai-centrumkorhaz-helyszinenek-2026-12-12-04-24-00": "group_7b7f403fa9",
+  "szombaton-napsutes-es-hozapor-is-johet-viharossa-valhat-a-szel-2026-12-12-06-00-00": "group_3e1bc7e87f",
+  "zelenszkij-tartos-beket-remel-az-unnepi-tuzszunet-nyoman-2026-12-12-05-59-07": "group_5022898261",
+  "uj-helyszint-keresnek-a-del-budai-centrumkorhaznak-ujbuda-a-szent-imret-javasolja-2026-12-12-04-24-00": "group_7b7f403fa9",
+  "hiressegek-utleveladataihoz-is-hozzaferhettek-biztonsagi-resek-miatt-2026-12-12-05-26-00": "group_cd8634045d",
+  "meghalt-a-kamion-altal-elutott-12-eves-fiu-2026-12-12-05-04-00": "group_a798982cfd",
+  "nyitott-kerdeseket-hagyott-maga-utan-az-ah-rol-szolo-jelentes-2026-12-12-05-47-38": "group_b98fe9b0b4"
  }
 }
