@@ -3052,7 +3052,7 @@
     "title_hu": "Ünnepi tűzszünetet jelentett be Trump az orosz–ukrán fronton",
     "lead_hu": "Donald Trump amerikai elnök közlése szerint Vlagyimir Putyin két, egyenként háromnapos tűzszünetet javasolt az újévi ünnepekre és az ortodox karácsonyra. A felek egy Abu-Dzabiban előkészített fogolycserét is véglegesítettek, amelyben összesen 3404 ember térhet haza.",
     "content_hu": "• **Két ünnepi fegyvernyugvás** Trump bejelentése szerint az orosz és az ukrán erők december 31. és január 2., majd január 6. és 8. között tarthatnak tűzszünetet. Mindkét időszak az első napon 00:01-kor kezdődik, és az utolsó napon 00:01-kor ér véget.\n\n• **Putyin javaslata** Az orosz elnök külügyi tanácsadója, Jurij Usakov arról számolt be, hogy Putyin kezdeményezte a fegyvernyugvást a teljes harci érintkezési vonalon. Trump támogatta az indítványt.\n\n• **További karácsonyi tűzszüneti kérés** Az Egyesült Államok december 24–26-ra is fegyvernyugvást kért, erről azonban a beszámolók szerint még nem született döntés.\n\n• **3404 fogoly cseréje** A felek véglegesítették az Abu-Dzabiban egyeztetett megállapodást: mindkét oldal 1702 embert enged szabadon.",
-    "importance_score": 153.0,
+    "importance_score": 150.0,
     "top_rank": 17,
     "is_top_hero": false,
     "is_top_list": true
@@ -3175,6 +3175,87 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_eb3988f5ff",
+    "tags": [
+      "egeszsegugy",
+      "magyar-peter",
+      "tisza-part",
+      "budai-centrumkorhaz",
+      "varolista"
+    ],
+    "fingerprint": "74d9458d020ee3dc168a6a2137d951ff",
+    "synth_links": [
+      "https://24.hu/belfold/2026/12/11/egeszsegugy-magyar-peter-hegedus-zsolt-sajtotajekoztato-video/",
+      "https://hvg.hu/itthon/20261211_a-jovo-egeszsegugyet-az-egeszsegugy-jovojet-mutatja-be-magyar-peter-es-hegedus-zsolt-miniszter-elo",
+      "https://index.hu/belfold/2026/12/11/magyar-peter-del-pesti-centrum-korhaz-sajtotajekoztato/",
+      "https://magyarnemzet.hu/belfold/2026/12/magyar-peter-tisza-kormany-egeszsegugy-korhaz?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+      "https://telex.hu/belfold/2026/12/11/egeszsegugy-tajekoztato-magyar-peter-hegedus-zsolt-belgyogyaszat-krizis-mentok",
+      "https://www.atv.hu/belfold/20261211/egeszsegugy-kormany-korhaz/",
+      "https://www.portfolio.hu/gazdasag/20261211/magyar-peter-bejelentette-uj-allami-korhazat-epitenek-budan-882944",
+      "https://www.portfolio.hu/gazdasag/20261211/magyar-peter-bemutatja-milyen-valtozasokat-tervez-a-kormany-az-egeszsegugyben-882944"
+    ],
+    "category": "Politika",
+    "image": "https://pcdn.hu/articles/images-xl/m/a/g/magyar-peter-hegedus-zsolt-egeszsegugy-parlament-876884.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 9,
+    "sources": [
+      {
+        "source": "ATV",
+        "title": "Megreformálná az egészségügyet a kormány, 2030-ra új kórházat ígér Magyar Péter",
+        "link": "https://www.atv.hu/belfold/20261211/egeszsegugy-kormany-korhaz/"
+      },
+      {
+        "source": "Telex - Belföld",
+        "title": "Magyar Péter egy kórházban mondja el, hogy alakítanák át az egészségügyet",
+        "link": "https://telex.hu/belfold/2026/12/11/egeszsegugy-tajekoztato-magyar-peter-hegedus-zsolt-belgyogyaszat-krizis-mentok"
+      },
+      {
+        "source": "Index - Címlap",
+        "title": "A kórházi válság közepén mutatja be Magyar Péter és Hegedűs Zsolt a kormány egészségügyi stratégiáját - Magyar Péter és Hegedűs Zsolt bemutatja a kormány egészségügyi stratégiáját",
+        "link": "https://index.hu/belfold/2026/12/11/magyar-peter-del-pesti-centrum-korhaz-sajtotajekoztato/"
+      },
+      {
+        "source": "HVG - Itthon",
+        "title": "Magyar Péter és Hegedűs Zsolt elmondja, mit tervez a kormány az egészségügyben - élő",
+        "link": "https://hvg.hu/itthon/20261211_a-jovo-egeszsegugyet-az-egeszsegugy-jovojet-mutatja-be-magyar-peter-es-hegedus-zsolt-miniszter-elo"
+      },
+      {
+        "source": "Portfolio - Gazdaság",
+        "title": "Magyar Péter bemutatja, milyen változásokat tervez a kormány az egészségügyben",
+        "link": "https://www.portfolio.hu/gazdasag/20261211/magyar-peter-bemutatja-milyen-valtozasokat-tervez-a-kormany-az-egeszsegugyben-882944"
+      },
+      {
+        "source": "Portfolio - Gazdaság",
+        "title": "Magyar Péter bejelentette: új állami kórházat építenek Budán",
+        "link": "https://www.portfolio.hu/gazdasag/20261211/magyar-peter-bejelentette-uj-allami-korhazat-epitenek-budan-882944"
+      },
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "„A hivatástudat tartja össze a magyar egészségügyet” – így mentené meg az ellátórendszert a kormány",
+        "link": "https://24.hu/belfold/2026/12/11/egeszsegugy-magyar-peter-hegedus-zsolt-sajtotajekoztato-video/"
+      },
+      {
+        "source": "Magyar Nemzet",
+        "title": "Magyar Péter kormányon hirtelen másképp gondolkodik a lakosság riogatásáról az egészségügyben",
+        "link": "https://magyarnemzet.hu/belfold/2026/12/magyar-peter-tisza-kormany-egeszsegugy-korhaz?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "Hír TV",
+        "title": "Elismerte az egészségügyi miniszter: bajban van az ellátórendszer",
+        "link": "https://hirtv.origo.hu/ahirtvhirei/2026/12/elismerte-az-egeszsegugyi-miniszter-bajban-van-az-ellatorendszer"
+      }
+    ],
+    "published_at": 1797008355,
+    "title_hu": "Egészségügyi terveket ismertetett Magyar Péter, 2030-ra készülhet el a budai kórház",
+    "lead_hu": "Magyar Péter és Hegedűs Zsolt egészségügyi tervekről tartott sajtótájékoztatót. A bejelentések között szerepelt a Budai Centrumkórház 2030-ra tervezett felépítése, a várólisták mérséklése és új mentőautók beszerzése; a tájékoztató végén a sajtó kérdéseire is válaszoltak.",
+    "content_hu": "• **Budai Centrumkórház** Magyar Péter szerint 2030-ra felépülhet az új intézmény; az előkészítés során a korábbi terveket is figyelembe veszik.\n\n• **Várólisták** A ciklus végére azt célozzák, hogy a betegek 90 százaléka 180 napon belül műtéthez jusson. Magyar Péter nem ígérte a várakozási idők azonnali rendezését a választás után.\n\n• **Szűrővizsgálatok** Magyar Péter elismerte, hogy az ellátórendszer jelenleg nem készült fel a szűréseken részt vevők számának hirtelen emelkedésére. A betegút teljes körű követésének javítását is szükségesnek tartják.\n\n• **Mentőautók és eszközök** Jövőre 176 új mentőautó beszerzését tervezik. Az orvostechnikai eszközök lízingelését is mérlegelik, a diagnosztikai berendezések rendszeres korszerűsítésével együtt.\n\n• **Egészségügyi működés** A tájékoztatón a műtőkapacitások jobb kihasználása és a gyógyszerek házhoz szállításának újbóli engedélyezése is szóba került.\n\n• **Sajtókérdések** A 24.hu beszámolója szerint Magyar Péter és Hegedűs Zsolt az esemény végén a sajtó kérdéseire is válaszolt.",
+    "importance_score": 95.0,
+    "top_rank": 19,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_8c6b377b11",
     "tags": [
       "kezilabda",
@@ -3251,82 +3332,6 @@
     "lead_hu": "A magyar női kézilabda-válogatott 32–24-re múlta felül Spanyolországot a kolozsvári középdöntőben. Szombaton Románia lesz a magyarok ellenfele, amely 35–29-re kapott ki Dániától. Egy új forrás a román rendőrség fellépését és norvég kézilabda-szurkolókat is említ, részletek közlése nélkül.",
     "content_hu": "• **Nyolcgólos magyar siker:** A válogatott 32–24-re győzte le Spanyolországot a középdöntő első mérkőzésén.\n\n• **Félidei előny:** Magyarország 16–10-es vezetéssel zárta az első játékrészt, a meccsen pedig tízgólos különbség is kialakult.\n\n• **Egyéni teljesítmények:** Szemerey Zsófia 13 lövést hárított, és a találkozó legjobbjának választották; Klujber Katrin kilenc gólt szerzett.\n\n• **Dán fordítás:** Románia a mérkőzés első félidejében hét góllal is vezetett, de Dánia még a szünet előtt átvette az irányítást, majd 35–29-re nyert. A dán csapat 21–20-as előnnyel kezdte a második játékrészt.\n\n• **Szombati folytatás:** A magyar válogatott Kolozsváron Romániával játszik; a román csapat a dánok elleni vereség után pont nélkül áll a középdöntős csoportban.\n\n• **Norvég szurkolók és a román rendőrség:** A Magyar Nemzet egyik címe a román rendőrség fellépését és norvég kézilabda-drukkereket említ, további részletek nélkül.",
     "importance_score": 90.0,
-    "top_rank": 19,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_eb3988f5ff",
-    "tags": [
-      "egeszsegugy",
-      "magyar-peter",
-      "tisza-part",
-      "budai-centrumkorhaz",
-      "varolista"
-    ],
-    "fingerprint": "74d9458d020ee3dc168a6a2137d951ff",
-    "synth_links": [
-      "https://24.hu/belfold/2026/12/11/egeszsegugy-magyar-peter-hegedus-zsolt-sajtotajekoztato-video/",
-      "https://hvg.hu/itthon/20261211_a-jovo-egeszsegugyet-az-egeszsegugy-jovojet-mutatja-be-magyar-peter-es-hegedus-zsolt-miniszter-elo",
-      "https://index.hu/belfold/2026/12/11/magyar-peter-del-pesti-centrum-korhaz-sajtotajekoztato/",
-      "https://magyarnemzet.hu/belfold/2026/12/magyar-peter-tisza-kormany-egeszsegugy-korhaz?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-      "https://telex.hu/belfold/2026/12/11/egeszsegugy-tajekoztato-magyar-peter-hegedus-zsolt-belgyogyaszat-krizis-mentok",
-      "https://www.atv.hu/belfold/20261211/egeszsegugy-kormany-korhaz/",
-      "https://www.portfolio.hu/gazdasag/20261211/magyar-peter-bejelentette-uj-allami-korhazat-epitenek-budan-882944",
-      "https://www.portfolio.hu/gazdasag/20261211/magyar-peter-bemutatja-milyen-valtozasokat-tervez-a-kormany-az-egeszsegugyben-882944"
-    ],
-    "category": "Politika",
-    "image": "https://pcdn.hu/articles/images-xl/m/a/g/magyar-peter-hegedus-zsolt-egeszsegugy-parlament-876884.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 8,
-    "sources": [
-      {
-        "source": "ATV",
-        "title": "Megreformálná az egészségügyet a kormány, 2030-ra új kórházat ígér Magyar Péter",
-        "link": "https://www.atv.hu/belfold/20261211/egeszsegugy-kormany-korhaz/"
-      },
-      {
-        "source": "Telex - Belföld",
-        "title": "Magyar Péter egy kórházban mondja el, hogy alakítanák át az egészségügyet",
-        "link": "https://telex.hu/belfold/2026/12/11/egeszsegugy-tajekoztato-magyar-peter-hegedus-zsolt-belgyogyaszat-krizis-mentok"
-      },
-      {
-        "source": "Index - Címlap",
-        "title": "A kórházi válság közepén mutatja be Magyar Péter és Hegedűs Zsolt a kormány egészségügyi stratégiáját - Magyar Péter és Hegedűs Zsolt bemutatja a kormány egészségügyi stratégiáját",
-        "link": "https://index.hu/belfold/2026/12/11/magyar-peter-del-pesti-centrum-korhaz-sajtotajekoztato/"
-      },
-      {
-        "source": "HVG - Itthon",
-        "title": "Magyar Péter és Hegedűs Zsolt elmondja, mit tervez a kormány az egészségügyben - élő",
-        "link": "https://hvg.hu/itthon/20261211_a-jovo-egeszsegugyet-az-egeszsegugy-jovojet-mutatja-be-magyar-peter-es-hegedus-zsolt-miniszter-elo"
-      },
-      {
-        "source": "Portfolio - Gazdaság",
-        "title": "Magyar Péter bemutatja, milyen változásokat tervez a kormány az egészségügyben",
-        "link": "https://www.portfolio.hu/gazdasag/20261211/magyar-peter-bemutatja-milyen-valtozasokat-tervez-a-kormany-az-egeszsegugyben-882944"
-      },
-      {
-        "source": "Portfolio - Gazdaság",
-        "title": "Magyar Péter bejelentette: új állami kórházat építenek Budán",
-        "link": "https://www.portfolio.hu/gazdasag/20261211/magyar-peter-bejelentette-uj-allami-korhazat-epitenek-budan-882944"
-      },
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "„A hivatástudat tartja össze a magyar egészségügyet” – így mentené meg az ellátórendszert a kormány",
-        "link": "https://24.hu/belfold/2026/12/11/egeszsegugy-magyar-peter-hegedus-zsolt-sajtotajekoztato-video/"
-      },
-      {
-        "source": "Magyar Nemzet",
-        "title": "Magyar Péter kormányon hirtelen másképp gondolkodik a lakosság riogatásáról az egészségügyben",
-        "link": "https://magyarnemzet.hu/belfold/2026/12/magyar-peter-tisza-kormany-egeszsegugy-korhaz?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1797008355,
-    "title_hu": "Egészségügyi terveket ismertetett Magyar Péter, 2030-ra készülhet el a budai kórház",
-    "lead_hu": "Magyar Péter és Hegedűs Zsolt egészségügyi tervekről tartott sajtótájékoztatót. A bejelentések között szerepelt a Budai Centrumkórház 2030-ra tervezett felépítése, a várólisták mérséklése és új mentőautók beszerzése; a tájékoztató végén a sajtó kérdéseire is válaszoltak.",
-    "content_hu": "• **Budai Centrumkórház** Magyar Péter szerint 2030-ra felépülhet az új intézmény; az előkészítés során a korábbi terveket is figyelembe veszik.\n\n• **Várólisták** A ciklus végére azt célozzák, hogy a betegek 90 százaléka 180 napon belül műtéthez jusson. Magyar Péter nem ígérte a várakozási idők azonnali rendezését a választás után.\n\n• **Szűrővizsgálatok** Magyar Péter elismerte, hogy az ellátórendszer jelenleg nem készült fel a szűréseken részt vevők számának hirtelen emelkedésére. A betegút teljes körű követésének javítását is szükségesnek tartják.\n\n• **Mentőautók és eszközök** Jövőre 176 új mentőautó beszerzését tervezik. Az orvostechnikai eszközök lízingelését is mérlegelik, a diagnosztikai berendezések rendszeres korszerűsítésével együtt.\n\n• **Egészségügyi működés** A tájékoztatón a műtőkapacitások jobb kihasználása és a gyógyszerek házhoz szállításának újbóli engedélyezése is szóba került.\n\n• **Sajtókérdések** A 24.hu beszámolója szerint Magyar Péter és Hegedűs Zsolt az esemény végén a sajtó kérdéseire is válaszolt.",
-    "importance_score": 85.0,
     "top_rank": 20,
     "is_top_hero": false,
     "is_top_list": true
@@ -3897,8 +3902,53 @@
     "title_hu": "Farkas Örs vitatja a titkosszolgálati jelentés megállapításait",
     "lead_hu": "Farkas Örs volt nemzetbiztonsági államtitkár szerint a Magyar Péter megfigyeléséről szóló jelentés több pontja valótlan vagy félrevezető, és kész az ügyet a Nemzetbiztonsági Bizottság előtt tisztázni. A jelentés szerint az Alkotmányvédelmi Hivatal 2024. március 15-től készített napi összefoglalókat Magyar Péterről; a dokumentumot korábban 2055-ig titkosították.",
     "content_hu": "• **Farkas Örs vitatja a jelentést** A volt, polgári nemzetbiztonsági szolgálatokért felelős államtitkár az RTL Híradónak azt mondta, hogy szerinte a dokumentum számos téves állítást és jogi, illetve tartalmi félreértelmezést tartalmaz. A titokvédelmi szabályokra hivatkozva közölte: az ügyet a Nemzetbiztonsági Bizottság előtt tudja ismertetni, és vállalná is ezt.\n\n• **A megfigyelés kezdete 2024. március 15. lehetett** A jelentés szerint Magyar Péterről az Andrássy úti politikai zászlóbontásától készültek napi jelentések, az Alkotmányvédelmi Hivatal felső vezetésének utasítására.\n\n• **A jelentést zárt ülésen tárgyalták** Az iratot az AH új vezetése rendelte meg a kormányváltást követően, és az Országgyűlés Nemzetbiztonsági Bizottsága zárt ülésen vitatta meg. A dokumentumot eredetileg 2055 végéig minősítették volna titkosnak; Tóth Péter nemzetbiztonsági főtanácsadó később feloldotta a minősítést, majd nyilvánosságra került.\n\n• **Magyar Péter saját politikai táboron belüli megfigyelésekről is beszélt** A miniszterelnök a 444-nek azt állította, hogy a Fidesz zsarolási céllal a saját embereit is megfigyeltette. Szerinte egyes védett személyek hozzájárulása nélkül gyűjthettek róluk adatokat, hogy az információkat később nyomásgyakorlásra használhassák.\n\n• **Latorcai Csaba és Havasi Bertalan is reagált** A KDNP-s képviselő szerint a teljes jelentés ismerete nélkül nem lehet megalapozottan értékelni az ügyet, és nem tartja önmagában kifogásolhatónak, ha egy ellenzéki politikus a szolgálatok látókörébe kerül. A Fidesz sajtófőnöke úgy fogalmazott, bizonyítás hiányában a jelentés állításait nem tekinti valósnak.\n\n• **A volt miniszter korábbi feleségének partneréről is szó esik** A jelentés szerint egy korábbi miniszter volt felesége lovasiskolájának vezetőjét, aki a nő párja volt, titkos kapcsolati jelöltként vizsgálták. A dokumentum külföldi titkosszolgálati kapcsolatra és pedofíliára vonatkozó felvetéseket említ, de a vizsgálat nem talált ezekre alátámasztást; a tényleges célt a politikus volt felesége kapcsolatának ellenőrzésében jelölte meg.",
-    "importance_score": 73.0,
+    "importance_score": 70.0,
     "top_rank": 28,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_13c1323c8a",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 5,
+    "sources": [
+      {
+        "source": "444.hu",
+        "title": "Robbanás volt egy szerbiai hadiipari gyárban, sok a sérült",
+        "link": "https://444.hu/2026/12/12/robbanas-volt-egy-szerbiai-hadiipari-gyarban-sok-a-serult?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+      },
+      {
+        "source": "Világgazdaság",
+        "title": "Brutális felvételek: hatalmas robbanások rázták meg a Belgrád melletti üzemet – sokan megsérültek, egy egész település kitelepítését rendelték el",
+        "link": "https://www.vg.hu/kozelet/2026/12/belgrad-robbanasok-uzem-szerbia-vegyipari-komplexum?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "Telex - Belföld",
+        "title": "Több robbanás történt egy Belgrádhoz közeli robbanóanyaggyárban, sokan megsérültek, ezreket evakuáltak",
+        "link": "https://telex.hu/kulfold/2026/12/12/szerbia-belgrad-robbanoanyaggyar-robbanas-serultek"
+      },
+      {
+        "source": "HVG - Világ",
+        "title": "Robbanások történtek egy Belgrádhoz közeli robbanóanyaggyárban, sok a sérült, lakóházak is megrongálódtak",
+        "link": "https://hvg.hu/vilag/20261212_robbanas-szerbia-robbanoanyaggyar-serult-kikoltoztetes"
+      },
+      {
+        "source": "Magyar Hang",
+        "title": "Hatalmas robbanások voltak egy Belgrádhoz közeli robbanóanyaggyárban, sokan megsérültek",
+        "link": "https://hang.hu/kulfold/hatalmas-robbanasok-voltak-egy-belgradhoz-kozeli-robbanoanyaggyarban-sokan-megserultek-194601"
+      }
+    ],
+    "published_at": 1797056624,
+    "title_hu": "Robbanás volt egy szerbiai hadiipari gyárban, sok a sérült",
+    "lead_hu": "A Belgrád közelében található gyár igazgatója szerint a robbanás abban az épületben történt, ahol a robbanóanyagokat szárítják. A hatóságok a tűz eloltásán és az újabb robbanások megakadályozásán dolg...",
+    "content_hu": "A Belgrád közelében található gyár igazgatója szerint a robbanás abban az épületben történt, ahol a robbanóanyagokat szárítják. A hatóságok a tűz eloltásán és az újabb robbanások megakadályozásán dolgoznak.",
+    "importance_score": 65.0,
+    "top_rank": 29,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3960,7 +4010,7 @@
     "lead_hu": "Négy személyautó karambolozott az M3-as Gödöllő környéki szakaszán, a Vásárosnamény felé vezető oldalon. A baleset miatt kialakult kocsisor nyolc kilométeresre nőtt, később azonban megindult a forgalom.",
     "content_hu": "• **Négy autó ütközött össze** az M3-as autópálya Gödöllő térségében, a Vásárosnamény felé vezető oldalon, a 35–36. kilométer közelében.\n\n• **A torlódás nyolc kilométeresre nőtt**, és a korábbi tájékoztatások szerint a menetidő akár fél órával is meghosszabbodhatott.\n\n• **A forgalom később megindult**, de a kocsisor lassan oszlott fel; az autósoknak továbbra is késéssel kellett számolniuk.\n\n• **Tűzoltók és mentők érkeztek a helyszínre**; a gödöllői tűzoltók a járművek áramtalanítását végezték.",
     "importance_score": 65.0,
-    "top_rank": 29,
+    "top_rank": 30,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4021,7 +4071,7 @@
     "lead_hu": "A kneszet 58 igen és 50 nem szavazattal támogatta Gadi Eisenkot kormányát, amely másfél hónapnyi egyeztetés után, a képviselők 48 százalékának támogatásával alakult meg. Az új miniszterelnök társadalmi egységet és az intézmények védelmét ígérte, Benjamin Netanjahu pedig a kabinet megbuktatására tett ígéretet.",
     "content_hu": "• **Bizalmi szavazás:** A kneszet 58 támogató és 50 ellenző vokssal erősítette meg Eisenkot kormányát; 11 képviselő tartózkodott. A beiktatáshoz elegendő volt, hogy az igenek száma meghaladja a nemekét.\n\n• **Kisebbségi kabinet:** A másfél hónapig tartó tárgyalások végén a parlamenti képviselők 48 százalékának támogatásával jött létre az új kormány.\n\n• **A kabinet összetétele:** A 25 tagú kormányban tíz nő kapott miniszteri posztot, míg az előző kabinetben öten voltak. A 66 éves Eisenkot marokkói származású, és ő az első izraeli kormányfő, akinek nem európai gyökerei vannak.\n\n• **Belső politikai célok:** Eisenkot a társadalmi megosztottság mérséklését, a nemzeti összetartozás erősítését, valamint a demokrácia, a független igazságszolgáltatás és a szabad sajtó megóvását jelölte meg. Az ellenzékkel való párbeszédre is késznek mutatkozott, és elítélte az izraeli arab állampolgárok elleni támadásokat.\n\n• **Biztonsági vizsgálat:** A miniszterelnök állami bizottság felállítását ígérte annak kivizsgálására, milyen biztonsági mulasztások előzték meg a Hamász 2023. október 7-i támadását.\n\n• **Katonai terhek:** Eisenkot szerint a hadsereg létszámának növelésére van szükség, a több fronton fenntartott, tartós készültség azonban nagy terhet ró a tartalékosokra.\n\n• **Gáza és a palesztin területek:** A kormányfő a Hamász uralmának megszüntetését politikai rendezéssel és a humanitárius segítség bővítésével is összekapcsolná, és ellenzi a palesztin lakosság tartós izraeli irányítását.\n\n• **Netanjahu távozása:** A korábbi miniszterelnök összesen több mint 15 évnyi kormányfői időszaka lezárult; legutóbbi kormányzati szakasza közel négy évig tartott. A parlamenti szavazás előtt keményen bírálta utódját, és azt ígérte, hogy naponta dolgozik majd az új kabinet megbuktatásán.",
     "importance_score": 65.0,
-    "top_rank": 30,
+    "top_rank": 31,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4082,7 +4132,7 @@
     "lead_hu": "A titkosszolgálatok 2022 és 2026 közötti működését vizsgáló jelentés egy lovasiskolai vezető ellenőrzését is említi, akivel kapcsolatban pedofíliagyanú is felmerült. Rogán Antal a 444-nek azt mondta, hogy családi környezetében felmerült gyanúról tájékoztatta a szolgálatokat, amelyek a személyes védelmét biztosították.",
     "content_hu": "• **A jelentés egy lovasiskolai vezető ellenőrzését is ismerteti** A december 10-én közzétett dokumentum egy volt miniszter korábbi feleségének lovasiskolájában dolgozó vezetőről ír; a jelentés szerint az illetőt többek között pedofíliagyanúra hivatkozva is vizsgálták.\n\n• **Rogán Antal szerint ő jelezte a családját érintő gyanút** A 444-nek azt mondta, hogy a közvetlen környezetével vagy rokonaival kapcsolatos gyanús esetekről tájékoztatta a szolgálatokat, mert azok a személyes védelméről is gondoskodtak.\n\n• **A jelentés Rogánhoz köti az érintett korábbi minisztert** A beszámoló szerint Rogán Antal az Orbán-kormányok utolsó négy évében a titkosszolgálatok felügyeletéért is felelt. Rogán vitatta azt az értelmezést, hogy személyes utasítására vizsgálták volna az érintett férfit.\n\n• **Magyar Péter korábban a szolgálatok átvilágítását sürgette** A politikus a titkos megfigyelések engedélyezési szabályainak módosítását és a nemzetbiztonsági szervek ellenőrzését is szorgalmazta. Állítása szerint őt, a Tiszát és családtagjait is megfigyelték; a jelentés titkos részeiről nem közölt további részleteket.\n\n• **A felelősség tisztázását a nyomozóktól várja** Magyar Péter 2024 márciusától készülő, róla és környezetéről szóló napi jelentésekről beszélt, és Farkas Örs, valamint Bíró Marcell nevét is megemlítette. Azt, hogy kik rendelték meg, illetve kik olvasták a jelentéseket, szerinte vizsgálatnak kell feltárnia.",
     "importance_score": 60.0,
-    "top_rank": 31,
+    "top_rank": 32,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4144,7 +4194,7 @@
     "lead_hu": "81 éves korában meghalt Don McLean amerikai folkénekes és dalszerző. Az 1971-ben megjelent American Pie tette világszerte ismertté; halálát szívbetegségének szövődményei okozták.",
     "content_hu": "• **Halálhír** Don McLean egy kaliforniai kórházban hunyt el, haláláról hivatalos felületein számoltak be.\n\n• **American Pie** A közel nyolcperces dalt McLean 24 évesen írta. A mű az 1959-es repülőgép-szerencsétlenségre utal, amelyben Buddy Holly, Ritchie Valens és J. P. Richardson vesztette életét.\n\n• **Listasiker** Az American Pie 1972-ben az amerikai slágerlista első helyére került, a brit rangsorban pedig a második pozíciót érte el.\n\n• **További munkák** McLean ismert dalai közé tartozik a Vincent, valamint Roy Orbison Crying című számának feldolgozása. 2004-ben bekerült a Dalszerzők Hírességek Csarnokába.",
     "importance_score": 60.0,
-    "top_rank": 32,
+    "top_rank": 33,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4201,7 +4251,7 @@
     "lead_hu": "Magyar Péter szerint 2030-ra elkészülhet a Budai Centrumkórház, miközben több százmilliárd forinttal fejlesztenék az egészségügyet és átalakítanák a betegellátást. A bejelentések között az alapellátás megújítása, az online gyógyszerrendelés lehetősége és a kórházi működést érintő további intézkedések is szerepeltek.",
     "content_hu": "• **A Budai Centrumkórház határideje** Magyar Péter azt közölte, hogy az intézmény 2030-ra készülhet el; a beruházás helyszínéről egyelőre nem született döntés.\n\n• **Az egészségügyi rendszer átalakítása** A tervek szerint jelentősen átszervezik a betegellátást, fejlesztik az alapellátást, és több százmilliárd forintot fordítanak az egészségügyre.\n\n• **További fejlesztési célpontok** Hegedűs Zsolt kiemelt intézményként említette a Semmelweis Egyetem Korányi-tömbjét és a Honvédkórházat. Vidéken Miskolc, Győr, Székesfehérvár, Szeged, Pécs és Debrecen szerepel a fejlesztési célpontok között. A konkrét elképzelések bemutatása három-hat hónapon belül várható.\n\n• **Lehetséges online gyógyszerrendelés** A bejelentés szerint márciustól vényköteles gyógyszereket is lehetne interneten rendelni.\n\n• **Szűrések és kórházi intézkedések** A bejelentett témák között szerepeltek a szűrővizsgálatok, az általános kórházigazgatói választás, valamint a belgyógyászati osztályok válságára adott válasz is; ezek részleteiről a források nem közöltek információt.\n\n• **További kórházi vállalások** A kórházi étkeztetés fejlesztésére 10 milliárd forintot szánnának, a fűtő-hűtő rendszerek korszerűsítésére pedig 2027-ben 12,5 milliárd forintot terveznek fordítani. Az egészségügyi fejlesztésekhez a következő hétéves uniós költségvetés Magyarországnak jutó, 30–35 milliárd eurós keretéből is forrásokat kívánnak szerezni.",
     "importance_score": 55.0,
-    "top_rank": 33,
+    "top_rank": 34,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4257,7 +4307,7 @@
     "lead_hu": "Vlagyimir Putyin december 10-én egy több mint négyórás televíziós kérdezz-felelek végén próbált felidézni egy sort az orosz himnuszból. Mintegy tíz másodpercig hallgatott, majd pontatlanul folytatta; a műsorban a gazdaság és az ország katonai ereje is szóba került.",
     "content_hu": "• **A rendezvény hagyománya** Az újságírók és a lakosság kérdéseire épülő műsort 2001 óta csaknem minden évben megtartják; 2022-ben, az Ukrajna elleni teljes körű invázió kezdetének évében elmaradt.\n\n• **Több mint hárommillió beküldött kérdés** Az idei adásra ennyi megválaszolandó kérdés érkezett, a közvetítést pedig az orosz televíziók jelentős része és a rádió is sugározta.\n\n• **A gazdaság került előtérbe** A több mint négyórás beszélgetésben Putyin főként az orosz gazdaság helyzetéről beszélt; a háború kevesebb figyelmet kapott, miközben a katonai erő hangsúlyos téma volt.\n\n• **A himnusz felidézése nem sikerült pontosan** Az adás végi kérdés arra vonatkozott, mit tehet Oroszország az ukrajnai háború mielőbbi megnyeréséért. Putyin a választási részvételt és az összefogást említette, majd a himnuszra utalt, ám mintegy tíz másodpercre elhallgatott, és később sem pontosan idézte a szöveget.\n\n• **A hallgatás találgatásokat váltott ki** A jelenet után ismét felmerültek az elnök egészségi állapotáról szóló híresztelések. A Kreml korábban cáfolta ezeket, és a sajtóban megjelent betegségekről szóló állítások továbbra sem tekinthetők megerősített információnak.\n\n• **Korábbi pontatlan idézet** Októberben, egy tanárokkal tartott találkozón Putyin Fjodor Tyutcsev egyik verséből idézett tévesen.",
     "importance_score": 50.0,
-    "top_rank": 34,
+    "top_rank": 35,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4314,7 +4364,7 @@
     "lead_hu": "A parlamenti vizsgálóbizottság elé egy 2016 őszén írt e-mail-folyam került, amely a bicskei gyermekotthonban 2011–2012-ben történt tanúbefolyásolásra és eltussolásra figyelmeztetett. A testület Czibere Károlyt és Kunstár Bélát is meghallgatja; utóbbi beidézését Novák Előd büntetés-végrehajtási intézménybe javasolta.",
     "content_hu": "• **Új dokumentumok:** A bizottság zárt ülésén egy önként jelentkező, korábbi gyermekotthoni munkatárs átadott egy 2016 őszén keletkezett e-mail-folyamot.\n\n• **A levelek címzettjei:** Az üzeneteket Balog Zoltán akkori miniszternek, Czibere Károly államtitkárnak és Nyitrai Imre helyettes államtitkárnak küldték.\n\n• **A levelek témája:** Az írók a 2011–2012-es tanúbefolyásolásról és az ügy eltussolásáról írtak, és arra kérték a címzetteket, hogy akadályozzák meg az ilyen események megismétlődését.\n\n• **További meghallgatások:** A testület beidézi Czibere Károlyt, valamint meghallgatja Kunstár Bélát, a bicskei gyermekbántalmazási ügy másodrendű vádlottjaként elítélt volt nevelőt.\n\n• **Novák Előd javaslata:** A bizottság alelnöke Kunstár meghallgatását büntetés-végrehajtási intézményben tartaná, hogy feltárják politikai kapcsolatait és vádalkuját, illetve megóvják az Országház méltóságát.\n\n• **A vizsgálóbizottság megalakulása:** A testület 2026. szeptember 2-án tartotta alakuló ülését.",
     "importance_score": 50.0,
-    "top_rank": 35,
+    "top_rank": 36,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4370,7 +4420,7 @@
     "lead_hu": "A székesfehérvári közgyűlés elfogadta a Fehérvár FC Kft. értékesítéséről szóló pályázat eredményét. Márkus Zsolt 322 millió forintot fizethet a klubot működtető társaságért, a tulajdonosváltás a szerződés aláírása és a vételár kifizetése után, várhatóan 2027 elején történhet meg.",
     "content_hu": "• **A közgyűlés döntése** Székesfehérvár közgyűlése eredményesnek nyilvánította a Fehérvár FC Kft. eladására kiírt pályázatot, és támogatásáról biztosította a vevőjelöltet.\n\n• **A vételár** Márkus Zsolt 322 millió forintot ajánlott a társaságért; ez megegyezik a független szakértő által meghatározott minimális árral.\n\n• **A következő lépések** A szerződés aláírását követően öt napon belül kell megfizetni a vételárat. A tulajdon átruházása a feltételek teljesülése esetén várhatóan 2027 elején zárulhat le.\n\n• **Az új vezető** Márkus Zsolt a szerződéskötés után a klub ügyvezetői feladatait is elláthatja. A polgármester a szurkolók és a vállalkozók támogatását kérte az új tulajdonos számára.",
     "importance_score": 50.0,
-    "top_rank": 36,
+    "top_rank": 37,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4426,7 +4476,7 @@
     "lead_hu": "Feloldják a szociális intézmények férőhelyzárlatát, így országosan 300 hely válik elérhetővé. A kapacitásból 57 Budapest és Pest vármegye területén nyílik meg; a helyeket elsősorban kórházban fekvő, ágyhoz kötött betegek elhelyezésére szánják.",
     "content_hu": "• **Péntektől újra fogadhatnak lakókat az érintett intézmények:** a zárlat feloldásával országosan 300 szociális férőhely válik elérhetővé, ebből 57 Budapesten és Pest vármegyében.\n\n• **A férőhelyeket kórházban fekvő, ágyhoz kötött betegek kaphatják meg:** ők eddig a szociális intézményekben érvényes korlátozás miatt nem tudtak átköltözni.\n\n• **Az elhelyezéshez kérelmet kell benyújtani:** az eljárást a betegek hozzátartozói kezdeményezhetik, a várólisták felülvizsgálatakor pedig a már beadott és az új kérelmeket is figyelembe veszik.\n\n• **A felvételi korlátozások hátterében kapacitásgondok álltak:** októberben tíz megye 26 telephelyén volt zárlat, többek között a szükséges szakemberek hiánya miatt.",
     "importance_score": 50.0,
-    "top_rank": 37,
+    "top_rank": 38,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4477,41 +4527,6 @@
     "lead_hu": "Orbán Viktor péntek este jelentette be Gyürk András, a Fidesz európai parlamenti képviselőjének halálát. Kormánypárti és ellenzéki politikusok, valamint közéleti szereplők is részvétüket fejezték ki, és felidézték a politikus közösségi, illetve kampányszervezői munkáját.",
     "content_hu": "• **A halálhír bejelentése** Orbán Viktor péntek este közölte, hogy elhunyt Gyürk András, a Fidesz európai parlamenti képviselője; a politikus 54 éves volt.\n\n• **Részvétnyilvánítások** Magyar Péter a családnak fejezte ki együttérzését, Gál Kinga pedig közeli barátjaként és tanácsadójaként emlékezett Gyürkre.\n\n• **Politikai és közösségi munka** Deutsch Tamás négy évtizedes barátságukról és közös tevékenységükről írt. Rétvári Bence Gyürk kampányokban végzett munkáját, valamint a Fidelitas, a Tranzit és az Ifjúsági Kereszténydemokrata Szövetség építésében vállalt szerepét emelte ki.\n\n• **Közéleti reakciók** Bohár Dániel és Velkovics Vilmos is megemlékezett a politikusról.",
     "importance_score": 48.0,
-    "top_rank": 38,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_13c1323c8a",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "",
-    "is_synthesized": false,
-    "sources_count": 3,
-    "sources": [
-      {
-        "source": "444.hu",
-        "title": "Robbanás volt egy szerbiai hadiipari gyárban, sok a sérült",
-        "link": "https://444.hu/2026/12/12/robbanas-volt-egy-szerbiai-hadiipari-gyarban-sok-a-serult?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-      },
-      {
-        "source": "Világgazdaság",
-        "title": "Brutális felvételek: hatalmas robbanások rázták meg a Belgrád melletti üzemet – sokan megsérültek, egy egész település kitelepítését rendelték el",
-        "link": "https://www.vg.hu/kozelet/2026/12/belgrad-robbanasok-uzem-szerbia-vegyipari-komplexum?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "Telex - Belföld",
-        "title": "Több robbanás történt egy Belgrádhoz közeli robbanóanyaggyárban, sokan megsérültek, ezreket evakuáltak",
-        "link": "https://telex.hu/kulfold/2026/12/12/szerbia-belgrad-robbanoanyaggyar-robbanas-serultek"
-      }
-    ],
-    "published_at": 1797056624,
-    "title_hu": "Robbanás volt egy szerbiai hadiipari gyárban, sok a sérült",
-    "lead_hu": "A Belgrád közelében található gyár igazgatója szerint a robbanás abban az épületben történt, ahol a robbanóanyagokat szárítják. A hatóságok a tűz eloltásán és az újabb robbanások megakadályozásán dolg...",
-    "content_hu": "A Belgrád közelében található gyár igazgatója szerint a robbanás abban az épületben történt, ahol a robbanóanyagokat szárítják. A hatóságok a tűz eloltásán és az újabb robbanások megakadályozásán dolgoznak.",
-    "importance_score": 45.0,
     "top_rank": 39,
     "is_top_hero": false,
     "is_top_list": true
@@ -8605,6 +8620,81 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_e8b79eb34a",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.magyarnemzet.hu/2026/12/13GTMcr_BDEEvTvyf9O-53m4j9F82cT3PoskmsmwY24/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTIvMDEvNzc1YWY5MTU4NmE0YmY0MjQyNzA1NTM1MDFiYjljN2JmODQ3NWJlZDA0ZWM3Y2FkOTYwNmFlMDljOWYzZWI3Mw.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Magyar Nemzet",
+        "title": "Dubajban nem lesz rongyrázó FIFA-gála, meghátrált Gianni Infantino",
+        "link": "https://magyarnemzet.hu/sport/2026/12/fifa-dijatado-gala-elmarad-dubaj?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797062020,
+    "title_hu": "Dubajban nem lesz rongyrázó FIFA-gála, meghátrált Gianni Infantino",
+    "lead_hu": "A Nemzetközi Labdarúgó Szövetség homályos indokokkal mondta le a tervezett gálaestet....",
+    "content_hu": "A Nemzetközi Labdarúgó Szövetség homályos indokokkal mondta le a tervezett gálaestet.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_1b231d5806",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.hirtv.hu/2026/12/UsyacKHflL7oVq0IILTzgYAjmk29znFSiQPOqNgwN_8/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1oaXJ0di9pbWFnZXMvMjAyNi8xMi8xMi9iOTRjNTUyMjFmMzYzYmQwM2UwZmQ0MWY5OWE5MzAwZDE0YTViOGZjYTdkZDJlNjFkY2I4NWM5ODE1OGJlZjU5.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Hír TV",
+        "title": "Professzionálisan felépített lejárató akcióról beszélt Lánczi Tamás",
+        "link": "https://hirtv.origo.hu/ahirtvhirei/2026/12/professzionalisan-felepitett-lejarato-akciorol-beszelt-lanczi-tamas"
+      }
+    ],
+    "published_at": 1797062013,
+    "title_hu": "Professzionálisan felépített lejárató akcióról beszélt Lánczi Tamás",
+    "lead_hu": "A Szuverenitásvédelmi Hivatal korábbi vezetője elmondta, hogy már 2025-ben észlelték egy ilyen ügy előkészítését....",
+    "content_hu": "A Szuverenitásvédelmi Hivatal korábbi vezetője elmondta, hogy már 2025-ben észlelték egy ilyen ügy előkészítését.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_a567c738e0",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/ef3c53d5-1758-4f46-8e29-61ca0b477932.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "HVG - Gazdaság",
+        "title": "A Wizz Air és a Ryanair utasainak adatait is megpróbálták ellopni",
+        "link": "https://hvg.hu/gazdasag/20261212_wizz-air-ryanair-repulo-adatvedelem-tamadas-adathalasz"
+      }
+    ],
+    "published_at": 1797061919,
+    "title_hu": "A Wizz Air és a Ryanair utasainak adatait is megpróbálták ellopni",
+    "lead_hu": "Több százezer utas fiókjához próbáltak hozzáférni. A Ryanair és a Wizz Air jelezte, hogy bankkártyaadatok nem kerültek illetéktelen kezekbe, a Jet2-től viszont 23 utasnak a tranzakciókkal kapcsolatos ...",
+    "content_hu": "Több százezer utas fiókjához próbáltak hozzáférni. A Ryanair és a Wizz Air jelezte, hogy bankkártyaadatok nem kerültek illetéktelen kezekbe, a Jet2-től viszont 23 utasnak a tranzakciókkal kapcsolatos információ is kikerültek.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_0037585620",
     "tags": [
       "bulvar"
@@ -8649,6 +8739,31 @@
     "title_hu": "Adatok szivárogtak ki a légitársaságoktól: magyarok is lehetnek a kibertámadás érintettjei között",
     "lead_hu": "Félmilliónál is több utas adatait szerezhették meg a hackertámadásban....",
     "content_hu": "Félmilliónál is több utas adatait szerezhették meg a hackertámadásban.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_52acc2e5eb",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.heol.hu/2026/12/xp6_bASIFwOuPlbxoc8OMBBp55QsQ2oeuEnvT7c1c6o/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1oZW9sL2ltYWdlcy8yMDI2LzEyLzEyLzI1MjVkODZlMWMyNzZlZmE2ZTI3Nzc3OWQxZTc4OWEzNDIwMWJiODI1YmI2NTFjOTQxNTE3NzYxNGU4M2NhYWM.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "HEOL (Heves)",
+        "title": "Aranyoklevél és év edzője díj az Egri Futó és Triatlon Klubnak",
+        "link": "https://www.heol.hu/helyi-sport/2026/12/egri-futo-es-triatlon-klub-aranyoklevel-ev-edzoje-dij?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797061309,
+    "title_hu": "Aranyoklevél és év edzője díj az Egri Futó és Triatlon Klubnak",
+    "lead_hu": "Előttünk alig akad olyan kis egyesület, mint a miénk, így különösen értékes ez a csapathelyezés....",
+    "content_hu": "Előttünk alig akad olyan kis egyesület, mint a miénk, így különösen értékes ez a csapathelyezés.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -8830,6 +8945,31 @@
     "is_top_list": false
   },
   {
+    "group_id": "group_e4990f45e1",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.heol.hu/2026/12/SUMzat2W5rvjoxRF-8yUSGXpFurC25YocImNQaFOz48/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1oZW9sL2ltYWdlcy8yMDI2LzEyLzA5L2I5NWY0YWEyMDg5NWQxNGRiZTdiN2EwNzY2NjM4NDAwZDk2YTMwMzU2OWQxYThjYTE4Y2RlMzA1M2Q3MTUyOTg.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "HEOL (Heves)",
+        "title": "Sztárfellépővel és tűzijátékkal búcsúztatja az évet Eger: mutatjuk a Dobó téri szilveszter programját!",
+        "link": "https://www.heol.hu/helyi-kozelet/2026/12/szilveszter-programok?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797060409,
+    "title_hu": "Sztárfellépővel és tűzijátékkal búcsúztatja az évet Eger: mutatjuk a Dobó téri szilveszter programját!",
+    "lead_hu": "Nyilvánosságra hozták az idei egri szilveszteri programot....",
+    "content_hu": "Nyilvánosságra hozták az idei egri szilveszteri programot.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_c298536cdf",
     "tags": [
       "altalanos"
@@ -8924,6 +9064,31 @@
     "title_hu": "Állami intézetek tiltakoznak, amiért a legionáriusokat méltató AUR-os szenátor került a kulturális bizottság élére",
     "lead_hu": "Az antiszemita kijelentéseiről és a legionáriusok méltatásáról ismert Sorin Lavric a szociáldemokraták támogatásával kapta meg a szenátus kulturális bizottságának vezetését....",
     "content_hu": "Az antiszemita kijelentéseiről és a legionáriusok méltatásáról ismert Sorin Lavric a szociáldemokraták támogatásával kapta meg a szenátus kulturális bizottságának vezetését.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_33c3cffb4a",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.nool.hu/2026/12/dqeDjN6agWEPK3IG_ZLOEI3d4KnKCh_E94C-Yhei-z0/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1ub29sL2ltYWdlcy8yMDI2LzEyLzExLzAxNDk5YWFhNDIwZTZkM2JmZDFjNTIxZDA3OGVkYTZiZjE4OTQzZmFmZTM4MmY3NzdkYzgyMzFkZTM2Y2Y2ZGU.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "NOOL (Nógrád)",
+        "title": "Poénokból nem volt hiány: Kiss Ádám meghódította a salgótarjáni közönséget – fotók",
+        "link": "https://www.nool.hu/helyi-kozelet/2026/12/kiss-adam-dumaszinhaz-poenok-humor-salgotarjan?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797060134,
+    "title_hu": "Poénokból nem volt hiány: Kiss Ádám meghódította a salgótarjáni közönséget – fotók",
+    "lead_hu": "Kiss Ádám poénjai nevettették meg a salgótarjáni közönséget....",
+    "content_hu": "Kiss Ádám poénjai nevettették meg a salgótarjáni közönséget.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -30874,131 +31039,6 @@
     "title_hu": "A zalai olajipar ’56-ja: ismét megszólalt a filmrendező",
     "lead_hu": "Az elmúlt hetekben vita bontakozott ki lapunk hasábjain.",
     "content_hu": "Az elmúlt hetekben vita bontakozott ki lapunk hasábjain.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_9ef30a8ac0",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "image": "",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Portfolio - Gazdaság",
-        "title": "Felpattant az építőipar",
-        "link": "https://www.portfolio.hu/gazdasag/20261211/felpattant-az-epitoipar-882992"
-      }
-    ],
-    "published_at": 1796975820,
-    "title_hu": "Felpattant az építőipar",
-    "lead_hu": "2026 októberében az építőipari termelés volumene a nyers adatok alapján 3, munkanap-tényezővel kiigazítva 5,0%-kal meghaladta az egy évvel korábbit - írja a KSH. Az építményfőcsoportok közül az épület…",
-    "content_hu": "2026 októberében az építőipari termelés volumene a nyers adatok alapján 3, munkanap-tényezővel kiigazítva 5,0%-kal meghaladta az egy évvel korábbit - írja a KSH. Az építményfőcsoportok közül az épületek építésének termelése 3,2%-kal kisebb, az egyéb építményeké 13,0%-kal nagyobb volt. A szezonálisan és munkanaphatással kiigazított indexek alapján az építőipar termelése 9,0%-kal felülmúlta az előző havit.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_f44a0fbf98",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.nool.hu/2026/12/ypr-SnnrMZA0E402Xku8XzHAvUHrzDQYRVSIiilqem8/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1ub29sL2ltYWdlcy8yMDI2LzEyLzEwLzc2ODQ3MDk2MjNhMGU0ODI2MzJiYWM0Nzk1OWM4MmNlYjdhN2MxODBjNTc5ZGVjZDZhNjQ2MWI5MDlmNWE2MmE.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "NOOL (Nógrád)",
-        "title": "Pályaválasztás: egymást érték az egyetemek a salgótarjáni gimnázium aulájában – fotók, videó",
-        "link": "https://www.nool.hu/helyi-kozelet/2026/12/palyavalasztas-diak-palyaorientacios-nap-salgotarjan?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1796975705,
-    "title_hu": "Pályaválasztás: egymást érték az egyetemek a salgótarjáni gimnázium aulájában – fotók, videó",
-    "lead_hu": "A pályaválasztás körül forgott a salgótarjáni diákok napja, 11 egyetem csábította őket képzésekkel.",
-    "content_hu": "A pályaválasztás körül forgott a salgótarjáni diákok napja, 11 egyetem csábította őket képzésekkel.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_e51cbeb0a2",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "image": "https://cdn.vg.hu/2026/12/eOlrmiX7Dnubxan8YzHvzPhxvJMtp8uQUhnJw0DHl8c/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC12aWxhZ2dhemRhc2FnL2ltYWdlcy8yMDI2LzEyLzExLzM4NTRiZDQzMzM4ZGUxYjJiMThiNDY4ZTUwZjczNmU0M2I0YzgyMmZlMzk3YjdhZmU4MzM2ZmJhM2EzNDQ4YWE.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Világgazdaság",
-        "title": "Felső határ a csillagos ég: újabb markáns céláremelés érkezett a Richterre",
-        "link": "https://www.vg.hu/penz-es-tokepiac/2026/12/richter-felso-hatar-a-csillagos-eg-markans-celaremeles?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1796975591,
-    "title_hu": "Felső határ a csillagos ég: újabb markáns céláremelés érkezett a Richterre",
-    "lead_hu": "Közel 10 százalékkal látja értékesebbnek a magyar gyógyszergyártót a francia-német brókercég.",
-    "content_hu": "Közel 10 százalékkal látja értékesebbnek a magyar gyógyszergyártót a francia-német brókercég.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_0085bbdcde",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "image": "https://cdn.baon.hu/2026/12/_3WcT__hjPD12jNkg8pPddnqVvFbZqC4xaGP8JGuO-c/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1iYW9uL2ltYWdlcy8yMDI2LzEyLzExL2E0NWVjYzQ3ZWUwNmM4NjQ5MTY0ZDFmNTZiMzRiMDg4NmNkNDQ2ZWY3ODBjOTkzMzM5MDU0YWIzNzAxYzRkZmE.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "BAON (Bács-Kiskun)",
-        "title": "Újabb nagy fogás a kecskeméti piacon: több millió forint értékű illegális áru került elő + fotók, videó",
-        "link": "https://www.baon.hu/helyi-kek-hirek/2026/12/tiltott-vape-nav-kecskemeti-piac?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1796975589,
-    "title_hu": "Újabb nagy fogás a kecskeméti piacon: több millió forint értékű illegális áru került elő + fotók, videó",
-    "lead_hu": "Nem mindennapi árukészlet várta a pénzügyőröket.",
-    "content_hu": "Nem mindennapi árukészlet várta a pénzügyőröket.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_c49f4ebe35",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2247229128-arany-nemesfem-befektetes-vagyon-penzugy-nyersanyag-megtakaritas-tokep-858920.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Portfolio - Befektetés",
-        "title": "2013 óta nem volt ilyen rossz éve az aranynak",
-        "link": "https://www.portfolio.hu/befektetes/20261211/2013-ota-nem-volt-ilyen-rossz-eve-az-aranynak-882982"
-      }
-    ],
-    "published_at": 1796975460,
-    "title_hu": "2013 óta nem volt ilyen rossz éve az aranynak",
-    "lead_hu": "Több mint egy évtizede nem zárt olyan gyenge évet az arany, mint az ideit, az év eleje óta tartó meredek árfolyamesés azonban lassan a végéhez közeledhet. Bár az erős dollár és a magas kamatok miatt a…",
-    "content_hu": "Több mint egy évtizede nem zárt olyan gyenge évet az arany, mint az ideit, az év eleje óta tartó meredek árfolyamesés azonban lassan a végéhez közeledhet. Bár az erős dollár és a magas kamatok miatt a nemesfém értéke jelentősen visszaesett a januári csúcsához képest, a múltbeli piaci trendek és a távol-keleti befektetők élénk kereslete határt szabhat a további zuhanásnak, sőt, jövőre ismét komoly drágulás jöhet - írta a CNBC.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
