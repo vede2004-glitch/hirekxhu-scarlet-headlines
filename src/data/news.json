@@ -2626,7 +2626,7 @@
     "title_hu": "Újabb légitársaság került adatvédelmi incidens célkeresztjébe",
     "lead_hu": "A LOT egy külső szolgáltatóján keresztül elszenvedett támadásról számolt be, amelyben adatok egy részét letöltötték. A korábban érintett Ryanair, Wizz Air és Jet2 ügyében is új részletek jelentek meg, köztük a Wizz Air hatósági bejelentése.",
     "content_hu": "• **A LOT elleni támadás** A lengyel légitársaság anyavállalata, a PGL szombaton közölte, hogy illetéktelenek adatokat szereztek meg a vállalat egy részéből. A behatolás az utaspanaszokat kezelő külső szolgáltatón keresztül történt, a támadók pedig letöltöttek bizonyos adatokat, mielőtt a hozzáférést letiltották.\n\n• **Vizsgálják a LOT-nál érintett adatokat** A lengyel kiberbiztonsági szervek és a vállalat szakértői közösen vizsgálják az esetet, és az informatikai védelem megerősítésén dolgoznak. A PAP szerint a LOT elleni támadás nem függ össze a Ryanair, a Wizz Air és a Jet2 incidenseivel.\n\n• **A Wizz Air értesítette a hatóságokat** A légitársaság december 10-én jogosulatlan hozzáférést észlelt egyes fiókokhoz kapcsolódó e-mail-címeknél, és az esetről a Nemzeti Adatvédelmi és Információszabadság Hatóságot is tájékoztatta. A korábbi közlés jelszó-hasheket is említett, a cég ugyanakkor azt jelezte, hogy magukhoz a jelszavakhoz és a bankkártyaadatokhoz nem fértek hozzá illetéktelenek.\n\n• **Wizz Air: jelszócsere és fokozott figyelem** A vállalat arra kérte ügyfeleit, hogy módosítsák fiókjuk jelszavát. A légitársaság szerint az eset után adathalász megkeresések, illetve fiókba történő illetéktelen belépési kísérletek kockázatával is számolni kell.\n\n• **A Ryanair és a Jet2 érintett ügyfelei** A Ryanairnél mintegy 500 ezer utas személyes adatai kerülhettek illetéktelenekhez az APEXX külső fizetési szolgáltató incidense miatt, fizetési adatok azonban nem voltak érintettek. A Jet2 esetében körülbelül 75 ezer ügyfél adatai kerültek veszélybe, és 23 utas fizetési adataihoz is hozzáférhettek.",
-    "importance_score": 83.0,
+    "importance_score": 78.0,
     "top_rank": 16,
     "is_top_hero": false,
     "is_top_list": true
@@ -2830,63 +2830,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_d02e3539a8",
-    "tags": [
-      "hanko-balazs",
-      "varga-bajusz-veronika",
-      "nka-ugy",
-      "tuntetes"
-    ],
-    "fingerprint": "852ee0a8d874a84c9af3b3c5c1119486",
-    "synth_links": [
-      "https://hirtv.origo.hu/ahirtvhirei/2026/12/demonstraciot-tartottak-hanko-balazs-es-varga-bajusz-veronika-szabadon-engedeseert",
-      "https://index.hu/belfold/2026/12/12/varga-bajusz-veronika-kiskunhalas-borton-demonstracio-szabadon-bocsatas/",
-      "https://telex.hu/belfold/2026/12/12/varga-bajusz-veronika-hanko-balazs-demonstracio-kiskunhalas-budapest",
-      "https://www.vadhajtasok.hu/2026/12/12/a-legfobb-ugyeszseg-epulete-elott-tuntetnek-varga-bajusz-veronikaert-es-hanko-balazsert",
-      "https://www.vg.hu/kozelet/2026/12/tuntetes-budapest-varga-bajusz-allamtitkar-politikai-foglyok?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-    ],
-    "category": "Politika",
-    "image": "https://vadhajtasok.b-cdn.net/photos/shares/20261212-15d822be90fc.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 5,
-    "sources": [
-      {
-        "source": "Hír TV",
-        "title": "Demonstrációt tartottak Hankó Balázs és Varga-Bajusz Veronika szabadon engedéséért",
-        "link": "https://hirtv.origo.hu/ahirtvhirei/2026/12/demonstraciot-tartottak-hanko-balazs-es-varga-bajusz-veronika-szabadon-engedeseert"
-      },
-      {
-        "source": "Telex - Belföld",
-        "title": "Szabadságot Veronikának – hirdették az NKA-ügyben letartóztatottakért tartott szimpátiatüntetésén",
-        "link": "https://telex.hu/belfold/2026/12/12/varga-bajusz-veronika-hanko-balazs-demonstracio-kiskunhalas-budapest"
-      },
-      {
-        "source": "Világgazdaság",
-        "title": "Tüntetés Budapesten: jókora tömeg követeli Hankó Balázs és a volt államtitkár szabadon bocsátását – „Szabadságot a politikai foglyoknak!”",
-        "link": "https://www.vg.hu/kozelet/2026/12/tuntetes-budapest-varga-bajusz-allamtitkar-politikai-foglyok?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "Vadhajtások",
-        "title": "A Legfőbb Ügyészség épülete előtt tüntetnek Varga-Bajusz Veronikáért és Hankó Balázsért",
-        "link": "https://www.vadhajtasok.hu/2026/12/12/a-legfobb-ugyeszseg-epulete-elott-tuntetnek-varga-bajusz-veronikaert-es-hanko-balazsert"
-      },
-      {
-        "source": "Index - Címlap",
-        "title": "„Azonnal haza Varga-Bajusz Veronikát” – a kiskunhalasi börtön előtt demonstráltak a volt államtitkár szabadulásáért",
-        "link": "https://index.hu/belfold/2026/12/12/varga-bajusz-veronika-kiskunhalas-borton-demonstracio-szabadon-bocsatas/"
-      }
-    ],
-    "published_at": 1797102509,
-    "title_hu": "Tüntetést tartottak Hankó Balázs és Varga-Bajusz Veronika szabadon engedéséért",
-    "lead_hu": "Szombaton demonstrációt rendeztek a budapesti Markó utcában Hankó Balázs és Varga-Bajusz Veronika szabadon bocsátását követelve. A felszólalók a tisztességes eljárás és a szabadlábon való védekezés fontosságát hangsúlyozták.",
-    "content_hu": "• **A demonstráció helyszíne és célja** A résztvevők a Legfőbb Ügyészség Markó utcai épülete előtt gyűltek össze, hogy kiálljanak a Nemzeti Kulturális Alap támogatási ügye miatt letartóztatott két korábbi kormányzati tisztségviselő mellett.\n\n• **A felszólalók üzenete** A rendezvényen a tisztességes eljáráshoz, a védekezéshez és az emberi méltósághoz való jogot emelték ki; többen a fogva tartás indokoltságát is vitatták.\n\n• **Hankó Balázs családjának levele** A volt miniszter felesége felolvasta férje üzenetét, amelyben Hankó arról írt, hogy szeretné tisztázni a saját és korábbi munkatársai nevét, és kifogásolta, hogy nem térhet haza a családjához.\n\n• **Az eljárás jogi státusza** Hankó Balázs és Varga-Bajusz Veronika ügyében a közölt beszámolók szerint nem született jogerős bírósági döntés a bűnösségükről.",
-    "importance_score": 65.0,
-    "top_rank": 20,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_e0adab5d45",
     "tags": [
       "ethel-caterham",
@@ -2944,7 +2887,7 @@
     "lead_hu": "Ethel Caterham 117 évesen, 111 napos korában hunyt el egy surrey-i idősek otthonában. Halálával az amerikai Naomi Whitehead örökölte meg a világ legidősebb igazoltan élő emberének címét.",
     "content_hu": "• **Halálhír és utódja** Caterham csütörtökön, álmában halt meg Surrey-ben. A címet Naomi Whitehead vette át, aki a bejelentés idején 116 éves és 77 napos volt.\n\n• **Rekordok** Caterham volt az Egyesült Királyság történetének legidősebb lakója, és a valaha igazoltan élt emberek között a tizedik helyet foglalta el. Ő volt az utolsó életben lévő ember, aki az 1900-as években született.\n\n• **Születése és családja** 1909-ben látta meg a napvilágot Shipton Bellingerben, nyolc testvér közül a második legfiatalabbként. 2025. augusztus 21-én ünnepelte a 117. születésnapját.\n\n• **Életútja** 1927-ben Indiába utazott, ahol egy katonacsalád gyermekeire vigyázott. Férjével, Normannel Salisburyben, Gibraltáron és Hongkongban is élt; Hongkongban óvodát alapított, és ott nevelte fel két lányukat.\n\n• **Mindennapjai idős korában** Caterham 97 éves koráig vezetett, százéves kora után is bridzsezett, és 2024-ben kezet fogott III. Károllyal. A két világháborút is túlélte, 2020-ban pedig, 110 évesen felépült a koronavírus-fertőzésből.\n\n• **Magyarországi rekord** A forrás szerint a legidősebb magyar Nemecz Gizella, aki 1917. április 14-én született Karcagon. Elődje, Juhász Árpádné 2026 januárjában, 111 éves korában hunyt el.",
     "importance_score": 63.0,
-    "top_rank": 21,
+    "top_rank": 20,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2995,6 +2938,63 @@
     "lead_hu": "Németország több városában demonstráltak szombaton az Alternatíva Németországért (AfD) tartományi hatalomra kerülése ellen. A megmozdulásokat az váltotta ki, hogy Ulrich Siegmundot Szász-Anhalt miniszterelnökévé választották.",
     "content_hu": "• **Negyven helyszínen demonstráltak**: Németország-szerte, többek között Berlinben, Hamburgban, Münchenben és Lipcsében tartottak tiltakozó megmozdulásokat az AfD kormányzása ellen.\n\n• **Siegmund lett a tartományi kormányfő**: A 36 éves AfD-politikust kedden választotta meg Szász-Anhalt parlamentje. A második világháború óta ez az első alkalom, hogy szélsőjobboldali párt politikusa vezet német tartományt.\n\n• **A részvételi becslések eltértek**: Egyes beszámolók több ezer résztvevőről írtak, míg a szervezők országosan 130 ezernél is nagyobb létszámot közöltek.\n\n• **A szervezők az együttműködés elutasítását sürgették**: A Campact arra kérte a demokratikus pártokat, hogy ne működjenek együtt az AfD-vel. Egyes tüntetéseken a párt betiltását is követelték, Friedrich Merz kancellárt pedig bírálták.",
     "importance_score": 60.0,
+    "top_rank": 21,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_d02e3539a8",
+    "tags": [
+      "hanko-balazs",
+      "varga-bajusz-veronika",
+      "nka-ugy",
+      "tuntetes"
+    ],
+    "fingerprint": "852ee0a8d874a84c9af3b3c5c1119486",
+    "synth_links": [
+      "https://hirtv.origo.hu/ahirtvhirei/2026/12/demonstraciot-tartottak-hanko-balazs-es-varga-bajusz-veronika-szabadon-engedeseert",
+      "https://index.hu/belfold/2026/12/12/varga-bajusz-veronika-kiskunhalas-borton-demonstracio-szabadon-bocsatas/",
+      "https://telex.hu/belfold/2026/12/12/varga-bajusz-veronika-hanko-balazs-demonstracio-kiskunhalas-budapest",
+      "https://www.vadhajtasok.hu/2026/12/12/a-legfobb-ugyeszseg-epulete-elott-tuntetnek-varga-bajusz-veronikaert-es-hanko-balazsert",
+      "https://www.vg.hu/kozelet/2026/12/tuntetes-budapest-varga-bajusz-allamtitkar-politikai-foglyok?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+    ],
+    "category": "Politika",
+    "image": "https://vadhajtasok.b-cdn.net/photos/shares/20261212-15d822be90fc.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 5,
+    "sources": [
+      {
+        "source": "Hír TV",
+        "title": "Demonstrációt tartottak Hankó Balázs és Varga-Bajusz Veronika szabadon engedéséért",
+        "link": "https://hirtv.origo.hu/ahirtvhirei/2026/12/demonstraciot-tartottak-hanko-balazs-es-varga-bajusz-veronika-szabadon-engedeseert"
+      },
+      {
+        "source": "Telex - Belföld",
+        "title": "Szabadságot Veronikának – hirdették az NKA-ügyben letartóztatottakért tartott szimpátiatüntetésén",
+        "link": "https://telex.hu/belfold/2026/12/12/varga-bajusz-veronika-hanko-balazs-demonstracio-kiskunhalas-budapest"
+      },
+      {
+        "source": "Világgazdaság",
+        "title": "Tüntetés Budapesten: jókora tömeg követeli Hankó Balázs és a volt államtitkár szabadon bocsátását – „Szabadságot a politikai foglyoknak!”",
+        "link": "https://www.vg.hu/kozelet/2026/12/tuntetes-budapest-varga-bajusz-allamtitkar-politikai-foglyok?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "Vadhajtások",
+        "title": "A Legfőbb Ügyészség épülete előtt tüntetnek Varga-Bajusz Veronikáért és Hankó Balázsért",
+        "link": "https://www.vadhajtasok.hu/2026/12/12/a-legfobb-ugyeszseg-epulete-elott-tuntetnek-varga-bajusz-veronikaert-es-hanko-balazsert"
+      },
+      {
+        "source": "Index - Címlap",
+        "title": "„Azonnal haza Varga-Bajusz Veronikát” – a kiskunhalasi börtön előtt demonstráltak a volt államtitkár szabadulásáért",
+        "link": "https://index.hu/belfold/2026/12/12/varga-bajusz-veronika-kiskunhalas-borton-demonstracio-szabadon-bocsatas/"
+      }
+    ],
+    "published_at": 1797102509,
+    "title_hu": "Tüntetést tartottak Hankó Balázs és Varga-Bajusz Veronika szabadon engedéséért",
+    "lead_hu": "Szombaton demonstrációt rendeztek a budapesti Markó utcában Hankó Balázs és Varga-Bajusz Veronika szabadon bocsátását követelve. A felszólalók a tisztességes eljárás és a szabadlábon való védekezés fontosságát hangsúlyozták.",
+    "content_hu": "• **A demonstráció helyszíne és célja** A résztvevők a Legfőbb Ügyészség Markó utcai épülete előtt gyűltek össze, hogy kiálljanak a Nemzeti Kulturális Alap támogatási ügye miatt letartóztatott két korábbi kormányzati tisztségviselő mellett.\n\n• **A felszólalók üzenete** A rendezvényen a tisztességes eljáráshoz, a védekezéshez és az emberi méltósághoz való jogot emelték ki; többen a fogva tartás indokoltságát is vitatták.\n\n• **Hankó Balázs családjának levele** A volt miniszter felesége felolvasta férje üzenetét, amelyben Hankó arról írt, hogy szeretné tisztázni a saját és korábbi munkatársai nevét, és kifogásolta, hogy nem térhet haza a családjához.\n\n• **Az eljárás jogi státusza** Hankó Balázs és Varga-Bajusz Veronika ügyében a közölt beszámolók szerint nem született jogerős bírósági döntés a bűnösségükről.",
+    "importance_score": 58.0,
     "top_rank": 22,
     "is_top_hero": false,
     "is_top_list": true
@@ -4120,7 +4120,7 @@
     "title_hu": "Culligan szűrt ivóvizet hívnak vissza idegen anyag lehetséges jelenléte miatt",
     "lead_hu": "A Nébih tájékoztatása szerint visszahívják a Culligan 18,9 literes szűrt ivóvizének egy tételét, mert idegen anyag lehet benne. A hatóság arra kéri a vásárlókat, hogy az érintett terméket ne fogyasszák el.",
     "content_hu": "• **Érintett termék:** A visszahívás a Culligan márkájú, 18,9 literes kiszerelésű szűrt ivóvízre vonatkozik.\n\n• **Azonosító adatok:** Az érintett tétel minőségmegőrzési ideje 2027. március 4., tételszáma 04.03.2027 ÓÓ:PP 1234.\n\n• **A visszahívás oka:** Idegen anyag esetleges jelenléte miatt a gyártó önkéntesen vonja ki a terméket a forgalomból.\n\n• **Vásárlói teendő:** A Nébih azt kéri, hogy az azonosító adatokkal megegyező vizet ne fogyasszák el. A Culligan Hungary Kft. e-mailben és telefonon értesítette az érintett partnereket.",
-    "importance_score": 33.0,
+    "importance_score": 30.0,
     "top_rank": 46,
     "is_top_hero": false,
     "is_top_list": true
@@ -5125,7 +5125,7 @@
     "title_hu": "Nem született megállapodás az uniós kibocsátáskereskedelmi reformról",
     "lead_hu": "December 11-én az uniós környezetvédelmi miniszterek nem jutottak közös álláspontra az ETS felülvizsgálatáról. Kapitány István szerint Magyarország és szövetségesei ezzel megakadályozták egy hazai szempontból kedvezőtlen javaslat elfogadását.",
     "content_hu": "• **Elmaradt az egyezség** Az éjszakába nyúló tárgyalások után az uniós környezetvédelmi miniszterek nem alakítottak ki közös álláspontot a kibocsátáskereskedelmi rendszer reformjáról; az ír elnökség több kompromisszumos változatot is előterjesztett.\n\n• **Kapitány István értékelése** A gazdasági és energetikai miniszter a visegrádi partnerekkel és más szövetségesekkel folytatott együttműködés eredményének nevezte, hogy a javaslatot nem fogadták el. Azt mondta, a tárgyalások folytatódnak, és céljuk, hogy a szabályozás költségei ne a magyar háztartásokat és vállalkozásokat terheljék.\n\n• **Lehetséges lakossági költségek** Az ETS2 a közúti közlekedésből és az épületek fűtéséből származó kibocsátásokra is kiterjeszti az árazást. A beszállítók a kvóták költségét részben vagy egészben továbbadhatják, ami a benzin, a dízel és a fűtőanyagok árát is érintheti.\n\n• **Folytatódó egyeztetések** Az ügy a következő, litván elnökség idejére marad, az Európai Parlament pedig jövő év elejére halasztotta a szavazást.",
-    "importance_score": 23.0,
+    "importance_score": 20.0,
     "top_rank": 73,
     "is_top_hero": false,
     "is_top_list": true
