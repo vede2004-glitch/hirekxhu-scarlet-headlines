@@ -832,7 +832,7 @@
     "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/1ffc9172-1712-40f1-8156-f0cc22459653.jpg",
     "is_synthesized": true,
     "rejected": false,
-    "sources_count": 38,
+    "sources_count": 39,
     "sources": [
       {
         "source": "HVG - Világ",
@@ -1023,13 +1023,18 @@
         "source": "Világgazdaság",
         "title": "Elképesztő pusztítás Belgrád mellett – már több mint ezer sérültje van a gyárrobbanásnak, köztük legalább 118 gyerek",
         "link": "https://www.vg.hu/kozelet/2026/12/robbanas-belgrad-szerbia-gyar-halalos-aldozat?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "Magyar Hang",
+        "title": "Már több halottja és legalább ezer sérültje van a Belgrád közelében történt robbanásoknak",
+        "link": "https://hang.hu/kulfold/mar-tobb-halottja-es-legalabb-ezer-serultje-van-a-belgrad-kozeleben-tortent-robbanasnak-194606"
       }
     ],
     "published_at": 1797076825,
     "title_hu": "Ezernél is több sérültet jelentettek a Barič melletti gyárrobbanás után",
     "lead_hu": "A Belgrádtól délnyugatra fekvő Barič Prva Iskra hadiüzemében történt detonációkban többen meghaltak, és a legfrissebb szerb egészségügyi adatok szerint ezernél is többen megsérültek. A település lakóit kitelepítették, a vezetékes víz fogyasztását megtiltották; közben egy másik szerb hadiipari telephelyen is tűz keletkezett.",
     "content_hu": "• **Több mint ezer sérült** A szerb egészségügyi minisztérium adatai alapján a robbanásokban ezernél többen sérültek meg, köztük legalább 118 gyermek. A tájékoztatás szerint 122 embert tartottak bent kezelésre vagy megfigyelésre.\n\n• **Halálos áldozatok és gyermeksérültek** Több ember meghalt, köztük az obrenovaci tűzoltó- és mentőegység egyik tagja; az áldozatok pontos számát nem közölték. Egy belgrádi gyermekklinikán 60 gyermeket vizsgáltak meg, közülük 24-et kórházban tartottak, egy gyermek súlyos, kettő pedig többszörös sérüléseket szenvedett.\n\n• **Súlyos károk és kitelepítés** A Prva Iskra üzeme csaknem teljesen megsemmisült, a környék lakóházai több kilométeres körzetben megrongálódtak, néhány épület összeomlott. Barič teljes lakosságát evakuálták, a romok átvizsgálásába pedig a mentőegységek mellett a hadsereg is bekapcsolódott.\n\n• **Vízhasználati figyelmeztetés** A hatóságok közölték, hogy a levegő biztonságos, a vezetékes vizet azonban nem szabad meginni, csak technikai célokra használható. A lakosságot a füst miatt zárt ablakokra is figyelmeztették.\n\n• **Vizsgálják a robbanás okát** A detonációk hivatalos okát nem állapították meg. Nenad Šebek, a BBC korábbi balkáni tudósítója a szerbiai fegyvergyárakban az elmúlt két évtizedben történt mintegy 36 robbanásra és más balesetre hivatkozva biztonsági hiányosságokat is lehetséges tényezőként említett.\n\n• **Tűz egy másik hadiipari telephelyen** Szombaton a kragujevaci Zastava Tervo festőüzemében is tűz ütött ki, mintegy 2000 négyzetméteren. A lángokat húsz tűzoltó nyolc járművel lokalizálta; senki nem sérült meg.\n\n• **Nemzetközi segítségfelajánlás** Ursula von der Leyen, az Európai Bizottság elnöke közölte, hogy az Európai Unió kész segítséget nyújtani Szerbiának. Románia szintén kifejezte szolidaritását, és korábban orvosi felügyelet melletti betegszállítást ajánlott fel.",
-    "importance_score": 400.0,
+    "importance_score": 410.0,
     "top_rank": 3,
     "is_top_hero": false,
     "is_top_list": true
@@ -5102,45 +5107,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_467c04d03a",
-    "tags": [
-      "openai",
-      "kina",
-      "ai-hardver",
-      "ellatasi-lanc"
-    ],
-    "fingerprint": "640b313620ea61c3a3e2f0fdda65e508",
-    "synth_links": [
-      "https://www.hwsw.hu/hirek/71311/openai-aolian-kina-leanyvallalat-hardver-gyartas-logisztika-ellatasi-lanc-chatgpt.html",
-      "https://www.portfolio.hu/befektetes/20261212/varatlanul-kinaban-kezd-fejlesztesekbe-az-openai-883208"
-    ],
-    "category": "Gazdaság",
-    "image": "https://cdn.portfolio.hu/articles/images-xl/m/e/s/mesterseges-intelligencia-ai-chatgpt-606622.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Portfolio - Befektetés",
-        "title": "Váratlanul Kínában kezd fejlesztésekbe az OpenAI",
-        "link": "https://www.portfolio.hu/befektetes/20261212/varatlanul-kinaban-kezd-fejlesztesekbe-az-openai-883208"
-      },
-      {
-        "source": "HWSW",
-        "title": "Létrehozta első kínai leányvállalatát az OpenAI",
-        "link": "https://www.hwsw.hu/hirek/71311/openai-aolian-kina-leanyvallalat-hardver-gyartas-logisztika-ellatasi-lanc-chatgpt.html"
-      }
-    ],
-    "published_at": 1797067620,
-    "title_hu": "Kínai leányvállalattal támogatja hardverfejlesztését az OpenAI",
-    "lead_hu": "Az OpenAI október 12-én bejegyeztette első kínai leányvállalatát Sanghajban. A társaság az amerikai cég ellátási láncát és készülő hardveres fejlesztéseit segítheti.",
-    "content_hu": "• **Sanghaji bejegyzés:** Az Aolian (Shanghai) Supply Chain Management nevű vállalatot a sanghaji szabadkereskedelmi övezetben hozták létre. Tevékenységei közé tartozik az ellátásilánc-menedzsment, a szoftverfejlesztés és az ipari formatervezés.\n\n• **Hardveres cél:** Az OpenAI közlése szerint a leányvállalat az ellátási lánc működését támogatja. A cég kínai jelenléte összefügghet egy készülő, mesterséges intelligenciára épülő eszköz tervezésével és gyártásának megszervezésével.\n\n• **Beszállítói kapcsolatok:** A The Information értesülése szerint a Luxshare végezheti az eszköz összeszerelését, a Goertek pedig alkatrészeket szállíthat. Mindkét vállalat az Apple beszállítói között is szerepel.\n\n• **Korábbi felvásárlás:** Az OpenAI 6,5 milliárd dollárért megvásárolta Jony Ive, az Apple korábbi vezető tervezője által alapított io startupot.\n\n• **Korlátozott kínai jelenlét:** A ChatGPT továbbra sem érhető el a kontinentális Kínában, miközben az új vállalat elsősorban az OpenAI hardveres tevékenységét szolgálja.",
-    "importance_score": 35.0,
-    "top_rank": 55,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_42440e1885",
     "tags": [
       "kulturalis-intezmenyek",
@@ -5180,7 +5146,7 @@
     "lead_hu": "Január 1-jétől nyilvános pályázaton választják ki az állami és önkormányzati fenntartású múzeumok, könyvtárak és közművelődési intézmények vezetőit. A szabályozás a szakmai szempontokat helyezi előtérbe, a meghatározó intézmények vezetőjelöltjeinek tervei pedig a döntés előtt megismerhetők lesznek.",
     "content_hu": "• **Január 1-jétől** nyilvános pályázat útján töltik be az állami és önkormányzati fenntartású múzeumok, könyvtárak, valamint közművelődési intézmények vezetői posztjait.\n\n• **A szabályozás hatálya** az országos, megyei és települési fenntartású intézményekre is kiterjed, és megszünteti a pályázat nélküli vezetői kinevezés lehetőségét.\n\n• **A kiválasztás szempontjai** között a szakmai felkészültség, a vezetői tapasztalat és az intézmény jövőjére vonatkozó elképzelések szerepelnek.\n\n• **A szakmai tervek nyilvánossága** a meghatározó kulturális intézmények vezetőjelöltjeire vonatkozik; elképzeléseik még a döntés előtt hozzáférhetők lesznek.",
     "importance_score": 35.0,
-    "top_rank": 56,
+    "top_rank": 55,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5215,7 +5181,7 @@
     "lead_hu": "Kisteherautó és személygépkocsi karambolozott Nagyhegyes határában péntek délután.",
     "content_hu": "Kisteherautó és személygépkocsi karambolozott Nagyhegyes határában péntek délután.",
     "importance_score": 35.0,
-    "top_rank": 57,
+    "top_rank": 56,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5259,7 +5225,7 @@
     "lead_hu": "Az uniós pénzügyminiszterek tanácsa szerint Magyarország nem tett elegendő lépést a túlzott költségvetési hiány mérséklésére. Kármán András pénzügyminiszter közölte, hogy az új kiadási pályáról megállapodtak az Európai Bizottsággal, a kormány pedig jövőre 5 százalék alatti hiányt céloz.",
     "content_hu": "• **Az uniós értékelés** szerint Magyarország nem tett eleget a túlzott költségvetési hiány csökkentéséért; az ország ellen 2024-ben indult eljárás, miután a hiány elérte a GDP 6,7 százalékát.\n\n• **Az új költségvetési pályáról** Kármán András azt közölte, hogy a kormány megállapodott az Európai Bizottsággal a kiadási korlátokról, és a nyilvánosságra hozott terveken nem kell változtatni.\n\n• **A hiánycél** a kormány várakozása szerint jövőre 5 százalék alá csökken; a magyar előrejelzés 4,9 százalékos deficittel számol.\n\n• **A pénzügyminiszter tájékoztatása alapján** az előző kormánytól 8 százalék feletti várható hiányt örököltek, amelyet az elmúlt fél év intézkedéseivel körülbelül 7,5 százalékra mérsékeltek.",
     "importance_score": 35.0,
-    "top_rank": 58,
+    "top_rank": 57,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5303,7 +5269,7 @@
     "lead_hu": "Egy kamion az árokba borult az M5-ös autópálya Szeged felé vezető oldalán, Kecskemét közelében. A baleset miatt forgalmi akadály alakult ki az érintett szakaszon.",
     "content_hu": "• **A baleset helyszíne** A kamion a 75. és a 76. kilométer között borult árokba, Kecskemét közelében, az M5-ös Szeged felé tartó oldalán.\n\n• **A járműben egy ember utazott** A kecskeméti hivatásos tűzoltók áramtalanították a kamiont.\n\n• **Forgalmi akadály alakult ki** A baleset az érintett autópályaszakaszon nehezíti a közlekedést.",
     "importance_score": 35.0,
-    "top_rank": 59,
+    "top_rank": 58,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5333,7 +5299,7 @@
     "lead_hu": "Megszületett a döntés.",
     "content_hu": "Megszületett a döntés.",
     "importance_score": 33.0,
-    "top_rank": 60,
+    "top_rank": 59,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5372,7 +5338,7 @@
     "lead_hu": "Az amerikai szenátus elfogadta az átmeneti költségvetést, így elhárult a szövetségi kormányzat részleges leállásának veszélye. A javaslat többek között március 19-ig biztosítja a szövetségi ügynökségek finanszírozását.",
     "content_hu": "• **A szenátusi szavazás** A törvényhozók 82–14 arányban, a határidő lejárta előtt néhány órával hagyták jóvá a finanszírozási javaslatot.\n\n• **A költségvetés tartalma** A csomag nagyrészt változatlan szinten tartja a kormányzati kiadásokat, és további forrásokat biztosít a haditengerészet hajóépítésére, valamint katonai kiberbiztonsági és mesterségesintelligencia-programokra.\n\n• **A szerzői jogi hivatal vezetése** A javaslat lehetővé tenné Donald Trumpnak, hogy kinevezze az Egyesült Államok Szerzői Jogi Hivatalának vezetőjét; ez kedvezhet a rugalmasabb szellemi tulajdonjogi szabályokat támogató MI-vállalatoknak.\n\n• **A leállás elhárítása** Finanszírozási megállapodás hiányában a kormányzati szolgáltatások és a közlekedés, köztük a légiforgalmi irányítás is fennakadásokat szenvedhetett volna.",
     "importance_score": 33.0,
-    "top_rank": 61,
+    "top_rank": 60,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5407,7 +5373,7 @@
     "lead_hu": "A karácsonyra tekintettel a csomagokba a tartós élelmiszerek mellett olyan karácsonyi finomságok is kerülnek ilyenkor, melyeket a családok nem tudnak megengedni maguknak. The post Rászoruló családokat...",
     "content_hu": "A karácsonyra tekintettel a csomagokba a tartós élelmiszerek mellett olyan karácsonyi finomságok is kerülnek ilyenkor, melyeket a családok nem tudnak megengedni maguknak. The post Rászoruló családokat segít karácsonyra az Ökumenikus Segélyszervezet first appeared on 24.hu.",
     "importance_score": 33.0,
-    "top_rank": 62,
+    "top_rank": 61,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5442,7 +5408,7 @@
     "lead_hu": "Két autó karambolozott Egerben, teljes útzár van a Szalóki úton....",
     "content_hu": "Két autó karambolozott Egerben, teljes útzár van a Szalóki úton.",
     "importance_score": 30.0,
-    "top_rank": 63,
+    "top_rank": 62,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5486,7 +5452,7 @@
     "lead_hu": "A jelenlegi előrejelzések alapján az átlagosnál melegebb idő várható az ünnep környékén, ezért kevés az esély a fehér karácsonyra. A prognózisok még változhatnak, mivel karácsonyig jelentős idő van hátra.",
     "content_hu": "• **Enyhülés jöhet a jövő hét közepétől:** A nappali csúcshőmérséklet több helyen meghaladhatja a 10 Celsius-fokot, az éjszakai fagyok pedig ritkábbá válhatnak.\n\n• **Az eső valószínűbb a hónál:** A csapadékosabb időszakban a jelenlegi modellek szerint főként eső hullhat.\n\n• **Kicsi az esély a havas ünnepre:** Az előrejelzések karácsonyig nem mutatnak jelentős lehűlést, és az ünnep idejére az átlagosnál melegebb időt valószínűsítenek.\n\n• **A prognózis még módosulhat:** A hosszabb előrejelzési időtáv miatt továbbra is számottevő a bizonytalanság, így a havazás lehetősége sem zárható ki teljesen.",
     "importance_score": 30.0,
-    "top_rank": 64,
+    "top_rank": 63,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5530,7 +5496,7 @@
     "lead_hu": "Egy cseh vásárló 10 ezer eurót talált egy használtan vásárolt télikabát ujjába rejtett borítékban. A nő átadta a pénzt a rendőröknek, akik visszajuttatták azt az eladónak.",
     "content_hu": "• **A kabátban 10 ezer euró lapult**: A cseh nő a ruhadarab ujjában bukkant rá a borítékra, amelynek értéke a közlés szerint körülbelül 3,69 millió forint.\n\n• **A vásárló a rendőrséghez fordult**: Az összeget Lovosicében adta át a hatóságoknak, amelyek eljuttatták a pénzt a kabát eladójához.\n\n• **Az eladó nem tudott a megtakarításról**: Az apja éveken át, havonta a fizetése egy részét félretéve gyűjtött pénzt a lányának, és a borítékot a kabát ujjában rejtette el.\n\n• **A rendőrség méltatta a nő becsületességét**: Petr Potysz, a litoměřicei területi rendőri egység vezetője személyesen köszönte meg a megtaláló tettét.",
     "importance_score": 30.0,
-    "top_rank": 65,
+    "top_rank": 64,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5574,7 +5540,7 @@
     "lead_hu": "Házkutatást tartottak a Lechner Tudásközpont Budafoki úti központjában az elektronikus ingatlan-nyilvántartási rendszer fejlesztésének ügyében. A 16 milliárd forintos projekt kapcsán felmerült gyanú miatt indult nyomozás a pályázati dokumentumokra, szerződésekre és teljesítésigazolásokra is kiterjedhet.",
     "content_hu": "• **Házkutatás a Lechnernél** Szerdán a Tudásközpont Budafoki úti épületében tartottak házkutatást az E-ING fejlesztésével összefüggő nyomozás keretében. Dokumentumokat és adathordozókat foglaltak le.\n\n• **Feljelentés és vizsgálat** A Tudományos és Technológiai Minisztérium szeptemberben tett feljelentést többek között költségvetési csalás és hűtlen kezelés gyanúja miatt. Az OLAF január óta vizsgálja az ügyet.\n\n• **A projekt adatai** A 16 milliárd forintos, uniós forrásból finanszírozott fejlesztést a Tigra Kft. végezte. Az Index beszámolója szerint a készre jelentéskor a projekt 52 százalékos készültségnél tartott, a 444.hu pedig azt írta, hogy a rendszer azóta sem használható.",
     "importance_score": 30.0,
-    "top_rank": 66,
+    "top_rank": 65,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5618,7 +5584,7 @@
     "lead_hu": "Kibertámadás miatt leállították a cseh belügyminisztérium lakosságot kiszolgáló weboldalait. A tárca vezetője szerint a támadás súlyos volt, de egyelőre nincs jel arra, hogy fontos adatok kerültek volna illetéktelenekhez.",
     "content_hu": "• **Leállított weboldalak** A cseh belügyminisztérium informatikai rendszerének egy része a támadás miatt nem volt elérhető; a lakossági oldalakat elővigyázatosságból kikapcsolták.\n\n• **Válságstáb dolgozik az ügyön** Lubomír Metnar belügyminiszter közlése szerint szakemberek próbálják kezelni a helyzetet, miközben a támadók kilétét még nem ismerték.\n\n• **Más rendszereket is értek támadások** A cseh rendőrség és a tűzoltóság informatikai rendszerei ellen szintén kibertámadást észleltek.\n\n• **Nem tudnak fontos adatok kiszivárgásáról** A miniszter szerint valószínűtlen, hogy érzékeny adatok illetéktelen kézbe kerültek.",
     "importance_score": 30.0,
-    "top_rank": 67,
+    "top_rank": 66,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5663,7 +5629,7 @@
     "lead_hu": "Tóth Ildikó a Klubrádióban arról beszélt, hogy egy általa meg nem nevezett, külföldről hazatért személy részletes tanúvallomást adott az ügyészségen. Elmondása szerint az illető hangfelvételeket, fényképeket, adatokat és kézzel írt utasításokat is átadott a hatóságoknak.",
     "content_hu": "• **A tanúvallomás** Tóth Ildikó szerint az illető nem Matolcsy Ádám, és a NER több szereplőjével kapcsolatban tett részletes vallomást.\n\n• **Átadott bizonyítékok** Az üzletasszony állítása alapján a hatóságok hangfelvételeket, fotókat, adatokat és kézzel írt utasításokat is kaptak.\n\n• **Kapcsolat a hatóságokkal** Tóth azt mondta, hogy hónapok óta titoktartás mellett együttműködik egy meg nem nevezett hivatallal, és a Matolcsy Ádám oroszországi tartózkodásáról szerzett értesülését is továbbította neki.\n\n• **Ingatlanok és bérleti díjak** Tóth állítása szerint továbbra is közpénzből fizetnek olyan, állami intézmények által használt ingatlanok bérletéért, amelyek Matolcsy Ádám érdekeltségébe tartoznak.",
     "importance_score": 30.0,
-    "top_rank": 68,
+    "top_rank": 67,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5707,7 +5673,7 @@
     "lead_hu": "Elfogatóparancsot adtak ki a 15 éves Sz. Kristóf ellen emberölés miatt. A körözést december 10-én rendelte el a Zalaegerszegi Törvényszék Büntetés-végrehajtási Csoportja, az eljárást a Győri Rendőrkapitányság folytatja.",
     "content_hu": "• **A körözés oka** A rendőrségi nyilvántartás szerint a fiút emberölés miatt keresik; az elfogatóparancs jogalapja a Büntető Törvénykönyv 160. paragrafusa.\n\n• **A körözés elrendelése** A Zalaegerszegi Törvényszék Büntetés-végrehajtási Csoportja 2026. december 10-én rendelte el az intézkedést.\n\n• **A keresett személy adatai** Sz. Kristóf 2011. augusztus 7-én született Tatabányán.\n\n• **Lakossági bejelentés** Aki felismeri a fiút, vagy tud a tartózkodási helyéről, a Győri Rendőrkapitányság 06-96/520-000-es vagy a törvényszéki csoport 06-92/501-030-as telefonszámán jelezheti.",
     "importance_score": 30.0,
-    "top_rank": 69,
+    "top_rank": 68,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5751,6 +5717,45 @@
     "lead_hu": "Pócs János arról írt, hogy hatósági házkutatást tartottak családtagjainál, majd egy televíziós műsorban is beszélt az intézkedésről. A képviselő politikai indítékot tulajdonított az eljárásnak, ezt azonban a forrásokban nem támasztja alá hatósági tájékoztatás.",
     "content_hu": "• **Házkutatás a hozzátartozóknál** Pócs János közlése szerint a hatóságok a családtagjainál és munkatársainál is intézkedtek.\n\n• **A képviselő beszámolója a családjáról** Pócs azt mondta, hogy a lányának egy hétéves és egy héthónapos gyermeke van, és a házkutatás idején a család otthonában hatósági járművek álltak.\n\n• **Politikai indítékot emlegetett** Pócs Magyar Pétert tette felelőssé az általa politikai leszámolásnak nevezett eljárásért. A rendelkezésre álló beszámolók nem ismertetik a házkutatás hivatalos okát vagy a hatóságok álláspontját.",
     "importance_score": 30.0,
+    "top_rank": 69,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_467c04d03a",
+    "tags": [
+      "openai",
+      "kina",
+      "ai-hardver",
+      "ellatasi-lanc"
+    ],
+    "fingerprint": "640b313620ea61c3a3e2f0fdda65e508",
+    "synth_links": [
+      "https://www.hwsw.hu/hirek/71311/openai-aolian-kina-leanyvallalat-hardver-gyartas-logisztika-ellatasi-lanc-chatgpt.html",
+      "https://www.portfolio.hu/befektetes/20261212/varatlanul-kinaban-kezd-fejlesztesekbe-az-openai-883208"
+    ],
+    "category": "Gazdaság",
+    "image": "https://cdn.portfolio.hu/articles/images-xl/m/e/s/mesterseges-intelligencia-ai-chatgpt-606622.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Portfolio - Befektetés",
+        "title": "Váratlanul Kínában kezd fejlesztésekbe az OpenAI",
+        "link": "https://www.portfolio.hu/befektetes/20261212/varatlanul-kinaban-kezd-fejlesztesekbe-az-openai-883208"
+      },
+      {
+        "source": "HWSW",
+        "title": "Létrehozta első kínai leányvállalatát az OpenAI",
+        "link": "https://www.hwsw.hu/hirek/71311/openai-aolian-kina-leanyvallalat-hardver-gyartas-logisztika-ellatasi-lanc-chatgpt.html"
+      }
+    ],
+    "published_at": 1797067620,
+    "title_hu": "Kínai leányvállalattal támogatja hardverfejlesztését az OpenAI",
+    "lead_hu": "Az OpenAI október 12-én bejegyeztette első kínai leányvállalatát Sanghajban. A társaság az amerikai cég ellátási láncát és készülő hardveres fejlesztéseit segítheti.",
+    "content_hu": "• **Sanghaji bejegyzés:** Az Aolian (Shanghai) Supply Chain Management nevű vállalatot a sanghaji szabadkereskedelmi övezetben hozták létre. Tevékenységei közé tartozik az ellátásilánc-menedzsment, a szoftverfejlesztés és az ipari formatervezés.\n\n• **Hardveres cél:** Az OpenAI közlése szerint a leányvállalat az ellátási lánc működését támogatja. A cég kínai jelenléte összefügghet egy készülő, mesterséges intelligenciára épülő eszköz tervezésével és gyártásának megszervezésével.\n\n• **Beszállítói kapcsolatok:** A The Information értesülése szerint a Luxshare végezheti az eszköz összeszerelését, a Goertek pedig alkatrészeket szállíthat. Mindkét vállalat az Apple beszállítói között is szerepel.\n\n• **Korábbi felvásárlás:** Az OpenAI 6,5 milliárd dollárért megvásárolta Jony Ive, az Apple korábbi vezető tervezője által alapított io startupot.\n\n• **Korlátozott kínai jelenlét:** A ChatGPT továbbra sem érhető el a kontinentális Kínában, miközben az új vállalat elsősorban az OpenAI hardveres tevékenységét szolgálja.",
+    "importance_score": 28.0,
     "top_rank": 70,
     "is_top_hero": false,
     "is_top_list": true
@@ -7230,6 +7235,81 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_683b6c47e8",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "https://cdn.vg.hu/2026/12/Z_2eCDnc3aYQK67Ci2scUSS-n_KoQG-3LwtdAX4SOCY/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC12aWxhZ2dhemRhc2FnL2ltYWdlcy8yMDI2LzEyLzA4LzdhOWNmMjRmNjhmN2MzNGM4MTIxOGJmZGI1Y2NhNTcwMDI2N2IzNjczZDE2YmFhYWZjNzRjMTMwNTUxMWJlNmE.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Világgazdaság",
+        "title": "A befektetők már Marine Le Pen elnökségére készülnek Franciaországban: a jelenlegi káosz után tárt karokkal várják a költségvetési szigort és adócsökkentést",
+        "link": "https://www.vg.hu/nemzetkozi-gazdasag/2026/12/le-pen-francia-elnokvalasztas-koltsgvetes-adocsokkentes?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797078390,
+    "title_hu": "A befektetők már Marine Le Pen elnökségére készülnek Franciaországban: a jelenlegi káosz után tárt karokkal várják a költségvetési szigort és adócsökkentést",
+    "lead_hu": "Az olasz Giorgia Meloni példája azt mutatja, hogy egy jobboldali politikus kormányra kerülve a vártnál pragmatikusabb politikát jelenthet a piac számára....",
+    "content_hu": "Az olasz Giorgia Meloni példája azt mutatja, hogy egy jobboldali politikus kormányra kerülve a vártnál pragmatikusabb politikát jelenthet a piac számára.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_043065ac9d",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "https://pcdn.hu/articles/images-xl/l/o/t/lottozo-877222.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Portfolio - Gazdaság",
+        "title": "Sztrájk jöhet Magyarországon, bezárhatnak a lottózók",
+        "link": "https://www.portfolio.hu/gazdasag/20261212/sztrajk-johet-magyarorszagon-bezarhatnak-a-lottozok-883226"
+      }
+    ],
+    "published_at": 1797078180,
+    "title_hu": "Sztrájk jöhet Magyarországon, bezárhatnak a lottózók",
+    "lead_hu": "A Szerencsejáték Zrt. határozottan visszautasítja az értékesítők érdekvédelmi szervezetének állítását, miszerint jövőre csökkenne a lottózók jutaléka. Az állami vállalat közlése szerint az alapjutalék...",
+    "content_hu": "A Szerencsejáték Zrt. határozottan visszautasítja az értékesítők érdekvédelmi szervezetének állítását, miszerint jövőre csökkenne a lottózók jutaléka. Az állami vállalat közlése szerint az alapjutalék változatlan marad, csupán egy kiegészítő bónusz megszerzését kötik szigorúbb teljesítményi feltételekhez, miközben az elégedetlen partnerek a mai napra figyelmeztető sztrájkot hirdettek - számolt be a HVG.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_ce6b944f5e",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://kep.index.hu/1/0/7292/72921/729217/72921751_006a11732b59557babc15f43bd6c11a0_wm.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Index - Címlap",
+        "title": "Egészen szürreális dolgokat kért karácsonyra Cardi B 8 éves lánya, a rapper reakciója magáért beszél",
+        "link": "https://index.hu/mindekozben/poszt/2026/12/12/egeszen-szurrealis-dolgokat-kert-karacsonyra-cardi-b-8-eves-lanya-a-rapper-reakcioja-magaert-beszel/"
+      }
+    ],
+    "published_at": 1797078153,
+    "title_hu": "Egészen szürreális dolgokat kért karácsonyra Cardi B 8 éves lánya, a rapper reakciója magáért beszél",
+    "lead_hu": "",
+    "content_hu": "",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_b831995562",
     "tags": [
       "altalanos"
@@ -7249,6 +7329,31 @@
     "title_hu": "Kárpátalja: Tízezer eurós támogatással és adományokkal érkezett a Katolikus Karitász",
     "lead_hu": "Az adományozásban németországi támogatók is részt vettek....",
     "content_hu": "Az adományozásban németországi támogatók is részt vettek.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_f793764cf2",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://vadhajtasok.b-cdn.net/photos/shares/20261212-78431b28c5b8.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Vadhajtások",
+        "title": "Jobboldali nőket gyalázott a Tiszás influenszer: a betyárok meglátogatták Wunderlich Danikát",
+        "link": "https://www.vadhajtasok.hu/2026/12/12/jobboldali-noket-gyalazott-a-tiszas-influenszer-a-betyarok-meglatogattak-wunderlich-danikat"
+      }
+    ],
+    "published_at": 1797077777,
+    "title_hu": "Jobboldali nőket gyalázott a Tiszás influenszer: a betyárok meglátogatták Wunderlich Danikát",
+    "lead_hu": "A Thanos Plein nevű - polgári nevén Wunderlich Dániel - több gyáva akcióval hívta fel magára a figyelmet. Korábban Győrben Fideszes aktivistákkal, azaz idősebb hölgyekkel keménykedett “Mocskos Fidesz”...",
+    "content_hu": "A Thanos Plein nevű - polgári nevén Wunderlich Dániel - több gyáva akcióval hívta fel magára a figyelmet. Korábban Győrben Fideszes aktivistákkal, azaz idősebb hölgyekkel keménykedett “Mocskos Fidesz” - es pólóban, de több videót is feltöltött a TikTok-ra. Pl. Dezse-Zelenka Dórának, Dúró Dórának…",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -7549,6 +7654,31 @@
     "title_hu": "Fekete Pákó leporolná az Add ide a didit: L.L. Junior vagy Curtis is beszállhat a nagy dobásba",
     "lead_hu": "A jövő év durranása várható.",
     "content_hu": "A jövő év durranása várható.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_2f73c31db9",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.szoljon.hu/2026/12/mT8RktSgP9GGbFwYhf0MA142CGc1UKSz-hFvzUxjeBI/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1zem9sam9uL2ltYWdlcy8yMDI2LzEyLzExLzI1MDI3OTU3MDFiYTk3MGUwMjM4N2Y2MWMzNzBlMmI1ODRhOTA4YjJhOGU5Njg1M2JkN2NhMjIxOGU3ODA5NmI.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "SZOLJON (Szolnok)",
+        "title": "Tiltakoznak a Tisza-tavi horgászok a tervezett szigorítás ellen – megérkezett a Mohosz válasza",
+        "link": "https://www.szoljon.hu/helyi-kozelet/2026/12/szonartilalom-tisza-to-mohosz-horgaszok?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797076800,
+    "title_hu": "Tiltakoznak a Tisza-tavi horgászok a tervezett szigorítás ellen – megérkezett a Mohosz válasza",
+    "lead_hu": "Alternatív megoldásokat javasoltak a szigorítás ellen tiltakozó horgászok....",
+    "content_hu": "Alternatív megoldásokat javasoltak a szigorítás ellen tiltakozó horgászok.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -8074,6 +8204,31 @@
     "title_hu": "A dollármilliárdos Warren Buffett megmutatta, a sikeres befektetés gyakran éppen a cselekvés hiányáról szól",
     "lead_hu": "Warren Buffett élete leginkább azt bizonyítja, hogy hosszú távon nem feltétlenül az nyer, aki gyorsabban gondolkodik vagy több információval rendelkezik, hanem az, aki képes évtizedeken keresztül köve…",
     "content_hu": "Warren Buffett élete leginkább azt bizonyítja, hogy hosszú távon nem feltétlenül az nyer, aki gyorsabban gondolkodik vagy több információval rendelkezik, hanem az, aki képes évtizedeken keresztül következetesen jó döntéseket hozni – véli Móró Tamás, a Concorde vezető stratégája. Milyen világkép áll össze Buffett közismert bölcs mondásaiból, és mit szívlelhetünk meg a filozófiájából?",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_ae4709bf98",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://kep.index.hu/1/0/7292/72929/729294/72929405_5371995_1e805fc30c147d0038b0fa27c76bfb8d_wm.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Index - Címlap",
+        "title": "„Emberi ürülék és vizelet az aluljáróban” – Karácsony Gergely nyílt levelet kapott Újbuda polgármesterétől",
+        "link": "https://index.hu/belfold/2026/12/12/karacsony-gergely-laszlo-imre-ujbuda-budapest/"
+      }
+    ],
+    "published_at": 1797074880,
+    "title_hu": "„Emberi ürülék és vizelet az aluljáróban” – Karácsony Gergely nyílt levelet kapott Újbuda polgármesterétől",
+    "lead_hu": "László Imre szerint a problémákkal kapcsolatban már többször is kereste a főpolgármestert, de eddig semmilyen választ nem kapott....",
+    "content_hu": "László Imre szerint a problémákkal kapcsolatban már többször is kereste a főpolgármestert, de eddig semmilyen választ nem kapott.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -19955,6 +20110,31 @@
     "is_top_list": false
   },
   {
+    "group_id": "group_f44f190343",
+    "tags": [
+      "sport"
+    ],
+    "category": "Sport",
+    "image": "https://s.24.hu/app/uploads/2026/12/klujber-katrin-1024x576.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "„Görcsöljenek rá a meccsre a románok” – Klujber Katrin felszabadult játékos vár",
+        "link": "https://24.hu/sport/2026/12/11/kezilabda-eb-magyar-roman-klujber-katrin-papp-nikoletta/"
+      }
+    ],
+    "published_at": 1797008344,
+    "title_hu": "„Görcsöljenek rá a meccsre a románok” – Klujber Katrin felszabadult játékos vár",
+    "lead_hu": "Szombat délután nagy lépést tehet kitűzött Eb-célja, a nyolc közé jutás felé a magyar női kézilabda-válogatott. The post „Görcsöljenek rá a meccsre a románok” – Klujber Katrin felszabadult játékos vár...",
+    "content_hu": "Szombat délután nagy lépést tehet kitűzött Eb-célja, a nyolc közé jutás felé a magyar női kézilabda-válogatott. The post „Görcsöljenek rá a meccsre a románok” – Klujber Katrin felszabadult játékos vár first appeared on 24.hu.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_390eddaa76",
     "tags": [
       "altalanos"
@@ -26399,206 +26579,6 @@
     "title_hu": "A hajnali fagy után szombaton kiderül az ég Csongrád-Csanádban is",
     "lead_hu": "Íme a friss előrejelzés!",
     "content_hu": "Íme a friss előrejelzés!",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_05aebe2f71",
-    "tags": [
-      "kultura"
-    ],
-    "category": "Kultúra",
-    "image": "https://cdn.boon.hu/2026/12/iAESm6l3fflP5SCuNRM6sLmX4wcdstWPOZEHXrYmxhc/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1ib29uL2ltYWdlcy8yMDI2LzEyLzExL2ZhY2UwZTUzNDM4ZGVmNmMzY2VjNGNhZmEzNDNhOTk4NThjNTNmM2Y0ODkyYzkzY2RkMmVmOGQxOTM1YmIzMTU.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "BOON (Borsod)",
-        "title": "Nagy Ervin már látta, amire húsz éve vár Miskolc: visszatér a Valahol Európában",
-        "link": "https://www.boon.hu/helyi-kultura/2026/12/nagy-ervin-valahol-europaban-premier-miskolci-szinhaz?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1796992120,
-    "title_hu": "Nagy Ervin már látta, amire húsz éve vár Miskolc: visszatér a Valahol Európában",
-    "lead_hu": "Húsz év után tér vissza a Valahol Európában című musical a Miskolci Nemzeti Színház színpadára.",
-    "content_hu": "Húsz év után tér vissza a Valahol Európában című musical a Miskolci Nemzeti Színház színpadára.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_9c8abf6db4",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.kisalfold.hu/2026/12/5irdUTs21qX1-gW6AXb08CRr3uDBcPqQIal26nl3O8A/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1raXNhbGZvbGQvaW1hZ2VzLzIwMjYvMTIvMTEvNWRkOTY4MjRkYzAwMDZkZjRmMjZiM2Q3ZDkzNTg0OWQyNzg0YjkwNGFhYTkyOTI2ZDgxZjAxNjBmZGZiODUzMg.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Kisalföld (Győr)",
-        "title": "Fejlesztések, költségvetés és jövő évi tervek a Győr-Moson-Sopron megyei közgyűlés napirendjén",
-        "link": "https://www.kisalfold.hu/helyi-kozelet/2026/12/megyei-kozgyules-gyor-fejlesztes-tervezet?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1796992084,
-    "title_hu": "Fejlesztések, költségvetés és jövő évi tervek a Győr-Moson-Sopron megyei közgyűlés napirendjén",
-    "lead_hu": "A képviselők a 2027-es feladatokról, a térségi együttműködésekről is döntöttek.",
-    "content_hu": "A képviselők a 2027-es feladatokról, a térségi együttműködésekről is döntöttek.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_c6d76a2e15",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Magyar Hang",
-        "title": "„Hallelujah!”: indul a politikusok vagyonosodási vizsgálata",
-        "link": "https://hang.hu/magyar-hang-plusz/hallelujah-indul-a-politikusok-vagyonosodasi-vizsgalata-194553"
-      }
-    ],
-    "published_at": 1796992020,
-    "title_hu": "„Hallelujah!”: indul a politikusok vagyonosodási vizsgálata",
-    "lead_hu": "A Fideszben biztosak benne, hogy a NAV már kész listát kapott arról, kinek kell alaposan utánanézni.",
-    "content_hu": "A Fideszben biztosak benne, hogy a NAV már kész listát kapott arról, kinek kell alaposan utánanézni.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_6cfa5c041f",
-    "tags": [
-      "kultura"
-    ],
-    "category": "Kultúra",
-    "image": "",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "HWSW",
-        "title": "Természetesen a GTA VI lett az év videojátáka",
-        "link": "https://www.hwsw.hu/hirek/71310/tga-the-game-awards-videojatek-gta-dij-dijazas.html"
-      }
-    ],
-    "published_at": 1796991963,
-    "title_hu": "Természetesen a GTA VI lett az év videojátáka",
-    "lead_hu": "Véget ért a The Game Awards 2026, ahol a díjeső mellett sok-sok fontos bejelentés is történt.",
-    "content_hu": "Véget ért a The Game Awards 2026, ahol a díjeső mellett sok-sok fontos bejelentés is történt.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_e1062431f6",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.kisalfold.hu/2026/12/-aSz5N3LiNvtIrMKSE4bUtkZV2-P79mCFfKDq_27i4g/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1raXNhbGZvbGQvaW1hZ2VzLzIwMjYvMTIvMTEvZDZlM2I4YzhlNjhlZTRkZDBjOWM2ZWQyNmIyYWMyYjZiMGRkZTQwYWQ3NjI4MzAyZDE1MGMwNmQ5OGQwMDUzZQ.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Kisalföld (Győr)",
-        "title": "Hétvégi programajánló a Hűség napjára és Örömvasárnapra",
-        "link": "https://www.kisalfold.hu/helyi-kozelet/2026/12/hetvegi-programajanlonkban-huseg-napja-es-adventi?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1796991845,
-    "title_hu": "Hétvégi programajánló a Hűség napjára és Örömvasárnapra",
-    "lead_hu": "Hűség napi és adventi események a soproni hétvégi programajánlóban.",
-    "content_hu": "Hűség napi és adventi események a soproni hétvégi programajánlóban.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_0c30b6378f",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.bama.hu/2026/12/aVT2KDArbo_8WFXIZRt3ncuQ07BRsAMNKvAwvFp-MeI/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1iYW1hL2ltYWdlcy8yMDI2LzEyLzExLzg2Y2Y0NTRkYTk1MWE3MDhiN2FhNjIyYTBiMzkxNjM3MjM5MWYxZTI3Mzg1YWE5YzRhODk3ZDgxYmYyNGExOWQ.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "BAMA (Baranya)",
-        "title": "Rendkívüli: leszállítottak a 2-es buszról egy agresszívan viselkedő férfit a pécsi belvárosban",
-        "link": "https://www.bama.hu/helyi-kek-hirek/2026/12/rendkivuli-leszallitottak-a-2-es-buszrol-egy-agresszivan-viselkedo-ferfit-a-pecsi-belvarosban?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1796991838,
-    "title_hu": "Rendkívüli: leszállítottak a 2-es buszról egy agresszívan viselkedő férfit a pécsi belvárosban",
-    "lead_hu": "Az ellenőrökkel is összetűzésbe keveredett.",
-    "content_hu": "Az ellenőrökkel is összetűzésbe keveredett.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_904d4fd860",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://maszol.ro/resized/2026_December/11/cikk_905160300_1881592096265863_7060416552162092383_n.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Maszol",
-        "title": "Ingyenes hétvégével nyitja a szezont a hargitafürdői síközpont",
-        "link": "https://maszol.ro/eletmod/Ingyenes-hetvegevel-nyitja-a-szezont-a-hargitafurdoi-sikozpont"
-      }
-    ],
-    "published_at": 1796991752,
-    "title_hu": "Ingyenes hétvégével nyitja a szezont a hargitafürdői síközpont",
-    "lead_hu": "A Csipike sípályán pedig 10 és 16 óra között belépő nélkül sízhetnek és snowboardozhatnak az érdeklődők.",
-    "content_hu": "A Csipike sípályán pedig 10 és 16 óra között belépő nélkül sízhetnek és snowboardozhatnak az érdeklődők.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_7eff275501",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.baon.hu/2026/10/a6JBZDcZrO4g57LWQKrUNu2rodfvpvIEGMwcaFJTfDc/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50L2Y0NjMzMWIzM2NhMjQ3Nzc5YzcwZjJmMTYxZDY3YjQ3.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "BAON (Bács-Kiskun)",
-        "title": "Lerobbant a Napfény InterCity, majd a segítségére küldött mozdony is felmondta a szolgálatot",
-        "link": "https://www.baon.hu/helyi-kozelet/2026/12/napfeny-intercity-meghibasodas-vonat-kiskunfelegyhaza?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1796991748,
-    "title_hu": "Lerobbant a Napfény InterCity, majd a segítségére küldött mozdony is felmondta a szolgálatot",
-    "lead_hu": "Erről jobb tudni!",
-    "content_hu": "Erről jobb tudni!",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
