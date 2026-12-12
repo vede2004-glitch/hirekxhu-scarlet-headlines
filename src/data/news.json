@@ -1104,7 +1104,7 @@
     "image": "https://kep.index.hu/1/0/7292/72923/729231/72923103_5371553_ee9272e08be8dfc4a5b1841f4c6b99d4_wm.jpg",
     "is_synthesized": true,
     "rejected": false,
-    "sources_count": 30,
+    "sources_count": 31,
     "sources": [
       {
         "source": "ZAOL (Zala)",
@@ -1255,13 +1255,18 @@
         "source": "DUOL (Dunaújváros)",
         "title": "Tragikus hír érkezett: 54 éves korában elhunyt Gyürk András",
         "link": "https://www.duol.hu/orszag-vilag/2026/12/gyurk-andras-elhunyt-54-eves-fidesz-kepviselo?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Az Európai Parlament elnökét is megrendítette Gyürk András halála",
+        "link": "https://24.hu/belfold/2026/12/12/az-europai-parlament-elnoket-is-megrenditette-gyurk-andras-halala/"
       }
     ],
     "published_at": 1797014764,
     "title_hu": "54 éves korában elhunyt Gyürk András",
     "lead_hu": "Gyürk András, a Fidesz európai parlamenti képviselője 54 évesen meghalt. Halálhírét Orbán Viktor pénteken közölte a közösségi oldalán.",
     "content_hu": "• **Gyürk András halála** A Fidesz európai parlamenti képviselője 54 éves korában elhunyt.\n\n• **Orbán Viktor bejelentése** A politikus haláláról a miniszterelnök pénteken adott hírt a közösségi oldalán.\n\n• **Uniós képviselet** Gyürk András európai parlamenti képviselőként Magyarországot képviselte az uniós törvényhozásban.",
-    "importance_score": 303.0,
+    "importance_score": 313.0,
     "top_rank": 4,
     "is_top_hero": false,
     "is_top_list": true
@@ -5339,7 +5344,7 @@
     "title_hu": "A ChatPULI 2027-ben indulhat űrmisszióra",
     "lead_hu": "Az ELTE Nyelvtudományi Kutatóközpontjában fejlesztett ChatPULI a tervek szerint részt vesz az amerikai Orbital Inc. 2027-es tesztküldetésén. A kísérlet az űrbeli számítási feladatok gazdaságosságát is vizsgálja, a modell pedig magyar nyelvű kérdésekre válaszolhat.",
     "content_hu": "• **Tervezett űrküldetés** Tanács Zoltán tudományos és technológiai miniszter december 10-én az ELTE Nyelvtudományi Kutatóközpontjában egyeztetett Lipp Veronikával, az intézmény főigazgatójával. A ChatPULI az amerikai Orbital Inc. közreműködésével, a vállalat 2027-re tervezett tesztküldetésén juthat el a világűrbe.\n\n• **Magyar nyelvű válaszok** A küldetés részeként a modell a világűrből válaszolhat magyarul feltett kérdésekre. Megvalósulása esetén ez lehet az első alkalom, hogy magyar fejlesztésű nyelvi MI-modell jut el az űrbe.\n\n• **Az űrbeli működés vizsgálata** A kísérlet azt méri fel, hogy gazdaságosan üzemeltethetők-e adatközpontok, nyelvi modellek és az ezekhez szükséges számítási folyamatok a világűrben.\n\n• **Nyelvészeti kutatások egészségügyi felhasználása** A központ munkái között szerepel a magyar és a hanti nyelv kapcsolatának kutatása, valamint neuro- és kognitív nyelvészeti fejlesztés. A beszéd jellemzőit, köztük a tempót és a szavak közötti szüneteket elemző eszközök a beszédzavarok felismerését és a demencia korai azonosítását segíthetik; Magyarországon 200–300 ezer ember él demenciával.",
-    "importance_score": 43.0,
+    "importance_score": 40.0,
     "top_rank": 48,
     "is_top_hero": false,
     "is_top_list": true
@@ -6615,7 +6620,7 @@
     "title_hu": "Kész a megállapodás az oroszokkal: már csak az Egyesült Államok döntésére vár a magyar energiaóriás",
     "lead_hu": "Január 15-ig meghosszabbította a Szerbiai Kőolajipari Vállalat (NIS) működési engedélyét az Egyesült Államok Pénzügyminisztériumának Külföldi Vagyonellenőrzési Hivatala (OFAC) - jelentette pénteken a …",
     "content_hu": "Január 15-ig meghosszabbította a Szerbiai Kőolajipari Vállalat (NIS) működési engedélyét az Egyesült Államok Pénzügyminisztériumának Külföldi Vagyonellenőrzési Hivatala (OFAC) - jelentette pénteken a szerb közszolgálati televízió (RTS).",
-    "importance_score": 28.0,
+    "importance_score": 25.0,
     "top_rank": 78,
     "is_top_hero": false,
     "is_top_list": true
@@ -9214,6 +9219,31 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_e1f7d930e4",
+    "tags": [
+      "kultura"
+    ],
+    "category": "Kultúra",
+    "image": "https://raketa.hu/uploads/2026/12/marie_curie_GettyImages-515581820.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Rakéta.hu",
+        "title": "Marie Curie jegyzetfüzeteit a mai napig ólomdobozban tartják a sugárzás miatt",
+        "link": "https://raketa.hu/marie-curie-jegyzetfuzeteit-a-mai-napig-olomdobozban-tartjak-a-sugarzas-miatt/"
+      }
+    ],
+    "published_at": 1797051000,
+    "title_hu": "Marie Curie jegyzetfüzeteit a mai napig ólomdobozban tartják a sugárzás miatt",
+    "lead_hu": "A radioaktivitás felfedezője nagy árat fizetett a tudományos eredményeiért....",
+    "content_hu": "A radioaktivitás felfedezője nagy árat fizetett a tudományos eredményeiért.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_db62c29ef1",
     "tags": [
       "kultura"
@@ -9308,6 +9338,31 @@
     "title_hu": "Az 52 éves Dobó Kata különleges karácsonyfa előtt pózolt: képeslapra illik ünnepi megjelenése",
     "lead_hu": "Dobó Kata nem akármilyen karácsonyfa előtt pózol a fotókon, méghozzá csodaszép szettben....",
     "content_hu": "Dobó Kata nem akármilyen karácsonyfa előtt pózol a fotókon, méghozzá csodaszép szettben.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_b20a3921e0",
+    "tags": [
+      "bulvar"
+    ],
+    "category": "Bulvár",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "NLC (Nők Lapja Café)",
+        "title": "Megnyílik a 12:12 energiakapu: különleges változásokat hozhat",
+        "link": "https://nlc.hu/horoszkop/20261212/horoszkop-csillagjegyek-december-12-szammisztika/ng40j8k"
+      }
+    ],
+    "published_at": 1797049980,
+    "title_hu": "Megnyílik a 12:12 energiakapu: különleges változásokat hozhat",
+    "lead_hu": "December 12-én az év egyik legkülönlegesebb spirituális napjához érkezünk. A számmisztika szerint a 12:12 energiakapu segíthet lezárni a múltat, elengedni a félelmeinket és bevonzani mindazt, amire ig...",
+    "content_hu": "December 12-én az év egyik legkülönlegesebb spirituális napjához érkezünk. A számmisztika szerint a 12:12 energiakapu segíthet lezárni a múltat, elengedni a félelmeinket és bevonzani mindazt, amire igazán vágyunk. The post Megnyílik a 12:12 energiakapu: különleges változásokat hozhat first appeared on nlc.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
