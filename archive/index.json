@@ -1376,16 +1376,15 @@
   },
   "group_e8caf8ea0e": {
    "d": "2026-12-07",
-   "s": "ujabb-tuntetest-hirdettek-varga-bajusz-mellett-magyar-peter-biralta-orbant-2026-12-12-20-07-00",
+   "s": "ujabb-tuntetest-hirdettek-varga-bajusz-veronika-ugyeben-magyar-peter-orban-viktort-biralta-2026-12-12-20-07-00",
    "t": 1797106020,
-   "h": "Újabb tüntetést hirdettek Varga-Bajusz mellett, Magyar Péter bírálta Orbánt",
+   "h": "Újabb tüntetést hirdettek Varga-Bajusz Veronika ügyében, Magyar Péter Orbán Viktort bírálta",
    "c": "Politika",
    "g": [
     "magyar-peter",
     "fidesz",
-    "varga-bajusz-veronika",
-    "szerbia",
-    "kiraly-se"
+    "letartoztatas",
+    "szerbia"
    ],
    "n": 96
   },
@@ -7888,8 +7887,9 @@
    "g": [
     "magyar-peter",
     "orban-viktor",
-    "ahv-figyelo",
-    "adatvedelem"
+    "fidesz",
+    "avh-figyelo",
+    "ugyeszseg"
    ],
    "n": 4
   },
@@ -9907,17 +9907,17 @@
   },
   "group_13c1323c8a": {
    "d": "2026-12-12",
-   "s": "legalabb-11-halott-es-tobb-mint-1600-serult-a-barici-robbanasok-utan-2026-12-12-18-44-25",
-   "t": 1797101065,
-   "h": "Legalább 11 halott és több mint 1600 sérült a bariči robbanások után",
+   "s": "legalabb-tizenegy-halalos-aldozata-van-a-barici-robbanasoknak-2026-12-12-21-43-00",
+   "t": 1797111780,
+   "h": "Legalább tizenegy halálos áldozata van a bariči robbanásoknak",
    "c": "Politika",
    "g": [
-    "baric",
-    "prva-iskra",
     "szerbia",
+    "bari-robbanas",
+    "hadiipar",
     "ukrajna"
    ],
-   "n": 50
+   "n": 51
   },
   "group_455f4ee882": {
    "d": "2026-12-12",
@@ -9935,16 +9935,16 @@
   },
   "group_a567c738e0": {
    "d": "2026-12-12",
-   "s": "a-lot-is-adatvedelmi-incidensrol-szamolt-be-a-legitarsasagoknal-2026-12-12-16-15-00",
+   "s": "ujabb-legitarsasag-kerult-adatvedelmi-incidens-celkeresztjebe-2026-12-12-16-15-00",
    "t": 1797092100,
-   "h": "A LOT is adatvédelmi incidensről számolt be a légitársaságoknál",
+   "h": "Újabb légitársaság került adatvédelmi incidens célkeresztjébe",
    "c": "Általános",
    "g": [
     "legitarsasagok",
-    "adatvedelem",
     "kibertamadas",
-    "ryanair",
-    "wizz-air"
+    "adatvedelem",
+    "wizz-air",
+    "ryanair"
    ],
    "n": 7
   },
@@ -10161,15 +10161,15 @@
   },
   "group_fcdc35d94a": {
    "d": "2026-12-12",
-   "s": "segelyszervezetek-es-mentocsapatok-keszulnek-a-szerbiai-robbanas-karosultjainak-tamogatasara-2026-12-12-17-00-33",
+   "s": "magyarorszag-es-civil-szervezetek-is-segitseget-ajanlottak-a-szerbiai-robbanas-utan-2026-12-12-17-00-33",
    "t": 1797094833,
-   "h": "Segélyszervezetek és mentőcsapatok készülnek a szerbiai robbanás károsultjainak támogatására",
-   "c": "Általános",
+   "h": "Magyarország és civil szervezetek is segítséget ajánlottak a szerbiai robbanás után",
+   "c": "Politika",
    "g": [
     "szerbia",
     "robbanas",
-    "baptista-szeretetszolgalat",
     "hunor",
+    "baptista-szeretetszolgalat",
     "mentes"
    ],
    "n": 8
@@ -10330,15 +10330,15 @@
   },
   "group_458605a912": {
    "d": "2026-12-12",
-   "s": "vasarnap-tobb-tersegben-johet-csapadek-eszakkeleten-ho-is-hullhat-2026-12-12-18-37-39",
+   "s": "vasarnap-tobbfele-varhato-csapadek-eszakkeleten-havazas-is-lehet-2026-12-12-18-37-39",
    "t": 1797100659,
-   "h": "Vasárnap több térségben jöhet csapadék, északkeleten hó is hullhat",
+   "h": "Vasárnap többfelé várható csapadék, északkeleten havazás is lehet",
    "c": "Általános",
    "g": [
     "idojaras",
     "havazas",
-    "csapadek",
-    "elorejelzes"
+    "elorejelzes",
+    "csapadek"
    ],
    "n": 4
   },
@@ -10541,9 +10541,9 @@
   },
   "group_d220a431bb": {
    "d": "2026-12-12",
-   "s": "orban-megvedte-az-avh-figyelot-magyar-peter-visszavagott-2026-12-12-18-30-00",
+   "s": "orban-megvedte-az-avh-figyelot-magyar-peter-biralta-2026-12-12-18-30-00",
    "t": 1797100200,
-   "h": "Orbán megvédte az ÁVH-figyelőt, Magyar Péter visszavágott",
+   "h": "Orbán megvédte az ÁVH-figyelőt, Magyar Péter bírálta",
    "c": "Politika",
    "g": [
     "fidesz",
@@ -10589,6 +10589,7 @@
    "c": "Általános",
    "g": [
     "szerbia",
+    "baric",
     "gyarrobbanas",
     "nemzeti-gyasz",
     "montenegro"
@@ -10597,29 +10598,29 @@
   },
   "group_44a4451f82": {
    "d": "2026-12-12",
-   "s": "gyurk-andras-testvere-beszelt-a-politikus-kuzdelmeirol-2026-12-12-17-30-17",
+   "s": "gyurk-andras-testvere-a-politikus-hosszan-tarto-betegsegerol-beszelt-2026-12-12-17-30-17",
    "t": 1797096617,
-   "h": "Gyürk András testvére beszélt a politikus küzdelmeiről",
+   "h": "Gyürk András testvére a politikus hosszan tartó betegségéről beszélt",
    "c": "Politika",
    "g": [
     "gyurk-andras",
     "fidesz",
-    "europeai-parlament",
+    "europai-parlament",
     "gyasz"
    ],
    "n": 3
   },
   "group_7670374202": {
    "d": "2026-12-12",
-   "s": "ket-lepcsoben-nyilhat-meg-a-gyogyszerek-futaros-kiszallitasa-2026-12-12-16-50-29",
+   "s": "futarcegek-is-szallithatnak-gyogyszert-2027-tol-a-tervek-szerint-2026-12-12-16-50-29",
    "t": 1797094229,
-   "h": "Két lépcsőben nyílhat meg a gyógyszerek futáros kiszállítása",
+   "h": "Futárcégek is szállíthatnak gyógyszert 2027-től a tervek szerint",
    "c": "Politika",
    "g": [
-    "gyogyszerhazhozszallitas",
     "gyogyszerellatas",
+    "hazhoz-szallitas",
     "hegedus-zsolt",
-    "futarozas"
+    "egeszsegugy"
    ],
    "n": 2
   },
@@ -10633,15 +10634,15 @@
     "dornfeld-laszlo",
     "alapjogokert-kozpont",
     "revans",
-    "jobboldali-media"
+    "pesti-sracok"
    ],
    "n": 2
   },
   "group_891773a129": {
    "d": "2026-12-12",
-   "s": "a-velencei-bizottsag-tovabbi-alkotmanyos-valtoztatasokat-surget-2026-12-12-15-59-23",
+   "s": "a-velencei-bizottsag-tovabbi-egyeztetest-surget-a-magyar-alkotmanyos-reformokrol-2026-12-12-15-59-23",
    "t": 1797091163,
-   "h": "A Velencei Bizottság további alkotmányos változtatásokat sürget",
+   "h": "A Velencei Bizottság további egyeztetést sürget a magyar alkotmányos reformokról",
    "c": "Politika",
    "g": [
     "velencei-bizottsag",
@@ -10653,59 +10654,58 @@
   },
   "group_2526e652f3": {
    "d": "2026-12-12",
-   "s": "ket-auto-utkozott-az-m3-ason-mezokovesdnel-2026-12-12-17-33-51",
+   "s": "ket-auto-utkozott-az-m3-ason-mezokovesd-kozeleben-2026-12-12-17-33-51",
    "t": 1797096831,
-   "h": "Két autó ütközött az M3-ason Mezőkövesdnél",
+   "h": "Két autó ütközött az M3-ason Mezőkövesd közelében",
    "c": "Általános",
    "g": [
     "m3-as-autopalya",
     "mezokovesd",
-    "kozlekedesi-baleset",
-    "forgalmi-akadaly"
+    "kozlekedesi-baleset"
    ],
    "n": 2
   },
   "group_b15ab2e63b": {
    "d": "2026-12-12",
-   "s": "mentore-varo-beteg-miatt-kesett-egy-vonat-budaorsnel-2026-12-12-17-41-05",
+   "s": "mentore-varo-beteg-miatt-kesett-egy-vonat-budaorson-2026-12-12-17-41-05",
    "t": 1797097265,
-   "h": "Mentőre váró beteg miatt késett egy vonat Budaörsnél",
+   "h": "Mentőre váró beteg miatt késett egy vonat Budaörsön",
    "c": "Általános",
    "g": [
     "budaors",
     "mentoellatas",
-    "mavinform",
-    "egeszsegugy"
+    "vasuti-kozlekedes",
+    "mavinform"
    ],
    "n": 2
   },
   "group_284474b607": {
    "d": "2026-12-12",
-   "s": "panaszt-tesz-majka-ugyvedje-a-fenyegetesi-ugy-nyomozasa-miatt-2026-12-12-17-20-52",
+   "s": "panaszt-tesz-majka-ugyvedje-a-fenyegetes-ugyeben-2026-12-12-17-20-52",
    "t": 1797096052,
-   "h": "Panaszt tesz Majka ügyvédje a fenyegetési ügy nyomozása miatt",
-   "c": "Általános",
+   "h": "Panaszt tesz Majka ügyvédje a fenyegetés ügyében",
+   "c": "Bulvár",
    "g": [
     "majka",
     "halalos-fenyegetes",
-    "romaniai-nyomozas",
-    "ugyeszseg"
+    "nyomozas",
+    "erdely"
    ],
    "n": 2
   },
   "group_d02e3539a8": {
    "d": "2026-12-12",
-   "s": "szabadon-engedesuket-koveteltek-a-marko-utcai-demonstracion-2026-12-12-19-08-29",
+   "s": "tuntetest-tartottak-hanko-balazs-es-varga-bajusz-veronika-szabadon-engedeseert-2026-12-12-19-08-29",
    "t": 1797102509,
-   "h": "Szabadon engedésüket követelték a Markó utcai demonstráción",
+   "h": "Tüntetést tartottak Hankó Balázs és Varga-Bajusz Veronika szabadon engedéséért",
    "c": "Politika",
    "g": [
     "hanko-balazs",
     "varga-bajusz-veronika",
     "nka-ugy",
-    "szimpatiatuntetes"
+    "tuntetes"
    ],
-   "n": 4
+   "n": 3
   },
   "group_c8c2fb0f44": {
    "d": "2026-12-12",
@@ -10717,9 +10717,9 @@
     "noi-kezilabda",
     "kezilabda-eb",
     "magyar-valogatott",
-    "romania"
+    "magyarorszag-romania"
    ],
-   "n": 6
+   "n": 4
   },
   "group_735dd9481a": {
    "d": "2026-12-12",
@@ -10737,28 +10737,28 @@
   },
   "group_1effa33f1e": {
    "d": "2026-12-12",
-   "s": "tobb-ezer-ember-tiltakozott-az-afd-szasz-anhalti-kormanyra-kerulese-ellen-2026-12-12-19-46-17",
-   "t": 1797104777,
-   "h": "Több ezer ember tiltakozott az AfD szász-anhalti kormányra kerülése ellen",
+   "s": "tunteteseket-tartottak-az-afd-szasz-anhalti-kormanyra-kerulese-miatt-2026-12-12-21-42-22",
+   "t": 1797111742,
+   "h": "Tüntetéseket tartottak az AfD szász-anhalti kormányra kerülése miatt",
    "c": "Politika",
    "g": [
     "afd",
-    "szasz-an-halt",
     "nemetorszag",
-    "tuntetes"
+    "tuntetes",
+    "szasz-anhalt"
    ],
-   "n": 3
+   "n": 4
   },
   "group_49e4575747": {
    "d": "2026-12-12",
-   "s": "nagy-kulonbseggel-gyozte-le-romaniat-a-magyar-noi-kezivalogatott-2026-12-12-18-03-24",
+   "s": "folenyes-gyozelemmel-lepett-nagyot-a-magyar-valogatott-az-eb-n-2026-12-12-18-03-24",
    "t": 1797098604,
-   "h": "Nagy különbséggel győzte le Romániát a magyar női kéziválogatott",
+   "h": "Fölényes győzelemmel lépett nagyot a magyar válogatott az Eb-n",
    "c": "Sport",
    "g": [
     "noi-kezilabda",
-    "kezilabda-eb",
     "magyar-valogatott",
+    "kezilabda-eb",
     "romania"
    ],
    "n": 2
@@ -10779,29 +10779,29 @@
   },
   "group_f16fc19d07": {
    "d": "2026-12-12",
-   "s": "szoboszlai-szerint-a-liverpool-tobbet-erdemelt-a-leeds-ellen-2026-12-12-18-54-36",
+   "s": "gol-nelkuli-dontetlent-jatszott-a-liverpool-a-leedsszel-2026-12-12-18-54-36",
    "t": 1797101676,
-   "h": "Szoboszlai szerint a Liverpool többet érdemelt a Leeds ellen",
+   "h": "Gól nélküli döntetlent játszott a Liverpool a Leedsszel",
    "c": "Sport",
    "g": [
-    "liverpool",
     "szoboszlai-dominik",
-    "premier-league",
-    "leeds-united"
+    "liverpool",
+    "leeds-united",
+    "premier-league"
    ],
    "n": 2
   },
   "group_b0cb30eac2": {
    "d": "2026-12-12",
-   "s": "csotores-akadalyozza-a-melegviz-ellatast-a-szent-janos-korhaz-szuleszeten-2026-12-12-19-55-00",
-   "t": 1797105300,
-   "h": "Csőtörés akadályozza a melegvíz-ellátást a Szent János Kórház szülészetén",
+   "s": "csotores-miatt-szunetel-a-melegviz-a-janos-korhaz-szuleszeten-2026-12-12-20-57-29",
+   "t": 1797109049,
+   "h": "Csőtörés miatt szünetel a melegvíz a János-kórház szülészetén",
    "c": "Általános",
    "g": [
-    "szent-janos-korhaz",
+    "egeszsegugy",
+    "janos-korhaz",
     "csotores",
-    "melegviz",
-    "szuleszet"
+    "melegviz"
    ],
    "n": 4
   },
@@ -10821,9 +10821,9 @@
   },
   "group_6a6a4f6f5e": {
    "d": "2026-12-12",
-   "s": "a-paks-szoros-hajraban-gyozte-le-a-szolnokot-2026-12-12-19-54-26",
+   "s": "a-hajraban-biztositotta-be-szolnoki-gyozelmet-a-paks-2026-12-12-19-54-26",
    "t": 1797105266,
-   "h": "A Paks szoros hajrában győzte le a Szolnokot",
+   "h": "A hajrában biztosította be szolnoki győzelmét a Paks",
    "c": "Sport",
    "g": [
     "kosarlabda",
@@ -10849,43 +10849,71 @@
   },
   "group_fb62115ce6": {
    "d": "2026-12-12",
-   "s": "kivettek-a-szombathelyi-csomopontot-a-szeleromu-palyazatbol-2026-12-12-19-46-41",
+   "s": "csokkent-a-szeleromu-tenderen-kioszthato-halozati-kapacitas-2026-12-12-19-46-41",
    "t": 1797104801,
-   "h": "Kivették a szombathelyi csomópontot a szélerőmű-pályázatból",
+   "h": "Csökkent a szélerőmű-tenderen kiosztható hálózati kapacitás",
    "c": "Gazdaság",
    "g": [
+    "szelenergia",
     "szeleromu",
     "energiapalyazat",
-    "mekh",
-    "szombathely"
+    "mekh"
    ],
    "n": 2
   },
   "group_1a2be37fd0": {
    "d": "2026-12-12",
-   "s": "forsthoffer-agnes-a-balatonfuredi-legimento-bazis-megtartasat-javasolja-2026-12-12-20-41-42",
+   "s": "forsthoffer-agnes-a-balatonfuredi-legimento-bazis-megorzeset-keri-2026-12-12-20-41-42",
    "t": 1797108102,
-   "h": "Forsthoffer Ágnes a balatonfüredi légimentő-bázis megtartását javasolja",
+   "h": "Forsthoffer Ágnes a balatonfüredi légimentő-bázis megőrzését kéri",
    "c": "Politika",
    "g": [
+    "forsthoffer-agnes",
     "legimentes",
     "balatonfured",
-    "papa",
-    "forsthoffer-agnes"
+    "papa"
    ],
    "n": 2
   },
   "group_d8dd34859b": {
    "d": "2026-12-12",
-   "s": "panyi-miklos-hamis-zaszlos-muveletnek-nevezte-a-zsolti-bacsi-ugyet-2026-12-12-20-14-40",
+   "s": "panyi-miklos-a-zsolti-bacsi-ugyrol-beszelt-2026-12-12-20-14-40",
    "t": 1797106480,
-   "h": "Panyi Miklós hamis zászlós műveletnek nevezte a Zsolti bácsi-ügyet",
+   "h": "Panyi Miklós a Zsolti bácsi-ügyről beszélt",
    "c": "Politika",
    "g": [
     "panyi-miklos",
-    "zsolti-bacsi-ugy",
     "semjen-zsolt",
-    "kozbeszed"
+    "zsoti-bacsi-ugy",
+    "kampany"
+   ],
+   "n": 2
+  },
+  "group_f92e1f4775": {
+   "d": "2026-12-12",
+   "s": "haromgolos-hatranybol-mentett-pontot-a-vasas-az-ujpest-ellen-2026-12-12-21-48-38",
+   "t": 1797112118,
+   "h": "Háromgólos hátrányból mentett pontot a Vasas az Újpest ellen",
+   "c": "Sport",
+   "g": [
+    "vasas",
+    "ujpest",
+    "labdarugas",
+    "nb-ii"
+   ],
+   "n": 2
+  },
+  "group_9d97be9dbd": {
+   "d": "2026-12-12",
+   "s": "korhazi-kezelese-alatt-fosztottak-ki-egy-nemet-no-autojat-az-m0-s-mellett-2026-12-12-21-05-09",
+   "t": 1797109509,
+   "h": "Kórházi kezelése alatt fosztották ki egy német nő autóját az M0-s mellett",
+   "c": "Általános",
+   "g": [
+    "autolopas",
+    "m0",
+    "csomor",
+    "bunugy"
    ],
    "n": 2
   }
@@ -12616,6 +12644,26 @@
   "mentore-varo-beteg-miatt-kesett-egy-vonat-budaorsnel-2026-12-12-17-41-05": "group_b15ab2e63b",
   "panaszt-tesz-majka-ugyvedje-a-fenyegetesi-ugy-nyomozasa-miatt-2026-12-12-17-20-52": "group_284474b607",
   "ket-lepcsoben-nyilhat-meg-a-gyogyszerek-futaros-kiszallitasa-2026-12-12-16-50-29": "group_7670374202",
-  "gyurk-andras-testvere-beszelt-a-politikus-kuzdelmeirol-2026-12-12-17-30-17": "group_44a4451f82"
+  "gyurk-andras-testvere-beszelt-a-politikus-kuzdelmeirol-2026-12-12-17-30-17": "group_44a4451f82",
+  "ujabb-tuntetest-hirdettek-varga-bajusz-veronika-ugyeben-magyar-peter-orban-viktort-biralta-2026-12-12-20-07-00": "group_e8caf8ea0e",
+  "legalabb-tizenegy-halalos-aldozata-van-a-barici-robbanasoknak-2026-12-12-21-43-00": "group_13c1323c8a",
+  "orban-megvedte-az-avh-figyelot-magyar-peter-biralta-2026-12-12-18-30-00": "group_d220a431bb",
+  "magyarorszag-es-civil-szervezetek-is-segitseget-ajanlottak-a-szerbiai-robbanas-utan-2026-12-12-17-00-33": "group_fcdc35d94a",
+  "ujabb-legitarsasag-kerult-adatvedelmi-incidens-celkeresztjebe-2026-12-12-16-15-00": "group_a567c738e0",
+  "tunteteseket-tartottak-az-afd-szasz-anhalti-kormanyra-kerulese-miatt-2026-12-12-21-42-22": "group_1effa33f1e",
+  "csotores-miatt-szunetel-a-melegviz-a-janos-korhaz-szuleszeten-2026-12-12-20-57-29": "group_b0cb30eac2",
+  "vasarnap-tobbfele-varhato-csapadek-eszakkeleten-havazas-is-lehet-2026-12-12-18-37-39": "group_458605a912",
+  "tuntetest-tartottak-hanko-balazs-es-varga-bajusz-veronika-szabadon-engedeseert-2026-12-12-19-08-29": "group_d02e3539a8",
+  "gyurk-andras-testvere-a-politikus-hosszan-tarto-betegsegerol-beszelt-2026-12-12-17-30-17": "group_44a4451f82",
+  "forsthoffer-agnes-a-balatonfuredi-legimento-bazis-megorzeset-keri-2026-12-12-20-41-42": "group_1a2be37fd0",
+  "panyi-miklos-a-zsolti-bacsi-ugyrol-beszelt-2026-12-12-20-14-40": "group_d8dd34859b",
+  "a-hajraban-biztositotta-be-szolnoki-gyozelmet-a-paks-2026-12-12-19-54-26": "group_6a6a4f6f5e",
+  "csokkent-a-szeleromu-tenderen-kioszthato-halozati-kapacitas-2026-12-12-19-46-41": "group_fb62115ce6",
+  "gol-nelkuli-dontetlent-jatszott-a-liverpool-a-leedsszel-2026-12-12-18-54-36": "group_f16fc19d07",
+  "folenyes-gyozelemmel-lepett-nagyot-a-magyar-valogatott-az-eb-n-2026-12-12-18-03-24": "group_49e4575747",
+  "mentore-varo-beteg-miatt-kesett-egy-vonat-budaorson-2026-12-12-17-41-05": "group_b15ab2e63b",
+  "futarcegek-is-szallithatnak-gyogyszert-2027-tol-a-tervek-szerint-2026-12-12-16-50-29": "group_7670374202",
+  "haromgolos-hatranybol-mentett-pontot-a-vasas-az-ujpest-ellen-2026-12-12-21-48-38": "group_f92e1f4775",
+  "korhazi-kezelese-alatt-fosztottak-ki-egy-nemet-no-autojat-az-m0-s-mellett-2026-12-12-21-05-09": "group_9d97be9dbd"
  }
 }
