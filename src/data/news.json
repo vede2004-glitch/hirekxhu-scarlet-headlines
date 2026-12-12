@@ -3819,6 +3819,74 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_a567c738e0",
+    "tags": [
+      "wizz-air",
+      "ryanair",
+      "jet2",
+      "adatvedelem",
+      "kiberbiztonsag"
+    ],
+    "fingerprint": "257eccedacf4d95b44df4249ad2feccd",
+    "synth_links": [
+      "https://hvg.hu/gazdasag/20261212_wizz-air-ryanair-repulo-adatvedelem-tamadas-adathalasz",
+      "https://index.hu/kulfold/2026/12/12/wizz-air-ryanair-jet2-adatszivargas-adatvedelemi-incidens/",
+      "https://nlc.hu/ezvan/20261212/ryanair-wizz-air-adatlopas/ghb4xzp",
+      "https://telex.hu/techtud/2026/12/12/ryanair-wizz-air-jet2-adatszivargas-figyelmeztetes-jelszavak-adatok",
+      "https://www.vg.hu/cegvilag/2026/12/wizz-air-ryanair-adatszivargas-jet2?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+    ],
+    "category": "Gazdaság",
+    "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/ef3c53d5-1758-4f46-8e29-61ca0b477932.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 7,
+    "sources": [
+      {
+        "source": "Telex - Belföld",
+        "title": "Több mint félmillió Wizz Air, Ryanair és Jet2 utas adatait próbálták meg ellopni",
+        "link": "https://telex.hu/techtud/2026/12/12/ryanair-wizz-air-jet2-adatszivargas-figyelmeztetes-jelszavak-adatok"
+      },
+      {
+        "source": "NLC (Nők Lapja Café)",
+        "title": "Magyar utasok adatai is veszélybe kerültek: figyelmeztetést adott ki a Wizz Air és a Ryanair",
+        "link": "https://nlc.hu/ezvan/20261212/ryanair-wizz-air-adatlopas/ghb4xzp"
+      },
+      {
+        "source": "Index - Címlap",
+        "title": "Több Wizz Air és Ryanair utas adatait lopták el, magyarok is lehetnek az érintettek között",
+        "link": "https://index.hu/kulfold/2026/12/12/wizz-air-ryanair-jet2-adatszivargas-adatvedelemi-incidens/"
+      },
+      {
+        "source": "Világgazdaság",
+        "title": "Rengeteg magyar is érinthet az adatszivárgás – a Ryanairnél foglalási adatok kerültek ki, a Wizz Air jelszócserét javasol",
+        "link": "https://www.vg.hu/cegvilag/2026/12/wizz-air-ryanair-adatszivargas-jet2?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "HVG - Gazdaság",
+        "title": "A Wizz Air és a Ryanair utasainak adatait is megpróbálták ellopni",
+        "link": "https://hvg.hu/gazdasag/20261212_wizz-air-ryanair-repulo-adatvedelem-tamadas-adathalasz"
+      },
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Figyelmeztetést adott ki a Wizz Air: ellophatták az utasok adatait, magyarok is érintettek lehetnek",
+        "link": "https://24.hu/kulfold/2026/12/12/wizz-air-ellophattak-utasok-adatait-ryanair-jet2/"
+      },
+      {
+        "source": "Index - Címlap",
+        "title": "A Ryanair és a Wizz Air után újabb európai légitársaságot ért hackertámadás",
+        "link": "https://index.hu/kulfold/2026/12/12/lenygelorszag-lot-legitarsasag-kibertamadas/"
+      }
+    ],
+    "published_at": 1797068937,
+    "title_hu": "Több légitársaság utasainak adatai kerülhettek illetéktelenekhez",
+    "lead_hu": "A Ryanair, a Wizz Air és a Jet2 ügyfeleit is érintő biztonsági incidensekről számoltak be. A közlések alapján több mint 575 ezer utas adatai lehetnek érintettek, de a Wizz Air nem hozta nyilvánosságra az érintett fiókok számát.",
+    "content_hu": "• **A Ryanair utasainak adatai** A légitársaság tájékoztatása szerint mintegy 500 ezer ügyfél neve, elérhetősége és foglalási azonosítója kerülhetett illetéktelenekhez az APEXX külső fizetési szolgáltató rendszerének incidense miatt. Bankkártyaadatok nem voltak érintettek.\n\n• **A Jet2 ügyfelei** A beszámolók körülbelül 75 ezer érintett utasról szólnak; közülük 23 esetében fizetéssel kapcsolatos adatokhoz is hozzáférhettek.\n\n• **Wizz Air-fiókok** A légitársaság december 10-én jogosulatlan hozzáférést észlelt egyes fiókokhoz kapcsolódó e-mail-címekhez és a jelszavak hash-eihez. A cég szerint maguk a jelszavak és a bankkártyaadatok nem kerültek illetéktelenekhez.\n\n• **Óvatosságra intő tanácsok** A Wizz Air jelszócserét javasolt, és arra figyelmeztetett, hogy az utasok adathalász üzeneteket vagy hívásokat kaphatnak. A Ryanair értesíti az érintett ügyfeleket, és az incidens kivizsgálásában együttműködik az APEXX-szel.",
+    "importance_score": 73.0,
+    "top_rank": 27,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_05f3a25b9b",
     "tags": [
       "autopalya-matrica",
@@ -3871,7 +3939,7 @@
     "lead_hu": "Vitézy Dávid közlekedési és beruházási miniszter olyan rendelettervezetet ismertetett, amely a vásárlástól számított 365 napra szóló éves autópálya-matricát tenne lehetővé. A javaslat a D1-es kategóriát is kibővítené, a tervezetet pedig társadalmi egyeztetésre bocsátották.",
     "content_hu": "• **365 napos érvényesség** A tervezet szerint az éves matrica a vásárlás napjától számított 365 napig lenne használható, nem csak az adott naptári év végéig. A jogszabály elfogadása és a szükséges informatikai fejlesztések után a megoldás várhatóan a következő év második felében válhat elérhetővé.\n\n• **Könnyebb tervezés év közbeni változáskor** Az új rendszer azoknak is kedvezhet, akik év közben vesznek autót, költöznek vagy munkahelyet váltanak, és emiatt korábban már nem tartották érdemesnek az adott naptári évre szóló matricát megvenni.\n\n• **Bővülő D1 kategória** 2027. január 1-jétől a legfeljebb 3,5 tonnás, nyolc- vagy kilencszemélyes személyautók is a kedvezőbb D1 díjkategóriába kerülhetnének.\n\n• **Alacsonyabb díjak az érintetteknek** A javaslat alapján ezeknek a járműveknek az éves országos matricája közel 30 százalékkal, az éves vármegyei jogosultság pedig a jelenlegi ár feléért lenne megvásárolható.\n\n• **Társadalmi egyeztetés** A rendelettervezetet a kormány véleményezésre közzétette; a dokumentum a kormány honlapján érhető el.",
     "importance_score": 65.0,
-    "top_rank": 27,
+    "top_rank": 28,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3933,69 +4001,6 @@
     "lead_hu": "Négy személyautó karambolozott az M3-as Gödöllő környéki szakaszán, a Vásárosnamény felé vezető oldalon. A baleset miatt kialakult kocsisor nyolc kilométeresre nőtt, később azonban megindult a forgalom.",
     "content_hu": "• **Négy autó ütközött össze** az M3-as autópálya Gödöllő térségében, a Vásárosnamény felé vezető oldalon, a 35–36. kilométer közelében.\n\n• **A torlódás nyolc kilométeresre nőtt**, és a korábbi tájékoztatások szerint a menetidő akár fél órával is meghosszabbodhatott.\n\n• **A forgalom később megindult**, de a kocsisor lassan oszlott fel; az autósoknak továbbra is késéssel kellett számolniuk.\n\n• **Tűzoltók és mentők érkeztek a helyszínre**; a gödöllői tűzoltók a járművek áramtalanítását végezték.",
     "importance_score": 65.0,
-    "top_rank": 28,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_a567c738e0",
-    "tags": [
-      "wizz-air",
-      "ryanair",
-      "jet2",
-      "adatvedelem",
-      "kiberbiztonsag"
-    ],
-    "fingerprint": "257eccedacf4d95b44df4249ad2feccd",
-    "synth_links": [
-      "https://hvg.hu/gazdasag/20261212_wizz-air-ryanair-repulo-adatvedelem-tamadas-adathalasz",
-      "https://index.hu/kulfold/2026/12/12/wizz-air-ryanair-jet2-adatszivargas-adatvedelemi-incidens/",
-      "https://nlc.hu/ezvan/20261212/ryanair-wizz-air-adatlopas/ghb4xzp",
-      "https://telex.hu/techtud/2026/12/12/ryanair-wizz-air-jet2-adatszivargas-figyelmeztetes-jelszavak-adatok",
-      "https://www.vg.hu/cegvilag/2026/12/wizz-air-ryanair-adatszivargas-jet2?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-    ],
-    "category": "Gazdaság",
-    "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/ef3c53d5-1758-4f46-8e29-61ca0b477932.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 6,
-    "sources": [
-      {
-        "source": "Telex - Belföld",
-        "title": "Több mint félmillió Wizz Air, Ryanair és Jet2 utas adatait próbálták meg ellopni",
-        "link": "https://telex.hu/techtud/2026/12/12/ryanair-wizz-air-jet2-adatszivargas-figyelmeztetes-jelszavak-adatok"
-      },
-      {
-        "source": "NLC (Nők Lapja Café)",
-        "title": "Magyar utasok adatai is veszélybe kerültek: figyelmeztetést adott ki a Wizz Air és a Ryanair",
-        "link": "https://nlc.hu/ezvan/20261212/ryanair-wizz-air-adatlopas/ghb4xzp"
-      },
-      {
-        "source": "Index - Címlap",
-        "title": "Több Wizz Air és Ryanair utas adatait lopták el, magyarok is lehetnek az érintettek között",
-        "link": "https://index.hu/kulfold/2026/12/12/wizz-air-ryanair-jet2-adatszivargas-adatvedelemi-incidens/"
-      },
-      {
-        "source": "Világgazdaság",
-        "title": "Rengeteg magyar is érinthet az adatszivárgás – a Ryanairnél foglalási adatok kerültek ki, a Wizz Air jelszócserét javasol",
-        "link": "https://www.vg.hu/cegvilag/2026/12/wizz-air-ryanair-adatszivargas-jet2?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "HVG - Gazdaság",
-        "title": "A Wizz Air és a Ryanair utasainak adatait is megpróbálták ellopni",
-        "link": "https://hvg.hu/gazdasag/20261212_wizz-air-ryanair-repulo-adatvedelem-tamadas-adathalasz"
-      },
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "Figyelmeztetést adott ki a Wizz Air: ellophatták az utasok adatait, magyarok is érintettek lehetnek",
-        "link": "https://24.hu/kulfold/2026/12/12/wizz-air-ellophattak-utasok-adatait-ryanair-jet2/"
-      }
-    ],
-    "published_at": 1797068937,
-    "title_hu": "Több légitársaság utasainak adatai kerülhettek illetéktelenekhez",
-    "lead_hu": "A Ryanair, a Wizz Air és a Jet2 ügyfeleit is érintő biztonsági incidensekről számoltak be. A közlések alapján több mint 575 ezer utas adatai lehetnek érintettek, de a Wizz Air nem hozta nyilvánosságra az érintett fiókok számát.",
-    "content_hu": "• **A Ryanair utasainak adatai** A légitársaság tájékoztatása szerint mintegy 500 ezer ügyfél neve, elérhetősége és foglalási azonosítója kerülhetett illetéktelenekhez az APEXX külső fizetési szolgáltató rendszerének incidense miatt. Bankkártyaadatok nem voltak érintettek.\n\n• **A Jet2 ügyfelei** A beszámolók körülbelül 75 ezer érintett utasról szólnak; közülük 23 esetében fizetéssel kapcsolatos adatokhoz is hozzáférhettek.\n\n• **Wizz Air-fiókok** A légitársaság december 10-én jogosulatlan hozzáférést észlelt egyes fiókokhoz kapcsolódó e-mail-címekhez és a jelszavak hash-eihez. A cég szerint maguk a jelszavak és a bankkártyaadatok nem kerültek illetéktelenekhez.\n\n• **Óvatosságra intő tanácsok** A Wizz Air jelszócserét javasolt, és arra figyelmeztetett, hogy az utasok adathalász üzeneteket vagy hívásokat kaphatnak. A Ryanair értesíti az érintett ügyfeleket, és az incidens kivizsgálásában együttműködik az APEXX-szel.",
-    "importance_score": 63.0,
     "top_rank": 29,
     "is_top_hero": false,
     "is_top_list": true
@@ -5209,46 +5214,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_d7000954a1",
-    "tags": [
-      "gigabit-internet",
-      "internetfejlesztes",
-      "pecsi-jaras",
-      "nagyatadi-jaras",
-      "barcsi-jaras"
-    ],
-    "fingerprint": "af327453dc8ac4aea5f9ba48d7a0226c",
-    "synth_links": [
-      "https://www.bama.hu/helyi-kozelet/2026/12/gyorsul-az-internet-baranyaban-gigabites-fejlesztes-indulhat-pecs-kornyeken?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-      "https://www.sonline.hu/helyi-kozelet/2026/12/begyorsulnak-a-rinyamenten-gigabites-internetet-fejleszthetnek-nagyatad-kornyeken?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-    ],
-    "category": "Gazdaság",
-    "image": "https://cdn.sonline.hu/2026/12/PXY_1-af48zgPWmXSZB1vt41HB5S-UBGEETm18IywWE/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1zb25saW5lL2ltYWdlcy8yMDI2LzEyLzExLzAwYjRkNmYzMTRkOTgwZGViMjBmODM5NzQzMzVmOTRkOGFjMTJmMGVhNWFmOTIwOTUzM2VlZWM2ZjRhOGYzMjU.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "BAMA (Baranya)",
-        "title": "Gyorsul az internet Baranyában: gigabites fejlesztés indulhat Pécs környékén",
-        "link": "https://www.bama.hu/helyi-kozelet/2026/12/gyorsul-az-internet-baranyaban-gigabites-fejlesztes-indulhat-pecs-kornyeken?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "SONLINE (Somogy)",
-        "title": "Begyorsulnak a Rinyamentén: gigabites internetet fejleszthetnek Nagyatád környékén",
-        "link": "https://www.sonline.hu/helyi-kozelet/2026/12/begyorsulnak-a-rinyamenten-gigabites-internetet-fejleszthetnek-nagyatad-kornyeken?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1797081337,
-    "title_hu": "Újabb 21 járásban indulhat gigabites internetfejlesztés",
-    "lead_hu": "A Gigabit Magyarország Program harmadik ütemében 21 járásban kezdődhet hálózatfejlesztés, összesen 7,95 milliárd forint támogatással. A pécsi, nagyatádi és barcsi térség is érintett; a beruházások tervezett határideje 2028 vége.",
-    "content_hu": "• **Huszonegy járás fejlesztése** A program harmadik szakaszában 7,95 milliárd forintból épülhetnek vagy korszerűsödhetnek gigabites hálózatok, többek között a pécsi, nagyatádi és barcsi járásban.\n\n• **A fejlesztés célja** A beruházások olyan ritkábban lakott településekre, utcákra és külterületekre is eljuttathatják a nagy sebességű internetet, ahol a fejlesztés piaci alapon nem feltétlenül valósulna meg.\n\n• **Tervezett befejezés** A nagyatádi térség beruházásainak céldátuma 2028 vége; az érintett településekről és a kivitelezőről egyelőre nem közöltek részleteket.\n\n• **Országos kiterjedés** Az első három pályázati fordulóval összesen 161 járásban indulhat vagy folyhat hálózatfejlesztés, 89,5 milliárd forint támogatással.",
-    "importance_score": 35.0,
-    "top_rank": 57,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_42440e1885",
     "tags": [
       "kulturalis-intezmenyek",
@@ -5288,7 +5253,7 @@
     "lead_hu": "Január 1-jétől nyilvános pályázaton választják ki az állami és önkormányzati fenntartású múzeumok, könyvtárak és közművelődési intézmények vezetőit. A szabályozás a szakmai szempontokat helyezi előtérbe, a meghatározó intézmények vezetőjelöltjeinek tervei pedig a döntés előtt megismerhetők lesznek.",
     "content_hu": "• **Január 1-jétől** nyilvános pályázat útján töltik be az állami és önkormányzati fenntartású múzeumok, könyvtárak, valamint közművelődési intézmények vezetői posztjait.\n\n• **A szabályozás hatálya** az országos, megyei és települési fenntartású intézményekre is kiterjed, és megszünteti a pályázat nélküli vezetői kinevezés lehetőségét.\n\n• **A kiválasztás szempontjai** között a szakmai felkészültség, a vezetői tapasztalat és az intézmény jövőjére vonatkozó elképzelések szerepelnek.\n\n• **A szakmai tervek nyilvánossága** a meghatározó kulturális intézmények vezetőjelöltjeire vonatkozik; elképzeléseik még a döntés előtt hozzáférhetők lesznek.",
     "importance_score": 35.0,
-    "top_rank": 58,
+    "top_rank": 57,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5323,7 +5288,7 @@
     "lead_hu": "Kisteherautó és személygépkocsi karambolozott Nagyhegyes határában péntek délután.",
     "content_hu": "Kisteherautó és személygépkocsi karambolozott Nagyhegyes határában péntek délután.",
     "importance_score": 35.0,
-    "top_rank": 59,
+    "top_rank": 58,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5362,7 +5327,7 @@
     "lead_hu": "A kormány javaslata szerint 2027 első felében Balatonfüredről Pápára költözhet a légimentőbázis. A terv a nyugat-dunántúli kiérkezési idő csökkentését célozza, Balatonfüred polgármestere azonban a jelenlegi helyszín megtartásának lehetőségét is kérte megvizsgálni.",
     "content_hu": "• **A költözés tervezett időpontja** A december 11-i bejelentés alapján a bázist 2027 első felében helyeznék át Balatonfüredről Pápára.\n\n• **Rövidebb kiérkezési idő a cél** A hét magyarországi légimentőbázis jelenleg az ország területének 86 százalékát éri el húsz percen belül, Nyugat-Dunántúl egyes részein viszont akár 39 perc is lehet a várakozás. Az áthelyezéssel a régióban legfeljebb 25 perces kiérkezést várnak.\n\n• **Balatonfüred a megtartást szorgalmazza** Bóka István polgármester arra kérte a döntéshozókat, hogy hallgassák meg a térség véleményét, és vizsgálják meg a bázis helyben tartásának lehetőségét.\n\n• **A bázis 2007 óta működik Balatonfüreden** A létesítményt február 9-én avatták fel; az építkezés 138 millió forintba került.",
     "importance_score": 33.0,
-    "top_rank": 60,
+    "top_rank": 59,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5401,7 +5366,7 @@
     "lead_hu": "Szombat késő délelőtt baleset történt az M3-as autópályán, Gyöngyöshalász közelében. Egy teherautóról az előtte haladó személyautóra eső jég után a gépkocsi a szalagkorlátnak ütközött.",
     "content_hu": "• **A baleset helyszíne** Az ütközés az autópálya 76-os kilométerénél, a Budapest felé vezető oldalon történt.\n\n• **A baleset körülményei** A kamionról lesodródó jég a személyautó szélvédőjére zuhant; a jármű megpördült, majd a pálya melletti korlátnak csapódott.\n\n• **Forgalmi korlátozás** A helyszínelés és a műszaki mentés idején Budapest irányába egy sávon haladhatott a forgalom. A munkálatokban tűzoltók és társhatóságok vettek részt.",
     "importance_score": 33.0,
-    "top_rank": 61,
+    "top_rank": 60,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5446,7 +5411,7 @@
     "lead_hu": "A Nébih tájékoztatása szerint visszahívják a Culligan 18,9 literes szűrt ivóvizének egy tételét, mert idegen anyag lehet benne. A hatóság arra kéri a vásárlókat, hogy az érintett terméket ne fogyasszák el.",
     "content_hu": "• **Érintett termék:** A visszahívás a Culligan márkájú, 18,9 literes kiszerelésű szűrt ivóvízre vonatkozik.\n\n• **Azonosító adatok:** Az érintett tétel minőségmegőrzési ideje 2027. március 4., tételszáma 04.03.2027 ÓÓ:PP 1234.\n\n• **A visszahívás oka:** Idegen anyag esetleges jelenléte miatt a gyártó önkéntesen vonja ki a terméket a forgalomból.\n\n• **Vásárlói teendő:** A Nébih azt kéri, hogy az azonosító adatokkal megegyező vizet ne fogyasszák el. A Culligan Hungary Kft. e-mailben és telefonon értesítette az érintett partnereket.",
     "importance_score": 33.0,
-    "top_rank": 62,
+    "top_rank": 61,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5491,7 +5456,7 @@
     "lead_hu": "Az uniós tagállami képviselők megállapodtak az Oroszország elleni 22. szankciós csomagról. A tervezett intézkedések között szerepel az orosz sportolók uniós versenyzésének korlátozása, valamint pénzügyi és vízumtilalom is; a csomag életbe lépéséhez még külügyminiszteri jóváhagyás szükséges.",
     "content_hu": "• **Az orosz sportolók szereplése** A tervezet megtiltaná, hogy az orosz sportolók az Európai Unióban Oroszországot képviseljék sporteseményeken.\n\n• **Pénzügyi korlátozások** A csomag mintegy 60 orosz bankra, pénzintézetre és kriptoplatformra vonatkozó átutalási tilalmat tartalmaz.\n\n• **További intézkedések** Az orosz hadseregben nemrég szolgált személyek vízumtilalma is szerepel a csomagban. Emellett további hajók kerülhetnek az árnyékflotta listájára, és tiltanák bizonyos, Oroszországból származó olajtermékek behozatalát harmadik országokon keresztül is.\n\n• **A jóváhagyás menete** A megállapodás még nem jelenti a szankciók hatálybalépését: ehhez az uniós külügyminiszterek jóváhagyása is szükséges, amelyre hétfőn kerülhet sor.",
     "importance_score": 33.0,
-    "top_rank": 63,
+    "top_rank": 62,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5526,7 +5491,7 @@
     "lead_hu": "A karácsonyra tekintettel a csomagokba a tartós élelmiszerek mellett olyan karácsonyi finomságok is kerülnek ilyenkor, melyeket a családok nem tudnak megengedni maguknak. The post Rászoruló családokat...",
     "content_hu": "A karácsonyra tekintettel a csomagokba a tartós élelmiszerek mellett olyan karácsonyi finomságok is kerülnek ilyenkor, melyeket a családok nem tudnak megengedni maguknak. The post Rászoruló családokat segít karácsonyra az Ökumenikus Segélyszervezet first appeared on 24.hu.",
     "importance_score": 33.0,
-    "top_rank": 64,
+    "top_rank": 63,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5561,7 +5526,7 @@
     "lead_hu": "Két autó karambolozott Egerben, teljes útzár van a Szalóki úton....",
     "content_hu": "Két autó karambolozott Egerben, teljes útzár van a Szalóki úton.",
     "importance_score": 30.0,
-    "top_rank": 65,
+    "top_rank": 64,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5605,7 +5570,7 @@
     "lead_hu": "A jelenlegi előrejelzések alapján az átlagosnál melegebb idő várható az ünnep környékén, ezért kevés az esély a fehér karácsonyra. A prognózisok még változhatnak, mivel karácsonyig jelentős idő van hátra.",
     "content_hu": "• **Enyhülés jöhet a jövő hét közepétől:** A nappali csúcshőmérséklet több helyen meghaladhatja a 10 Celsius-fokot, az éjszakai fagyok pedig ritkábbá válhatnak.\n\n• **Az eső valószínűbb a hónál:** A csapadékosabb időszakban a jelenlegi modellek szerint főként eső hullhat.\n\n• **Kicsi az esély a havas ünnepre:** Az előrejelzések karácsonyig nem mutatnak jelentős lehűlést, és az ünnep idejére az átlagosnál melegebb időt valószínűsítenek.\n\n• **A prognózis még módosulhat:** A hosszabb előrejelzési időtáv miatt továbbra is számottevő a bizonytalanság, így a havazás lehetősége sem zárható ki teljesen.",
     "importance_score": 30.0,
-    "top_rank": 66,
+    "top_rank": 65,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5649,6 +5614,46 @@
     "lead_hu": "Egy cseh vásárló 10 ezer eurót talált egy használtan vásárolt télikabát ujjába rejtett borítékban. A nő átadta a pénzt a rendőröknek, akik visszajuttatták azt az eladónak.",
     "content_hu": "• **A kabátban 10 ezer euró lapult**: A cseh nő a ruhadarab ujjában bukkant rá a borítékra, amelynek értéke a közlés szerint körülbelül 3,69 millió forint.\n\n• **A vásárló a rendőrséghez fordult**: Az összeget Lovosicében adta át a hatóságoknak, amelyek eljuttatták a pénzt a kabát eladójához.\n\n• **Az eladó nem tudott a megtakarításról**: Az apja éveken át, havonta a fizetése egy részét félretéve gyűjtött pénzt a lányának, és a borítékot a kabát ujjában rejtette el.\n\n• **A rendőrség méltatta a nő becsületességét**: Petr Potysz, a litoměřicei területi rendőri egység vezetője személyesen köszönte meg a megtaláló tettét.",
     "importance_score": 30.0,
+    "top_rank": 66,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_d7000954a1",
+    "tags": [
+      "gigabit-internet",
+      "internetfejlesztes",
+      "pecsi-jaras",
+      "nagyatadi-jaras",
+      "barcsi-jaras"
+    ],
+    "fingerprint": "af327453dc8ac4aea5f9ba48d7a0226c",
+    "synth_links": [
+      "https://www.bama.hu/helyi-kozelet/2026/12/gyorsul-az-internet-baranyaban-gigabites-fejlesztes-indulhat-pecs-kornyeken?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+      "https://www.sonline.hu/helyi-kozelet/2026/12/begyorsulnak-a-rinyamenten-gigabites-internetet-fejleszthetnek-nagyatad-kornyeken?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+    ],
+    "category": "Gazdaság",
+    "image": "https://cdn.sonline.hu/2026/12/PXY_1-af48zgPWmXSZB1vt41HB5S-UBGEETm18IywWE/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1zb25saW5lL2ltYWdlcy8yMDI2LzEyLzExLzAwYjRkNmYzMTRkOTgwZGViMjBmODM5NzQzMzVmOTRkOGFjMTJmMGVhNWFmOTIwOTUzM2VlZWM2ZjRhOGYzMjU.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "BAMA (Baranya)",
+        "title": "Gyorsul az internet Baranyában: gigabites fejlesztés indulhat Pécs környékén",
+        "link": "https://www.bama.hu/helyi-kozelet/2026/12/gyorsul-az-internet-baranyaban-gigabites-fejlesztes-indulhat-pecs-kornyeken?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "SONLINE (Somogy)",
+        "title": "Begyorsulnak a Rinyamentén: gigabites internetet fejleszthetnek Nagyatád környékén",
+        "link": "https://www.sonline.hu/helyi-kozelet/2026/12/begyorsulnak-a-rinyamenten-gigabites-internetet-fejleszthetnek-nagyatad-kornyeken?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797081337,
+    "title_hu": "Újabb 21 járásban indulhat gigabites internetfejlesztés",
+    "lead_hu": "A Gigabit Magyarország Program harmadik ütemében 21 járásban kezdődhet hálózatfejlesztés, összesen 7,95 milliárd forint támogatással. A pécsi, nagyatádi és barcsi térség is érintett; a beruházások tervezett határideje 2028 vége.",
+    "content_hu": "• **Huszonegy járás fejlesztése** A program harmadik szakaszában 7,95 milliárd forintból épülhetnek vagy korszerűsödhetnek gigabites hálózatok, többek között a pécsi, nagyatádi és barcsi járásban.\n\n• **A fejlesztés célja** A beruházások olyan ritkábban lakott településekre, utcákra és külterületekre is eljuttathatják a nagy sebességű internetet, ahol a fejlesztés piaci alapon nem feltétlenül valósulna meg.\n\n• **Tervezett befejezés** A nagyatádi térség beruházásainak céldátuma 2028 vége; az érintett településekről és a kivitelezőről egyelőre nem közöltek részleteket.\n\n• **Országos kiterjedés** Az első három pályázati fordulóval összesen 161 járásban indulhat vagy folyhat hálózatfejlesztés, 89,5 milliárd forint támogatással.",
+    "importance_score": 28.0,
     "top_rank": 67,
     "is_top_hero": false,
     "is_top_list": true
@@ -6774,6 +6779,81 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_b3a13002c9",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://kep.index.hu/1/0/7289/72895/728954/72895401_5369567_238a7890ab2bc0c4e84dff47da5f3d2b_wm.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Index - Címlap",
+        "title": "Évekig dolgozott a mesterművön, majd erkölcstelenség vádjával azonnal perbe fogták",
+        "link": "https://index.hu/kultur/2026/12/12/gustave-flaubert-francia-iro-evfordulo-irodalom-kviz/"
+      }
+    ],
+    "published_at": 1797092280,
+    "title_hu": "Évekig dolgozott a mesterművön, majd erkölcstelenség vádjával azonnal perbe fogták",
+    "lead_hu": "Kétszázöt évvel ezelőtt született Gustave Flaubert....",
+    "content_hu": "Kétszázöt évvel ezelőtt született Gustave Flaubert.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_37bbb0a2a1",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.beol.hu/2026/12/99XLBerlRnhgZUzA_jlK1dHh4F6vErX5GVKYZNjRPm8/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1iZW9sL2ltYWdlcy8yMDI2LzEyLzEwLzhjN2MyNzIxNDYwMzM1NjliYzQyNGI4ZGI2NWI3YzBjZWVjMjI4YzUxYmZhN2VjOGI5OGY3ZWM2ZGZiMDUzOTI.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "BEOL (Békés)",
+        "title": "Tyson érkezése könnyeket csalt a szemekbe, története mindenkit meghatott",
+        "link": "https://www.beol.hu/helyi-kozelet/2026/12/tyson-kutya-menhely-szeretetgomboc-karacsony?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797092100,
+    "title_hu": "Tyson érkezése könnyeket csalt a szemekbe, története mindenkit meghatott",
+    "lead_hu": "Karácsonyi csoda Békéscsabán: Tyson megmutatta, miért érdemel minden kutya szerető otthont...",
+    "content_hu": "Karácsonyi csoda Békéscsabán: Tyson megmutatta, miért érdemel minden kutya szerető otthont",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_5835c26939",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.baon.hu/2026/12/3MlQhFA092b6-h-3DHkB6Tc9Er2JVLGVPMjkKPDOy1c/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1iYW9uL2ltYWdlcy8yMDI2LzEyLzEyLzRiZTdjYTdkZTM4ZmJiN2M2MTIzYmQ4ZWU1MGY3MzJkNDkwZDE1OGEyNTE1ZTYzYzRmOTk5ODBjZTY2NTMzNWI.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "BAON (Bács-Kiskun)",
+        "title": "Négy új utcanév Kecskeméten: egy legendás presszó emlékét is megőrzik",
+        "link": "https://www.baon.hu/helyi-kozelet/2026/12/kozgyules-uj-utca-evek-kecskemeten?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797091994,
+    "title_hu": "Négy új utcanév Kecskeméten: egy legendás presszó emlékét is megőrzik",
+    "lead_hu": "Idén már több új utcanévről született döntés, most újabbakkal bővült a sor...",
+    "content_hu": "Idén már több új utcanévről született döntés, most újabbakkal bővült a sor",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_663a8a06db",
     "tags": [
       "altalanos"
@@ -6924,6 +7004,31 @@
     "is_top_list": false
   },
   {
+    "group_id": "group_a8611844bd",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.beol.hu/2026/12/OdW7RvIKxmsPRG2hLgeCGt_sj-R8hS6jnYxmBwrNy-I/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1iZW9sL2ltYWdlcy8yMDI2LzEyLzExLzM4M2VhZWU2ZTA5YmQxNWRjMDcwNWM5ZTQwMDAwZGI5ZDczYmFhZTg4YTQzM2M5NDQ3ODJkMTcwNGU0ZGVmOGY.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "BEOL (Békés)",
+        "title": "Négy év után ismét jelentős fejlesztés vár a gádorosi könyvtárra",
+        "link": "https://www.beol.hu/helyi-kozelet/2026/12/gadorosi-konyvtar-felujitas-energetika?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797091337,
+    "title_hu": "Négy év után ismét jelentős fejlesztés vár a gádorosi könyvtárra",
+    "lead_hu": "Újabb jelentős fejlesztés előtt áll Gádoros egyik meghatározó kulturális intézménye....",
+    "content_hu": "Újabb jelentős fejlesztés előtt áll Gádoros egyik meghatározó kulturális intézménye.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_ef5477aac2",
     "tags": [
       "politika"
@@ -6949,6 +7054,56 @@
     "is_top_list": false
   },
   {
+    "group_id": "group_f3a7bf5428",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.bama.hu/2026/12/5QDipce05Azq8tikVaiid0A6YavcP10tMJb9Yg6RjQE/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1iYW1hL2ltYWdlcy8yMDI2LzEyLzExLzRhNDA4NzkzNGMzZTAwMWM5NzdmMDU1OWRhM2RmNjdmZDk3ZjQ5ZThiODg1ZThlNTIxMjQ3NTViZTcwN2M2MzA.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "BAMA (Baranya)",
+        "title": "Egy egész művészi életmű rejtőzött évtizedekig – Pécsen tárul fel a titokzatos festő múltja",
+        "link": "https://www.bama.hu/helyi-kultura/2026/12/kepzomuvesz-b-szabo-zoltan-pecs-muzeum-jpm?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797091241,
+    "title_hu": "Egy egész művészi életmű rejtőzött évtizedekig – Pécsen tárul fel a titokzatos festő múltja",
+    "lead_hu": "Évtizedekig egy szobában rejtőztek a festmények, most Pécsen fedezhetik fel az elfeledett művészt....",
+    "content_hu": "Évtizedekig egy szobában rejtőztek a festmények, most Pécsen fedezhetik fel az elfeledett művészt.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_1392c8c1a1",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.teol.hu/2026/12/oKfHssoT3ZJkcp6BXG9Bfzt8k_-XJ0m6obe2u_oNOxw/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC10ZW9sL2ltYWdlcy8yMDI2LzEyLzExL2Q0MTE5MWNmNWFlNmE2YzY5OWNjNDRjOTI2NTk0Zjc4OTk4MjY5NTFhZmU2YjkwYzM4YTZkMjg5MjdhMDhiNGE.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "TEOL (Tolna)",
+        "title": "Szaloncukor házilag? Egyszerűbb, mint gondolnánk – mutatunk két bevált receptet",
+        "link": "https://www.teol.hu/helyi-kozelet/2026/12/szaloncukor-hazilag-2-bevalt-recept-szoke-aniko?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797091213,
+    "title_hu": "Szaloncukor házilag? Egyszerűbb, mint gondolnánk – mutatunk két bevált receptet",
+    "lead_hu": "A füstös-whiskys-mogyorós ízesítésű szaloncukor lett 2026-ban az év kedvence., de nem kell a boltok polcairól választani, otthon is elkészíthetjük az ünnepi édességet....",
+    "content_hu": "A füstös-whiskys-mogyorós ízesítésű szaloncukor lett 2026-ban az év kedvence., de nem kell a boltok polcairól választani, otthon is elkészíthetjük az ünnepi édességet.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_7ef2975c48",
     "tags": [
       "altalanos"
@@ -6968,6 +7123,31 @@
     "title_hu": "Figyelmeztet a háziorvos: ekkor várható az influenzajárvány berobbanása Zalában",
     "lead_hu": "Egyelőre nincs influenzajárvány Zalában....",
     "content_hu": "Egyelőre nincs influenzajárvány Zalában.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_70dd6b6e6a",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.veol.hu/2026/12/Zk-TVc3cw6C3G-gwIDOgZPuX_20J2E4m7o0DHpJvF7c/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC12ZW9sL2ltYWdlcy8yMDI2LzEyLzExLzA3ZTUzYjdlNmQ5M2I3MGMzNGU0YWJhMzdlOTgxNzk5MjkyNjcwOWE2Yjk2MWYxYzc4MThiNjkxNmVhMGU0NmY.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "VEOL (Veszprém)",
+        "title": "Két hét alatt két világbajnoki érmet szerzett a veszprémi rúdsportoló (+ fotók)",
+        "link": "https://www.veol.hu/helyi-sport/2026/12/forgacs-anita-vilagbajnoksag-veszpremi-rudsportolo?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797091203,
+    "title_hu": "Két hét alatt két világbajnoki érmet szerzett a veszprémi rúdsportoló (+ fotók)",
+    "lead_hu": "Két hét alatt két világbajnoki érmet szerzett Forgács Anita, veszprémi rúdsportoló...",
+    "content_hu": "Két hét alatt két világbajnoki érmet szerzett Forgács Anita, veszprémi rúdsportoló",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -7018,6 +7198,31 @@
     "title_hu": "Lélekpercek: Te mit kívánnál karácsonyra, amit nem lehet becsomagolni? (VIDEÓ)",
     "lead_hu": "Karácsonyig minden nap más-más embert kérünk meg arra, mutassa meg lelkének egy apró darabkáját egy rövid videóban.",
     "content_hu": "Karácsonyig minden nap más-más embert kérünk meg arra, mutassa meg lelkének egy apró darabkáját egy rövid videóban.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_a5d632ff24",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.feol.hu/2026/12/GEcqhNkNbC3zNUmqVBoS1WI9PfXeXDVkPgRfpo80G_A/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1mZW9sL2ltYWdlcy8yMDI2LzEyLzExLzQ5YzU2NTM1YjNjNjg3N2M4NDIyZjRkNTcwOTFlZWQzZmFiYWI4M2QxNGI1MWRkNWQ3YTZhZjcwY2EwNjAxY2M.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "FEOL (Fejér)",
+        "title": "Tarolt a Fejér megyei település: ez az épület lett az Év háza! (+ galéria, videó)",
+        "link": "https://www.feol.hu/helyi-kozelet/2026/12/etyek-ev-haza?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797091200,
+    "title_hu": "Tarolt a Fejér megyei település: ez az épület lett az Év háza! (+ galéria, videó)",
+    "lead_hu": "Nem csak a pezsgőiről és a borairól híres többé! Gyógynövénykerttel és belső átriummal nyert rangos országos díjat....",
+    "content_hu": "Nem csak a pezsgőiről és a borairól híres többé! Gyógynövénykerttel és belső átriummal nyert rangos országos díjat.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -7199,6 +7404,31 @@
     "is_top_list": false
   },
   {
+    "group_id": "group_2343637c13",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.kemma.hu/2026/12/5ao8DFnLBULdEOJDk6XffUD9pvoPHy-zCD_mmCfe9MM/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1rZW1tYS9pbWFnZXMvMjAyNi8xMi8xMC84MjI3NTdkYjhjYTgyODhiNmM3NGU1NjI2OWRmYzg0NWVhMGZiMjZkNDJjMDM0YzhmM2UzMmMxYjU0MGMzNGJl.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "KEMMA (Komárom)",
+        "title": "Róbert már 84 napja gyalogol Komáromból: lakatosműhelyben főzött paellát és mesebeli sziklák között járt",
+        "link": "https://www.kemma.hu/helyi-kozelet/2026/12/gibraltar-pipper-robert-gyalogtura-celba-eres?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797090614,
+    "title_hu": "Róbert már 84 napja gyalogol Komáromból: lakatosműhelyben főzött paellát és mesebeli sziklák között járt",
+    "lead_hu": "Már 84 napja úton van a komáromi Pipper Róbert. Gibraltár egyre közelebb kerül, hamarosan célba érhet....",
+    "content_hu": "Már 84 napja úton van a komáromi Pipper Róbert. Gibraltár egyre közelebb kerül, hamarosan célba érhet.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_64128f7c20",
     "tags": [
       "altalanos"
@@ -7343,6 +7573,31 @@
     "title_hu": "Borsos Miklós alkotásaiból nyílik kiállítás Mosonmagyaróváron",
     "lead_hu": "Pénteken a Borsos Miklós Kossuth-díjas szobrászművész munkáiból nyílik tárlat a Mosonvármegyei Múzeumban.",
     "content_hu": "Pénteken a Borsos Miklós Kossuth-díjas szobrászművész munkáiból nyílik tárlat a Mosonvármegyei Múzeumban.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_38d0631727",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://maszol.ro/resized/2026_December/12/cikk_perko.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Maszol",
+        "title": "Újabb álhír, ezúttal a Perkőre vezető új út kapcsán gyártottak konteót",
+        "link": "https://maszol.ro/belfold/Ujabb-alhir-ezuttal-a-Perkore-vezeto-uj-ut-kapcsan-gyartottak-konteot"
+      }
+    ],
+    "published_at": 1797090131,
+    "title_hu": "Újabb álhír, ezúttal a Perkőre vezető új út kapcsán gyártottak konteót",
+    "lead_hu": "Egy Kézdiszentlélekkel és a Perkővel kapcsolatos Facebook-bejegyzés kavart vitát a közösségi oldalon. A bejegyzés szerzője a községben zajló útépítés kapcsán azt firtatja, miért van szükség nyolc orto...",
+    "content_hu": "Egy Kézdiszentlélekkel és a Perkővel kapcsolatos Facebook-bejegyzés kavart vitát a közösségi oldalon. A bejegyzés szerzője a községben zajló útépítés kapcsán azt firtatja, miért van szükség nyolc ortodox papra egy el nem készült út felszenteléséhez, mennyibe kerül a faluhatáron épülő aszfaltút, illetve milyen összegeket fordítanak a Perkőre tervezett ortodox emlékműre és az évek óta megszervezett tűzijátékokra.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -24668,106 +24923,6 @@
     "title_hu": "A Zsolti bácsi-ügy újabb fordulatával foglalkozik este a Célpont Extra + videó",
     "lead_hu": "Bangó Sándor bocsánatkérésének hátterét is körüljárják a Hír TV műsorában.",
     "content_hu": "Bangó Sándor bocsánatkérésének hátterét is körüljárják a Hír TV műsorában.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_6c1bbca5f7",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://kep.index.hu/1/0/3139/31396/313965/31396553_2410563_b10a20da7631ac037d0e806a0a46d51a_wm.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Index - Címlap",
-        "title": "Újabb megrázó részleteket tártak fel a kegyelmi ügyben, beidézik Balog Zoltán egykori államtitkárát",
-        "link": "https://index.hu/belfold/2026/12/11/kegyelmi-ugy-reszletek-feltaras-bizottsag-ules-bicske/"
-      }
-    ],
-    "published_at": 1797006120,
-    "title_hu": "Újabb megrázó részleteket tártak fel a kegyelmi ügyben, beidézik Balog Zoltán egykori államtitkárát",
-    "lead_hu": "Meghallgatják az ügy másodrendű elítéltjét, Kunstár Bélát is.",
-    "content_hu": "Meghallgatják az ügy másodrendű elítéltjét, Kunstár Bélát is.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_9de06b3258",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.szoljon.hu/2026/12/Q70LWMg0QzZAzsP8brsV0abiKo0z4wLVmzMUUT8pHfY/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1zem9sam9uL2ltYWdlcy8yMDI2LzEyLzExLzNmMTYwYTkwMDczMjMyYTFmZTI4ZDE2NGI0NTJjNzQxNjZhMzI3ZjU3MGVlZjgzMmY3YWQ3OGRkZjBhMTJhZGQ.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "SZOLJON (Szolnok)",
-        "title": "Már gyülekeznek a fényárban úszó autók Szolnokon, hamarosan indul a karaván – videóval",
-        "link": "https://www.szoljon.hu/helyi-kozelet/2026/12/mar-gyulekeznek-a-fenyarban-uszo-autok-szolnokon-hamarosan-indul-a-karavan-videoval?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1797006070,
-    "title_hu": "Már gyülekeznek a fényárban úszó autók Szolnokon, hamarosan indul a karaván – videóval",
-    "lead_hu": "Csillogó, ünnepi díszbe öltöztetett autók gyülekeznek az Ocean parkolójában.",
-    "content_hu": "Csillogó, ünnepi díszbe öltöztetett autók gyülekeznek az Ocean parkolójában.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_87a65e1469",
-    "tags": [
-      "bulvar"
-    ],
-    "category": "Bulvár",
-    "image": "https://femina.hu/neon/media/renditions/440/440797/b9fb7620cda9a5b9.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Femina",
-        "title": "Az 51 éves Drew Barrymore átfestette a haját: alig ismertük meg így",
-        "link": "https://femina.hu/vilagsztar/drew-barrymore-51-evesen-hajszin-frizura-fotok/"
-      }
-    ],
-    "published_at": 1797006000,
-    "title_hu": "Az 51 éves Drew Barrymore átfestette a haját: alig ismertük meg így",
-    "lead_hu": "Drew Barrymore vörös hajjal dögösebb, mint valaha, sokat fiatalít rajta ez a fazon.",
-    "content_hu": "Drew Barrymore vörös hajjal dögösebb, mint valaha, sokat fiatalít rajta ez a fazon.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_b2b829387e",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.zaol.hu/2026/12/8hvJgQnaOrZQjSVzbht3pAopFPhHKTFa7IPXN1IUF7Y/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC16YW9sL2ltYWdlcy8yMDI2LzEyLzExLzJmZjNkMjAyYTlkNGJiMWM4ZDkwNzBlYTY2N2NhMjcwYWI2Nzk3MDhjODk4OWZmNjAyY2MyM2VlYjYxZTEwZGI.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "ZAOL (Zala)",
-        "title": "Búcsúznak az olaszországi közúti tragédia zalaegerszegi áldozataitól",
-        "link": "https://www.zaol.hu/helyi-kozelet/2026/12/baleset-olaszorszag-tragedia-zalaegerszeg?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1797005805,
-    "title_hu": "Búcsúznak az olaszországi közúti tragédia zalaegerszegi áldozataitól",
-    "lead_hu": "Négy magyar állampolgár vesztette életét egy ütközésben Olaszországban december 3-án.",
-    "content_hu": "Négy magyar állampolgár vesztette életét egy ütközésben Olaszországban december 3-án.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
