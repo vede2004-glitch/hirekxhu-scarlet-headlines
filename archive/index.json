@@ -1376,17 +1376,18 @@
   },
   "group_e8caf8ea0e": {
    "d": "2026-12-07",
-   "s": "letartoztatasi-donteseket-biraltak-magyarorszag-segitseget-ajanlott-szerbianak-2026-12-12-10-52-00",
-   "t": 1797072720,
-   "h": "Letartóztatási döntéseket bíráltak, Magyarország segítséget ajánlott Szerbiának",
+   "s": "ujabb-demonstraciot-hirdettek-varga-bajusz-veronika-ugyeben-2026-12-12-16-24-27",
+   "t": 1797092667,
+   "h": "Újabb demonstrációt hirdettek Varga-Bajusz Veronika ügyében",
    "c": "Politika",
    "g": [
     "magyar-peter",
+    "varga-bajusz-veronika",
+    "boka-janos",
     "szerbia",
-    "letartoztatas",
-    "jogallamisag"
+    "kiraly-se"
    ],
-   "n": 92
+   "n": 94
   },
   "group_a6a1188b9d": {
    "d": "2026-12-06",
@@ -7880,17 +7881,17 @@
   },
   "group_8eda630c94": {
    "d": "2026-12-10",
-   "s": "a-naih-a-fidesz-adatkezeleset-vizsgalja-orban-buntetojogi-felelossege-is-felmerulhet-2026-12-11-18-51-00",
-   "t": 1797015060,
-   "h": "A NAIH a Fidesz adatkezelését vizsgálja, Orbán büntetőjogi felelőssége is felmerülhet",
+   "s": "magyar-peter-biralta-orbant-az-avh-figyelo-miatt-tobb-hatosag-is-fellep-2026-12-12-16-51-00",
+   "t": 1797094260,
+   "h": "Magyar Péter bírálta Orbánt az ÁVH-figyelő miatt, több hatóság is fellép",
    "c": "Politika",
    "g": [
     "fidesz",
-    "adatvedelem",
     "orban-viktor",
-    "naih"
+    "adatvedelem",
+    "magyar-peter"
    ],
-   "n": 9
+   "n": 12
   },
   "group_b288c035bc": {
    "d": "2026-12-10",
@@ -9934,18 +9935,18 @@
   },
   "group_a567c738e0": {
    "d": "2026-12-12",
-   "s": "tobb-legitarsasag-utasainak-adatai-kerulhettek-illetektelenekhez-2026-12-12-09-48-57",
-   "t": 1797068937,
-   "h": "Több légitársaság utasainak adatai kerülhettek illetéktelenekhez",
-   "c": "Gazdaság",
+   "s": "a-lot-ot-is-kibertamadas-erte-tobb-legitarsasag-utasadatai-kerultek-veszelybe-2026-12-12-16-15-00",
+   "t": 1797092100,
+   "h": "A LOT-ot is kibertámadás érte, több légitársaság utasadatai kerültek veszélybe",
+   "c": "Általános",
    "g": [
-    "wizz-air",
     "ryanair",
+    "wizz-air",
     "jet2",
-    "adatvedelem",
-    "kiberbiztonsag"
+    "lot",
+    "kibertamadas"
    ],
-   "n": 6
+   "n": 7
   },
   "group_4e14a2fd30": {
    "d": "2026-12-12",
@@ -10539,17 +10540,17 @@
   },
   "group_d220a431bb": {
    "d": "2026-12-12",
-   "s": "orban-viktor-reagalt-az-avh-figyelo-koruli-nyomozasra-2026-12-12-16-01-21",
-   "t": 1797091281,
-   "h": "Orbán Viktor reagált az ÁVH-figyelő körüli nyomozásra",
+   "s": "magyar-peter-is-reagalt-orban-avh-figyelovel-kapcsolatos-bejegyzesere-2026-12-12-16-32-23",
+   "t": 1797093143,
+   "h": "Magyar Péter is reagált Orbán ÁVH-figyelővel kapcsolatos bejegyzésére",
    "c": "Politika",
    "g": [
     "orban-viktor",
+    "magyar-peter",
     "fidesz",
-    "ahv-figyelo",
     "adatvedelem"
    ],
-   "n": 6
+   "n": 9
   },
   "group_a3f82925f8": {
    "d": "2026-12-12",
@@ -10576,6 +10577,76 @@
     "vizallas",
     "arhullam",
     "baja"
+   ],
+   "n": 18
+  },
+  "group_f10339d3f5": {
+   "d": "2026-12-12",
+   "s": "gyasznapokat-rendeltek-el-a-szerbiai-gyarrobbanas-utan-2026-12-12-16-38-54",
+   "t": 1797093534,
+   "h": "Gyásznapokat rendeltek el a szerbiai gyárrobbanás után",
+   "c": "Általános",
+   "g": [
+    "szerbia",
+    "gyarrobbanas",
+    "nemzeti-gyasz",
+    "montenegro"
+   ],
+   "n": 4
+  },
+  "group_44a4451f82": {
+   "d": "2026-12-12",
+   "s": "gyurk-andras-testvere-a-politikus-betegsegerol-es-a-csalad-gyaszarol-irt-2026-12-12-16-51-03",
+   "t": 1797094263,
+   "h": "Gyürk András testvére a politikus betegségéről és a család gyászáról írt",
+   "c": "Politika",
+   "g": [
+    "gyurk-andras",
+    "fidesz",
+    "europai-parlament",
+    "gyasz"
+   ],
+   "n": 3
+  },
+  "group_7670374202": {
+   "d": "2026-12-12",
+   "s": "futarcegek-is-kezbesithetnenek-gyogyszereket-2027-tol-2026-12-12-16-50-29",
+   "t": 1797094229,
+   "h": "Futárcégek is kézbesíthetnének gyógyszereket 2027-től",
+   "c": "Politika",
+   "g": [
+    "gyogyszerellatas",
+    "hazhoz-szallitas",
+    "futarszolgalat",
+    "hegedus-zsolt"
+   ],
+   "n": 2
+  },
+  "group_13ca30d9e9": {
+   "d": "2026-12-12",
+   "s": "dornfeld-laszlo-a-revansnal-folytatja-2026-12-12-16-36-38",
+   "t": 1797093398,
+   "h": "Dornfeld László a Revansnál folytatja",
+   "c": "Politika",
+   "g": [
+    "dornfeld-laszlo",
+    "alapjogokert-kozpont",
+    "revans",
+    "media"
+   ],
+   "n": 2
+  },
+  "group_891773a129": {
+   "d": "2026-12-12",
+   "s": "a-velencei-bizottsag-tovabbi-alkotmanyos-valtoztatasokat-surget-2026-12-12-15-59-23",
+   "t": 1797091163,
+   "h": "A Velencei Bizottság további alkotmányos változtatásokat sürget",
+   "c": "Politika",
+   "g": [
+    "velencei-bizottsag",
+    "alaptorveny",
+    "tisza-part",
+    "valasztasi-rendszer"
    ],
    "n": 2
   }
@@ -12218,6 +12289,15 @@
   "orban-viktor-reagalt-az-avh-figyelo-koruli-nyomozasra-2026-12-12-16-01-21": "group_d220a431bb",
   "tovabbi-reszleteket-kozolt-a-velencei-bizottsag-a-17-alaptorveny-modositasrol-2026-12-12-15-20-00": "group_fc88437a45",
   "mrbeast-a-colosseumban-forgatott-vita-kiseri-a-berbeadast-2026-12-12-15-46-17": "group_a3f82925f8",
-  "jelentos-vizszintemelkedest-jeleztek-elore-a-dunan-bajanal-2026-12-12-15-02-55": "group_8efaa3c067"
+  "jelentos-vizszintemelkedest-jeleztek-elore-a-dunan-bajanal-2026-12-12-15-02-55": "group_8efaa3c067",
+  "ujabb-demonstraciot-hirdettek-varga-bajusz-veronika-ugyeben-2026-12-12-16-24-27": "group_e8caf8ea0e",
+  "magyar-peter-biralta-orbant-az-avh-figyelo-miatt-tobb-hatosag-is-fellep-2026-12-12-16-51-00": "group_8eda630c94",
+  "magyar-peter-is-reagalt-orban-avh-figyelovel-kapcsolatos-bejegyzesere-2026-12-12-16-32-23": "group_d220a431bb",
+  "a-lot-ot-is-kibertamadas-erte-tobb-legitarsasag-utasadatai-kerultek-veszelybe-2026-12-12-16-15-00": "group_a567c738e0",
+  "gyasznapokat-rendeltek-el-a-szerbiai-gyarrobbanas-utan-2026-12-12-16-38-54": "group_f10339d3f5",
+  "gyurk-andras-testvere-a-politikus-betegsegerol-es-a-csalad-gyaszarol-irt-2026-12-12-16-51-03": "group_44a4451f82",
+  "futarcegek-is-kezbesithetnenek-gyogyszereket-2027-tol-2026-12-12-16-50-29": "group_7670374202",
+  "dornfeld-laszlo-a-revansnal-folytatja-2026-12-12-16-36-38": "group_13ca30d9e9",
+  "a-velencei-bizottsag-tovabbi-alkotmanyos-valtoztatasokat-surget-2026-12-12-15-59-23": "group_891773a129"
  }
 }
