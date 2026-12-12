@@ -5125,7 +5125,7 @@
     "title_hu": "Hamis villanyóra-feltöltési ajánlat terjed az MVM nevében",
     "lead_hu": "Az MVM arra figyelmeztetett, hogy egy közösségi oldalon megjelent bejegyzés jogosulatlanul használja a vállalat nevét, és telefonon kínál feltöltést az előre fizetős villanyórákhoz. A szolgáltató közölte azt is, hogy december 10-én 15 órától várhatóan december 14-én 8 óráig rendszerátállás miatt több ügyintézési és feltöltési lehetőség szünetel.",
     "content_hu": "• **A bejegyzés nem az MVM-től származik**: a megadott telefonszám nem az MVM Next ügyfélszolgálatáé, a poszt arculata és szlogenje eltér a hivatalostól.\n\n• **Szakmai hiba is segíthet a csalás felismerésében**: a közlés összekeveri a kilowatt (kW) és a kilowattóra (kWh) mértékegységeket.\n\n• **Az MVM a telefonszám mellőzését kéri**: a szolgáltató azt tanácsolja az ügyfeleknek, hogy ne hívják fel a bejegyzésben szereplő számot, és ellenőrizzék az információk hitelességét.\n\n• **December 10. és 14. között szünetelhetnek egyes szolgáltatások**: a rendszerátállás idején nem lesz elérhető az áramügyintézés az MVM online ügyfélszolgálatán és az MVM Next alkalmazásban; az előre fizetős mérők feltöltése a Lapker és a Magyar Posta hálózatában is leáll.",
-    "importance_score": 23.0,
+    "importance_score": 20.0,
     "top_rank": 73,
     "is_top_hero": false,
     "is_top_list": true
@@ -5532,6 +5532,56 @@
     "top_rank": 84,
     "is_top_hero": false,
     "is_top_list": true
+  },
+  {
+    "group_id": "group_e1a22828f1",
+    "tags": [
+      "bulvar"
+    ],
+    "category": "Bulvár",
+    "image": "https://femina.hu/neon/media/renditions/441/441241/4af0f775d7272e4b.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Femina",
+        "title": "Megvan a 2026-os X-faktor győztese: a nézők szerint megérdemelten nyert Kovács Anna Sára",
+        "link": "https://femina.hu/hazai_sztar/megvan-a-2026-os-x-faktor-gyoztese-a-nezok-szerint-megerdemelten-nyert-kovacs-anna-sara/"
+      }
+    ],
+    "published_at": 1797114724,
+    "title_hu": "Megvan a 2026-os X-faktor győztese: a nézők szerint megérdemelten nyert Kovács Anna Sára",
+    "lead_hu": "Kiderült, ki nyerte a 2026-ös X-Faktort: Kovács Anna Sára a nézők kedvence volt, akik szerint megérdemelt a győzelem....",
+    "content_hu": "Kiderült, ki nyerte a 2026-ös X-Faktort: Kovács Anna Sára a nézők kedvence volt, akik szerint megérdemelt a győzelem.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_4c7b06261a",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Vásárhely.ma",
+        "title": "Egészségügyi kormányprogramok: politikai lehetőség vagy szakmai szükségszerűség?",
+        "link": "https://www.vasarhely.ma/egeszsegugyi-kormanyprogramok-politikai-lehetoseg-vagy-szakmai-szuksegszeruseg/"
+      }
+    ],
+    "published_at": 1797114604,
+    "title_hu": "Egészségügyi kormányprogramok: politikai lehetőség vagy szakmai szükségszerűség?",
+    "lead_hu": "December 11–12-én a Studium HUB adott otthont a 13. Egészségügyi Menedzsment és Összehozunk rendezvénynek. A Studium Prospero Alapítvány és az Erdélyi Rezidens Szövetség közös szervezésében megvalósul...",
+    "content_hu": "December 11–12-én a Studium HUB adott otthont a 13. Egészségügyi Menedzsment és Összehozunk rendezvénynek. A Studium Prospero Alapítvány és az Erdélyi Rezidens Szövetség közös szervezésében megvalósuló esemény első napján dr. Vass Levente MD, MSc urológus főorvos, közegészségügyi és egészségügyi menedzsment szakorvos, parlamenti képviselő tartott előadást Egészségügyi kormányprogramok – politikai lehetőség, szükségszerűség vagy a kisebbik rossz? címmel. […]",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_d4a98d51aa",
