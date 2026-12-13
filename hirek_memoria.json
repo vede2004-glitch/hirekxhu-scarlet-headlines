@@ -50,26 +50,6 @@
     "fetched_at": 1797080680
   },
   {
-    "group_id": "group_458605a912",
-    "source": "Femina",
-    "title": "Itt várható újabb havazás az országban: hétvégén jöhet a csapadék",
-    "link": "https://femina.hu/karacsony/itt-varhato-ujabb-havazas-az-orszagban-hetvegen-johet-a-csapadek/",
-    "image": "https://femina.hu/neon/media/renditions/441/441218/c8904d3772c1892e.jpg",
-    "summary": "Hétvégén jöhet az újabb havazás, kiderült, melyik tájakon hullhat a hó.",
-    "category": "Bulvár",
-    "fetched_at": 1797066349
-  },
-  {
-    "group_id": "group_ea73fff539",
-    "source": "Index - Címlap",
-    "title": "Bejelentette új csapata Bánhidi Bence szerződtetését, nem lesz híján a magyar társaknak",
-    "link": "https://index.hu/sport/kezilabda/2026/12/12/banhidi-bence-wisla-plock-szeged/",
-    "image": "https://kep.index.hu/1/0/7292/72928/729280/72928041_5371897_29b2fa7d42ff97b3be6cc11f1afbf319_wm.jpg",
-    "summary": "Múlt hét kedden távozott a Szegedtől.",
-    "category": "Általános",
-    "fetched_at": 1797066420
-  },
-  {
     "group_id": "group_545bc6d577",
     "source": "Telex - Belföld",
     "title": "A korábbi hivatala kettőt vallott be, aztán kiderült, hogy több mint ötvenszer találkozott a Manchester City vezetőivel a brit kormányfő",
@@ -88,16 +68,6 @@
     "summary": "Szervezetten jelentek meg az erdészek Szendrőfi Balázs fakitermelésekről szóló riportfilmjének pécsi bemutatóján, majd két órán át feszült hangulatban beszélgettek a rendezővel.",
     "category": "Kultúra",
     "fetched_at": 1797066806
-  },
-  {
-    "group_id": "group_13c1323c8a",
-    "source": "444.hu",
-    "title": "Több mint 700 sérültje van a szerbiai hadiipari gyárban történt robbanásoknak",
-    "link": "https://444.hu/2026/12/12/tobb-mint-700-serultje-van-a-szerbiai-hadiipari-gyarban-tortent-robbanasoknak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-    "image": "",
-    "summary": "Több halálos áldozata is van, a szerb fővárostól 24 kilométerre délnyugatra található Baric teljes lakosságát kitelepítik.",
-    "category": "Általános",
-    "fetched_at": 1797066344
   },
   {
     "group_id": "group_5022898261",
@@ -12108,5 +12078,55 @@
     "summary": "Olyan emberek jelentkezését várják, akik szívesen tennének a daganatos betegségek megelőzéséért.",
     "category": "Általános",
     "fetched_at": 1797151206
+  },
+  {
+    "group_id": "group_d44ab3ca05",
+    "source": "Index - Címlap",
+    "title": "Hazafias tett vagy történelmi bűn? – 45 évvel ezelőtt vezették be Lengyelországban a hadiállapotot",
+    "link": "https://index.hu/kulfold/2026/12/13/szabo-balazs-lengyelorszag-1981-szolidaritas-wojciech-jaruzelski/",
+    "image": "https://kep.index.hu/1/0/7293/72932/729324/72932447_5372211_8c6864017dd339f8835009f121057059_wm.jpg",
+    "summary": "",
+    "category": "Általános",
+    "fetched_at": 1797152520
+  },
+  {
+    "group_id": "group_213072a517",
+    "source": "24.hu - Legfrissebb",
+    "title": "Tompa Andrea: Akitől a dolgok változnak – Gisèle Pelicot Magyarországon",
+    "link": "https://24.hu/belfold/2026/12/13/tompa-andrea-gisele-pelicot/",
+    "image": "https://s.24.hu/app/uploads/2026/12/central-1156130195-masolat-1024x576.jpg",
+    "summary": "A világ változtatása – különösen a nők elleni erőszak és gyűlölet ősi öröksége – nagyon lassú folyamat lesz, ha egyáltalán történik elmozdulás. The post Tompa Andrea: Akitől a dolgok változnak – Gisèle Pelicot Magyarországon first appeared on 24.hu.",
+    "category": "Általános",
+    "fetched_at": 1797152622
+  },
+  {
+    "group_id": "group_0ef98272e4",
+    "source": "HVG - Tudomány & Tech",
+    "title": "Óriási terveket sző az Amazon 2027-re, új telefon mellett sok más eszköz is jöhet",
+    "link": "https://hvg.hu/tudomany/20261213_amazon-mesterseges-intelligencia-okoseszkozok",
+    "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/81a8ad23-e702-430c-9eb2-954e32ba8105.jpg",
+    "summary": "Miután a szerverkapacitásokat már egész jövő évre sikerült eladni, az Amazon a fogyasztói elektronikában is a mesterséges intelligencia köré szervezi 2027-et.",
+    "category": "Kultúra",
+    "fetched_at": 1797152580
+  },
+  {
+    "group_id": "group_4e3bfb3b9f",
+    "source": "NOOL (Nógrád)",
+    "title": "Sürgős riasztás a Nébihtől: idegen anyag kerülhetett a népszerű magyar ivóvízbe",
+    "link": "https://www.nool.hu/helyi-kozelet/2026/12/ivoviz-termekvisszahivas-nebih?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+    "image": "https://cdn.nool.hu/2026/12/t77-e_hrHh8m3MmpGpyUSHOGwce2mczlmBqYoRNxhEw/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1ub29sL2ltYWdlcy8yMDI2LzEyLzEyL2Y3MjZjMDFhYzUwYWFhYWEzZGZlMGVmNjE1NTA1ZDRmNGRlYjY1NGVjYzNjY2FjYzc5YWZmNWZkYTNjMmJhNDI.jpg",
+    "summary": "Idegen anyag lehet a népszerű ivóvízben, visszahívták a terméket.",
+    "category": "Általános",
+    "fetched_at": 1797152124
+  },
+  {
+    "group_id": "group_59fc7389dc",
+    "source": "SZOLJON (Szolnok)",
+    "title": "Fontos időpont közeleg Abonyban, érdemes még karácsony előtt elintézni a hivatali ügyeket",
+    "link": "https://www.szoljon.hu/helyi-kozelet/2026/12/igazgatasi-szunet-abonyi-polgarmesteri-hivatal?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+    "image": "https://cdn.szoljon.hu/2026/12/W3B8b11Vfmru_eGLtDDW67hM2HqUaerovqi1NhbQs9o/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1zem9sam9uL2ltYWdlcy8yMDI2LzEyLzA4LzlhYmEwN2M3ZWU5ZmY4YThjYjQ3NDdmYjQ5NThjOGZiMDQzNmU1NTZkN2FhYjRjYjMzYjZhOGQwZmQ0MjFlNzE.jpg",
+    "summary": "Az ünnepi időszakban csak kivételes esetekben fogadnak ügyfeleket az abonyi hivatalban.",
+    "category": "Általános",
+    "fetched_at": 1797151569
   }
 ]
