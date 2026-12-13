@@ -3,15 +3,20 @@
   "group_id": "group_cf5498af49",
   "tags": [
    "mav",
-   "vasut",
-   "motorvonatok",
-   "vitez-david"
+   "svajci-motorvonatok",
+   "vitezy-david",
+   "vasutfejlesztes"
   ],
   "category": "Gazdaság",
   "image": "https://s.24.hu/app/uploads/2026/12/central-1153956855-e1797144128860-1024x577.jpg",
   "is_synthesized": true,
-  "sources_count": 3,
+  "sources_count": 4,
   "sources": [
+   {
+    "source": "Portfolio - Gazdaság",
+    "title": "Vitézy Dávid bejelentette: lecserélik a legöregebb vonatokat Magyarországon",
+    "link": "https://www.portfolio.hu/gazdasag/20261213/vitezy-david-bejelentette-lecserelik-a-legoregebb-vonatokat-magyarorszagon-883288"
+   },
    {
     "source": "24.hu - Legfrissebb",
     "title": "Vitézy Dávid: 93 használt svájci motorvonatot vásárol a MÁV",
@@ -28,24 +33,152 @@
     "link": "https://www.bama.hu/helyi-kozelet/2026/12/kenyelmesebb-vonatok-johetnek-pecsre-93-svajci-motorvonatot-vasarol-a-mav?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
    }
   ],
-  "published_at": 1797144151,
-  "title_hu": "93 svájci motorvonatot szerez be a MÁV",
-  "lead_hu": "A MÁV 93 használt, svájci Stadler GTW motorvonatot vásárol, amelyek a vidéki térségek elővárosi és regionális közlekedésében állhatnak forgalomba. A járművek tervezett érkezése 2029 és 2033 közé esik.",
-  "content_hu": "• **A beszerzés részletei** A flotta 41 rövidebb és 52 hosszabb, háromrészes motorvonatból áll; a 15–20 éves szerelvények légkondicionáltak és alacsonypadlósak.\n\n• **Tervezett felhasználás** A vonatok több vidéki nagyváros, köztük Kaposvár és Pécs térségében közlekedhetnek, és mintegy 200 régi személyvagon, valamint 75 elavult mozdony kiváltására adhatnak lehetőséget.\n\n• **Karbantartás és felszereltség** A járműveket a magyar vasúti hálózathoz igazítják, korszerű utastájékoztató és vonatbefolyásoló rendszerekkel látják el. A Stadler több mint húsz éven át végezheti a karbantartásukat; az új ajánlat 26 milliárd forinttal kedvezőbb a korábban tervezettnél."
+  "published_at": 1797148140,
+  "title_hu": "93 használt svájci motorvonat érkezhet a MÁV-hoz",
+  "lead_hu": "A MÁV 93, jelenleg Svájcban közlekedő motorvonatot vásárol, amelyek a tervek szerint 2029 és 2033 között állhatnak forgalomba Magyarországon. A szerelvények vidéki térségekben válthatják ki az elöregedett mozdonyokat és személyvagonokat.",
+  "content_hu": "• **93 motorvonat érkezik** A beszerzés 41 két részből álló, egyenként 100 ülőhelyes, valamint 52 háromrészes, 160 ülőhelyes Stadler GTW szerelvényre terjed ki.\n\n• **2029 és 2033 között állhatnak forgalomba** A 15–20 éves, jó állapotú vonatokat a magyar vasúti hálózathoz igazítják, és korszerű utastájékoztató, illetve vonatbefolyásoló rendszerekkel szerelik fel.\n\n• **Vidéki térségekben közlekednek majd** A tervek szerint többek között Pécs, Kaposvár, Szeged, Debrecen, Nyíregyháza, Miskolc és Szolnok környékén javíthatják az elővárosi és regionális vasúti szolgáltatást.\n\n• **Elavult járműveket válthatnak ki** A beszerzés mintegy 200 személyvagon és 75 mozdony lecserélését teheti lehetővé.\n\n• **A Stadler végzi a karbantartást** A gyártó több mint húsz éven át gondoskodik a szerelvények fenntartásáról. Vitézy Dávid közlése szerint az új karbantartási ajánlat 26 milliárd forinttal kedvezőbb a korábban tervezettnél."
+ },
+ {
+  "group_id": "group_2132d77fa3",
+  "tags": [
+   "szeleromu",
+   "energiapalyazat",
+   "szombathely",
+   "megujulo-energia"
+  ],
+  "category": "Gazdaság",
+  "image": "https://cdn.magyarnemzet.hu/2026/10/eMJoNOz-Wvr7FjsBkxJRK5sivJBmkicIn4t6p2qsgMg/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTAvMjQvMjE3Nzg1OGZlZWI0M2ZhZTEzMDAyOGI5ZTc0MmJlMTc2OGRlMWZhY2NmN2M3ZGU3NGVkY2YyMjJlYmZlZmVjOQ.jpg",
+  "is_synthesized": true,
+  "sources_count": 2,
+  "sources": [
+   {
+    "source": "HVG - Gazdaság",
+    "title": "Az utolsó pillanatban kihúzták a legfontosabb helyszínt a szélerőműtenderből",
+    "link": "https://hvg.hu/gazdasag/20261213_szeleromutender-szombathely-csatlakozasi-pont-kihuzas-mekh"
+   },
+   {
+    "source": "Magyar Nemzet",
+    "title": "Kellemetlen: elállt a szél a célegyenesben, borult a széltender",
+    "link": "https://magyarnemzet.hu/gazdasag/2026/12/szeltender-modositas-szombathely-kapacitas-torles?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   }
+  ],
+  "published_at": 1797148121,
+  "title_hu": "Kikerült a szombathelyi helyszín a szélerőmű-tenderből",
+  "lead_hu": "A pályázat módosítása nyomán nem osztják ki a Szombathelyre tervezett 200 megawattnyi szélerőmű-kapacitást. A változtatás az eredetileg meghirdetett, mintegy 700 megawattos keretet és az uniós vállalás teljesítését is érinti.",
+  "content_hu": "• **December 12-i módosítás** A MEKH az eredményhirdetés előtt egy nappal változtatta meg a tender feltételeit, és kivette a pályázatból a szombathelyi, 200 megawattos területet.\n\n• **Túljelentkezés** A mintegy 702 megawattnyi meghirdetett kapacitásra csaknem 2300 megawattnyi csatlakozási igény érkezett; a szombathelyi pontra az országos igények 41 százaléka jutott.\n\n• **Uniós vállalás** A kiírás eredeti kapacitása összefüggött a kormány Európai Uniónak tett, legalább 700 megawattos vállalásával. A szombathelyi rész törlése ezért megnehezítheti annak teljesítését.\n\n• **Tárcaközi aggályok** Sajtóértesülések szerint a honvédelmi és a környezetvédelmi tárca kifogásokat jelzett a térség tervezett beruházásaival kapcsolatban, de a részletek nem ismertek."
+ },
+ {
+  "group_id": "group_2ea7a2866a",
+  "tags": [
+   "idokozi-valasztas",
+   "onkormanyzat",
+   "kisasszonyfa",
+   "szentdenes",
+   "ocsa"
+  ],
+  "category": "Politika",
+  "image": "https://kep.index.hu/1/0/6622/66224/662249/66224995_4889485_f6010de3077d3983769e33d383403b88_wm.jpg",
+  "is_synthesized": true,
+  "sources_count": 2,
+  "sources": [
+   {
+    "source": "Vadhajtások",
+    "title": "Négy településen rendeznek időközi önkormányzati választást",
+    "link": "https://www.vadhajtasok.hu/2026/12/13/negy-telepulesen-rendeznek-idokozi-onkormanyzati-valasztast"
+   },
+   {
+    "source": "Index - Címlap",
+    "title": "Négy településen rendeznek időközi önkormányzati választást",
+    "link": "https://index.hu/belfold/2026/12/13/idokozi-onkormanyzati-valasztas-polgarmester-kepviselo/"
+   }
+  ],
+  "published_at": 1797148118,
+  "title_hu": "Négy településen tartanak időközi önkormányzati választást",
+  "lead_hu": "Kisasszonyfán, Szentdénesen, Jászszentandráson és Ócsán időközi választást tartanak. Három településen polgármestert, Kisasszonyfán emellett képviselőket, Ócsán pedig egy önkormányzati képviselőt választanak.",
+  "content_hu": "• **Kisasszonyfa:** A testület feloszlásáról szóló döntés miatt polgármestert és képviselőket is választanak. A polgármesteri posztra Boros Márton és Szabó Péter pályázik, a négy képviselői helyért kilenc jelölt indul; a névjegyzékben mintegy 150 választó szerepel.\n\n• **Szentdénes:** Gombosné Harmath Tünde lemondása miatt tartanak polgármester-választást. A tisztségért hét jelölt indul, és körülbelül 260 helyi lakos szavazhat.\n\n• **Jászszentandrás:** Kolláth Bálint október 1-jei lemondása után három jelölt verseng a polgármesteri tisztségért. A két szavazókörben csaknem 2100 választópolgár adhatja le a voksát.\n\n• **Ócsa:** Jarábik Klára szeptember 30-i lemondása miatt az 5. számú egyéni választókerületben választanak képviselőt. Hat jelölt indul, a névjegyzékben több mint 1100 választó van.\n\n• **Szavazási idő:** A szavazóhelyiségek reggel 6 és este 7 óra között tartanak nyitva."
+ },
+ {
+  "group_id": "group_8432d62d36",
+  "tags": [
+   "korozes",
+   "gyor",
+   "gonyu",
+   "rendorseg"
+  ],
+  "category": "Általános",
+  "image": "https://cdn.kisalfold.hu/2026/12/ah9Rvl668RcizQiGAv0RoKFK8UnZ-Ofd48XW73qsUdU/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1raXNhbGZvbGQvaW1hZ2VzLzIwMjYvMTIvMTIvZWI0MjJkYzVmYjhkYjc0NDIzNmY5NDNjMGU4ZWNhYzY4ZGQzN2NiYjZmOGFlMGE2ODhiMGZjMTczOWUxZTFlYg.jpg",
+  "is_synthesized": true,
+  "sources_count": 2,
+  "sources": [
+   {
+    "source": "SONLINE (Somogy)",
+    "title": "Emberölés miatt keresik a 15 éves fiút – Somogyban is felbukkanhat a kamasz, aki megkéselte az anyját",
+    "link": "https://www.sonline.hu/helyi-kek-hirek/2026/12/emberoles-miatt-keresik-a-15-eves-fiut-somogyban-is-felbukkanhat-a-kamasz-aki-megkeselte-az-anyjat?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "Kisalföld (Győr)",
+    "title": "15 éves fiú emberölési ügye - Úgy tudjuk, az anyját, nagyanyját tavaly megkéselő gönyűi fiút keresik a rendőrök",
+    "link": "https://www.kisalfold.hu/helyi-kek-hirek/2026/12/15-eves-fiu-emberolesi-ugye-gonyui-keselo?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   }
+  ],
+  "published_at": 1797147957,
+  "title_hu": "Köröznek egy 15 éves fiút Győrben",
+  "lead_hu": "Elfogatóparancsot adtak ki egy 15 éves fiú ellen, akit a Győri Rendőrkapitányság keres. A sajtóbeszámolók szerint a fiatalt azonosítják azzal a gönyűi fiúval, aki 2025 augusztusában késsel megsebesítette édesanyját és nagymamáját.",
+  "content_hu": "• **December 10-én rendelték el a körözést**: a Zalaegerszegi Törvényszék Büntetés-végrehajtási Csoportja adott ki elfogatóparancsot a 15 éves Sz. Kristóf ellen; az eljárást a Győri Rendőrkapitányság folytatja.\n\n• **A fiút egy korábbi gönyűi késelés vádlottjaként is említik**: a sajtóinformációk szerint 2025 augusztusában édesanyját és nagymamáját sebesítette meg késsel. Mindkét sértett túlélte a támadást.\n\n• **A körözés háttere nem teljesen tisztázott**: az egyik beszámoló szerint a fiú nem jelent meg büntetése megkezdésére, a másik pedig arra hívja fel a figyelmet, hogy az elfogatóparancs nyilvántartott jogalapja az emberölés, és ennek ügybeli kapcsolata egyelőre kérdéses.\n\n• **A hatóságok lakossági bejelentéseket várnak**: információt a Győri Rendőrkapitányság 06-96/520-000-es, illetve a Zalaegerszegi Törvényszék Büntetés-végrehajtási Csoportja 06-92/501-030-as telefonszámán lehet közölni."
+ },
+ {
+  "group_id": "group_a19fd8d9e7",
+  "tags": [
+   "god",
+   "szigetmonostor",
+   "duna-part",
+   "kotras",
+   "vizbazisvedelem"
+  ],
+  "category": "Általános",
+  "image": "https://s.24.hu/app/uploads/2026/12/central-1124081459-e1797147157865-1024x577.jpg",
+  "is_synthesized": true,
+  "sources_count": 2,
+  "sources": [
+   {
+    "source": "24.hu - Legfrissebb",
+    "title": "A szabályokat megszegve tették tönkre Göd és Szigetmonostor Duna-partját",
+    "link": "https://24.hu/belfold/2026/12/13/god-szigetmonostor-duna-part-kotras-komp-molnar-zsolt/"
+   },
+   {
+    "source": "444.hu",
+    "title": "Nemhogy engedély nélkül tették tönkre Göd Duna-partját, de a kormányhivatal kifejezett tiltásának ellenére",
+    "link": "https://444.hu/2026/12/13/nemhogy-engedely-nelkul-tettek-tonkre-god-duna-partjat-de-a-kormanyhivatal-kifejezett-tiltasanak-ellenere?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+   }
+  ],
+  "published_at": 1797147805,
+  "title_hu": "Hatósági tiltás ellenére is folyt a kotrás a gödi Duna-parton",
+  "lead_hu": "A gödi és a szigetmonostori kompkikötők környezetében végzett kotrás mindkét Duna-parton károkat okozott. A munkálatok engedélyezési feltételeivel kapcsolatban hatósági eljárás folyik, a kotrást pedig felfüggesztették.",
+  "content_hu": "• **A kotrás körülményei** A szigetmonostori önkormányzat a kompkikötők előtti zátonyok eltávolítását kezdeményezte. A gödi oldalon a munkát a vízügyi hozzájárulásban rögzített, hajóról történő kivitelezés helyett partról, lánctalpas kotrógéppel végezték.\n\n• **Vízbázisvédelmi aggályok** A szigetmonostori munkaterület a horányi vízbázis védett „A” zónájába esett. Az ilyen beavatkozáshoz szükséges egyedi kockázatértékelést az önkormányzat nem nyújtotta be.\n\n• **A felfüggesztés és a munkák folytatása** A kormányhivatal augusztus 18-án mindkét oldalon leállíttatta a kotrást. A gödi parton a munkálatok ezen a napon kezdődtek, és szeptember 25-ig tartottak; a felfüggesztés továbbra is érvényben van.\n\n• **A helyreállítás várható ideje** Molnár Zsolt szigetmonostori polgármester szerint a munkát az időjárás miatt tavasszal lehet folytatni, és a strandszezonra használható partszakaszt ígért. Kammerer Zoltán gödi polgármester azt szeretné, hogy a gödiek már tavasszal visszakapják a part eredeti állapotát; a beszámolók szerint a teljes helyreállítás jövő nyár előtt nem várható."
  },
  {
   "group_id": "group_e1a22828f1",
   "tags": [
    "x-faktor",
    "kovacs-anna-sara",
-   "gaspar-laci",
-   "tehetsegkutato"
+   "tehetsegkutato",
+   "magyar-zene"
   ],
   "category": "Kultúra",
   "image": "https://femina.hu/neon/media/renditions/441/441241/4af0f775d7272e4b.jpg",
   "is_synthesized": true,
-  "sources_count": 2,
+  "sources_count": 4,
   "sources": [
+   {
+    "source": "NOOL (Nógrád)",
+    "title": "Gáspár Laci versenyzője, Kovács Anna Sára nyerte az X-Faktor tizennegyedik évadát",
+    "link": "https://www.nool.hu/helyi-kozelet/2026/12/x-faktor-gaspar-laci-kovacs-anna-sara-gyoztes?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "HEOL (Heves)",
+    "title": "Történelmet írt a 14 éves recski tehetség, Kovács Anna Sára nyerte a 2026-os X-Faktort!",
+    "link": "https://www.heol.hu/helyi-kozelet/2026/12/x-faktor-kovacs-anna-sara-recski-tehetseg-gyoztes?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
    {
     "source": "NLC (Nők Lapja Café)",
     "title": "Ő lett az X-Faktor idei győztese",
@@ -57,10 +190,39 @@
     "link": "https://femina.hu/hazai_sztar/megvan-a-2026-os-x-faktor-gyoztese-a-nezok-szerint-megerdemelten-nyert-kovacs-anna-sara/"
    }
   ],
-  "published_at": 1797143820,
+  "published_at": 1797147054,
   "title_hu": "Kovács Anna Sára nyerte a 2026-os X-Faktort",
-  "lead_hu": "A 14 éves Kovács Anna Sára győzött a 2026-os X-Faktor döntőjében, a nézők szavazatai alapján. Gáspár Laci mentoráltja 36 millió forintos fődíjat kapott.",
-  "content_hu": "• **Kovács Anna Sára győzelme** A fiatal énekesnő nyerte meg a 2026-os X-Faktort a közönség voksainak köszönhetően.\n\n• **A döntősök helyezése** Szilver a második helyen végzett, Kristóf Rebeka pedig harmadik lett.\n\n• **Mentori siker** Anna Sárát Gáspár Laci segítette a versenyben; a mentor csapata 2017-ben is adott már győztest a műsornak.\n\n• **A fődíj** A győztes 36 millió forinttal gazdagodott."
+  "lead_hu": "A 14 éves, recski Kovács Anna Sára győzött a 2026-os X-Faktorban. A december 12-i fináléban a nézők szavazatai döntöttek közte és Szilver között.",
+  "content_hu": "• **Kovács Anna Sára lett a győztes** a tehetségkutató 14. évadában; a 14 éves énekesnő a nézői szavazatokkal szerezte meg az első helyet.\n\n• **A döntő három résztvevője** Kovács Anna Sára, Szilver és Kristof Rebeka volt. Az első szavazási kör után Kristof Rebeka kiesett, így a végső eredmény a másik két versenyző között dőlt el.\n\n• **Szilver a második helyen végzett**, Kristof Rebeka pedig harmadik lett. A döntő után Kovács Anna Sára ismét színpadra lépett a győztes dalával.\n\n• **A győztes 36 millió forintos fődíjat kapott** a verseny megnyerésével."
+ },
+ {
+  "group_id": "group_5226cddcd5",
+  "tags": [
+   "duna",
+   "aradas",
+   "vizallas",
+   "ovf"
+  ],
+  "category": "Általános",
+  "image": "https://cdn.bama.hu/2026/10/Pa53eN5z31WP09tbxXhOzg3LeLloehP9fuv6S31jaNY/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1iYW1hL2ltYWdlcy8yMDI2LzEwLzAyL2UwNDNjZTBlOTc2ZmY3ZGE3ZDA5YWNhNjgzZmRmYTA3YjlkZWUwODI0MDBmNjk0NDYxMDA5ZDM0YjJjYjYzMzM.jpg",
+  "is_synthesized": true,
+  "sources_count": 2,
+  "sources": [
+   {
+    "source": "TEOL (Tolna)",
+    "title": "Többméteres árhullám érkezik a Dunán – Pakson is emelkedik a vízszint",
+    "link": "https://www.teol.hu/helyi-kozelet/2026/12/tobbmeteres-arhullam-erkezik-a-dunan-pakson-is-emelkedik-a-vizszint?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "BAMA (Baranya)",
+    "title": "Többméteres árhullám érkezik a Dunán – Mohácsnál is emelkedik a vízszint",
+    "link": "https://www.bama.hu/helyi-kozelet/2026/12/tobbmeteres-arhullam-erkezik-a-dunan-mohacsnal-is-emelkedik-a-vizszint?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   }
+  ],
+  "published_at": 1797146405,
+  "title_hu": "Árhullám érkezik a Dunán, délen is emelkedik a vízszint",
+  "lead_hu": "A Duna felső vízgyűjtő területein lehullott és várható csapadék miatt árhullám vonul le a folyón. A december 10-i előrejelzés szerint a vízállás több helyen emelkedik, de a jelenlegi számítások nem jeleznek veszélyhelyzetet.",
+  "content_hu": "• **A csapadék indította el az árhullámot** A felső vízgyűjtő területeken már lehullott, illetve a következő napokban várható 20–60 milliméter eső járul hozzá a Duna vízszintjének emelkedéséhez.\n\n• **Budapesten 250 centiméter körüli vízállás várható** A jövő hét második felében a fővárosnál megközelítheti ezt az értéket a folyó szintje.\n\n• **Délen december 15-én emelkedhet a víz** A december 10-i előrejelzés Paksnál körülbelül 40, Mohácsnál akár 136 centiméteres vízállást valószínűsít.\n\n• **A jelenlegi prognózis nem jelez veszélyhelyzetet** A vízügyi szakemberek szerint az előrejelzés a következő napok csapadékától függően még módosulhat."
  },
  {
   "group_id": "group_c556739e26",
@@ -68,7 +230,7 @@
    "m7-es",
    "kozlekedesi-baleset",
    "utlezaras",
-   "fejer-varmegye"
+   "polgardi"
   ],
   "category": "Általános",
   "image": "https://s.24.hu/app/uploads/2026/12/central-0803254236-1-1024x576.jpg",
@@ -92,9 +254,9 @@
    }
   ],
   "published_at": 1797143005,
-  "title_hu": "Kamionbaleset miatt lezárták az M7-es Budapest felé vezető oldalát",
-  "lead_hu": "Vasárnap hajnalban felborult egy teherautó az M7-es autópálya 74-es kilométerénél, Kőszárhegy és Polgárdi térségében. A balesetben egy személyautó is érintett, a Budapest felé tartó forgalmat Polgárdinál a 7-es főútra terelik.",
-  "content_hu": "• **A baleset körülményei** Vasárnap hajnalban, 4 óra 38 perc körül egy teherautó a szalagkorlátnak ütközött és felborult az M7-es 74-es kilométerénél. Egy személyautó is nekiütközött a tehergépjárműnek.\n\n• **Sérülés és mentés** A baleset személyi sérüléssel járt; a személyautó vezetője beszorult, és a tűzoltók feszítővágóval szabadították ki.\n\n• **Forgalmi korlátozás** A Budapest felé vezető teljes pályatestet lezárták, a Siófok irányába haladó oldalon pedig a belső sáv nem járható. A Budapest felé tartó járműveket Polgárdinál a 7-es főútra terelik a helyszínelés és a műszaki mentés idejére."
+  "title_hu": "Kamion borult fel az M7-esen, lezárták a Budapest felé vezető oldalt",
+  "lead_hu": "Vasárnap hajnalban baleset történt az M7-es autópálya 74-es kilométerénél, Kőszárhegy térségében. A Budapest felé vezető pályát teljesen lezárták, a forgalmat Polgárdinál a 7-es főútra terelik.",
+  "content_hu": "• **A baleset vasárnap hajnalban történt** az M7-es autópálya 74-es kilométerénél, Kőszárhegy és Polgárdi térségében. A rendőrség tájékoztatása szerint a teherautó a szalagkorlátnak ütközött, felborult, majd egy személyautó is nekiütközött.\n\n• **Személyi sérülés történt:** a személyautó vezetője beszorult a járműbe, ahonnan műszaki eszközzel emelték ki.\n\n• **Teljes lezárás van Budapest felé:** a megrongálódott járművek elfoglalják a pályatestet. A Siófok irányába vezető oldalon a belső sávot is lezárták.\n\n• **A forgalmat Polgárdinál terelik el** a 7-es főútra a helyszínelés és a műszaki mentés idejére."
  },
  {
   "group_id": "group_df417f41f3",
@@ -107,7 +269,7 @@
   "category": "Általános",
   "image": "https://kep.index.hu/1/0/7293/72934/729347/72934727_5372363_5e3494e7e87a6fb41539635669959cee_wm.jpg",
   "is_synthesized": true,
-  "sources_count": 2,
+  "sources_count": 3,
   "sources": [
    {
     "source": "24.hu - Legfrissebb",
@@ -118,6 +280,11 @@
     "source": "Index - Címlap",
     "title": "Visszatér a havazás: vasárnap helyenként több centiméter hó is hullhat",
     "link": "https://index.hu/belfold/2026/12/13/idojaras-elorejelzes-radar-homerseklet-csapadek-havazas-legmozgas/"
+   },
+   {
+    "source": "Maszol",
+    "title": "Havazás, ónos eső és szélvihar vasárnap – Kolozsváron hull a hó",
+    "link": "https://maszol.ro/belfold/Havazas-onos-eso-es-szelvihar-vasarnap-Kolozsvaron-hull-a-ho"
    }
   ],
   "published_at": 1797141566,
@@ -293,8 +460,8 @@
    }
   ],
   "published_at": 1797140435,
-  "title_hu": "Közös játékokkal és élő népzenével váltható ki a képernyő a téli szünetben",
-  "lead_hu": "A téli szünetben a családok régi játékokkal, mondókákkal és énekléssel is leköthetik a gyerekeket. A Falu Kompánia tagjai szerint a néphagyományt élő zenén, táncon és aktív részvételen keresztül érdemes közel vinni a kicsikhez.",
-  "content_hu": "• **Régi játékok a képernyő helyett** Csizmár Rita óvodapedagógus, a Falu Kompánia tagja és édesanya a kártyát, a társasjátékot és az amőbát is olyan elfoglaltságként említette, amelyet a szülők saját gyerekkorukból taníthatnak meg a gyerekeknek.\n\n• **Korosztályhoz illő közös programok** A kisebbekkel mondókázhatnak és énekelhetnek a családok, míg a nagyobbakat találós kérdésekkel vagy régi családi játékokkal vonhatják be.\n\n• **Élő zene és tánc a hagyományok megismeréséhez** Juhász Gábor népzenész szerint a gyerekek közvetlen élményeken keresztül kerülhetnek közelebb a néphagyományhoz: hegedűszó, ének és tánc is felkeltheti az érdeklődésüket.\n\n• **A gyerekek is részesei az előadásoknak** A Falu Kompánia műsoraiban a kicsik tapsolhatnak, énekelhetnek, kérdésekre felelhetnek és tánclépéseket próbálhatnak ki. A társulat karácsonyi programjának szabadkai bemutatóján is nagy érdeklődés fogadta az előadókat."
+  "title_hu": "Régi családi játékokkal és élő népzenével telhet a téli szünet",
+  "lead_hu": "A képernyő helyett kártya, társasjáték, mondókázás vagy közös éneklés is elfoglalhatja a gyerekeket a téli szünetben. A Falu Kompánia tagjai szerint a néphagyományokhoz az élő zene és a gyerekek aktív részvétele viheti közelebb a kicsiket.",
+  "content_hu": "• **A korábbi generációk játékai is leköthetik a gyerekeket** Csizmár Rita óvodapedagógus, a Falu Kompánia tagja és édesanya a kártyázást, a társasozást, valamint az amőbát is olyan közös időtöltésként említi, amelyet érdemes megismertetni a gyerekekkel.\n\n• **Az elfoglaltságokat a gyerekek életkorához lehet igazítani** A kisebbekkel mondókázhatnak és énekelhetnek a családok, míg az idősebbeket találós kérdésekkel vagy régi családi játékokkal vonhatják be.\n\n• **A néphagyomány személyes élményként válhat érdekessé** Juhász Gábor népzenész szerint az élő hangszerek, az ének és a tánc közvetlenül tapasztalhatóvá teszik a hagyományokat a gyerekek számára.\n\n• **A Falu Kompánia előadásain a gyerekek is bekapcsolódnak** A kicsik énekelhetnek, tapsolhatnak, válaszolhatnak a kérdésekre, és tánclépéseket próbálhatnak ki, így a történet résztvevőivé válnak.\n\n• **A társulat karácsonyi műsorát Szabadkán is bemutatták** A bemutatón a gyerekek az előadókat is körülvették."
  }
 ]
