@@ -485,7 +485,8 @@ def run_pipeline():
         if g_id in news_map:
             existing_sources = {s.get("link") for s in news_map[g_id].get("sources", [])}
             new_source_link = item.get("link")
-            if new_source_link and new_source_link not in existing_sources:
+            # Kész AI-cikk forrásai közé csak az AI vesz fel újat (a frissítéskor kiszűri a nem odaillőt).
+            if new_source_link and new_source_link not in existing_sources and not news_map[g_id].get("is_synthesized"):
                 news_map[g_id].setdefault("sources", []).append({
                     "source": item.get("source"),
                     "title": item.get("title"),
