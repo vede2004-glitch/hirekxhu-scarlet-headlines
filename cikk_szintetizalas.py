@@ -165,9 +165,9 @@ Tartalom:
 {new_sources_text}
 
 FELADAT:
-1. Vizsgáld meg az új forrásokat!
-2. HA tartalmaz új tényt/adatot, EGÉSZÍTSD KI a gondolatjelekkel (•) kezdődő pontokat!
-3. HA nincs benne új információ, állítsd a "skip" mezőt true-ra!
+1. Vizsgáld meg az új forrásokat! Amelyik NEM UGYANARRÓL AZ ESEMÉNYRŐL SZÓL, mint a meglévő összefoglaló, AZT HAGYD KI: ne írd bele, és ne kerüljön a "used_sources_indices" közé!
+2. HA az odaillő források új tényt/adatot tartalmaznak, EGÉSZÍTSD KI a gondolatjelekkel (•) kezdődő pontokat!
+3. HA nincs odaillő új forrás vagy új információ, állítsd a "skip" mezőt true-ra!
 4. Kategóriák: "Politika", "Gazdaság", "Sport", "Kultúra", "Bulvár", "Általános". (Politikai téma esetén KÖTELEZŐ a "Politika").
 
 FORMÁTUMSZABÁLYOK:
