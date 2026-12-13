@@ -1376,17 +1376,17 @@
   },
   "group_e8caf8ea0e": {
    "d": "2026-12-07",
-   "s": "ujabb-tuntetest-hirdettek-varga-bajusz-veronika-ugyeben-magyar-peter-orban-viktort-biralta-2026-12-12-20-07-00",
-   "t": 1797106020,
-   "h": "Újabb tüntetést hirdettek Varga-Bajusz Veronika ügyében, Magyar Péter Orbán Viktort bírálta",
+   "s": "bango-sandor-szerint-magyar-peter-tudott-a-kontroll-interjurol-2026-12-13-09-16-28",
+   "t": 1797153388,
+   "h": "Bangó Sándor szerint Magyar Péter tudott a Kontroll-interjúról",
    "c": "Politika",
    "g": [
+    "bango-sandor",
     "magyar-peter",
-    "fidesz",
-    "letartoztatas",
-    "szerbia"
+    "gyermekvedelem",
+    "semjen-zsolt"
    ],
-   "n": 97
+   "n": 117
   },
   "group_a6a1188b9d": {
    "d": "2026-12-06",
@@ -10201,7 +10201,7 @@
     "ivoviz",
     "culligan"
    ],
-   "n": 3
+   "n": 4
   },
   "group_0faa0e646a": {
    "d": "2026-12-12",
@@ -10594,7 +10594,7 @@
     "gyarrobbanas",
     "nemzeti-gyasz"
    ],
-   "n": 8
+   "n": 9
   },
   "group_44a4451f82": {
    "d": "2026-12-12",
@@ -10663,7 +10663,7 @@
     "mezokovesd",
     "kozlekedesi-baleset"
    ],
-   "n": 7
+   "n": 8
   },
   "group_b15ab2e63b": {
    "d": "2026-12-12",
@@ -10793,17 +10793,17 @@
   },
   "group_b0cb30eac2": {
    "d": "2026-12-12",
-   "s": "elvegeztek-a-munkalatokat-a-janos-korhaz-szuleszeten-2026-12-13-05-06-00",
-   "t": 1797138360,
-   "h": "Elvégezték a munkálatokat a János-kórház szülészetén",
-   "c": "Általános",
+   "s": "megjavitottak-a-csotorest-a-janos-korhaz-szuleszeten-2026-12-13-09-57-14",
+   "t": 1797155834,
+   "h": "Megjavították a csőtörést a János-kórház szülészetén",
+   "c": "Politika",
    "g": [
     "janos-korhaz",
-    "csotores",
     "melegviz",
-    "szuleszet"
+    "magyar-peter",
+    "korhazak"
    ],
-   "n": 8
+   "n": 11
   },
   "group_0b4c4dd3e3": {
    "d": "2026-12-12",
@@ -10943,7 +10943,7 @@
     "bmw",
     "beruhazas"
    ],
-   "n": 2
+   "n": 3
   },
   "group_df417f41f3": {
    "d": "2026-12-13",
@@ -11042,7 +11042,7 @@
     "szentdenes",
     "jaszszentandras"
    ],
-   "n": 3
+   "n": 4
   },
   "group_2132d77fa3": {
    "d": "2026-12-13",
@@ -11056,7 +11056,7 @@
     "szombathely",
     "mekh"
    ],
-   "n": 3
+   "n": 4
   },
   "group_8432d62d36": {
    "d": "2026-12-13",
@@ -11113,21 +11113,22 @@
     "havazas",
     "hungaromet"
    ],
-   "n": 6
+   "n": 20
   },
   "group_7356987f88": {
    "d": "2026-12-13",
-   "s": "putyin-videohivassal-kapcsolodik-be-a-g20-csucsba-2026-12-13-08-58-00",
-   "t": 1797152280,
-   "h": "Putyin videóhívással kapcsolódik be a G20-csúcsba",
+   "s": "putyin-videon-csatlakozik-a-g20-hoz-zelenszkij-biralta-ukrajna-kihagyasat-2026-12-13-09-51-00",
+   "t": 1797155460,
+   "h": "Putyin videón csatlakozik a G20-hoz, Zelenszkij bírálta Ukrajna kihagyását",
    "c": "Politika",
    "g": [
-    "g20-csucs",
-    "donald-trump",
-    "vlagyimir-putyin",
+    "g20",
+    "putyin",
+    "trump",
+    "zelenszkij",
     "ukrajna"
    ],
-   "n": 4
+   "n": 7
   },
   "group_cf066e30e7": {
    "d": "2026-12-13",
@@ -11141,7 +11142,7 @@
     "onkentes-tuzoltok",
     "tamogatas"
    ],
-   "n": 4
+   "n": 6
   },
   "group_0b1d4b7aef": {
    "d": "2026-12-13",
@@ -11211,6 +11212,77 @@
     "ada-kaleh",
     "orsova",
     "romania"
+   ],
+   "n": 2
+  },
+  "group_2e8b099d5a": {
+   "d": "2026-12-13",
+   "s": "eroszakba-torkollott-a-netanjahu-hivei-altal-tartott-tel-avivi-tuntetes-2026-12-13-09-48-37",
+   "t": 1797155317,
+   "h": "Erőszakba torkollott a Netanjahu hívei által tartott tel-avivi tüntetés",
+   "c": "Politika",
+   "g": [
+    "izrael",
+    "tel-aviv",
+    "netanjahu",
+    "tuntetes"
+   ],
+   "n": 3
+  },
+  "group_a976579619": {
+   "d": "2026-12-13",
+   "s": "tuntetest-tartottak-hanko-balazs-es-varga-bajusz-veronika-mellett-2026-12-13-09-49-34",
+   "t": 1797155374,
+   "h": "Tüntetést tartottak Hankó Balázs és Varga-Bajusz Veronika mellett",
+   "c": "Politika",
+   "g": [
+    "hanko-balazs",
+    "varga-bajusz-veronika",
+    "tuntetes",
+    "nka-ugy"
+   ],
+   "n": 2
+  },
+  "group_d8474d5196": {
+   "d": "2026-12-13",
+   "s": "gulyas-gergely-kenyszervallatast-emlegetett-a-hankoek-melletti-tuntetesen-2026-12-13-09-56-46",
+   "t": 1797155806,
+   "h": "Gulyás Gergely kényszervallatást emlegetett a Hankóék melletti tüntetésen",
+   "c": "Politika",
+   "g": [
+    "gulyas-gergely",
+    "hanko-balazs",
+    "varga-bajusz-veronika",
+    "tuntetes",
+    "letartoztatas"
+   ],
+   "n": 2
+  },
+  "group_8ef3074c61": {
+   "d": "2026-12-13",
+   "s": "halalos-lovoldozes-tortent-berlin-charlottenburg-varosreszeben-2026-12-13-09-55-23",
+   "t": 1797155723,
+   "h": "Halálos lövöldözés történt Berlin Charlottenburg városrészében",
+   "c": "Általános",
+   "g": [
+    "berlin",
+    "loves",
+    "charlottenburg",
+    "nemetorszag"
+   ],
+   "n": 2
+  },
+  "group_b4da0b742a": {
+   "d": "2026-12-13",
+   "s": "luca-napja-joslatok-es-boszorkanyuzo-szokasok-2026-12-13-09-30-00",
+   "t": 1797154200,
+   "h": "Luca napja: jóslatok és boszorkányűző szokások",
+   "c": "Kultúra",
+   "g": [
+    "luca-nap",
+    "nephagyomany",
+    "joslas",
+    "babonak"
    ],
    "n": 2
   }
@@ -13018,6 +13090,14 @@
   "rendorsegi-korozes-alatt-all-egy-15-eves-fiu-2026-12-13-07-45-57": "group_8432d62d36",
   "hatosagi-tiltas-ellenere-is-folyt-a-godi-duna-part-kotrasa-2026-12-13-07-43-25": "group_a19fd8d9e7",
   "arhullam-vonul-vegig-a-dunan-delen-is-emelkedhet-a-vizszint-2026-12-13-07-20-05": "group_5226cddcd5",
-  "kiuritettek-baricot-a-szerbiai-vegyigyar-robbanasai-utan-2026-12-12-21-39-59": "group_3604f8776e"
+  "kiuritettek-baricot-a-szerbiai-vegyigyar-robbanasai-utan-2026-12-12-21-39-59": "group_3604f8776e",
+  "bango-sandor-szerint-magyar-peter-tudott-a-kontroll-interjurol-2026-12-13-09-16-28": "group_e8caf8ea0e",
+  "megjavitottak-a-csotorest-a-janos-korhaz-szuleszeten-2026-12-13-09-57-14": "group_b0cb30eac2",
+  "putyin-videon-csatlakozik-a-g20-hoz-zelenszkij-biralta-ukrajna-kihagyasat-2026-12-13-09-51-00": "group_7356987f88",
+  "eroszakba-torkollott-a-netanjahu-hivei-altal-tartott-tel-avivi-tuntetes-2026-12-13-09-48-37": "group_2e8b099d5a",
+  "tuntetest-tartottak-hanko-balazs-es-varga-bajusz-veronika-mellett-2026-12-13-09-49-34": "group_a976579619",
+  "gulyas-gergely-kenyszervallatast-emlegetett-a-hankoek-melletti-tuntetesen-2026-12-13-09-56-46": "group_d8474d5196",
+  "halalos-lovoldozes-tortent-berlin-charlottenburg-varosreszeben-2026-12-13-09-55-23": "group_8ef3074c61",
+  "luca-napja-joslatok-es-boszorkanyuzo-szokasok-2026-12-13-09-30-00": "group_b4da0b742a"
  }
 }
