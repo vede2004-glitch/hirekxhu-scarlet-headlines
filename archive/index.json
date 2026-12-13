@@ -10340,7 +10340,7 @@
     "elorejelzes",
     "csapadek"
    ],
-   "n": 4
+   "n": 5
   },
   "group_f0258ba402": {
    "d": "2026-12-12",
@@ -10747,7 +10747,7 @@
     "tuntetes",
     "szasz-anhalt"
    ],
-   "n": 4
+   "n": 5
   },
   "group_49e4575747": {
    "d": "2026-12-12",
@@ -10793,17 +10793,17 @@
   },
   "group_b0cb30eac2": {
    "d": "2026-12-12",
-   "s": "csotores-miatt-szunetel-a-melegviz-a-janos-korhaz-szuleszeten-2026-12-12-20-57-29",
-   "t": 1797109049,
-   "h": "Csőtörés miatt szünetel a melegvíz a János-kórház szülészetén",
+   "s": "elvegeztek-a-munkalatokat-a-janos-korhaz-szuleszeten-2026-12-13-05-06-00",
+   "t": 1797138360,
+   "h": "Elvégezték a munkálatokat a János-kórház szülészetén",
    "c": "Általános",
    "g": [
-    "egeszsegugy",
     "janos-korhaz",
     "csotores",
-    "melegviz"
+    "melegviz",
+    "szuleszet"
    ],
-   "n": 6
+   "n": 7
   },
   "group_0b4c4dd3e3": {
    "d": "2026-12-12",
@@ -10914,6 +10914,62 @@
     "m0",
     "csomor",
     "bunugy"
+   ],
+   "n": 2
+  },
+  "group_e7ade3ebef": {
+   "d": "2026-12-13",
+   "s": "kepernyo-helyett-kozos-jatekokkal-tolthetik-a-teli-szunetet-a-gyerekek-2026-12-13-05-40-35",
+   "t": 1797140435,
+   "h": "Képernyő helyett közös játékokkal tölthetik a téli szünetet a gyerekek",
+   "c": "Kultúra",
+   "g": [
+    "teli-szunet",
+    "gyerekprogramok",
+    "nepi-hagyomanyok",
+    "csaladi-jatekok"
+   ],
+   "n": 6
+  },
+  "group_abd4ec0a94": {
+   "d": "2026-12-13",
+   "s": "milliardos-allami-tamogatasok-jutnak-az-opelnek-es-a-bmw-nek-2026-12-13-05-48-00",
+   "t": 1797140880,
+   "h": "Milliárdos állami támogatások jutnak az Opelnek és a BMW-nek",
+   "c": "Gazdaság",
+   "g": [
+    "allami-tamogatas",
+    "opel",
+    "bmw",
+    "beruhazas"
+   ],
+   "n": 2
+  },
+  "group_df417f41f3": {
+   "d": "2026-12-13",
+   "s": "havazas-es-havas-eso-erkezhet-vasarnap-az-orszag-egyes-reszeire-2026-12-13-05-59-26",
+   "t": 1797141566,
+   "h": "Havazás és havas eső érkezhet vasárnap az ország egyes részeire",
+   "c": "Általános",
+   "g": [
+    "idojaras",
+    "havazas",
+    "havas-eso",
+    "hungaromet"
+   ],
+   "n": 2
+  },
+  "group_40094e00bd": {
+   "d": "2026-12-13",
+   "s": "schiffer-andras-es-fodor-gabor-a-politikai-legkorrol-es-a-gazdasagpolitikarol-beszelt-2026-12-13-05-47-22",
+   "t": 1797140842,
+   "h": "Schiffer András és Fodor Gábor a politikai légkörről és a gazdaságpolitikáról beszélt",
+   "c": "Politika",
+   "g": [
+    "schiffer-andras",
+    "fodor-gabor",
+    "gazdasagpolitika",
+    "eurobevezetes"
    ],
    "n": 2
   }
@@ -12666,6 +12722,11 @@
   "haromgolos-hatranybol-mentett-pontot-a-vasas-az-ujpest-ellen-2026-12-12-21-48-38": "group_f92e1f4775",
   "korhazi-kezelese-alatt-fosztottak-ki-egy-nemet-no-autojat-az-m0-s-mellett-2026-12-12-21-05-09": "group_9d97be9dbd",
   "vasarnap-eso-es-havazas-is-erkezhet-fejerben-9-fokig-melegedhet-az-ido-2026-12-13-04-02-14": "group_3e1bc7e87f",
-  "jovore-atlagosan-5-5-szazalekkal-nohet-a-pedagogusok-bere-2026-12-13-04-05-00": "group_d49a50964e"
+  "jovore-atlagosan-5-5-szazalekkal-nohet-a-pedagogusok-bere-2026-12-13-04-05-00": "group_d49a50964e",
+  "elvegeztek-a-munkalatokat-a-janos-korhaz-szuleszeten-2026-12-13-05-06-00": "group_b0cb30eac2",
+  "kepernyo-helyett-kozos-jatekokkal-tolthetik-a-teli-szunetet-a-gyerekek-2026-12-13-05-40-35": "group_e7ade3ebef",
+  "milliardos-allami-tamogatasok-jutnak-az-opelnek-es-a-bmw-nek-2026-12-13-05-48-00": "group_abd4ec0a94",
+  "havazas-es-havas-eso-erkezhet-vasarnap-az-orszag-egyes-reszeire-2026-12-13-05-59-26": "group_df417f41f3",
+  "schiffer-andras-es-fodor-gabor-a-politikai-legkorrol-es-a-gazdasagpolitikarol-beszelt-2026-12-13-05-47-22": "group_40094e00bd"
  }
 }
