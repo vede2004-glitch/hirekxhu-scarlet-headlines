@@ -8191,17 +8191,17 @@
   },
   "group_3e1bc7e87f": {
    "d": "2026-12-11",
-   "s": "napos-ido-es-eros-szel-johet-szombaton-vasarnap-no-a-felhozet-2026-12-12-06-20-38",
-   "t": 1797056438,
-   "h": "Napos idő és erős szél jöhet szombaton, vasárnap nő a felhőzet",
+   "s": "vasarnap-eso-es-havazas-is-erkezhet-fejerben-9-fokig-melegedhet-az-ido-2026-12-13-04-02-14",
+   "t": 1797134534,
+   "h": "Vasárnap eső és havazás is érkezhet, Fejérben 9 fokig melegedhet az idő",
    "c": "Általános",
    "g": [
     "idojaras",
-    "hetvege",
-    "hozapor",
-    "szel"
+    "hetvegi-elorejelzes",
+    "havazas",
+    "csapadek"
    ],
-   "n": 17
+   "n": 18
   },
   "group_918b72e654": {
    "d": "2026-12-11",
@@ -9429,17 +9429,17 @@
   },
   "group_d49a50964e": {
    "d": "2026-12-11",
-   "s": "a-pedagogusberek-emeleserol-es-a-kozszfera-szabalyainak-atalakitasarol-targyaltak-2026-12-12-09-42-48",
-   "t": 1797068568,
-   "h": "A pedagógusbérek emeléséről és a közszféra szabályainak átalakításáról tárgyaltak",
+   "s": "jovore-atlagosan-5-5-szazalekkal-nohet-a-pedagogusok-bere-2026-12-13-04-05-00",
+   "t": 1797134700,
+   "h": "Jövőre átlagosan 5,5 százalékkal nőhet a pedagógusok bére",
    "c": "Politika",
    "g": [
-    "oktatas",
-    "pedagogusok",
+    "pedagogusber",
     "beremeles",
-    "kozszfera"
+    "kozoktatas",
+    "szakszervezetek"
    ],
-   "n": 4
+   "n": 2
   },
   "group_582847da08": {
    "d": "2026-12-11",
@@ -10523,7 +10523,7 @@
     "nemzetbiztonsag",
     "magyar-honvedseg"
    ],
-   "n": 19
+   "n": 20
   },
   "group_e463fea4f4": {
    "d": "2026-12-12",
@@ -10761,7 +10761,7 @@
     "kezilabda-eb",
     "romania"
    ],
-   "n": 2
+   "n": 3
   },
   "group_76c43acdc8": {
    "d": "2026-12-12",
@@ -12664,6 +12664,8 @@
   "mentore-varo-beteg-miatt-kesett-egy-vonat-budaorson-2026-12-12-17-41-05": "group_b15ab2e63b",
   "futarcegek-is-szallithatnak-gyogyszert-2027-tol-a-tervek-szerint-2026-12-12-16-50-29": "group_7670374202",
   "haromgolos-hatranybol-mentett-pontot-a-vasas-az-ujpest-ellen-2026-12-12-21-48-38": "group_f92e1f4775",
-  "korhazi-kezelese-alatt-fosztottak-ki-egy-nemet-no-autojat-az-m0-s-mellett-2026-12-12-21-05-09": "group_9d97be9dbd"
+  "korhazi-kezelese-alatt-fosztottak-ki-egy-nemet-no-autojat-az-m0-s-mellett-2026-12-12-21-05-09": "group_9d97be9dbd",
+  "vasarnap-eso-es-havazas-is-erkezhet-fejerben-9-fokig-melegedhet-az-ido-2026-12-13-04-02-14": "group_3e1bc7e87f",
+  "jovore-atlagosan-5-5-szazalekkal-nohet-a-pedagogusok-bere-2026-12-13-04-05-00": "group_d49a50964e"
  }
 }
