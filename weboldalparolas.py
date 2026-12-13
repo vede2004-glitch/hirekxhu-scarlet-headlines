@@ -125,6 +125,11 @@ EMBEDDING_CACHE_FILE = ".cache/embeddings.json"
 
 SIMILARITY_THRESHOLD_CROSS_SOURCE = 0.72
 SIMILARITY_THRESHOLD_SAME_SOURCE = 0.80
+# Egy csoport (egy hír) legfeljebb ennyi óráig fogad új cikket; utána az új fejlemény új hír lesz.
+# E nélkül egy csoport napokig „vándorolhat” (pl. Bangó-interjú → bármilyen Magyar Péter-hír → sporthír).
+CSOPORT_MAX_ORA = 24
+# Az új cikknek a csoport egészéhez (tagjai átlagához) is hasonlítania kell, nem csak egyetlen taghoz.
+CSOPORT_KOZEP_MIN = 0.62
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
@@ -395,6 +400,18 @@ def run_pipeline():
         n = np.linalg.norm(a)
         return a / n if n else a
     matrix = np.vstack([_norm(m["embedding"]) for m in vec_rows]) if vec_rows else None
+    # Csoportonként a kezdés ideje (régi, mező nélküli tagoknál a legrégebbi tag ideje).
+    csoport_kezdet = {}
+    for m in memory:
+        k = m.get("csoport_kezdet") or m.get("fetched_at", 0)
+        csoport_kezdet[m["group_id"]] = min(k, csoport_kezdet.get(m["group_id"], k))
+
+    def csoport_fogad(gid, art_vec):
+        """Fogadhat-e még új cikket a csoport: nem túl régi, és az új cikk a csoport egészéhez illik."""
+        if time.time() - csoport_kezdet.get(gid, time.time()) > CSOPORT_MAX_ORA * 3600:
+            return False
+        tagok = [i for i, r in enumerate(vec_rows) if r["group_id"] == gid]
+        return float(_norm(matrix[tagok].mean(axis=0)) @ art_vec) >= CSOPORT_KOZEP_MIN
 
     for art in fetched_articles:
         existing_item = by_link.get(art["link"])
@@ -425,14 +442,16 @@ def run_pipeline():
 
         required_threshold = SIMILARITY_THRESHOLD_SAME_SOURCE if art["source"] == best_match_source else SIMILARITY_THRESHOLD_CROSS_SOURCE
 
-        if highest_similarity >= required_threshold and best_match_group_id:
+        if highest_similarity >= required_threshold and best_match_group_id and csoport_fogad(best_match_group_id, art_vec):
             group_id = best_match_group_id
         else:
             link_hash = hashlib.md5(art["link"].encode("utf-8")).hexdigest()[:10]
             group_id = f"group_{link_hash}"
 
+        csoport_kezdet.setdefault(group_id, int(time.time()))
         new_item = {
             "group_id": group_id,
+            "csoport_kezdet": csoport_kezdet[group_id],
             "source": art["source"],
             "title": art["title"],
             "link": art["link"],
