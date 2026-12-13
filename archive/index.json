@@ -1386,7 +1386,7 @@
     "letartoztatas",
     "szerbia"
    ],
-   "n": 96
+   "n": 97
   },
   "group_a6a1188b9d": {
    "d": "2026-12-06",
@@ -8191,15 +8191,16 @@
   },
   "group_3e1bc7e87f": {
    "d": "2026-12-11",
-   "s": "vasarnap-tobbfele-eso-johet-somogyban-5-szekszardon-8-fok-lehet-a-csucs-2026-12-13-06-00-00",
+   "s": "vasarnap-tobbfele-eso-johet-somogyban-5-szekszardon-8-fok-lehet-2026-12-13-06-00-00",
    "t": 1797141600,
-   "h": "Vasárnap többfelé eső jöhet, Somogyban 5, Szekszárdon 8 fok lehet a csúcs",
+   "h": "Vasárnap többfelé eső jöhet, Somogyban 5, Szekszárdon 8 fok lehet",
    "c": "Általános",
    "g": [
     "idojaras",
+    "vasarnapi-elorejelzes",
+    "eso",
     "somogy",
-    "tolna",
-    "fejer"
+    "tolna"
    ],
    "n": 20
   },
@@ -9907,16 +9908,15 @@
   },
   "group_13c1323c8a": {
    "d": "2026-12-12",
-   "s": "tizenegy-halott-es-mintegy-1800-ellatasra-szorulo-a-barici-robbanasok-utan-2026-12-13-07-31-00",
+   "s": "tizenegy-halott-akar-1800-serult-a-baricsi-robbanasok-utan-2026-12-13-07-31-00",
    "t": 1797147060,
-   "h": "Tizenegy halott és mintegy 1800 ellátásra szoruló a bariči robbanások után",
-   "c": "Politika",
+   "h": "Tizenegy halott, akár 1800 sérült a baricsi robbanások után",
+   "c": "Általános",
    "g": [
-    "szerbia",
     "baric",
     "robbanas",
-    "prva-iskra",
-    "nemzeti-gyasz"
+    "szerbia",
+    "prva-iskra"
    ],
    "n": 53
   },
@@ -10331,15 +10331,15 @@
   },
   "group_458605a912": {
    "d": "2026-12-12",
-   "s": "eso-es-ho-is-johet-vasarnap-karacsonykor-enyhe-idot-jeleznek-2026-12-13-07-33-00",
+   "s": "eso-es-ho-is-johet-vasarnap-enyhe-karacsonyt-jelez-az-elorejelzes-2026-12-13-07-33-00",
    "t": 1797147180,
-   "h": "Eső és hó is jöhet vasárnap, karácsonykor enyhe időt jeleznek",
+   "h": "Eső és hó is jöhet vasárnap, enyhe karácsonyt jelez az előrejelzés",
    "c": "Általános",
    "g": [
     "idojaras",
     "havazas",
     "karacsony",
-    "csapadek"
+    "elorejelzes"
    ],
    "n": 6
   },
@@ -10430,15 +10430,15 @@
   },
   "group_01e60db633": {
    "d": "2026-12-12",
-   "s": "kormanyvalsag-belgiumban-a-koltsegvetesi-vita-miatt-2026-12-13-07-58-35",
+   "s": "koltsegvetesi-patthelyzet-miatt-lemondott-a-belga-kormany-2026-12-13-07-58-35",
    "t": 1797148715,
-   "h": "Kormányválság Belgiumban a költségvetési vita miatt",
+   "h": "Költségvetési patthelyzet miatt lemondott a belga kormány",
    "c": "Politika",
    "g": [
     "belgium",
     "bart-de-wever",
     "koltsegvetes",
-    "koalicio"
+    "koalicios-valsag"
    ],
    "n": 9
   },
@@ -10542,14 +10542,14 @@
   },
   "group_d220a431bb": {
    "d": "2026-12-12",
-   "s": "bovult-az-avh-figyelo-magyar-peter-nerohoz-hasonlitotta-orbant-2026-12-13-07-57-00",
+   "s": "orban-kiallt-az-avh-figyelo-mellett-magyar-nerohoz-hasonlitotta-2026-12-13-07-57-00",
    "t": 1797148620,
-   "h": "Bővült az ÁVH-figyelő, Magyar Péter Néróhoz hasonlította Orbánt",
+   "h": "Orbán kiállt az ÁVH-figyelő mellett, Magyar Néróhoz hasonlította",
    "c": "Politika",
    "g": [
-    "fidesz",
     "orban-viktor",
     "magyar-peter",
+    "fidesz",
     "adatvedelem"
    ],
    "n": 14
@@ -10584,17 +10584,17 @@
   },
   "group_f10339d3f5": {
    "d": "2026-12-12",
-   "s": "tizenegy-halalos-aldozatot-kovetelt-a-baricsi-robbanassorozat-2026-12-13-06-51-56",
-   "t": 1797144716,
-   "h": "Tizenegy halálos áldozatot követelt a baricsi robbanássorozat",
-   "c": "Általános",
+   "s": "tizenegy-halottat-kovetelt-a-baricsi-gyarrobbanas-2026-12-13-08-22-00",
+   "t": 1797150120,
+   "h": "Tizenegy halottat követelt a baricsi gyárrobbanás",
+   "c": "Politika",
    "g": [
     "szerbia",
     "barics",
     "gyarrobbanas",
-    "montenegro"
+    "nemzeti-gyasz"
    ],
-   "n": 7
+   "n": 8
   },
   "group_44a4451f82": {
    "d": "2026-12-12",
@@ -10695,15 +10695,15 @@
   },
   "group_d02e3539a8": {
    "d": "2026-12-12",
-   "s": "ujabb-demonstraciokrol-szamoltak-be-hanko-balazs-es-varga-bajusz-veronika-ugyeben-2026-12-13-07-48-36",
+   "s": "tobb-ezren-tuntettek-hanko-balazs-es-varga-bajusz-veronika-mellett-2026-12-13-07-48-36",
    "t": 1797148116,
-   "h": "Újabb demonstrációkról számoltak be Hankó Balázs és Varga-Bajusz Veronika ügyében",
+   "h": "Több ezren tüntettek Hankó Balázs és Varga-Bajusz Veronika mellett",
    "c": "Politika",
    "g": [
     "hanko-balazs",
     "varga-bajusz-veronika",
     "tuntetes",
-    "letartoztatas"
+    "jogi-eljaras"
    ],
    "n": 7
   },
@@ -10737,15 +10737,15 @@
   },
   "group_1effa33f1e": {
    "d": "2026-12-12",
-   "s": "uj-adatok-erkeztek-a-nemetorszagi-afd-ellenes-tuntetesekrol-2026-12-13-07-23-00",
+   "s": "tobb-mint-130-ezres-afd-ellenes-tuntetessorozatrol-szamoltak-be-nemetorszagban-2026-12-13-07-23-00",
    "t": 1797146580,
-   "h": "Új adatok érkeztek a németországi AfD-ellenes tüntetésekről",
+   "h": "Több mint 130 ezres AfD-ellenes tüntetéssorozatról számoltak be Németországban",
    "c": "Politika",
    "g": [
     "afd",
-    "nemetorszag",
+    "szasz-an-halt",
     "tuntetes",
-    "szasz-an-halt"
+    "nemet-politika"
    ],
    "n": 8
   },
@@ -10803,7 +10803,7 @@
     "melegviz",
     "szuleszet"
    ],
-   "n": 7
+   "n": 8
   },
   "group_0b4c4dd3e3": {
    "d": "2026-12-12",
@@ -10859,7 +10859,7 @@
     "energiapalyazat",
     "mekh"
    ],
-   "n": 2
+   "n": 3
   },
   "group_1a2be37fd0": {
    "d": "2026-12-12",
@@ -10919,15 +10919,15 @@
   },
   "group_e7ade3ebef": {
    "d": "2026-12-13",
-   "s": "regi-csaladi-jatekokkal-es-elo-nepzenevel-telhet-a-teli-szunet-2026-12-13-05-40-35",
+   "s": "regi-jatekokkal-es-elo-nepzenevel-tehetik-tartalmassa-a-teli-szunetet-2026-12-13-05-40-35",
    "t": 1797140435,
-   "h": "Régi családi játékokkal és élő népzenével telhet a téli szünet",
+   "h": "Régi játékokkal és élő népzenével tehetik tartalmassá a téli szünetet",
    "c": "Kultúra",
    "g": [
     "falu-kompania",
     "nephagyomany",
     "teli-szunet",
-    "gyerekprogramok"
+    "gyerekprogram"
    ],
    "n": 19
   },
@@ -10975,31 +10975,31 @@
   },
   "group_c556739e26": {
    "d": "2026-12-13",
-   "s": "kamion-borult-fel-az-m7-esen-lezartak-a-budapest-fele-vezeto-oldalt-2026-12-13-06-23-25",
+   "s": "kamionbaleset-miatt-lezartak-az-m7-es-budapest-fele-vezeto-oldalat-2026-12-13-06-23-25",
    "t": 1797143005,
-   "h": "Kamion borult fel az M7-esen, lezárták a Budapest felé vezető oldalt",
+   "h": "Kamionbaleset miatt lezárták az M7-es Budapest felé vezető oldalát",
    "c": "Általános",
    "g": [
-    "m7-es",
+    "m7",
     "kozlekedesi-baleset",
-    "utlezaras",
+    "forgalomkorlatozas",
     "polgardi"
    ],
    "n": 3
   },
   "group_cf5498af49": {
    "d": "2026-12-13",
-   "s": "93-hasznalt-svajci-motorvonat-erkezhet-a-mav-hoz-2026-12-13-07-49-00",
-   "t": 1797148140,
-   "h": "93 használt svájci motorvonat érkezhet a MÁV-hoz",
-   "c": "Gazdaság",
+   "s": "93-svajci-motorvonattal-frissitene-videki-jarmuparkjat-a-mav-2026-12-13-08-01-00",
+   "t": 1797148860,
+   "h": "93 svájci motorvonattal frissítené vidéki járműparkját a MÁV",
+   "c": "Általános",
    "g": [
     "mav",
-    "svajci-motorvonatok",
-    "vitezy-david",
-    "vasutfejlesztes"
+    "stadler-gtw",
+    "vasutfejlesztes",
+    "vitezy-david"
    ],
-   "n": 4
+   "n": 5
   },
   "group_e1a22828f1": {
    "d": "2026-12-13",
@@ -11010,73 +11010,73 @@
    "g": [
     "x-faktor",
     "kovacs-anna-sara",
-    "tehetsegkutato",
-    "magyar-zene"
+    "g-aspar-laci",
+    "tehetsegkutato"
    ],
    "n": 4
   },
   "group_3604f8776e": {
    "d": "2026-12-12",
-   "s": "tovabbi-robbanasok-veszelyere-figyelmeztettek-a-szerbiai-gyarnal-2026-12-12-21-39-59",
+   "s": "kiuritettek-baricot-a-szerbiai-vegyigyar-robbanasai-utan-2026-12-12-21-39-59",
    "t": 1797111599,
-   "h": "További robbanások veszélyére figyelmeztettek a szerbiai gyárnál",
+   "h": "Kiürítették Baričot a szerbiai vegyigyár robbanásai után",
    "c": "Általános",
    "g": [
     "szerbia",
     "baric",
     "robbanas",
-    "vegyipar"
+    "evakuacio"
    ],
    "n": 2
   },
   "group_2ea7a2866a": {
    "d": "2026-12-13",
-   "s": "negy-telepulesen-tartanak-idokozi-onkormanyzati-valasztast-2026-12-13-07-48-38",
-   "t": 1797148118,
+   "s": "negy-telepulesen-tartanak-idokozi-onkormanyzati-valasztast-2026-12-13-08-09-00",
+   "t": 1797149340,
    "h": "Négy településen tartanak időközi önkormányzati választást",
    "c": "Politika",
    "g": [
+    "onkormanyzati-valasztas",
     "idokozi-valasztas",
-    "onkormanyzat",
     "kisasszonyfa",
     "szentdenes",
-    "ocsa"
+    "jaszszentandras"
    ],
-   "n": 2
+   "n": 3
   },
   "group_2132d77fa3": {
    "d": "2026-12-13",
-   "s": "kikerult-a-szombathelyi-helyszin-a-szeleromu-tenderbol-2026-12-13-07-48-41",
-   "t": 1797148121,
-   "h": "Kikerült a szombathelyi helyszín a szélerőmű-tenderből",
+   "s": "kikerult-a-szombathelyi-helyszin-a-szeleromu-palyazatbol-2026-12-13-08-25-29",
+   "t": 1797150329,
+   "h": "Kikerült a szombathelyi helyszín a szélerőmű-pályázatból",
    "c": "Gazdaság",
    "g": [
     "szeleromu",
     "energiapalyazat",
     "szombathely",
-    "megujulo-energia"
+    "mekh"
    ],
-   "n": 2
+   "n": 3
   },
   "group_8432d62d36": {
    "d": "2026-12-13",
-   "s": "koroznek-egy-15-eves-fiut-gyorben-2026-12-13-07-45-57",
+   "s": "rendorsegi-korozes-alatt-all-egy-15-eves-fiu-2026-12-13-07-45-57",
    "t": 1797147957,
-   "h": "Köröznek egy 15 éves fiút Győrben",
+   "h": "Rendőrségi körözés alatt áll egy 15 éves fiú",
    "c": "Általános",
    "g": [
     "korozes",
     "gyor",
     "gonyu",
-    "rendorseg"
+    "rendori-felhivas"
    ],
    "n": 2
   },
   "group_a19fd8d9e7": {
    "d": "2026-12-13",
-   "s": "hatosagi-tiltas-ellenere-is-folyt-a-kotras-a-godi-duna-parton-2026-12-13-07-43-25",
+   "s": "hatosagi-tiltas-ellenere-is-folyt-a-godi-duna-part-kotrasa-2026-12-13-07-43-25",
    "t": 1797147805,
-   "h": "Hatósági tiltás ellenére is folyt a kotrás a gödi Duna-parton",
+   "h": "Hatósági tiltás ellenére is folyt a gödi Duna-part kotrása",
    "c": "Általános",
    "g": [
     "god",
@@ -11089,15 +11089,128 @@
   },
   "group_5226cddcd5": {
    "d": "2026-12-13",
-   "s": "arhullam-erkezik-a-dunan-delen-is-emelkedik-a-vizszint-2026-12-13-07-20-05",
+   "s": "arhullam-vonul-vegig-a-dunan-delen-is-emelkedhet-a-vizszint-2026-12-13-07-20-05",
    "t": 1797146405,
-   "h": "Árhullám érkezik a Dunán, délen is emelkedik a vízszint",
+   "h": "Árhullám vonul végig a Dunán, délen is emelkedhet a vízszint",
    "c": "Általános",
    "g": [
     "duna",
-    "aradas",
+    "arhullam",
     "vizallas",
-    "ovf"
+    "idojaras"
+   ],
+   "n": 2
+  },
+  "group_4e707f73ee": {
+   "d": "2026-12-13",
+   "s": "enyhe-ido-teheti-bizonytalanna-az-idei-feher-karacsonyt-2026-12-13-08-08-35",
+   "t": 1797149315,
+   "h": "Enyhe idő teheti bizonytalanná az idei fehér karácsonyt",
+   "c": "Általános",
+   "g": [
+    "feher-karacsony",
+    "idojaras",
+    "havazas",
+    "hungaromet"
+   ],
+   "n": 6
+  },
+  "group_7356987f88": {
+   "d": "2026-12-13",
+   "s": "putyin-videohivassal-kapcsolodik-be-a-g20-csucsba-2026-12-13-08-58-00",
+   "t": 1797152280,
+   "h": "Putyin videóhívással kapcsolódik be a G20-csúcsba",
+   "c": "Politika",
+   "g": [
+    "g20-csucs",
+    "donald-trump",
+    "vlagyimir-putyin",
+    "ukrajna"
+   ],
+   "n": 4
+  },
+  "group_cf066e30e7": {
+   "d": "2026-12-13",
+   "s": "ketszazmillio-forint-jut-polgaroroknek-es-onkentes-tuzoltoknak-2026-12-13-08-55-26",
+   "t": 1797152126,
+   "h": "Kétszázmillió forint jut polgárőröknek és önkéntes tűzoltóknak",
+   "c": "Politika",
+   "g": [
+    "belugyminiszterium",
+    "polgarorok",
+    "onkentes-tuzoltok",
+    "tamogatas"
+   ],
+   "n": 4
+  },
+  "group_0b1d4b7aef": {
+   "d": "2026-12-13",
+   "s": "robbanasok-raztak-meg-a-belgrad-kozeli-hadiipari-uzemet-2026-12-13-08-42-00",
+   "t": 1797151320,
+   "h": "Robbanások rázták meg a Belgrád közeli hadiipari üzemet",
+   "c": "Általános",
+   "g": [
+    "szerbia",
+    "robbanas",
+    "baric",
+    "nemzetbiztonsag"
+   ],
+   "n": 2
+  },
+  "group_6ce227a688": {
+   "d": "2026-12-13",
+   "s": "harminc-napra-elozetesbe-kerult-nyaradszereda-polgarmestere-2026-12-13-08-31-03",
+   "t": 1797150663,
+   "h": "Harminc napra előzetesbe került Nyárádszereda polgármestere",
+   "c": "Politika",
+   "g": [
+    "nyaradszereda",
+    "toth-sandor",
+    "rmdsz",
+    "letartoztatas"
+   ],
+   "n": 2
+  },
+  "group_9547b4c234": {
+   "d": "2026-12-13",
+   "s": "edesanyja-halala-utan-mentettek-ki-egy-ujszulottet-gazaban-2026-12-13-08-29-36",
+   "t": 1797150576,
+   "h": "Édesanyja halála után mentettek ki egy újszülöttet Gázában",
+   "c": "Politika",
+   "g": [
+    "gaza",
+    "izraeli-legicsapas",
+    "han-junisz",
+    "civil-aldozatok"
+   ],
+   "n": 2
+  },
+  "group_6b85a73b75": {
+   "d": "2026-12-13",
+   "s": "igy-lehet-12-nap-szabadsagbol-28-nap-piheno-2027-ben-2026-12-13-08-02-46",
+   "t": 1797148966,
+   "h": "Így lehet 12 nap szabadságból 28 nap pihenő 2027-ben",
+   "c": "Általános",
+   "g": [
+    "2027-es-naptar",
+    "hosszu-hetvegek",
+    "szabadsagtervezes",
+    "pihenes"
+   ],
+   "n": 2
+  },
+  "group_2967e5a2a6": {
+   "d": "2026-12-13",
+   "s": "a-vaskapu-vizeromu-epitese-telepuleseket-tuntetett-el-a-duna-menten-2026-12-13-07-53-07",
+   "t": 1797148387,
+   "h": "A Vaskapu vízerőmű építése településeket tüntetett el a Duna mentén",
+   "c": "Általános",
+   "g": [
+    "vaskapu-vizeromu",
+    "duna",
+    "ada-kaleh",
+    "orsova",
+    "romania"
    ],
    "n": 2
   }
@@ -12881,6 +12994,30 @@
   "koroznek-egy-15-eves-fiut-gyorben-2026-12-13-07-45-57": "group_8432d62d36",
   "hatosagi-tiltas-ellenere-is-folyt-a-kotras-a-godi-duna-parton-2026-12-13-07-43-25": "group_a19fd8d9e7",
   "arhullam-erkezik-a-dunan-delen-is-emelkedik-a-vizszint-2026-12-13-07-20-05": "group_5226cddcd5",
-  "tovabbi-robbanasok-veszelyere-figyelmeztettek-a-szerbiai-gyarnal-2026-12-12-21-39-59": "group_3604f8776e"
+  "tovabbi-robbanasok-veszelyere-figyelmeztettek-a-szerbiai-gyarnal-2026-12-12-21-39-59": "group_3604f8776e",
+  "tizenegy-halott-akar-1800-serult-a-baricsi-robbanasok-utan-2026-12-13-07-31-00": "group_13c1323c8a",
+  "vasarnap-tobbfele-eso-johet-somogyban-5-szekszardon-8-fok-lehet-2026-12-13-06-00-00": "group_3e1bc7e87f",
+  "regi-jatekokkal-es-elo-nepzenevel-tehetik-tartalmassa-a-teli-szunetet-2026-12-13-05-40-35": "group_e7ade3ebef",
+  "orban-kiallt-az-avh-figyelo-mellett-magyar-nerohoz-hasonlitotta-2026-12-13-07-57-00": "group_d220a431bb",
+  "koltsegvetesi-patthelyzet-miatt-lemondott-a-belga-kormany-2026-12-13-07-58-35": "group_01e60db633",
+  "tobb-mint-130-ezres-afd-ellenes-tuntetessorozatrol-szamoltak-be-nemetorszagban-2026-12-13-07-23-00": "group_1effa33f1e",
+  "tizenegy-halottat-kovetelt-a-baricsi-gyarrobbanas-2026-12-13-08-22-00": "group_f10339d3f5",
+  "tobb-ezren-tuntettek-hanko-balazs-es-varga-bajusz-veronika-mellett-2026-12-13-07-48-36": "group_d02e3539a8",
+  "enyhe-ido-teheti-bizonytalanna-az-idei-feher-karacsonyt-2026-12-13-08-08-35": "group_4e707f73ee",
+  "eso-es-ho-is-johet-vasarnap-enyhe-karacsonyt-jelez-az-elorejelzes-2026-12-13-07-33-00": "group_458605a912",
+  "93-svajci-motorvonattal-frissitene-videki-jarmuparkjat-a-mav-2026-12-13-08-01-00": "group_cf5498af49",
+  "putyin-videohivassal-kapcsolodik-be-a-g20-csucsba-2026-12-13-08-58-00": "group_7356987f88",
+  "ketszazmillio-forint-jut-polgaroroknek-es-onkentes-tuzoltoknak-2026-12-13-08-55-26": "group_cf066e30e7",
+  "negy-telepulesen-tartanak-idokozi-onkormanyzati-valasztast-2026-12-13-08-09-00": "group_2ea7a2866a",
+  "kikerult-a-szombathelyi-helyszin-a-szeleromu-palyazatbol-2026-12-13-08-25-29": "group_2132d77fa3",
+  "robbanasok-raztak-meg-a-belgrad-kozeli-hadiipari-uzemet-2026-12-13-08-42-00": "group_0b1d4b7aef",
+  "harminc-napra-elozetesbe-kerult-nyaradszereda-polgarmestere-2026-12-13-08-31-03": "group_6ce227a688",
+  "edesanyja-halala-utan-mentettek-ki-egy-ujszulottet-gazaban-2026-12-13-08-29-36": "group_9547b4c234",
+  "igy-lehet-12-nap-szabadsagbol-28-nap-piheno-2027-ben-2026-12-13-08-02-46": "group_6b85a73b75",
+  "a-vaskapu-vizeromu-epitese-telepuleseket-tuntetett-el-a-duna-menten-2026-12-13-07-53-07": "group_2967e5a2a6",
+  "rendorsegi-korozes-alatt-all-egy-15-eves-fiu-2026-12-13-07-45-57": "group_8432d62d36",
+  "hatosagi-tiltas-ellenere-is-folyt-a-godi-duna-part-kotrasa-2026-12-13-07-43-25": "group_a19fd8d9e7",
+  "arhullam-vonul-vegig-a-dunan-delen-is-emelkedhet-a-vizszint-2026-12-13-07-20-05": "group_5226cddcd5",
+  "kiuritettek-baricot-a-szerbiai-vegyigyar-robbanasai-utan-2026-12-12-21-39-59": "group_3604f8776e"
  }
 }
