@@ -3,14 +3,14 @@
   "group_id": "group_b0cb30eac2",
   "tags": [
    "janos-korhaz",
-   "melegviz",
+   "egeszsegugy",
    "magyar-peter",
-   "korhazak"
+   "korhazkarbantartas"
   ],
   "category": "Politika",
   "image": "https://s.24.hu/app/uploads/2026/12/bdaf006e-8669-4170-9609-2bc23c0f8d40-e1759832475341-1140x641-1-1024x576.jpg",
   "is_synthesized": true,
-  "sources_count": 11,
+  "sources_count": 16,
   "sources": [
    {
     "source": "Telex - Belföld",
@@ -66,12 +66,77 @@
     "source": "Telex - Belföld",
     "title": "Újra van melegvíz a Szent János kórház szülészetén",
     "link": "https://telex.hu/belfold/2026/12/13/szent-janos-korhaz-viz-szuleszet-csotores"
+   },
+   {
+    "source": "ATV",
+    "title": "Magyar Péter a Szent János Kórházból jelentkezik, több intézményt is meglátogat",
+    "link": "https://www.atv.hu/belfold/20261213/magyar-peter-korhaz-meglatogat/"
+   },
+   {
+    "source": "Index - Címlap",
+    "title": "Magyar Péter helyszíni bejárást tartott a Szent János Kórházban, ahol a csőtörés történt korábban",
+    "link": "https://index.hu/belfold/2026/12/13/szent-janos-korhaz-hegedus-zsolt-magyar-peter-rendkivuli-bejelentes-csotores/"
+   },
+   {
+    "source": "24.hu - Legfrissebb",
+    "title": "Magyar Péter élőben mutatta be a Szent János kórház csőrendszerét, miután nem volt melegvíz a szülészeten",
+    "link": "https://24.hu/belfold/2026/12/13/magyar-peter-bejaras-szent-janos-korhaz-szuleszet-melegviz/"
+   },
+   {
+    "source": "Magyar Hang",
+    "title": "Újra van meleg víz a János kórház szülészetén, Magyar Péter bejárást tartott az intézménynél",
+    "link": "https://hang.hu/belfold/ujra-van-meleg-viz-a-janos-korhaz-szuleszeten-magyar-peter-bejarast-tartott-az-intezmenynel-194620"
+   },
+   {
+    "source": "Világgazdaság",
+    "title": "Magyar Péter tagadta, hogy napok óta nem volt víz a Szent János Kórházban – az áldatlan állapotok miatt az ápolók vízforralókkal melegítik a vizet",
+    "link": "https://www.vg.hu/kozelet/2026/12/magyar-peter-szent-janos-korhaz-csotores-szuleszet?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
    }
   ],
-  "published_at": 1797155834,
-  "title_hu": "Megjavították a csőtörést a János-kórház szülészetén",
-  "lead_hu": "Szombat éjszaka kicserélték a meghibásodott csövet, így ismét van meleg víz a Szent János Kórház szülészetén, és az intézmény újra fogadja a pácienseket. Magyar Péter advent harmadik vasárnapjára kórházi látogatásokat és az Országos Mentőszolgálat felkeresését jelentette be, de nem nevezte meg az érintett intézményeket.",
-  "content_hu": "• **Szombat éjjel helyreállt a melegvíz-szolgáltatás** A csőtörés miatt egy hétig szünetelt a melegvíz-ellátás a szülészeten. A hibás vezetéket kicserélték, a kórház pedig ismét fogadja a betegeket.\n\n• **A hálózati nyomás csökkenése akadályozta a vízmelegítést** A kazánokba nem jutott elegendő víz a központi melegítéshez, miközben a szülészet pincéjében víz folyt. Az intézmény jelezte a hibát a Közbeszerzési és Ellátási Főigazgatóságnak, majd pénteken ismét kérte az elhárítást.\n\n• **Három intézmény vette át az ellátásra érkezőket** A javítás idején, szombat 20 óra és vasárnap reggel 6 óra között a Szent Imre és a Szent Margit Kórház, valamint a Semmelweis Egyetem Klinikai Központja fogadta a szülészeti és nőgyógyászati fekvőbeteg-ellátásra érkezőket.\n\n• **Magyar Péter kórházakat és mentőszolgálatot keres fel** A miniszterelnök advent harmadik vasárnapjára jelentett be intézménylátogatásokat, köztük az Országos Mentőszolgálat felkeresését. A látogatások helyszíneit és azok okát nem közölte.\n\n• **Korábban is voltak melegvíz-kimaradások** 2023 nyarán több hétig, 2024 őszén pedig átmenetileg szünetelt a melegvíz-szolgáltatás a kórházban. Az ápolók akkor vízforralókkal készítették elő a szükséges vizet."
+  "published_at": 1797158512,
+  "title_hu": "Helyreállt a melegvíz a János-kórház szülészetén",
+  "lead_hu": "A Szent János-kórház szülészetén éjszaka kicserélték a meghibásodott csővezetéket, vasárnap reggelre helyreállt a melegvíz-szolgáltatás. Magyar Péter miniszterelnök vasárnapi bejárásán azt mondta, a hibát december 1-jén jelezték, de a javítás a megrendelés hiánya miatt késett; szerinte a kimaradás másfél napig tartott.",
+  "content_hu": "• **Vasárnap reggelre helyreállt a szolgáltatás** A kórház alagsorában éjszaka megjavították a csőtörést, és kicseréltek egy körülbelül négyméteres vezetékszakaszt. A javítást követően újra volt hideg és meleg víz, az intézmény ismét fogadta a pácienseket.\n\n• **Magyar Péter a késlekedésről beszélt** A miniszterelnök vasárnap Hegedűs Zsolt egészségügyi miniszter, Vitézy Dávid közlekedési és beruházási miniszter, valamint Ralovich Zsolt főigazgató társaságában tartott bejárást. Elmondása szerint a hibát december 1-jén jelezték, de a javítást végző alvállalkozó nem kapott megrendelést a karbantartás szervezéséért felelős B+N-től.\n\n• **A melegvíz-kimaradás időtartamáról eltérő beszámolók jelentek meg** Korábban egyhetes kiesésről szóltak a hírek, Magyar Péter viszont azt mondta, péntek este vált hideggé a víz, és mintegy másfél napig nem volt melegvíz. A miniszterelnök a munkálat költségét néhány százezer forintra becsülte.\n\n• **Más intézmények fogadták az érkező fekvőbetegeket** Szombat 20 órától vasárnap 6 óráig a Szent Imre és a Szent Margit kórház, valamint a Semmelweis Egyetem Klinikai Központja látta el a szülészeti és nőgyógyászati fekvőbeteg-ellátásra jelentkezőket.\n\n• **A csőtörés a kazánok működését is érintette** A hálózati nyomás csökkenése miatt nem jutott elegendő víz a kazánokhoz, ezért nem tudták biztosítani a központi melegvíz-ellátást. Az ápolók vízforralókkal készítették elő a csecsemők ellátásához szükséges meleg vizet."
+ },
+ {
+  "group_id": "group_49e4575747",
+  "tags": [
+   "kezilabda",
+   "noi-kezilabda",
+   "kezilabda-eb",
+   "magyar-valogatott",
+   "romania"
+  ],
+  "category": "Sport",
+  "image": "https://assets.telex.hu/images/20261212/1797095799-temp-ns3prcasevr9bjofbjd_cimlap-normal.jpg",
+  "is_synthesized": true,
+  "sources_count": 4,
+  "sources": [
+   {
+    "source": "Telex - Belföld",
+    "title": "Kiütötte Romániát a magyar női kéziválogatott az Eb-n, a 15 gólos sikerrel van esély az elődöntőre",
+    "link": "https://telex.hu/sport/2026/12/12/magyar-roman-kolozsvar-noi-kezilabda-europa-bajnoksag"
+   },
+   {
+    "source": "Magyar Nemzet",
+    "title": "Csodás magyar játék, óriási győzelem Románia ellen a női kézilabda Eb-n",
+    "link": "https://magyarnemzet.hu/sport/2026/12/noi-kezilabda-eb-magyarorszag-romania-kozepdonto-2?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "Magyar Nemzet",
+    "title": "Lecsendesítettük Romániát, sokkot okoztunk a nagy ellenfélnek a kézilabda Eb-n",
+    "link": "https://magyarnemzet.hu/sport/2026/12/noi-kezilabda-eb-kuczora-csenge-vlagyimir-golovin?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "24.hu - Legfrissebb",
+    "title": "„Kiröhögtettük magunkat” – forrong a román kézilabda a magyarok elleni súlyos vereség után",
+    "link": "https://24.hu/sport/2026/12/13/noi-kezilabda-eb-magyar-roman-kirohogtettek-magukat/"
+   }
+  ],
+  "published_at": 1797157433,
+  "title_hu": "A magyar győzelem után a román válogatottat is bírálták",
+  "lead_hu": "A magyar női kézilabda-válogatott 34-19-re nyert Románia ellen az Eb középdöntőjében, Kolozsváron. A vereséget követően román sportvezetők és korábbi játékosok is kritikát fogalmaztak meg, a magyar csapat hétfőn 20 órakor Dánia ellen folytatja a tornát.",
+  "content_hu": "• **Magabiztos magyar siker** A válogatott 34-19-re győzte le Romániát a középdöntő második fordulójában, mintegy nyolcezer néző előtt.\n\n• **A mérkőzés alakulása** Magyarország 19-11-re is vezetett, majd a második félidőben tovább növelte előnyét; az utolsó találatot Klujber Katrin szerezte üres kapura.\n\n• **Román kritikák a vereség után** Vasile Stanga korábbi olimpiai bronzérmes szerint a csapat már a kezdés előtt hátrányba került Coco Mihaila szövetségi kapitány nyilatkozatai miatt. Stanga a női kézilabda újjászervezésének szükségességéről is beszélt.\n\n• **A tapasztalat és a nyomás szerepe** Carmen Amariei korábbi válogatott játékos úgy vélte, a magyar keret nagyobb nemzetközi, köztük Bajnokok Ligája-tapasztalata előnyt jelentett. Szerinte a román játékosok közül többen nehezen kezelték a mérkőzés feszültségét, ami hibákhoz vezetett.\n\n• **Kuczora Csenge a csapat javulását emelte ki** A magyar játékos szerint a válogatott közösen dolgozta ki a korábbi hibákat, és a románok ellen már a csapattársakon is elszántságot érzett. Hozzátette, a magyar szurkolók hangulata sokat jelentett a mérkőzésen.\n\n• **Hétfőn Dánia következik** A vasárnapi pihenőnap után a magyar válogatott 20 órakor lép pályára a dánok ellen; a következő ellenfél Norvégia lesz."
  },
  {
   "group_id": "group_f10339d3f5",
@@ -355,7 +420,7 @@
   "category": "Általános",
   "image": "https://femina.hu/neon/media/renditions/441/441218/c8904d3772c1892e.jpg",
   "is_synthesized": true,
-  "sources_count": 6,
+  "sources_count": 7,
   "sources": [
    {
     "source": "BAON (Bács-Kiskun)",
@@ -386,6 +451,11 @@
     "source": "NLC (Nők Lapja Café)",
     "title": "Kiderült, hogy fog-e havazni karácsonykor - Időjárás előrejelzés",
     "link": "https://nlc.hu/ezvan/20261213/idojaras-december-14-20-es-karacsony-2026/p96hhcx"
+   },
+   {
+    "source": "HAON (Hajdú-Bihar)",
+    "title": "Jönnek a frontok! Durva, milyen időjárás lesz a jövő hét elején",
+    "link": "https://www.haon.hu/helyi-idojaras/2026/12/idojaras-havas-eso-jovo-heten-elorejelzes-meteorologus?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
    }
   ],
   "published_at": 1797147180,
@@ -1172,40 +1242,6 @@
   "title_hu": "Gyertyagyújtással emlékeznek Gyürk Andrásra",
   "lead_hu": "Orbán Viktor vasárnapra közös gyertyagyújtást hirdetett Gyürk András emlékére. A Fidesz politikusa 54 éves korában, pénteken hunyt el.",
   "content_hu": "• **Vasárnap 17.30-kor** gyertyagyújtást tartanak a Pasaréti templomnál Gyürk András emlékére; az eseményt Orbán Viktor hirdette meg.\n\n• **Gyürk András pénteken, 54 éves korában hunyt el.** A Fidesz európai parlamenti képviselője 2004-től dolgozott az Európai Parlamentben.\n\n• **A Fidesz kampányaiban is meghatározó szerepet töltött be.** 2022-ig a párt választási kampányainak egyik vezetőjeként tevékenykedett."
- },
- {
-  "group_id": "group_49e4575747",
-  "tags": [
-   "noi-kezilabda",
-   "magyar-valogatott",
-   "kezilabda-eb",
-   "romania"
-  ],
-  "category": "Sport",
-  "image": "https://assets.telex.hu/images/20261212/1797095799-temp-ns3prcasevr9bjofbjd_cimlap-normal.jpg",
-  "is_synthesized": true,
-  "sources_count": 3,
-  "sources": [
-   {
-    "source": "Telex - Belföld",
-    "title": "Kiütötte Romániát a magyar női kéziválogatott az Eb-n, a 15 gólos sikerrel van esély az elődöntőre",
-    "link": "https://telex.hu/sport/2026/12/12/magyar-roman-kolozsvar-noi-kezilabda-europa-bajnoksag"
-   },
-   {
-    "source": "Magyar Nemzet",
-    "title": "Csodás magyar játék, óriási győzelem Románia ellen a női kézilabda Eb-n",
-    "link": "https://magyarnemzet.hu/sport/2026/12/noi-kezilabda-eb-magyarorszag-romania-kozepdonto-2?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-   },
-   {
-    "source": "Magyar Nemzet",
-    "title": "Lecsendesítettük Romániát, sokkot okoztunk a nagy ellenfélnek a kézilabda Eb-n",
-    "link": "https://magyarnemzet.hu/sport/2026/12/noi-kezilabda-eb-kuczora-csenge-vlagyimir-golovin?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-   }
-  ],
-  "published_at": 1797098604,
-  "title_hu": "Fölényes győzelemmel lépett nagyot a magyar válogatott az Eb-n",
-  "lead_hu": "A magyar női kézilabda-válogatott 34-19-re legyőzte Romániát az Európa-bajnokság középdöntőjében, Kolozsváron. A nagy különbségű sikerrel közelebb került a negyeddöntőhöz, a csapat hétfőn Dánia ellen folytatja szereplését.",
-  "content_hu": "• **34-19-es magyar győzelem** A válogatott a középdöntő második fordulójában, mintegy nyolcezer néző előtt múlta felül Romániát.\n\n• **Jelentős előny a mérkőzésen** A magyar csapat 19-11-re is vezetett, a második félidőben pedig tovább növelte a különbséget; a végeredményt Klujber Katrin üres kapus találata állította be.\n\n• **Közeledik a negyeddöntő** A győzelemmel kedvező helyzetbe került a magyar válogatott a nyolc közé jutásért folytatott versenyben.\n\n• **Dánia következik** A vasárnapi pihenőnap után hétfőn a dán csapat ellen játszik Magyarország, majd Norvégia lesz az ellenfél."
  },
  {
   "group_id": "group_76c43acdc8",
