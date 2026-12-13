@@ -5306,36 +5306,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_5a0e129cea",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.vaol.hu/2026/12/b9AA_FPLlRwAOybeJ_KtNGMowfOvq-uG9I8Vkvp8RBE/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC12YW9sL2ltYWdlcy8yMDI2LzEyLzEzL2M4ZGJlOWViMTU2ZmE4NWI1MWJlMDM5YjI3Yjc3ZjY5ZGZhMjUxNTJlMmZiMjVkYjY5MDZhOTMzMDUxYWU0YTE.jpg",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "VAOL (Vas)",
-        "title": "Még a Mikulás is jégre lépett Körmenden - A családi napon jártunk - fotók",
-        "link": "https://www.vaol.hu/helyi-kozelet/2026/12/mujegpalya-mikulas-is-jegre-lepett-kormend?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "BOON (Borsod)",
-        "title": "Igazi karácsonyi hangulat uralkodott Szerencsen – fotókkal, videóval",
-        "link": "https://www.boon.hu/helyi-kozelet/2026/12/szerencs-advetn-jegdisco-felvonulas?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1797152231,
-    "title_hu": "Még a Mikulás is jégre lépett Körmenden - A családi napon jártunk - fotók",
-    "lead_hu": "Színes és különleges programmal várták a korcsolya kedvelőit az elmúlt szombaton Körmenden....",
-    "content_hu": "Színes és különleges programmal várták a korcsolya kedvelőit az elmúlt szombaton Körmenden.",
-    "importance_score": 28.0,
-    "top_rank": 73,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_5df4595f45",
     "tags": [
       "politika"
@@ -5361,7 +5331,7 @@
     "lead_hu": "Rékassy Balázs egészségügyi menedzser szerint végre van víziója a kormánynak arról, merre szeretné fejleszteni az egészségügyet, a Magyar Orvosi Kamara főtitkára, Horváth Kitti is üdvözölte a bejelent…",
     "content_hu": "Rékassy Balázs egészségügyi menedzser szerint végre van víziója a kormánynak arról, merre szeretné fejleszteni az egészségügyet, a Magyar Orvosi Kamara főtitkára, Horváth Kitti is üdvözölte a bejelentett intézkedéseket.",
     "importance_score": 28.0,
-    "top_rank": 74,
+    "top_rank": 73,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5391,6 +5361,36 @@
     "lead_hu": "Szerinte a robotok képesek forradalmasítani a hadviselést, de ehhez a nyugati technológiai vállalatoknak többet kell tenniük a technológiai fejlődés felgyorsítása érdekében.",
     "content_hu": "Szerinte a robotok képesek forradalmasítani a hadviselést, de ehhez a nyugati technológiai vállalatoknak többet kell tenniük a technológiai fejlődés felgyorsítása érdekében.",
     "importance_score": 28.0,
+    "top_rank": 74,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_5a0e129cea",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.vaol.hu/2026/12/b9AA_FPLlRwAOybeJ_KtNGMowfOvq-uG9I8Vkvp8RBE/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC12YW9sL2ltYWdlcy8yMDI2LzEyLzEzL2M4ZGJlOWViMTU2ZmE4NWI1MWJlMDM5YjI3Yjc3ZjY5ZGZhMjUxNTJlMmZiMjVkYjY5MDZhOTMzMDUxYWU0YTE.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "VAOL (Vas)",
+        "title": "Még a Mikulás is jégre lépett Körmenden - A családi napon jártunk - fotók",
+        "link": "https://www.vaol.hu/helyi-kozelet/2026/12/mujegpalya-mikulas-is-jegre-lepett-kormend?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "BOON (Borsod)",
+        "title": "Igazi karácsonyi hangulat uralkodott Szerencsen – fotókkal, videóval",
+        "link": "https://www.boon.hu/helyi-kozelet/2026/12/szerencs-advetn-jegdisco-felvonulas?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797152231,
+    "title_hu": "Még a Mikulás is jégre lépett Körmenden - A családi napon jártunk - fotók",
+    "lead_hu": "Színes és különleges programmal várták a korcsolya kedvelőit az elmúlt szombaton Körmenden....",
+    "content_hu": "Színes és különleges programmal várták a korcsolya kedvelőit az elmúlt szombaton Körmenden.",
+    "importance_score": 23.0,
     "top_rank": 75,
     "is_top_hero": false,
     "is_top_list": true
@@ -6154,6 +6154,56 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_fe5d59a50e",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2290040720-elorejelzes-jovo-tozsde-reszvenypiac-technikai-elemzes-arfolyam-pen-877036.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Portfolio - Befektetés",
+        "title": "Megérkezett a 2027-es szuperlista: ezek lehetnek az év legjobb befektetései",
+        "link": "https://www.portfolio.hu/befektetes/20261213/megerkezett-a-2027-es-szuperlista-ezek-lehetnek-az-ev-legjobb-befektetesei-883082"
+      }
+    ],
+    "published_at": 1797174000,
+    "title_hu": "Megérkezett a 2027-es szuperlista: ezek lehetnek az év legjobb befektetései",
+    "lead_hu": "Már csak néhány kereskedési nap van hátra az idei évből, a befektetők pedig már javában keresik a 2027-es én nagy nyerteseit. Egy különleges összefüggés alapján már most látszanak a következő év poten...",
+    "content_hu": "Már csak néhány kereskedési nap van hátra az idei évből, a befektetők pedig már javában keresik a 2027-es én nagy nyerteseit. Egy különleges összefüggés alapján már most látszanak a következő év potenciális nyertesei. Mostani összeállíátsunkban 18 részvényt is mutatunk a befektetőknek.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_25c8b28280",
+    "tags": [
+      "bulvar"
+    ],
+    "category": "Bulvár",
+    "image": "https://cdn.borsonline.hu/2026/06/MgzFeyj4DtgKIgNpAEprbDlBKnO_rG8miNe-uGpyRnc/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1ib3JzL2ltYWdlcy8yMDI2LzA2LzI5L2MwOGMwNTIzMjEwN2UzNmRmZGE1NzU4Mjk5Y2E1ZjU2N2EyMDU0YjQ5ZGJjOTQ3OWUyNjI3NDEyMDlkYjNmNTA.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Bors",
+        "title": "„Összeomlott a rendszer” – Pély Barna felesége nélkül majdnem káoszba fulladt a koncert",
+        "link": "https://borsonline.origo.hu/magyar-sztarhirek/2026/12/pely-barna-turne-elso-allomas-kaosz"
+      }
+    ],
+    "published_at": 1797174000,
+    "title_hu": "„Összeomlott a rendszer” – Pély Barna felesége nélkül majdnem káoszba fulladt a koncert",
+    "lead_hu": "Óriási fejetlenség alakult ki Évi nélkül....",
+    "content_hu": "Óriási fejetlenség alakult ki Évi nélkül.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_e422ca4bb5",
     "tags": [
       "bulvar"
@@ -6198,6 +6248,31 @@
     "title_hu": "Repülőtér működhet a Sopron ivóvizének jelentős részét adó vízbázis mellett",
     "lead_hu": "Potenciális veszélyt látnak a vízműves szakemberek abban, hogy a sopronkőhidai, évek óta használaton kívüli reptérre most újra működési engedélyt adtak ki, holott annak közvetlen szomszédságában Sopro...",
     "content_hu": "Potenciális veszélyt látnak a vízműves szakemberek abban, hogy a sopronkőhidai, évek óta használaton kívüli reptérre most újra működési engedélyt adtak ki, holott annak közvetlen szomszédságában Sopron ivóvízellátásának hatvan százalékát biztosító kutak állnak.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_04af773cd6",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.veol.hu/2026/12/m3qftdWJ1d-Jg47JAC1pbRk7NvF9_1YdL1COLrTx-iM/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC12ZW9sL2ltYWdlcy8yMDI2LzEyLzEyLzEwOTZlNGU4Y2Q3MjYxZWJiYWIwYjUzYmJmYTY3NzdjZTY4MDA1NGU2YzVjNjlmOWI0NzkyNDg5MzZhNzJmZjA.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "VEOL (Veszprém)",
+        "title": "Ilyen karácsonyi csodát már kevés helyen látni Magyarországon",
+        "link": "https://www.veol.hu/helyi-kozelet/2026/12/ilyen-karacsonyi-csodat-mar-keves-helyen-latni-magyarorszagon?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797173141,
+    "title_hu": "Ilyen karácsonyi csodát már kevés helyen látni Magyarországon",
+    "lead_hu": "Christkindl fest elnevezéssel tartottak hagyományőrző programot a városlődi művelődési házban....",
+    "content_hu": "Christkindl fest elnevezéssel tartottak hagyományőrző programot a városlődi művelődési házban.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -6279,6 +6354,31 @@
     "is_top_list": false
   },
   {
+    "group_id": "group_97e5fdbcdb",
+    "tags": [
+      "kultura"
+    ],
+    "category": "Kultúra",
+    "image": "https://cdn.beol.hu/2026/12/GaYtpr5xZ_2Om0Fs8wMGEK22MhgX9ZxhyW5wg9W3IPw/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1iZW9sL2ltYWdlcy8yMDI2LzEyLzEwLzQ4ODNmY2UwOWNkYWUyOTRkZjBlNTlhOTU0MmY2YWNmYzQ1ZDJjYWNkN2ZlMmMxNDYzMzI1ZGU5YTg0ZjA3ZDk.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "BEOL (Békés)",
+        "title": "Rálik Szilvia mindig csabai marad, sokszor küzd honvággyal is az operaénekes",
+        "link": "https://www.beol.hu/helyi-kultura/2026/12/ralik-szilvia-bekescsaba-operaenekes?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797173100,
+    "title_hu": "Rálik Szilvia mindig csabai marad, sokszor küzd honvággyal is az operaénekes",
+    "lead_hu": "Az operaénekes volt a jótékonysági koncert sztárvendége. Mesélt szerepekről, véletlenekről....",
+    "content_hu": "Az operaénekes volt a jótékonysági koncert sztárvendége. Mesélt szerepekről, véletlenekről.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_dcc9bb91bd",
     "tags": [
       "altalanos"
@@ -6348,6 +6448,31 @@
     "title_hu": "Olyan bravúrra készülhet a Ferencváros otthonában a Puskás Akadémia, amilyen még senkinek sem sikerült",
     "lead_hu": "A felcsútiak idegenbeli mérlege bizakodásra adhat okot a listavezető elleni rangadó előtt....",
     "content_hu": "A felcsútiak idegenbeli mérlege bizakodásra adhat okot a listavezető elleni rangadó előtt.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_fad2576f74",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.beol.hu/2026/12/JD69xkNtLNpLRq5SbKZQUMPvJVbc8hH24k77Vcl4P0Q/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1iZW9sL2ltYWdlcy8yMDI2LzEyLzEzLzU3ZTU1MWM1MTA2MTE0YmU4ZDlhMWE3YTM3ZjNiMDVlNGE4NTBkY2I1MWJmODJhOTEyMWMxNTJlOTdkYjBiYWE.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "BEOL (Békés)",
+        "title": "Karsai Gábor hetedik lett a belgrádi Eb-n",
+        "link": "https://www.beol.hu/helyi-sport/2026/12/karsai-gabor-hetedik-lett-a-belgradi-eb-n?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797172848,
+    "title_hu": "Karsai Gábor hetedik lett a belgrádi Eb-n",
+    "lead_hu": "Hetedik helyen ért célba Karsai Gábor a belgrádi 32. SPAR Mezei Futó Európa- bajnokságon az U23-as korosztályban....",
+    "content_hu": "Hetedik helyen ért célba Karsai Gábor a belgrádi 32. SPAR Mezei Futó Európa- bajnokságon az U23-as korosztályban.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -23748,156 +23873,6 @@
     "title_hu": "Merkely fizetése után itt az Óbudai Egyetem rektorának bérezése",
     "lead_hu": "Havonta 4,8 millió forintot keres, emellett több mint 2,5 millió forintot kap különböző pályázati és kutatási projektekben történő részvételért.",
     "content_hu": "Havonta 4,8 millió forintot keres, emellett több mint 2,5 millió forintot kap különböző pályázati és kutatási projektekben történő részvételért.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_53de671b9f",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.szon.hu/2026/12/eWsl1LK6ZBnqnJPVt4d_5aDLLA2OH0D593DA7r-LOtI/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1zem9uL2ltYWdlcy8yMDI2LzEyLzA5L2ZlZTljY2VmYmNiMDE3ODcwZTU1Nzg5MmM2NzI2YWI1Mjc1MDUzOWMzM2I4NzAyMjc5ZTRiNWM5NTA0ZGI4Y2E.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "SZON (Szabolcs)",
-        "title": "Busszal utazik Nyíregyházán? Ezekre a menetrend- és útvonalváltozásokra készüljön!",
-        "link": "https://www.szon.hu/helyi-kozelet/2026/12/nyiregyhaza-kozlekedes-autobusz-menetrend-valtozas?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1797087639,
-    "title_hu": "Busszal utazik Nyíregyházán? Ezekre a menetrend- és útvonalváltozásokra készüljön!",
-    "lead_hu": "Jelentős menetrendi változások lépnek életbe Nyíregyháza helyi autóbuszjáratain december 13-ától.",
-    "content_hu": "Jelentős menetrendi változások lépnek életbe Nyíregyháza helyi autóbuszjáratain december 13-ától.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_43fd46b15d",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.haon.hu/2026/12/RC3Nw6GCt48t4Hhyrl1DmWyXjE2io_e_Vh0Wlw7e_68/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1oYW9uL2ltYWdlcy8yMDI2LzEyLzExL2Y5MTUzMDA4YjQ3MTk4YTE4YzVmMjQ4ZmRlZTMzZjYzOGIzMzc3N2RlYWQ1YjViMTAwMGU3ZDM4Y2QxMWY2MjA.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "HAON (Hajdú-Bihar)",
-        "title": "40 felett is járhat a kedvezményes lakásbérlés Debrecenben, a lakbérek is csökkenhetnek",
-        "link": "https://www.haon.hu/helyi-kozelet/2026/12/fonix-lakasprogram-debrecen-tamogatott-lakhatas?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1797087611,
-    "title_hu": "40 felett is járhat a kedvezményes lakásbérlés Debrecenben, a lakbérek is csökkenhetnek",
-    "lead_hu": "Jó hírek a Debrecenben lakást keresőknek.",
-    "content_hu": "Jó hírek a Debrecenben lakást keresőknek.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_9b520308a7",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2188244347-kina-geopolitika-nagyhatalom-vilag-fold-globalis-hatalom-vilaggazdasag-876760.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Portfolio - Gazdaság",
-        "title": "Kína szembemegy a közgazdaságtan törvényeivel, és egyre többet gyárt",
-        "link": "https://www.portfolio.hu/gazdasag/20261212/kina-szembemegy-a-kozgazdasagtan-torvenyeivel-es-egyre-tobbet-gyart-882804"
-      }
-    ],
-    "published_at": 1797087600,
-    "title_hu": "Kína szembemegy a közgazdaságtan törvényeivel, és egyre többet gyárt",
-    "lead_hu": "A kínai gyártók évek óta döntik a rekordokat, ám az egyik csúcs, amelyet, úgy tűnik, idén megdöntenek, nem ad okot ünneplésre. Az elmúlt három évben más országok egyre nagyobb számban vezettek be dömp…",
-    "content_hu": "A kínai gyártók évek óta döntik a rekordokat, ám az egyik csúcs, amelyet, úgy tűnik, idén megdöntenek, nem ad okot ünneplésre. Az elmúlt három évben más országok egyre nagyobb számban vezettek be dömpingellenes intézkedéseket a kínai árukkal szemben. Számuk 2023-ról 2024-re majdnem megduplázódott, 27-ről 51 esetre nőtt, 2025-ben pedig ismét közel kétszeresére, 97-re emelkedett. Az idei év első hat hónapjában Kína 58 ilyen intézkedés célpontja volt, ami a globális összmennyiség 45%-át tette ki. A panaszos országok között voltak olyan gazdagok, mint Kanada, olyan közepes jövedelműek, mint Brazília, és olyan szegényebbek, mint India. Úgy tűnik, a világ egyetlen szeglete sem kerülte el a kínai iparral vívott éles versenyt.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_0e9d3db654",
-    "tags": [
-      "bulvar"
-    ],
-    "category": "Bulvár",
-    "image": "https://cdn.borsonline.hu/2026/12/HUGGWXWwi_Hn0wrvuR46UdVLTDjr8eZdLO0IXLik_Rg/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1ib3JzL2ltYWdlcy8yMDI2LzEyLzA4LzM5YTI2MTBmNDJhYjg3NmMwMGEwMWFiOTc2MGViZmVkNmY2ZjQyZmYyYjhiYTRjNzliMmU0YjczMzQ1NjE5MWY.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Bors",
-        "title": "Tarolt a TV2 2026-ban: kilenc műsora is bekerült az év legnézettebb produkciói közé!",
-        "link": "https://borsonline.origo.hu/magyar-sztarhirek/2026/12/tv2-rtl-nezettseg-2026-musorok-top-10"
-      }
-    ],
-    "published_at": 1797087600,
-    "title_hu": "Tarolt a TV2 2026-ban: kilenc műsora is bekerült az év legnézettebb produkciói közé!",
-    "lead_hu": "TV2 kontra RTL: egymás ellen küzdöttek a csatornák 2026-ban.",
-    "content_hu": "TV2 kontra RTL: egymás ellen küzdöttek a csatornák 2026-ban.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_40dd84a386",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.beol.hu/2026/12/JhWNtHZZdFUA44df27NWRqkRX6GF8cHTHyUWRMUCQiE/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1iZW9sL2ltYWdlcy8yMDI2LzEyLzEyL2FhZTFjY2RmMDQyMDVlNWM4NmQwMmE3MmEzNzI5MzBkZDYwOWZhMjgzZGJiMjI0ZWVmMzk1MmFlNjg4ZjFlMTA.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "BEOL (Békés)",
-        "title": "Karácsonyi bevásárláskor is alkalom szüli a tolvajt – videóval",
-        "link": "https://www.beol.hu/helyi-kek-hirek/2026/12/rendorseg-tanacs-karacsony-bevasarlas?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1797087476,
-    "title_hu": "Karácsonyi bevásárláskor is alkalom szüli a tolvajt – videóval",
-    "lead_hu": "Nem szabad szem elől téveszteni a pénztárcát, a mobiltelefont. Különben bosszús lehet karácsonykor.",
-    "content_hu": "Nem szabad szem elől téveszteni a pénztárcát, a mobiltelefont. Különben bosszús lehet karácsonykor.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_8d2f52d45d",
-    "tags": [
-      "bulvar"
-    ],
-    "category": "Bulvár",
-    "image": "https://kep.index.hu/1/0/7293/72930/729308/72930845_5372089_bc4a81aa978f53371e9a300f4083d390_wm.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Index - Címlap",
-        "title": "Braathen megállíthatatlan, Hirscher visszatért, Odermatt hibázott Val d'Isere-ben",
-        "link": "https://index.hu/sport/telisport/2026/12/12/pinheiro-braathen-nyerte-az-oriasmulesiklast-val-d-isere-ben/"
-      }
-    ],
-    "published_at": 1797087420,
-    "title_hu": "Braathen megállíthatatlan, Hirscher visszatért, Odermatt hibázott Val d'Isere-ben",
-    "lead_hu": "Tovább növelte előnyét a brazil sztár.",
-    "content_hu": "Tovább növelte előnyét a brazil sztár.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
