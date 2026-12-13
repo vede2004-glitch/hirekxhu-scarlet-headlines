@@ -2626,7 +2626,7 @@
     "title_hu": "Újabb légitársaság került adatvédelmi incidens célkeresztjébe",
     "lead_hu": "A LOT egy külső szolgáltatóján keresztül elszenvedett támadásról számolt be, amelyben adatok egy részét letöltötték. A korábban érintett Ryanair, Wizz Air és Jet2 ügyében is új részletek jelentek meg, köztük a Wizz Air hatósági bejelentése.",
     "content_hu": "• **A LOT elleni támadás** A lengyel légitársaság anyavállalata, a PGL szombaton közölte, hogy illetéktelenek adatokat szereztek meg a vállalat egy részéből. A behatolás az utaspanaszokat kezelő külső szolgáltatón keresztül történt, a támadók pedig letöltöttek bizonyos adatokat, mielőtt a hozzáférést letiltották.\n\n• **Vizsgálják a LOT-nál érintett adatokat** A lengyel kiberbiztonsági szervek és a vállalat szakértői közösen vizsgálják az esetet, és az informatikai védelem megerősítésén dolgoznak. A PAP szerint a LOT elleni támadás nem függ össze a Ryanair, a Wizz Air és a Jet2 incidenseivel.\n\n• **A Wizz Air értesítette a hatóságokat** A légitársaság december 10-én jogosulatlan hozzáférést észlelt egyes fiókokhoz kapcsolódó e-mail-címeknél, és az esetről a Nemzeti Adatvédelmi és Információszabadság Hatóságot is tájékoztatta. A korábbi közlés jelszó-hasheket is említett, a cég ugyanakkor azt jelezte, hogy magukhoz a jelszavakhoz és a bankkártyaadatokhoz nem fértek hozzá illetéktelenek.\n\n• **Wizz Air: jelszócsere és fokozott figyelem** A vállalat arra kérte ügyfeleit, hogy módosítsák fiókjuk jelszavát. A légitársaság szerint az eset után adathalász megkeresések, illetve fiókba történő illetéktelen belépési kísérletek kockázatával is számolni kell.\n\n• **A Ryanair és a Jet2 érintett ügyfelei** A Ryanairnél mintegy 500 ezer utas személyes adatai kerülhettek illetéktelenekhez az APEXX külső fizetési szolgáltató incidense miatt, fizetési adatok azonban nem voltak érintettek. A Jet2 esetében körülbelül 75 ezer ügyfél adatai kerültek veszélybe, és 23 utas fizetési adataihoz is hozzáférhettek.",
-    "importance_score": 78.0,
+    "importance_score": 75.0,
     "top_rank": 16,
     "is_top_hero": false,
     "is_top_list": true
@@ -5578,6 +5578,31 @@
     "top_rank": 85,
     "is_top_hero": false,
     "is_top_list": true
+  },
+  {
+    "group_id": "group_9a2ce58216",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.zaol.hu/2026/12/02Lo__HyodEvcbggeSqt2P_ItyYgfV1VJZ1qqA3LHLE/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC16YW9sL2ltYWdlcy8yMDI2LzEyLzEyLzJmYzdkNGI5NDE5MWY4NjQzZDIzZjQwYTMyZjgzYWNmNzRjNzk2M2Y2NDA4ZjkzOGU5YjA5NmY0Nzk5MGU2ZWY.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "ZAOL (Zala)",
+        "title": "Szürkeség várható Zala megyében",
+        "link": "https://www.zaol.hu/helyi-idojaras/2026/12/szurkeseg-varhato-zala-megyeben?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797134422,
+    "title_hu": "Szürkeség várható Zala megyében",
+    "lead_hu": "Melegszik az idő vasárnap, de eső is eshet....",
+    "content_hu": "Melegszik az idő vasárnap, de eső is eshet.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_0672a2650c",
